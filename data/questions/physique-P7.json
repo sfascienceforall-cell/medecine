@@ -1,0 +1,4436 @@
+[
+ {
+  "id": "ph-p7-0001",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "opposition de phase"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Deux haut-parleurs branchés sur le même générateur émettent un son pur. En un point P, les deux ondes reçues ont la même amplitude. De quelle durée l'une doit-elle être décalée par rapport à l'autre pour que P soit un point de silence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une demi-période",
+   "Deux périodes",
+   "Une période entière",
+   "Un quart de période"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Silence = interférence totalement destructive : les deux ondes doivent être en opposition de phase.",
+   "Opposition de phase = déphasage de π rad, soit un décalage d'une demi-période (T/2).",
+   "Réponse : une demi-période."
+  ],
+  "pourquoi": {
+   "1": "Tout multiple entier de T donne des ondes en phase, donc une interférence constructive.",
+   "2": "Un décalage de T remet les deux ondes en phase : c'est le renforcement maximal, pas le silence.",
+   "3": "Un décalage de T/4 correspond à π/2 : les ondes ne s'annulent pas, l'amplitude vaut environ 1,4 fois celle d'une onde."
+  },
+  "methode_flash": "Opposition de phase ⇔ décalage de T/2 (ou λ/2) ⇔ déphasage π.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Interférences de deux sources",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/interferences-deux-sources/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9998c5b4cd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0002",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "déphasage"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Deux ondes de même fréquence et de même amplitude <i>a</i> se superposent en un point avec un déphasage de 3π rad. Quelle est l'amplitude de l'onde résultante en ce point ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "<i>a</i>",
+   "2<i>a</i>",
+   "3<i>a</i>",
+   "0"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un déphasage se lit à 2π près : 3π = 2π + π.",
+   "Un déphasage de π signifie une opposition de phase : les deux ondes de même amplitude s'annulent.",
+   "Réponse : amplitude nulle."
+  ],
+  "pourquoi": {
+   "0": "Une amplitude a supposerait qu'une seule onde arrive ; ici les deux s'annulent.",
+   "1": "Tu as cru que 3π, « multiple de π », met les ondes en phase ; seuls les multiples pairs de π le font.",
+   "2": "Le déphasage ne multiplie pas l'amplitude ; il indique seulement si les ondes se renforcent ou s'annulent."
+  },
+  "methode_flash": "Retire les multiples de 2π : il reste 0 (en phase) ou π (opposition).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9998c5b4cd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0003",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "énergie"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Deux ondes identiques se superposent. Parmi les affirmations suivantes, lesquelles sont exactes ?<br>I. Si elles sont en opposition de phase, leur déphasage vaut π rad.<br>II. Si elles sont en phase, l'amplitude résultante est le double de celle d'une onde.<br>III. Aux points d'interférence destructive, l'énergie des ondes est détruite.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : opposition de phase = déphasage π. Vrai.",
+   "II : en phase, les élongations s'additionnent à chaque instant, amplitude 2a. Vrai.",
+   "III : l'énergie se conserve, elle est concentrée aux maxima. Faux. Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "II est juste aussi : deux ondes identiques en phase additionnent leurs amplitudes.",
+   "2": "III est faux et I est juste : l'énergie n'est pas détruite, elle est redistribuée vers les zones de renforcement.",
+   "3": "III est faux : l'énergie manquante aux minima se retrouve aux maxima."
+  },
+  "methode_flash": "Interférer, c'est répartir l'énergie autrement, jamais la faire disparaître.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9998c5b4cd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0004",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "longueur d'onde",
+   "v = λf",
+   "son"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un arbitre souffle dans un sifflet qui émet un son de 2 000 Hz. Dans l'air, le son voyage à environ 340 m/s. Quelle est la longueur d'onde de ce son ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "17 cm",
+   "1,7 mm",
+   "5,9 m",
+   "1,7 cm"
+  ],
+  "bonne": 0,
+  "correction": [
+   "λ = v/f = 340/2 000.",
+   "340/2 000 = 0,17 m.",
+   "Réponse : 17 cm."
+  ],
+  "pourquoi": {
+   "1": "Erreur de puissance de 10 : 340/2 000 vaut 0,17, pas 0,0017.",
+   "2": "Tu as calculé f/v = 2 000/340 au lieu de v/f.",
+   "3": "Erreur de puissance de 10 : 0,17 m vaut 17 cm."
+  },
+  "methode_flash": "λ = v/f : vitesse divisée par fréquence, jamais l'inverse.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Longueur d’onde ou période ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/longueur-onde-periode/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d437e7d9a8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0005",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "fréquence",
+   "v = λf",
+   "son"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans l'air (v = 340 m/s), un tuyau d'orgue émet un son dont la longueur d'onde vaut 68 cm. Quelle est sa fréquence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "500 Hz",
+   "5 000 Hz",
+   "231 Hz",
+   "50 Hz"
+  ],
+  "bonne": 0,
+  "correction": [
+   "f = v/λ avec λ en mètres : λ = 0,68 m.",
+   "340/0,68 = 500.",
+   "Réponse : 500 Hz."
+  ],
+  "pourquoi": {
+   "1": "Erreur de conversion : 68 cm valent 0,68 m, pas 0,068 m.",
+   "2": "Tu as multiplié 340 × 0,68 au lieu de diviser.",
+   "3": "Erreur de conversion : 68 cm valent 0,68 m, pas 6,8 m."
+  },
+  "methode_flash": "Mets λ en mètres avant de diviser : f = v/λ.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d437e7d9a8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0006",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "domaine audible",
+   "longueur d'onde"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "L'oreille humaine perçoit les sons de 20 Hz à 20 kHz environ. Dans l'air (340 m/s), entre quelles longueurs d'onde se situent les sons audibles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Entre 1,7 cm et 17 m",
+   "Entre 5,9 cm et 59 m",
+   "Entre 1,7 mm et 1,7 m",
+   "Entre 6,8 km et 6 800 km"
+  ],
+  "bonne": 0,
+  "correction": [
+   "λ = v/f : la plus grande longueur d'onde correspond à la plus petite fréquence.",
+   "20 Hz : 340/20 = 17 m ; 20 000 Hz : 340/20 000 = 0,017 m = 1,7 cm.",
+   "Réponse : entre 1,7 cm et 17 m."
+  ],
+  "pourquoi": {
+   "1": "Tu as calculé f/v au lieu de v/f pour chaque borne.",
+   "2": "Erreur de puissance de 10 sur les deux bornes : 340/20 vaut 17, pas 1,7.",
+   "3": "Tu as multiplié v par f : on obtient des m/s², pas une longueur."
+  },
+  "methode_flash": "Grave = grande longueur d'onde ; aigu = petite longueur d'onde.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d437e7d9a8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0007",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "déphasage",
+   "période",
+   "retard temporel"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Sur l'écran d'un oscilloscope, deux tensions sinusoïdales de période 6 ms sont affichées. La tension u₂ atteint chacun de ses maximums 2 ms après la tension u₁. De combien de degrés u₂ est-elle en retard sur u₁ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "60°",
+   "240°",
+   "120°",
+   "180°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Retard : 2 ms sur une période de 6 ms, soit 1/3 de période.",
+   "Une période entière correspond à 360°.",
+   "Δφ = 360° × 1/3 = 120°."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris 180° pour une période entière : (2/6) × 180° = 60°. Une période complète vaut 360°.",
+   "1": "240° = 360° × 4/6 : tu as compté l'écart jusqu'au maximum suivant de u₁ au lieu du retard de 2 ms.",
+   "3": "180° correspondrait à une opposition de phase, donc à un décalage d'une demi-période (3 ms)."
+  },
+  "methode_flash": "Déphasage (en degrés) = 360° × décalage / période.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-65559a2692"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0008",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "déphasage",
+   "longueur d'onde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une onde de longueur d'onde 2 m parcourt une corde. Deux points de la corde sont séparés de 1,5 m dans le sens de propagation. Quel est le déphasage entre leurs mouvements ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "π/2 rad",
+   "3π/4 rad",
+   "3π/2 rad",
+   "3π rad"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une distance λ correspond à un déphasage de 2π.",
+   "Δφ = 2π × d/λ = 2π × 1,5/2.",
+   "Réponse : 3π/2 rad."
+  ],
+  "pourquoi": {
+   "0": "Tu as utilisé les 0,5 m qui « manquent » pour faire une longueur d'onde, au lieu de la distance réelle.",
+   "1": "Tu as oublié le facteur 2 : une longueur d'onde vaut 2π, pas π.",
+   "3": "Tu as fait 2π × 1,5 sans diviser par λ = 2 m."
+  },
+  "methode_flash": "Δφ = 2π d/λ : une longueur d'onde, un tour complet.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-65559a2692"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0009",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "opposition de phase",
+   "longueur d'onde"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Sur une corde, une onde sinusoïdale a une longueur d'onde de 80 cm. Quelle est la plus petite distance entre deux points de la corde qui vibrent en opposition de phase ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "80 cm",
+   "160 cm",
+   "20 cm",
+   "40 cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Opposition de phase : déphasage π, soit une distance de λ/2 (ou 3λ/2, 5λ/2…).",
+   "La plus petite est λ/2 = 80/2.",
+   "Réponse : 40 cm."
+  ],
+  "pourquoi": {
+   "0": "Deux points distants de λ vibrent en phase.",
+   "1": "Deux points distants de 2λ vibrent eux aussi en phase.",
+   "2": "20 cm = λ/4 : les points sont en quadrature (déphasage π/2), pas en opposition."
+  },
+  "methode_flash": "Opposition : λ/2 ; en phase : λ.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-65559a2692"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0010",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "changement de milieu",
+   "fréquence"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un faisceau de lumière passe de l'air dans un bloc de verre. Parmi ces grandeurs, laquelle garde la même valeur dans les deux milieux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La longueur d'onde",
+   "La célérité",
+   "L'indice de réfraction du milieu traversé",
+   "La fréquence"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La fréquence est imposée par la source : elle ne dépend pas du milieu traversé.",
+   "La célérité dépend du milieu, donc λ = v/f change aussi.",
+   "Réponse : la fréquence."
+  ],
+  "pourquoi": {
+   "0": "λ = v/f : si v diminue et f reste fixe, λ diminue.",
+   "1": "La lumière va moins vite dans le verre (v = c/n).",
+   "2": "L'indice change : environ 1 dans l'air, environ 1,5 dans le verre ; c'est lui qui fixe la célérité (v = c/n)."
+  },
+  "methode_flash": "Changement de milieu : f fixe, v et λ changent ensemble.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-66f9419f3a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0011",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "changement de milieu",
+   "v = λf",
+   "corde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une corde légère est nouée à une corde plus lourde. Une onde de 8 Hz se propage à 12 m/s dans la première corde et à 4 m/s dans la seconde. Quelle est sa longueur d'onde dans la seconde corde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,5 m",
+   "1,5 m",
+   "4,5 m",
+   "32 m"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La fréquence ne change pas au passage du nœud : f = 8 Hz.",
+   "λ₂ = v₂/f = 4/8.",
+   "Réponse : 0,5 m."
+  ],
+  "pourquoi": {
+   "1": "C'est la longueur d'onde dans la première corde : λ change avec la célérité.",
+   "2": "Tu as multiplié λ₁ par 12/4 au lieu de le diviser : la corde lente raccourcit λ.",
+   "3": "Tu as calculé v × f au lieu de v/f."
+  },
+  "methode_flash": "Au passage d'un milieu à l'autre, recalcule λ avec la nouvelle vitesse et la même fréquence.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux cordes nouées : une partie passe, une partie revient",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-corde-jonction/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-66f9419f3a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0012",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "changement de milieu",
+   "période",
+   "vagues"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Des vagues arrivent d'une zone profonde vers une plage, où l'eau est peu profonde et où elles avancent moins vite. Que deviennent leur période et la distance entre deux crêtes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La période reste la même et la distance entre crêtes augmente",
+   "La période augmente et la distance entre crêtes reste la même",
+   "La période diminue et la distance entre crêtes diminue",
+   "La période reste la même et la distance entre crêtes diminue"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La période (comme la fréquence) est imposée par la source : elle ne change pas.",
+   "λ = v × T : la vitesse baisse, donc λ baisse.",
+   "Réponse : période inchangée, crêtes plus rapprochées."
+  ],
+  "pourquoi": {
+   "0": "λ = vT : si v diminue à T fixe, λ diminue.",
+   "1": "La période est fixée par la source des vagues ; c'est λ qui s'adapte à la vitesse.",
+   "2": "La période ne change pas d'un milieu à l'autre."
+  },
+  "methode_flash": "Plus lent ⇒ crêtes plus serrées, au même rythme.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-66f9419f3a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0013",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "longueur d'onde",
+   "fréquence"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Sur la photo d'une corde parcourue par une onde, on compte exactement 3 motifs complets de l'onde sur 1,2 m. Un ruban accroché à la corde fait 10 allers-retours complets en 4 s. Quelle est la célérité de l'onde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 m/s",
+   "0,16 m/s",
+   "4 m/s",
+   "1 m/s"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Longueur d'onde : λ = 1,2 m / 3 = 0,4 m.",
+   "Fréquence : f = 10 / 4 s = 2,5 Hz.",
+   "v = λ·f = 0,4 × 2,5 = 1 m/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris λ = 1,2 m : cette longueur contient 3 longueurs d'onde.",
+   "1": "Tu as pris f = 4/10 = 0,4 Hz : 0,4 s est la période, pas la fréquence.",
+   "2": "Tu as pris f = 10 Hz en oubliant de diviser par la durée de 4 s."
+  },
+  "methode_flash": "λ se lit sur la photo, f sur le mouvement d'un point : v = λ·f.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Longueur d’onde ou période ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/longueur-onde-periode/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-bb4daf15e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0014",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "longueur d'onde",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un vibreur de fréquence 5 Hz, placé en x = 0, crée une onde sur une corde. La figure montre la corde à un instant donné. Quelle est la célérité de l'onde ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 210' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='380' height='210' fill='#ffffff'/><line x1='50.0' y1='30.0' x2='50.0' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='71.8' y1='30.0' x2='71.8' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='93.7' y1='30.0' x2='93.7' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='115.5' y1='30.0' x2='115.5' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='137.3' y1='30.0' x2='137.3' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='159.2' y1='30.0' x2='159.2' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='181.0' y1='30.0' x2='181.0' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='202.8' y1='30.0' x2='202.8' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='224.7' y1='30.0' x2='224.7' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='246.5' y1='30.0' x2='246.5' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='268.3' y1='30.0' x2='268.3' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='290.2' y1='30.0' x2='290.2' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='312.0' y1='30.0' x2='312.0' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='160.0' x2='312.0' y2='160.0' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='138.3' x2='312.0' y2='138.3' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='116.7' x2='312.0' y2='116.7' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='95.0' x2='312.0' y2='95.0' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='73.3' x2='312.0' y2='73.3' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='51.7' x2='312.0' y2='51.7' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='30.0' x2='312.0' y2='30.0' stroke='#e3e3e3' stroke-width='1'/><line x1='50.0' y1='95.0' x2='326.0' y2='95.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='326.0,95.0 319.6,97.7 319.6,92.3' fill='#1b1b1b'/><line x1='50.0' y1='160.0' x2='50.0' y2='18.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='50.0,18.0 52.7,24.4 47.3,24.4' fill='#1b1b1b'/><line x1='50.0' y1='92.0' x2='50.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='50.0' y='176.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0</text><line x1='93.7' y1='92.0' x2='93.7' y2='98.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='93.7' y='176.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>10</text><line x1='137.3' y1='92.0' x2='137.3' y2='98.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='137.3' y='176.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>20</text><line x1='181.0' y1='92.0' x2='181.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='181.0' y='176.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>30</text><line x1='224.7' y1='92.0' x2='224.7' y2='98.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='224.7' y='176.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>40</text><line x1='268.3' y1='92.0' x2='268.3' y2='98.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='268.3' y='176.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>50</text><line x1='312.0' y1='92.0' x2='312.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='312.0' y='176.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>60</text><text x='330.0' y='99.0' font-size='13' text-anchor='start' fill='#1b1b1b'>x (cm)</text><text x='56.0' y='26.0' font-size='13' text-anchor='start' fill='#1b1b1b'>y</text><polyline points='50.0,95.0 50.9,93.6 51.7,92.3 52.6,90.9 53.5,89.6 54.4,88.2 55.2,86.9 56.1,85.5 57.0,84.2 57.9,82.9 58.7,81.6 59.6,80.3 60.5,79.0 61.4,77.8 62.2,76.5 63.1,75.3 64.0,74.1 64.8,72.9 65.7,71.8 66.6,70.6 67.5,69.5 68.3,68.4 69.2,67.4 70.1,66.3 71.0,65.3 71.8,64.4 72.7,63.4 73.6,62.5 74.5,61.6 75.3,60.8 76.2,59.9 77.1,59.2 77.9,58.4 78.8,57.7 79.7,57.0 80.6,56.4 81.4,55.8 82.3,55.2 83.2,54.7 84.1,54.2 84.9,53.8 85.8,53.4 86.7,53.0 87.6,52.7 88.4,52.4 89.3,52.2 90.2,52.0 91.0,51.9 91.9,51.8 92.8,51.7 93.7,51.7 94.5,51.7 95.4,51.8 96.3,51.9 97.2,52.0 98.0,52.2 98.9,52.4 99.8,52.7 100.7,53.0 101.5,53.4 102.4,53.8 103.3,54.2 104.1,54.7 105.0,55.2 105.9,55.8 106.8,56.4 107.6,57.0 108.5,57.7 109.4,58.4 110.3,59.2 111.1,59.9 112.0,60.8 112.9,61.6 113.8,62.5 114.6,63.4 115.5,64.4 116.4,65.3 117.2,66.3 118.1,67.4 119.0,68.4 119.9,69.5 120.7,70.6 121.6,71.8 122.5,72.9 123.4,74.1 124.2,75.3 125.1,76.5 126.0,77.8 126.9,79.0 127.7,80.3 128.6,81.6 129.5,82.9 130.3,84.2 131.2,85.5 132.1,86.9 133.0,88.2 133.8,89.6 134.7,90.9 135.6,92.3 136.5,93.6 137.3,95.0 138.2,96.4 139.1,97.7 140.0,99.1 140.8,100.4 141.7,101.8 142.6,103.1 143.4,104.5 144.3,105.8 145.2,107.1 146.1,108.4 146.9,109.7 147.8,111.0 148.7,112.2 149.6,113.5 150.4,114.7 151.3,115.9 152.2,117.1 153.1,118.2 153.9,119.4 154.8,120.5 155.7,121.6 156.5,122.6 157.4,123.7 158.3,124.7 159.2,125.6 160.0,126.6 160.9,127.5 161.8,128.4 162.7,129.2 163.5,130.1 164.4,130.8 165.3,131.6 166.2,132.3 167.0,133.0 167.9,133.6 168.8,134.2 169.6,134.8 170.5,135.3 171.4,135.8 172.3,136.2 173.1,136.6 174.0,137.0 174.9,137.3 175.8,137.6 176.6,137.8 177.5,138.0 178.4,138.1 179.3,138.2 180.1,138.3 181.0,138.3 181.9,138.3 182.7,138.2 183.6,138.1 184.5,138.0 185.4,137.8 186.2,137.6 187.1,137.3 188.0,137.0 188.9,136.6 189.7,136.2 190.6,135.8 191.5,135.3 192.4,134.8 193.2,134.2 194.1,133.6 195.0,133.0 195.8,132.3 196.7,131.6 197.6,130.8 198.5,130.1 199.3,129.2 200.2,128.4 201.1,127.5 202.0,126.6 202.8,125.6 203.7,124.7 204.6,123.7 205.5,122.6 206.3,121.6 207.2,120.5 208.1,119.4 208.9,118.2 209.8,117.1 210.7,115.9 211.6,114.7 212.4,113.5 213.3,112.2 214.2,111.0 215.1,109.7 215.9,108.4 216.8,107.1 217.7,105.8 218.6,104.5 219.4,103.1 220.3,101.8 221.2,100.4 222.0,99.1 222.9,97.7 223.8,96.4 224.7,95.0 225.5,93.6 226.4,92.3 227.3,90.9 228.2,89.6 229.0,88.2 229.9,86.9 230.8,85.5 231.7,84.2 232.5,82.9 233.4,81.6 234.3,80.3 235.1,79.0 236.0,77.8 236.9,76.5 237.8,75.3 238.6,74.1 239.5,72.9 240.4,71.8 241.3,70.6 242.1,69.5 243.0,68.4 243.9,67.4 244.8,66.3 245.6,65.3 246.5,64.4 247.4,63.4 248.2,62.5 249.1,61.6 250.0,60.8 250.9,59.9 251.7,59.2 252.6,58.4 253.5,57.7 254.4,57.0 255.2,56.4 256.1,55.8 257.0,55.2 257.9,54.7 258.7,54.2 259.6,53.8 260.5,53.4 261.3,53.0 262.2,52.7 263.1,52.4 264.0,52.2 264.8,52.0 265.7,51.9 266.6,51.8 267.5,51.7 268.3,51.7 269.2,51.7 270.1,51.8 271.0,51.9 271.8,52.0 272.7,52.2 273.6,52.4 274.4,52.7 275.3,53.0 276.2,53.4 277.1,53.8 277.9,54.2 278.8,54.7 279.7,55.2 280.6,55.8 281.4,56.4 282.3,57.0 283.2,57.7 284.1,58.4 284.9,59.2 285.8,59.9 286.7,60.8 287.5,61.6 288.4,62.5 289.3,63.4 290.2,64.4 291.0,65.3 291.9,66.3 292.8,67.4 293.7,68.4 294.5,69.5 295.4,70.6 296.3,71.8 297.2,72.9 298.0,74.1 298.9,75.3 299.8,76.5 300.6,77.8 301.5,79.0 302.4,80.3 303.3,81.6 304.1,82.9 305.0,84.2 305.9,85.5 306.8,86.9 307.6,88.2 308.5,89.6 309.4,90.9 310.3,92.3 311.1,93.6 312.0,95.0' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><circle cx='50.0' cy='95.0' r='5.0' fill='#c0392b' stroke='none' stroke-width='1'/><text x='54.0' y='129.0' font-size='12' text-anchor='start' fill='#c0392b'>vibreur</text></svg>",
+   "alt": "Corde photographiée à un instant : sinusoïde partant du vibreur en x = 0 et s'étendant jusqu'à x = 60 cm ; elle montre une fois et demie le motif complet (crêtes en x = 10 cm et 50 cm)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "0,08 m/s",
+   "1 m/s",
+   "2 m/s",
+   "3 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La figure contient une fois et demie le motif sur 60 cm : λ = 60/1,5 = 40 cm.",
+   "v = λ × f = 0,40 × 5.",
+   "Réponse : 2 m/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé λ/f au lieu de λ × f.",
+   "1": "Tu as pris 20 cm (une demi-longueur d'onde) pour λ.",
+   "3": "Tu as pris toute la longueur dessinée (60 cm) pour λ, alors qu'elle contient 1,5 motif."
+  },
+  "methode_flash": "Compte les motifs complets avant de lire λ.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bb4daf15e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0015",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "fréquence",
+   "longueur d'onde"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Sur une même corde, tendue de la même façon, on double la fréquence du vibreur. Que deviennent la célérité et la longueur d'onde de l'onde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La célérité ne change pas et la longueur d'onde est divisée par deux",
+   "La célérité et la longueur d'onde doublent toutes les deux",
+   "La célérité double et la longueur d'onde ne change pas",
+   "La célérité ne change pas et la longueur d'onde double"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La célérité ne dépend que du milieu (corde, tension) : elle reste la même.",
+   "λ = v/f : f double, donc λ est divisée par deux.",
+   "Réponse : v inchangée, λ divisée par deux."
+  ],
+  "pourquoi": {
+   "1": "Si les deux doublaient, v = λf serait multiplié par 4 au lieu de 2.",
+   "2": "La célérité dépend de la corde et de sa tension, pas du vibreur.",
+   "3": "λ = v/f : si f double à v fixe, λ est divisée par deux."
+  },
+  "methode_flash": "Le milieu fixe v ; la source fixe f ; λ = v/f suit.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bb4daf15e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0016",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "différence de marche"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Deux haut-parleurs alimentés en phase émettent un son de longueur d'onde 0,5 m. Une auditrice se trouve à 3,0 m du premier et à 4,0 m du second. Qu'entend-elle à cet endroit ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un son presque éteint : interférence destructive",
+   "Un son de fréquence moitié",
+   "Un son de fréquence double",
+   "Un son renforcé : interférence constructive"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Différence de marche : δ = 4,0 − 3,0 = 1,0 m.",
+   "δ/λ = 1,0/0,5 = 2 : nombre entier.",
+   "Les ondes arrivent en phase : son renforcé."
+  ],
+  "pourquoi": {
+   "0": "La différence de marche (1 m) vaut 2λ, un nombre entier de longueurs d'onde.",
+   "1": "Les interférences ne changent pas la fréquence perçue.",
+   "2": "Les interférences ne changent pas la fréquence perçue."
+  },
+  "methode_flash": "δ = kλ : renforcement ; δ = (k + ½)λ : extinction.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Interférences de deux sources",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/interferences-deux-sources/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-75b2ad2ace"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0017",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "différence de marche"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Deux sources en phase émettent des ondes de longueur d'onde 40 cm. Un capteur est placé à 5,0 m de l'une et à 5,6 m de l'autre. Que mesure-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une amplitude minimale, car les ondes arrivent en opposition de phase",
+   "Une amplitude maximale, car les deux sources sont en phase",
+   "Une amplitude maximale, car les ondes arrivent en phase",
+   "Rien de net : on ne peut pas conclure sans la fréquence"
+  ],
+  "bonne": 0,
+  "correction": [
+   "δ = 5,6 − 5,0 = 0,6 m.",
+   "δ/λ = 0,6/0,4 = 1,5 : demi-entier.",
+   "Opposition de phase au capteur : amplitude minimale."
+  ],
+  "pourquoi": {
+   "1": "Des sources en phase peuvent donner des ondes en opposition au point d'arrivée si les trajets diffèrent.",
+   "2": "δ = 0,6 m = 1,5λ : un nombre demi-entier, donc opposition de phase.",
+   "3": "La longueur d'onde et les distances suffisent."
+  },
+  "methode_flash": "Divise δ par λ : entier = maximum, demi-entier = minimum.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-75b2ad2ace"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0018",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "différence de marche"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Deux sources en phase émettent des ondes de même longueur d'onde λ. En un point M, la différence de marche est δ. À quelle condition M est-il un point d'interférence destructive (k entier) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "δ = (k + ½)λ",
+   "δ = kλ",
+   "δ = 2kλ",
+   "δ = kλ/4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Destructive : les ondes arrivent en opposition de phase (déphasage π, 3π…).",
+   "Un déphasage π correspond à une différence de marche λ/2.",
+   "Condition : δ = (k + ½)λ."
+  ],
+  "pourquoi": {
+   "1": "C'est la condition d'interférence constructive.",
+   "2": "Un nombre pair de λ donne encore des ondes en phase.",
+   "3": "Un quart de λ donne un déphasage de π/2 : ni maximum, ni minimum."
+  },
+  "methode_flash": "Minimum : un nombre impair de demi-longueurs d'onde.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-75b2ad2ace"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0019",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "nature des ondes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une élève affirme : « Les interférences sont un phénomène propre à la lumière. » Laquelle de ces observations la contredit ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une bulle de savon éclairée se couvre de couleurs",
+   "Un arc-en-ciel apparaît après une averse",
+   "L'écho d'un cri revient d'une falaise",
+   "Deux haut-parleurs en phase créent des zones où le son s'éteint presque"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les interférences se produisent avec toutes les ondes : lumière, son, vagues…",
+   "Pour contredire l'élève, il faut des interférences avec une onde qui n'est pas lumineuse.",
+   "Les zones de quasi-silence entre deux haut-parleurs sont des interférences sonores destructives."
+  ],
+  "pourquoi": {
+   "0": "Les couleurs d'une bulle de savon sont bien des interférences, mais de lumière : cela ne contredit pas l'élève.",
+   "1": "L'arc-en-ciel vient de la dispersion de la lumière dans les gouttes, pas d'interférences entre deux ondes.",
+   "2": "L'écho est une réflexion du son : aucune superposition de deux ondes qui se renforcent ou s'annulent."
+  },
+  "methode_flash": "Interférences = superposition de deux ondes de même fréquence ; toutes les ondes en font.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b088381b6b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0020",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "caractère ondulatoire"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle observation montre le mieux que la lumière se comporte comme une onde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Deux fentes éclairées donnent sur un écran des bandes alternées brillantes et sombres",
+   "Elle rebondit sur un miroir",
+   "Un objet opaque donne une ombre nette au soleil",
+   "Elle se propage en ligne droite dans l'air"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les franges alternées viennent d'interférences : lumière + lumière peut donner de l'obscurité.",
+   "Ce phénomène n'existe que pour des ondes.",
+   "Réponse : les bandes alternées derrière deux fentes."
+  ],
+  "pourquoi": {
+   "1": "Une balle rebondit aussi : la réflexion seule ne prouve rien.",
+   "2": "Une ombre nette s'explique sans onde : c'est l'optique des rayons.",
+   "3": "Des particules lancées dans le vide vont aussi en ligne droite."
+  },
+  "methode_flash": "Lumière + lumière = obscurité : seule une onde fait ça.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Interférences de deux sources",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/interferences-deux-sources/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b088381b6b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0021",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "sources cohérentes"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Pour observer des interférences stables (figure fixe dans le temps) avec deux sources, il faut que ces sources aient…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "des directions d'émission perpendiculaires",
+   "des intensités très différentes",
+   "la même amplitude, quelle que soit leur fréquence",
+   "la même fréquence et un déphasage constant"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une figure stable exige que le déphasage en chaque point ne varie pas dans le temps.",
+   "Il faut donc la même fréquence et un déphasage constant entre les sources (sources cohérentes).",
+   "Réponse : même fréquence, déphasage constant."
+  ],
+  "pourquoi": {
+   "0": "La direction n'est pas la condition ; c'est la relation de phase qui compte.",
+   "1": "Au contraire : des intensités proches donnent des minima bien marqués.",
+   "2": "Deux fréquences différentes donnent une figure qui bouge sans arrêt."
+  },
+  "methode_flash": "Interférences stables = sources cohérentes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b088381b6b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0022",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "changement de milieu",
+   "fréquence conservée",
+   "longueur d'onde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une onde de 500 Hz a une longueur d'onde de 0,8 m dans un premier milieu. Elle passe dans un second milieu où elle avance à 100 m/s. Quelle est sa longueur d'onde dans ce second milieu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,8 m",
+   "0,2 m",
+   "3,2 m",
+   "5 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La fréquence ne change pas d'un milieu à l'autre : f = 500 Hz.",
+   "Dans le second milieu : λ = v/f = 100/500.",
+   "λ = 0,2 m."
+  ],
+  "pourquoi": {
+   "0": "La longueur d'onde change quand la célérité change ; seule la fréquence est conservée.",
+   "2": "Tu as inversé le rapport des célérités (400 m/s dans le premier milieu) : 0,8 × 400/100 = 3,2 m. Une onde plus lente a une longueur d'onde plus courte.",
+   "3": "Tu as calculé f/v = 500/100 au lieu de v/f."
+  },
+  "methode_flash": "Changement de milieu : f se garde, λ = v/f suit la célérité.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-618c16c712"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0023",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "changement de milieu",
+   "vagues"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un batteur à houle produit 2 vagues par seconde. En passant d'une zone peu profonde à une zone plus profonde, l'écart entre deux crêtes passe de 30 cm à 45 cm. Quelle est la vitesse des vagues dans la zone profonde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,6 m/s",
+   "0,225 m/s",
+   "0,9 m/s",
+   "90 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La fréquence (2 Hz) est fixée par le batteur et ne change pas.",
+   "Dans la zone profonde : λ = 0,45 m.",
+   "v = λ·f = 0,45 × 2 = 0,9 m/s."
+  ],
+  "pourquoi": {
+   "0": "0,6 m/s est la vitesse dans la zone peu profonde (λ = 0,30 m).",
+   "1": "Tu as calculé λ/f = 0,45/2 au lieu de λ·f.",
+   "3": "Tu as gardé λ en centimètres (45 × 2 = 90) et écrit m/s : 90 cm/s valent 0,9 m/s."
+  },
+  "methode_flash": "Même source, même fréquence : v = λ·f dans chaque zone.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-618c16c712"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p7-0024",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "ultrasons",
+   "changement de milieu",
+   "longueur d'onde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une sonde émet des ultrasons de 2 MHz. Ils traversent des tissus mous (1 500 m/s) puis un os (4 500 m/s). Quelle est leur longueur d'onde dans l'os ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,25 mm",
+   "0,75 mm",
+   "2,25 mm",
+   "6,75 mm"
+  ],
+  "bonne": 2,
+  "correction": [
+   "f = 2 MHz = 2 × 10⁶ Hz, inchangée dans l'os.",
+   "λ = 4 500 / (2 × 10⁶) = 2,25 × 10⁻³ m.",
+   "Réponse : 2,25 mm."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé λ dans les tissus par 3 au lieu de la multiplier.",
+   "1": "C'est la longueur d'onde dans les tissus mous : dans l'os, la vitesse est trois fois plus grande.",
+   "3": "Tu as multiplié par 9 : le rapport des vitesses (3) suffit."
+  },
+  "methode_flash": "Même fréquence partout : λ suit la vitesse du milieu.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échographie : le trajet d’une impulsion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-echographie/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-618c16c712"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0025",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "fréquence",
+   "période",
+   "ultrasons"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Le capteur de recul d'une voiture émet des salves d'ultrasons de fréquence 40 kHz. Chaque salve dure 1 ms. Combien d'oscillations complètes contient une salve ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "25",
+   "40",
+   "400"
+  ],
+  "bonne": 2,
+  "correction": [
+   "40 kHz signifie 40 000 oscillations par seconde.",
+   "En 1 ms = 0,001 s : 40 000 × 0,001.",
+   "Une salve contient 40 oscillations."
+  ],
+  "pourquoi": {
+   "0": "Erreur de puissance de 10 : 1 ms vaut 10⁻³ s et 40 kHz vaut 4 × 10⁴ Hz.",
+   "1": "25 µs est la durée d'une oscillation (la période) : tu as confondu cette durée avec un nombre d'oscillations.",
+   "3": "Erreur de puissance de 10 : 40 000 × 0,001 = 40, pas 400."
+  },
+  "methode_flash": "Nombre d'oscillations = fréquence × durée.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4d8282ade5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0026",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "infrasons",
+   "longueur d'onde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Les éléphants communiquent par des infrasons. Quelle est la longueur d'onde dans l'air (340 m/s) d'un infrason de 17 Hz ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,05 m",
+   "2 m",
+   "20 m",
+   "5 780 m"
+  ],
+  "bonne": 2,
+  "correction": [
+   "λ = v/f = 340/17.",
+   "340/17 = 20.",
+   "Réponse : 20 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé f/v au lieu de v/f.",
+   "1": "Erreur de puissance de 10 : 340/17 = 20.",
+   "3": "Tu as multiplié v par f."
+  },
+  "methode_flash": "Basse fréquence ⇒ grande longueur d'onde.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4d8282ade5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0027",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "longueur d'onde",
+   "célérité",
+   "son"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans l'air, on compare une note grave de 100 Hz à une note aiguë de 1 000 Hz. Que vaut le rapport λ<sub>grave</sub>/λ<sub>aiguë</sub> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/10",
+   "1",
+   "10",
+   "100"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Dans l'air, tous les sons vont à la même vitesse, quelle que soit leur fréquence.",
+   "λ = v/f : λ est inversement proportionnelle à f.",
+   "λ<sub>grave</sub>/λ<sub>aiguë</sub> = 1 000/100 = 10."
+  ],
+  "pourquoi": {
+   "0": "Inversion : le son grave a la plus grande longueur d'onde.",
+   "1": "Ce sont les célérités qui sont égales, pas les longueurs d'onde.",
+   "3": "Le rapport des fréquences n'est pas à élever au carré."
+  },
+  "methode_flash": "Même milieu : même v pour tous les sons ; λ est en 1/f.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4d8282ade5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0028",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "sources en phase",
+   "longueur d'onde"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Deux pointes frappent en phase la surface d'une cuve à ondes, 12 fois par seconde. Sur le segment qui les relie, on repère des points qui restent immobiles ; deux points immobiles voisins sont distants de 1 cm. Quelle est la célérité des ondes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "24 cm/s",
+   "12 cm/s",
+   "48 cm/s",
+   "6 cm/s"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Sur le segment entre deux sources en phase, deux points immobiles voisins sont séparés de λ/2.",
+   "λ = 2 × 1 cm = 2 cm.",
+   "v = λ·f = 2 cm × 12 Hz = 24 cm/s."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris λ = 1 cm : l'écart entre deux points immobiles voisins vaut λ/2, pas λ.",
+   "2": "Tu as pris λ = 4 cm, comme si l'écart valait λ/4.",
+   "3": "Tu as pris λ = 0,5 cm, comme si l'écart valait 2λ."
+  },
+  "methode_flash": "Entre deux sources en phase, les points immobiles se suivent tous les λ/2.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Interférences de deux sources",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/interferences-deux-sources/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d257ce9f9a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0029",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "crêtes et creux",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La figure montre, vue de dessus, les ondes émises en phase par deux sources S₁ et S₂ à la surface de l'eau. Comment se comporte l'eau au point M ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='360' height='290' fill='#ffffff'/><g opacity='0.85'><circle cx='120.0' cy='110.0' r='20.0' fill='none' stroke='#1D6FD6' stroke-width='1.4' stroke-dasharray='5 4'/><circle cx='120.0' cy='110.0' r='40.0' fill='none' stroke='#1D6FD6' stroke-width='1.4'/><circle cx='120.0' cy='110.0' r='60.0' fill='none' stroke='#1D6FD6' stroke-width='1.4' stroke-dasharray='5 4'/><circle cx='120.0' cy='110.0' r='80.0' fill='none' stroke='#1D6FD6' stroke-width='1.4'/><circle cx='120.0' cy='110.0' r='100.0' fill='none' stroke='#1D6FD6' stroke-width='1.4' stroke-dasharray='5 4'/><circle cx='120.0' cy='110.0' r='120.0' fill='none' stroke='#1D6FD6' stroke-width='1.4'/><circle cx='120.0' cy='110.0' r='140.0' fill='none' stroke='#1D6FD6' stroke-width='1.4' stroke-dasharray='5 4'/><circle cx='120.0' cy='170.0' r='20.0' fill='none' stroke='#c0392b' stroke-width='1.4' stroke-dasharray='5 4'/><circle cx='120.0' cy='170.0' r='40.0' fill='none' stroke='#c0392b' stroke-width='1.4'/><circle cx='120.0' cy='170.0' r='60.0' fill='none' stroke='#c0392b' stroke-width='1.4' stroke-dasharray='5 4'/><circle cx='120.0' cy='170.0' r='80.0' fill='none' stroke='#c0392b' stroke-width='1.4'/><circle cx='120.0' cy='170.0' r='100.0' fill='none' stroke='#c0392b' stroke-width='1.4' stroke-dasharray='5 4'/><circle cx='120.0' cy='170.0' r='120.0' fill='none' stroke='#c0392b' stroke-width='1.4'/><circle cx='120.0' cy='170.0' r='140.0' fill='none' stroke='#c0392b' stroke-width='1.4' stroke-dasharray='5 4'/></g><circle cx='120.0' cy='110.0' r='4.0' fill='#1b1b1b' stroke='none' stroke-width='1'/><text x='110.0' y='114.0' font-size='13' text-anchor='end' fill='#1D6FD6' font-weight='bold'>S₁</text><circle cx='120.0' cy='170.0' r='4.0' fill='#1b1b1b' stroke='none' stroke-width='1'/><text x='110.0' y='174.0' font-size='13' text-anchor='end' fill='#c0392b' font-weight='bold'>S₂</text><circle cx='200.0' cy='110.0' r='5.0' fill='#ffd400' stroke='#1b1b1b' stroke-width='1.5'/><text x='209.0' y='115.0' font-size='14' text-anchor='start' fill='#1b1b1b' font-weight='bold'>M</text><circle cx='236.2' cy='140.0' r='5.0' fill='#ffd400' stroke='#1b1b1b' stroke-width='1.5'/><text x='245.2' y='145.0' font-size='14' text-anchor='start' fill='#1b1b1b' font-weight='bold'>N</text><rect x='0' y='260' width='360' height='30' fill='#ffffff'/><line x1='16.0' y1='276.0' x2='40.0' y2='276.0' stroke='#1b1b1b' stroke-width='1.6'/><text x='46.0' y='280.0' font-size='12' text-anchor='start' fill='#1b1b1b'>crête</text><line x1='100.0' y1='276.0' x2='124.0' y2='276.0' stroke='#1b1b1b' stroke-width='1.6' stroke-dasharray='5 4'/><text x='130.0' y='280.0' font-size='12' text-anchor='start' fill='#1b1b1b'>creux</text><text x='200.0' y='280.0' font-size='12' text-anchor='start' fill='#1b1b1b'>bleu : S₁   rouge : S₂</text></svg>",
+   "alt": "Vue de dessus de la cuve : deux sources S₁ et S₂ en phase, entourées de cercles alternés (trait plein = crête, pointillés = creux, un cercle tous les λ/2). M est sur la 2e crête de S₁ et sur un creux de S₂ situé à 2,5 λ ; N est sur la 3e crête des deux sources."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Elle oscille avec l'amplitude d'une seule onde",
+   "Elle oscille avec une amplitude maximale",
+   "Elle n'est atteinte par aucune onde",
+   "Elle reste pratiquement immobile"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En M, une crête de S₁ (2λ) rencontre un creux de S₂ (2,5λ).",
+   "Différence de marche : 0,5λ, les ondes sont en opposition de phase.",
+   "Réponse : l'eau reste presque immobile en M."
+  ],
+  "pourquoi": {
+   "0": "Les deux ondes atteignent M ; une crête de l'une y arrive avec un creux de l'autre : elles s'annulent au lieu de laisser l'amplitude d'une seule onde.",
+   "1": "C'est le cas en N (crête sur crête), pas en M.",
+   "2": "M est atteint par les deux ondes ; elles s'y annulent."
+  },
+  "methode_flash": "Crête sur crête : maximum ; crête sur creux : minimum.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d257ce9f9a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0030",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "médiatrice"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Deux sources en phase émettent des ondes de même amplitude. Que se passe-t-il en un point situé à égale distance des deux sources ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Interférence constructive, quelle que soit la fréquence",
+   "Interférence destructive, quelle que soit la fréquence",
+   "Cela dépend de la fréquence choisie",
+   "Interférence constructive seulement si la distance vaut λ"
+  ],
+  "bonne": 0,
+  "correction": [
+   "À égale distance, la différence de marche est δ = 0.",
+   "δ = 0 est un multiple entier de λ, quelle que soit λ.",
+   "Réponse : toujours constructive."
+  ],
+  "pourquoi": {
+   "1": "La différence de marche est nulle : les ondes arrivent en phase.",
+   "2": "δ = 0 = 0 × λ pour toute longueur d'onde.",
+   "3": "δ = 0 suffit, quelle que soit la distance aux sources."
+  },
+  "methode_flash": "Sur la médiatrice de deux sources en phase : toujours un maximum.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d257ce9f9a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0031",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "période",
+   "longueur d'onde"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une onde avance à 6 m/s le long d'une corde. Chaque point de la corde fait 2 oscillations complètes par seconde. Pendant qu'un point fait 5 oscillations, quelle distance l'onde parcourt-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 m",
+   "60 m",
+   "15 m",
+   "1,2 m"
+  ],
+  "bonne": 2,
+  "correction": [
+   "5 oscillations, à 2 par seconde, durent 5/2 = 2,5 s.",
+   "Distance parcourue : d = v·t = 6 × 2,5.",
+   "d = 15 m, soit 5 longueurs d'onde de 3 m."
+  ],
+  "pourquoi": {
+   "0": "3 m est la longueur d'onde : la distance parcourue pendant une seule oscillation.",
+   "1": "Tu as multiplié par la fréquence au lieu de diviser : la durée vaut 5/2 = 2,5 s, pas 5 × 2 = 10 s.",
+   "3": "Tu as divisé la célérité par le nombre d'oscillations : 6/5 n'est pas une distance."
+  },
+  "methode_flash": "Pendant chaque période, l'onde avance d'une longueur d'onde.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a5bfdc9dc9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0032",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "période",
+   "lecture de graphe",
+   "son"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un micro enregistre un son dont la longueur d'onde dans l'air vaut 1,36 m. Le graphe montre la tension délivrée par le micro. Quelle est la célérité du son ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 208' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='380' height='208' fill='#ffffff'/><line x1='52.0' y1='28.0' x2='52.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='65.1' y1='28.0' x2='65.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='78.2' y1='28.0' x2='78.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='91.3' y1='28.0' x2='91.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='104.4' y1='28.0' x2='104.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='117.5' y1='28.0' x2='117.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='130.6' y1='28.0' x2='130.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='143.7' y1='28.0' x2='143.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='156.8' y1='28.0' x2='156.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='169.9' y1='28.0' x2='169.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='183.0' y1='28.0' x2='183.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='196.1' y1='28.0' x2='196.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='209.2' y1='28.0' x2='209.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='222.3' y1='28.0' x2='222.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='235.4' y1='28.0' x2='235.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='248.5' y1='28.0' x2='248.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='261.6' y1='28.0' x2='261.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='274.7' y1='28.0' x2='274.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='287.8' y1='28.0' x2='287.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='300.9' y1='28.0' x2='300.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='314.0' y1='28.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='168.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='141.1' x2='314.0' y2='141.1' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='114.2' x2='314.0' y2='114.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='87.2' x2='314.0' y2='87.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='60.3' x2='314.0' y2='60.3' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='33.4' x2='314.0' y2='33.4' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='98.0' x2='328.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='328.0,98.0 321.6,100.7 321.6,95.3' fill='#1b1b1b'/><line x1='52.0' y1='168.0' x2='52.0' y2='16.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='52.0,16.0 54.7,22.4 49.3,22.4' fill='#1b1b1b'/><line x1='52.0' y1='95.0' x2='52.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='52.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0</text><line x1='104.4' y1='95.0' x2='104.4' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='104.4' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>2</text><line x1='156.8' y1='95.0' x2='156.8' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='156.8' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>4</text><line x1='209.2' y1='95.0' x2='209.2' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='209.2' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>6</text><line x1='261.6' y1='95.0' x2='261.6' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='261.6' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>8</text><line x1='314.0' y1='95.0' x2='314.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='314.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>10</text><line x1='49.0' y1='151.8' x2='55.0' y2='151.8' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='155.8' font-size='12' text-anchor='end' fill='#1b1b1b'>−2</text><line x1='49.0' y1='44.2' x2='55.0' y2='44.2' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='48.2' font-size='12' text-anchor='end' fill='#1b1b1b'>2</text><text x='332.0' y='102.0' font-size='13' text-anchor='start' fill='#1b1b1b'>t (ms)</text><text x='58.0' y='24.0' font-size='13' text-anchor='start' fill='#1b1b1b'>y (mV)</text><polyline points='52.0,98.0 52.9,95.2 53.7,92.4 54.6,89.6 55.5,86.8 56.4,84.1 57.2,81.4 58.1,78.7 59.0,76.1 59.9,73.6 60.7,71.1 61.6,68.7 62.5,66.4 63.4,64.1 64.2,62.0 65.1,59.9 66.0,58.0 66.8,56.2 67.7,54.4 68.6,52.8 69.5,51.4 70.3,50.0 71.2,48.8 72.1,47.7 73.0,46.8 73.8,46.0 74.7,45.3 75.6,44.8 76.5,44.4 77.3,44.2 78.2,44.2 79.1,44.2 79.9,44.4 80.8,44.8 81.7,45.3 82.6,46.0 83.4,46.8 84.3,47.7 85.2,48.8 86.1,50.0 86.9,51.4 87.8,52.8 88.7,54.4 89.6,56.2 90.4,58.0 91.3,59.9 92.2,62.0 93.0,64.1 93.9,66.4 94.8,68.7 95.7,71.1 96.5,73.6 97.4,76.1 98.3,78.7 99.2,81.4 100.0,84.1 100.9,86.8 101.8,89.6 102.7,92.4 103.5,95.2 104.4,98.0 105.3,100.8 106.1,103.6 107.0,106.4 107.9,109.2 108.8,111.9 109.6,114.6 110.5,117.3 111.4,119.9 112.3,122.4 113.1,124.9 114.0,127.3 114.9,129.6 115.8,131.9 116.6,134.0 117.5,136.1 118.4,138.0 119.2,139.8 120.1,141.6 121.0,143.2 121.9,144.6 122.7,146.0 123.6,147.2 124.5,148.3 125.4,149.2 126.2,150.0 127.1,150.7 128.0,151.2 128.9,151.6 129.7,151.8 130.6,151.8 131.5,151.8 132.3,151.6 133.2,151.2 134.1,150.7 135.0,150.0 135.8,149.2 136.7,148.3 137.6,147.2 138.5,146.0 139.3,144.6 140.2,143.2 141.1,141.6 142.0,139.8 142.8,138.0 143.7,136.1 144.6,134.0 145.4,131.9 146.3,129.6 147.2,127.3 148.1,124.9 148.9,122.4 149.8,119.9 150.7,117.3 151.6,114.6 152.4,111.9 153.3,109.2 154.2,106.4 155.1,103.6 155.9,100.8 156.8,98.0 157.7,95.2 158.5,92.4 159.4,89.6 160.3,86.8 161.2,84.1 162.0,81.4 162.9,78.7 163.8,76.1 164.7,73.6 165.5,71.1 166.4,68.7 167.3,66.4 168.2,64.1 169.0,62.0 169.9,59.9 170.8,58.0 171.6,56.2 172.5,54.4 173.4,52.8 174.3,51.4 175.1,50.0 176.0,48.8 176.9,47.7 177.8,46.8 178.6,46.0 179.5,45.3 180.4,44.8 181.3,44.4 182.1,44.2 183.0,44.2 183.9,44.2 184.7,44.4 185.6,44.8 186.5,45.3 187.4,46.0 188.2,46.8 189.1,47.7 190.0,48.8 190.9,50.0 191.7,51.4 192.6,52.8 193.5,54.4 194.4,56.2 195.2,58.0 196.1,59.9 197.0,62.0 197.8,64.1 198.7,66.4 199.6,68.7 200.5,71.1 201.3,73.6 202.2,76.1 203.1,78.7 204.0,81.4 204.8,84.1 205.7,86.8 206.6,89.6 207.5,92.4 208.3,95.2 209.2,98.0 210.1,100.8 210.9,103.6 211.8,106.4 212.7,109.2 213.6,111.9 214.4,114.6 215.3,117.3 216.2,119.9 217.1,122.4 217.9,124.9 218.8,127.3 219.7,129.6 220.6,131.9 221.4,134.0 222.3,136.1 223.2,138.0 224.0,139.8 224.9,141.6 225.8,143.2 226.7,144.6 227.5,146.0 228.4,147.2 229.3,148.3 230.2,149.2 231.0,150.0 231.9,150.7 232.8,151.2 233.7,151.6 234.5,151.8 235.4,151.8 236.3,151.8 237.1,151.6 238.0,151.2 238.9,150.7 239.8,150.0 240.6,149.2 241.5,148.3 242.4,147.2 243.3,146.0 244.1,144.6 245.0,143.2 245.9,141.6 246.8,139.8 247.6,138.0 248.5,136.1 249.4,134.0 250.2,131.9 251.1,129.6 252.0,127.3 252.9,124.9 253.7,122.4 254.6,119.9 255.5,117.3 256.4,114.6 257.2,111.9 258.1,109.2 259.0,106.4 259.9,103.6 260.7,100.8 261.6,98.0 262.5,95.2 263.3,92.4 264.2,89.6 265.1,86.8 266.0,84.1 266.8,81.4 267.7,78.7 268.6,76.1 269.5,73.6 270.3,71.1 271.2,68.7 272.1,66.4 273.0,64.1 273.8,62.0 274.7,59.9 275.6,58.0 276.4,56.2 277.3,54.4 278.2,52.8 279.1,51.4 279.9,50.0 280.8,48.8 281.7,47.7 282.6,46.8 283.4,46.0 284.3,45.3 285.2,44.8 286.1,44.4 286.9,44.2 287.8,44.2 288.7,44.2 289.5,44.4 290.4,44.8 291.3,45.3 292.2,46.0 293.0,46.8 293.9,47.7 294.8,48.8 295.7,50.0 296.5,51.4 297.4,52.8 298.3,54.4 299.2,56.2 300.0,58.0 300.9,59.9 301.8,62.0 302.6,64.1 303.5,66.4 304.4,68.7 305.3,71.1 306.1,73.6 307.0,76.1 307.9,78.7 308.8,81.4 309.6,84.1 310.5,86.8 311.4,89.6 312.3,92.4 313.1,95.2 314.0,98.0' fill='none' stroke='#7A3FC9' stroke-width='2.2'/></svg>",
+   "alt": "Tension du micro (mV, entre −2 et 2) en fonction du temps de 0 à 10 ms : sinusoïde partant de 0 en montant, repassant par 0 en montant à t = 4 ms et t = 8 ms."
+  },
+  "texte_long": null,
+  "propositions": [
+   "34 m/s",
+   "170 m/s",
+   "340 m/s",
+   "680 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Période lue : 4 ms = 4 × 10⁻³ s.",
+   "v = λ/T = 1,36 / 0,004.",
+   "Réponse : 340 m/s."
+  ],
+  "pourquoi": {
+   "0": "Erreur de conversion : 4 ms = 0,004 s, pas 0,04 s.",
+   "1": "Tu as lu deux périodes (8 ms) comme une seule.",
+   "3": "Tu as lu une demi-période (2 ms) comme la période."
+  },
+  "methode_flash": "Convertis les ms en s avant de diviser.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a5bfdc9dc9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0033",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "période",
+   "longueur d'onde",
+   "lecture de graphe"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On dispose de deux graphes d'une même onde sur une corde : l'un donne l'élongation d'un point en fonction du temps, l'autre l'aspect de la corde à un instant. Quelles affirmations sont exactes ?<br>I. La période se lit sur le graphe en fonction du temps.<br>II. La longueur d'onde se lit sur le graphe en fonction du temps.<br>III. L'amplitude se lit sur les deux graphes.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : sur y(t), deux maxima successifs sont séparés d'une période. Vrai.",
+   "II : y(t) n'a pas d'axe de longueur ; λ se lit sur y(x). Faux.",
+   "III : l'élongation maximale est la même sur les deux. Vrai. Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "III est juste aussi : l'amplitude est la même hauteur maximale sur les deux graphes.",
+   "1": "II est faux : un graphe en fonction du temps donne des durées, pas des longueurs.",
+   "3": "II est faux : la longueur d'onde se lit sur l'aspect de la corde (graphe en fonction de x)."
+  },
+  "methode_flash": "Axe des temps → T ; axe des x → λ.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a5bfdc9dc9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0034",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "houle",
+   "période"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Au large, une barque remonte au sommet d'une vague toutes les 4 s. Les crêtes de la houle sont espacées de 12 m. À quelle vitesse la houle avance-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 m/s",
+   "0,33 m/s",
+   "48 m/s",
+   "6 m/s"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La barque mesure la période : T = 4 s ; l'espacement des crêtes est λ = 12 m.",
+   "v = λ/T = 12/4.",
+   "Réponse : 3 m/s."
+  ],
+  "pourquoi": {
+   "1": "Tu as calculé T/λ au lieu de λ/T.",
+   "2": "Tu as multiplié λ par T.",
+   "3": "Tu as pris 2 s (une demi-période) comme période."
+  },
+  "methode_flash": "Une longueur d'onde par période : v = λ/T.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1ec147ab1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0035",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "longueur d'onde",
+   "cuve à ondes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans une cuve, un vibreur de 25 Hz crée des rides qui avancent à 50 cm/s. Quelle distance sépare deux crêtes voisines ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 cm",
+   "1 250 cm",
+   "0,5 cm",
+   "1 cm"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Deux crêtes voisines sont séparées de λ.",
+   "λ = v/f = 50/25 = 2 cm.",
+   "Réponse : 2 cm."
+  ],
+  "pourquoi": {
+   "1": "Tu as multiplié v par f.",
+   "2": "Tu as calculé f/v.",
+   "3": "1 cm est la distance d'une crête au creux suivant (λ/2)."
+  },
+  "methode_flash": "Crête à crête = λ = v/f.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1ec147ab1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0036",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "longueur d'onde",
+   "crête et creux"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une onde de 3 Hz avance à 1,2 m/s sur un plan d'eau. Quelle distance sépare une crête du creux qui la suit immédiatement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,6 m",
+   "0,4 m",
+   "0,1 m",
+   "0,2 m"
+  ],
+  "bonne": 3,
+  "correction": [
+   "λ = v/f = 1,2/3 = 0,4 m.",
+   "Entre une crête et le creux suivant : λ/2.",
+   "Réponse : 0,2 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié v par f.",
+   "1": "0,4 m est la distance entre deux crêtes (λ), pas entre une crête et un creux.",
+   "2": "Tu as pris λ/4 au lieu de λ/2."
+  },
+  "methode_flash": "Crête → creux : λ/2 ; crête → crête : λ.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1ec147ab1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0037",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "changement de milieu",
+   "fréquence",
+   "longueur d'onde"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On frappe un rail d'acier : le son passe de l'air (340 m/s) dans l'acier (environ 5 000 m/s). Que deviennent sa fréquence et sa longueur d'onde dans le rail ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Fréquence et longueur d'onde environ 15 fois plus grandes",
+   "Fréquence environ 15 fois plus grande, même longueur d'onde",
+   "Même fréquence, longueur d'onde environ 15 fois plus petite",
+   "Même fréquence, longueur d'onde environ 15 fois plus grande"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La fréquence ne change pas d'un milieu à l'autre.",
+   "λ = v/f est proportionnelle à v : 5 000/340 ≈ 15.",
+   "Réponse : même f, λ environ 15 fois plus grande."
+  ],
+  "pourquoi": {
+   "0": "Si f et λ augmentaient toutes les deux, v serait multipliée par 225.",
+   "1": "C'est la fréquence qui est imposée par la source, pas λ.",
+   "2": "Inversion : le son va plus vite dans l'acier, donc λ augmente."
+  },
+  "methode_flash": "f constante, λ ∝ v.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-caf87f2374"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0038",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "changement de milieu",
+   "longueur d'onde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un son de 250 Hz produit dans une pièce traverse un mur de béton, où il se propage à 3 000 m/s. Quelle est sa longueur d'onde dans le béton ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12 m",
+   "0,083 m",
+   "1,36 m",
+   "750 km"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La fréquence reste 250 Hz dans le béton.",
+   "λ = 3 000/250.",
+   "Réponse : 12 m."
+  ],
+  "pourquoi": {
+   "1": "Tu as calculé f/v au lieu de v/f.",
+   "2": "C'est la longueur d'onde dans l'air (340/250) : dans le béton, la vitesse est différente.",
+   "3": "Tu as multiplié v par f."
+  },
+  "methode_flash": "Change de milieu : garde f, prends la nouvelle vitesse.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-caf87f2374"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0039",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "lumière",
+   "indice de réfraction",
+   "longueur d'onde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un laser rouge a une longueur d'onde de 640 nm dans l'air. Son faisceau entre dans l'eau, d'indice 4/3. Quelle est sa longueur d'onde dans l'eau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "853 nm",
+   "640 nm",
+   "360 nm",
+   "480 nm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Dans l'eau, v = c/n, et f ne change pas.",
+   "λ<sub>eau</sub> = λ<sub>air</sub>/n = 640 × 3/4.",
+   "Réponse : 480 nm (la couleur ne change pas : f est conservée)."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par n : la lumière ralentit dans l'eau, λ diminue.",
+   "1": "C'est la fréquence qui reste la même, pas λ.",
+   "2": "Tu as divisé par n² : la longueur d'onde est divisée par n, une seule fois."
+  },
+  "methode_flash": "Dans un milieu d'indice n : λ devient λ/n.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-caf87f2374"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0040",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "fréquence",
+   "source sonore"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "On appuie une carte contre une roue dentée de 50 dents qui fait 8 tours par seconde. Chaque dent qui passe fait vibrer la carte une fois. Quelle est la fréquence du son produit ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 Hz",
+   "58 Hz",
+   "50 Hz",
+   "400 Hz"
+  ],
+  "bonne": 3,
+  "correction": [
+   "À chaque tour, 50 dents frappent la carte.",
+   "En une seconde : 8 tours × 50 dents = 400 vibrations.",
+   "f = 400 Hz."
+  ],
+  "pourquoi": {
+   "0": "8 Hz est la fréquence de rotation de la roue, pas celle des chocs sur la carte.",
+   "1": "Tu as additionné les dents et les tours : il faut les multiplier.",
+   "2": "50 est le nombre de chocs par tour, pas par seconde."
+  },
+  "methode_flash": "Fréquence = nombre de vibrations par seconde.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le son : un haut-parleur pousse l’air",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-son-onde-pression/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1c11be0acb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0041",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "période",
+   "fréquence",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le graphe donne le mouvement vertical du sol, enregistré par un sismomètre au passage d'une onde sismique. Combien d'oscillations complètes le sol effectue-t-il en une minute ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 208' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='380' height='208' fill='#ffffff'/><line x1='52.0' y1='28.0' x2='52.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='65.1' y1='28.0' x2='65.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='78.2' y1='28.0' x2='78.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='91.3' y1='28.0' x2='91.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='104.4' y1='28.0' x2='104.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='117.5' y1='28.0' x2='117.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='130.6' y1='28.0' x2='130.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='143.7' y1='28.0' x2='143.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='156.8' y1='28.0' x2='156.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='169.9' y1='28.0' x2='169.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='183.0' y1='28.0' x2='183.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='196.1' y1='28.0' x2='196.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='209.2' y1='28.0' x2='209.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='222.3' y1='28.0' x2='222.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='235.4' y1='28.0' x2='235.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='248.5' y1='28.0' x2='248.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='261.6' y1='28.0' x2='261.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='274.7' y1='28.0' x2='274.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='287.8' y1='28.0' x2='287.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='300.9' y1='28.0' x2='300.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='314.0' y1='28.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='168.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='141.1' x2='314.0' y2='141.1' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='114.2' x2='314.0' y2='114.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='87.2' x2='314.0' y2='87.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='60.3' x2='314.0' y2='60.3' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='33.4' x2='314.0' y2='33.4' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='98.0' x2='328.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='328.0,98.0 321.6,100.7 321.6,95.3' fill='#1b1b1b'/><line x1='52.0' y1='168.0' x2='52.0' y2='16.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='52.0,16.0 54.7,22.4 49.3,22.4' fill='#1b1b1b'/><line x1='52.0' y1='95.0' x2='52.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='52.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0</text><line x1='104.4' y1='95.0' x2='104.4' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='104.4' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>2</text><line x1='156.8' y1='95.0' x2='156.8' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='156.8' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>4</text><line x1='209.2' y1='95.0' x2='209.2' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='209.2' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>6</text><line x1='261.6' y1='95.0' x2='261.6' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='261.6' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>8</text><line x1='314.0' y1='95.0' x2='314.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='314.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>10</text><line x1='49.0' y1='151.8' x2='55.0' y2='151.8' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='155.8' font-size='12' text-anchor='end' fill='#1b1b1b'>−0,4</text><line x1='49.0' y1='44.2' x2='55.0' y2='44.2' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='48.2' font-size='12' text-anchor='end' fill='#1b1b1b'>0,4</text><text x='332.0' y='102.0' font-size='13' text-anchor='start' fill='#1b1b1b'>t (s)</text><text x='58.0' y='24.0' font-size='13' text-anchor='start' fill='#1b1b1b'>y (mm)</text><polyline points='52.0,44.2 52.9,44.3 53.7,44.9 54.6,45.8 55.5,47.1 56.4,48.8 57.2,50.8 58.1,53.2 59.0,55.8 59.9,58.7 60.7,62.0 61.6,65.4 62.5,69.1 63.4,73.1 64.2,77.1 65.1,81.4 66.0,85.7 66.8,90.1 67.7,94.6 68.6,99.1 69.5,103.6 70.3,108.1 71.2,112.5 72.1,116.8 73.0,120.9 73.8,124.9 74.7,128.7 75.6,132.3 76.5,135.7 77.3,138.8 78.2,141.6 79.1,144.1 79.9,146.2 80.8,148.1 81.7,149.5 82.6,150.7 83.4,151.4 84.3,151.8 85.2,151.8 86.1,151.4 86.9,150.7 87.8,149.5 88.7,148.1 89.6,146.2 90.4,144.1 91.3,141.6 92.2,138.8 93.0,135.7 93.9,132.3 94.8,128.7 95.7,124.9 96.5,120.9 97.4,116.8 98.3,112.5 99.2,108.1 100.0,103.6 100.9,99.1 101.8,94.6 102.7,90.1 103.5,85.7 104.4,81.4 105.3,77.1 106.1,73.1 107.0,69.1 107.9,65.4 108.8,62.0 109.6,58.7 110.5,55.8 111.4,53.2 112.3,50.8 113.1,48.8 114.0,47.1 114.9,45.8 115.8,44.9 116.6,44.3 117.5,44.2 118.4,44.3 119.2,44.9 120.1,45.8 121.0,47.1 121.9,48.8 122.7,50.8 123.6,53.2 124.5,55.8 125.4,58.7 126.2,62.0 127.1,65.4 128.0,69.1 128.9,73.1 129.7,77.1 130.6,81.4 131.5,85.7 132.3,90.1 133.2,94.6 134.1,99.1 135.0,103.6 135.8,108.1 136.7,112.5 137.6,116.8 138.5,120.9 139.3,124.9 140.2,128.7 141.1,132.3 142.0,135.7 142.8,138.8 143.7,141.6 144.6,144.1 145.4,146.2 146.3,148.1 147.2,149.5 148.1,150.7 148.9,151.4 149.8,151.8 150.7,151.8 151.6,151.4 152.4,150.7 153.3,149.5 154.2,148.1 155.1,146.2 155.9,144.1 156.8,141.6 157.7,138.8 158.5,135.7 159.4,132.3 160.3,128.7 161.2,124.9 162.0,120.9 162.9,116.8 163.8,112.5 164.7,108.1 165.5,103.6 166.4,99.1 167.3,94.6 168.2,90.1 169.0,85.7 169.9,81.4 170.8,77.1 171.6,73.1 172.5,69.1 173.4,65.4 174.3,62.0 175.1,58.7 176.0,55.8 176.9,53.2 177.8,50.8 178.6,48.8 179.5,47.1 180.4,45.8 181.3,44.9 182.1,44.3 183.0,44.2 183.9,44.3 184.7,44.9 185.6,45.8 186.5,47.1 187.4,48.8 188.2,50.8 189.1,53.2 190.0,55.8 190.9,58.7 191.7,62.0 192.6,65.4 193.5,69.1 194.4,73.1 195.2,77.1 196.1,81.4 197.0,85.7 197.8,90.1 198.7,94.6 199.6,99.1 200.5,103.6 201.3,108.1 202.2,112.5 203.1,116.8 204.0,120.9 204.8,124.9 205.7,128.7 206.6,132.3 207.5,135.7 208.3,138.8 209.2,141.6 210.1,144.1 210.9,146.2 211.8,148.1 212.7,149.5 213.6,150.7 214.4,151.4 215.3,151.8 216.2,151.8 217.1,151.4 217.9,150.7 218.8,149.5 219.7,148.1 220.6,146.2 221.4,144.1 222.3,141.6 223.2,138.8 224.0,135.7 224.9,132.3 225.8,128.7 226.7,124.9 227.5,120.9 228.4,116.8 229.3,112.5 230.2,108.1 231.0,103.6 231.9,99.1 232.8,94.6 233.7,90.1 234.5,85.7 235.4,81.4 236.3,77.1 237.1,73.1 238.0,69.1 238.9,65.4 239.8,62.0 240.6,58.7 241.5,55.8 242.4,53.2 243.3,50.8 244.1,48.8 245.0,47.1 245.9,45.8 246.8,44.9 247.6,44.3 248.5,44.2 249.4,44.3 250.2,44.9 251.1,45.8 252.0,47.1 252.9,48.8 253.7,50.8 254.6,53.2 255.5,55.8 256.4,58.7 257.2,62.0 258.1,65.4 259.0,69.1 259.9,73.1 260.7,77.1 261.6,81.4 262.5,85.7 263.3,90.1 264.2,94.6 265.1,99.1 266.0,103.6 266.8,108.1 267.7,112.5 268.6,116.8 269.5,120.9 270.3,124.9 271.2,128.7 272.1,132.3 273.0,135.7 273.8,138.8 274.7,141.6 275.6,144.1 276.4,146.2 277.3,148.1 278.2,149.5 279.1,150.7 279.9,151.4 280.8,151.8 281.7,151.8 282.6,151.4 283.4,150.7 284.3,149.5 285.2,148.1 286.1,146.2 286.9,144.1 287.8,141.6 288.7,138.8 289.5,135.7 290.4,132.3 291.3,128.7 292.2,124.9 293.0,120.9 293.9,116.8 294.8,112.5 295.7,108.1 296.5,103.6 297.4,99.1 298.3,94.6 299.2,90.1 300.0,85.7 300.9,81.4 301.8,77.1 302.6,73.1 303.5,69.1 304.4,65.4 305.3,62.0 306.1,58.7 307.0,55.8 307.9,53.2 308.8,50.8 309.6,48.8 310.5,47.1 311.4,45.8 312.3,44.9 313.1,44.3 314.0,44.2' fill='none' stroke='#1D6FD6' stroke-width='2.2'/></svg>",
+   "alt": "Déplacement vertical du sol (mm, entre −0,4 et 0,4) en fonction du temps de 0 à 10 s : sinusoïde régulière comptant exactement 4 oscillations complètes sur les 10 s."
+  },
+  "texte_long": null,
+  "propositions": [
+   "24",
+   "48",
+   "150",
+   "12"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Sur 10 s, on compte 4 oscillations : T = 2,5 s.",
+   "Nombre en 60 s : 60/2,5.",
+   "Réponse : 24 oscillations."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris 1,25 s (une demi-période) comme période.",
+   "2": "Tu as multiplié 60 par 2,5 au lieu de diviser.",
+   "3": "Tu as pris 5 s (deux périodes) comme période."
+  },
+  "methode_flash": "Nombre d'oscillations = durée / période.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c11be0acb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0042",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "période",
+   "amplitude",
+   "fréquence",
+   "lecture de graphe"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Le graphe donne le niveau de l'eau, mesuré par un capteur fixé au pilier d'une jetée, au passage d'une houle régulière. Quelles affirmations sont exactes ?<br>I. La période de la houle vaut 4 s.<br>II. L'amplitude des variations du niveau vaut 0,6 m.<br>III. La fréquence de la houle vaut 0,25 Hz.",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 208' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='380' height='208' fill='#ffffff'/><line x1='52.0' y1='28.0' x2='52.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='62.9' y1='28.0' x2='62.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='73.8' y1='28.0' x2='73.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='84.8' y1='28.0' x2='84.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='95.7' y1='28.0' x2='95.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='106.6' y1='28.0' x2='106.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='117.5' y1='28.0' x2='117.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='128.4' y1='28.0' x2='128.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='139.3' y1='28.0' x2='139.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='150.2' y1='28.0' x2='150.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='161.2' y1='28.0' x2='161.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='172.1' y1='28.0' x2='172.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='183.0' y1='28.0' x2='183.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='193.9' y1='28.0' x2='193.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='204.8' y1='28.0' x2='204.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='215.8' y1='28.0' x2='215.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='226.7' y1='28.0' x2='226.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='237.6' y1='28.0' x2='237.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='248.5' y1='28.0' x2='248.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='259.4' y1='28.0' x2='259.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='270.3' y1='28.0' x2='270.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='281.2' y1='28.0' x2='281.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='292.2' y1='28.0' x2='292.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='303.1' y1='28.0' x2='303.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='314.0' y1='28.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='168.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='141.1' x2='314.0' y2='141.1' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='114.2' x2='314.0' y2='114.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='87.2' x2='314.0' y2='87.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='60.3' x2='314.0' y2='60.3' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='33.4' x2='314.0' y2='33.4' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='98.0' x2='328.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='328.0,98.0 321.6,100.7 321.6,95.3' fill='#1b1b1b'/><line x1='52.0' y1='168.0' x2='52.0' y2='16.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='52.0,16.0 54.7,22.4 49.3,22.4' fill='#1b1b1b'/><line x1='52.0' y1='95.0' x2='52.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='52.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0</text><line x1='95.7' y1='95.0' x2='95.7' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='95.7' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>2</text><line x1='139.3' y1='95.0' x2='139.3' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='139.3' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>4</text><line x1='183.0' y1='95.0' x2='183.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='183.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>6</text><line x1='226.7' y1='95.0' x2='226.7' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='226.7' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>8</text><line x1='270.3' y1='95.0' x2='270.3' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='270.3' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>10</text><line x1='314.0' y1='95.0' x2='314.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='314.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>12</text><line x1='49.0' y1='151.8' x2='55.0' y2='151.8' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='155.8' font-size='12' text-anchor='end' fill='#1b1b1b'>−0,3</text><line x1='49.0' y1='44.2' x2='55.0' y2='44.2' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='48.2' font-size='12' text-anchor='end' fill='#1b1b1b'>0,3</text><text x='332.0' y='102.0' font-size='13' text-anchor='start' fill='#1b1b1b'>t (s)</text><text x='58.0' y='24.0' font-size='13' text-anchor='start' fill='#1b1b1b'>y (m)</text><polyline points='52.0,98.0 52.9,94.6 53.7,91.3 54.6,87.9 55.5,84.6 56.4,81.4 57.2,78.2 58.1,75.1 59.0,72.1 59.9,69.1 60.7,66.4 61.6,63.7 62.5,61.1 63.4,58.7 64.2,56.5 65.1,54.4 66.0,52.5 66.8,50.8 67.7,49.3 68.6,47.9 69.5,46.8 70.3,45.8 71.2,45.1 72.1,44.6 73.0,44.3 73.8,44.2 74.7,44.3 75.6,44.6 76.5,45.1 77.3,45.8 78.2,46.8 79.1,47.9 79.9,49.3 80.8,50.8 81.7,52.5 82.6,54.4 83.4,56.5 84.3,58.7 85.2,61.1 86.1,63.7 86.9,66.4 87.8,69.1 88.7,72.1 89.6,75.1 90.4,78.2 91.3,81.4 92.2,84.6 93.0,87.9 93.9,91.3 94.8,94.6 95.7,98.0 96.5,101.4 97.4,104.7 98.3,108.1 99.2,111.4 100.0,114.6 100.9,117.8 101.8,120.9 102.7,123.9 103.5,126.9 104.4,129.6 105.3,132.3 106.1,134.9 107.0,137.3 107.9,139.5 108.8,141.6 109.6,143.5 110.5,145.2 111.4,146.7 112.3,148.1 113.1,149.2 114.0,150.2 114.9,150.9 115.8,151.4 116.6,151.7 117.5,151.8 118.4,151.7 119.2,151.4 120.1,150.9 121.0,150.2 121.9,149.2 122.7,148.1 123.6,146.7 124.5,145.2 125.4,143.5 126.2,141.6 127.1,139.5 128.0,137.3 128.9,134.9 129.7,132.3 130.6,129.6 131.5,126.9 132.3,123.9 133.2,120.9 134.1,117.8 135.0,114.6 135.8,111.4 136.7,108.1 137.6,104.7 138.5,101.4 139.3,98.0 140.2,94.6 141.1,91.3 142.0,87.9 142.8,84.6 143.7,81.4 144.6,78.2 145.4,75.1 146.3,72.1 147.2,69.1 148.1,66.4 148.9,63.7 149.8,61.1 150.7,58.7 151.6,56.5 152.4,54.4 153.3,52.5 154.2,50.8 155.1,49.3 155.9,47.9 156.8,46.8 157.7,45.8 158.5,45.1 159.4,44.6 160.3,44.3 161.2,44.2 162.0,44.3 162.9,44.6 163.8,45.1 164.7,45.8 165.5,46.8 166.4,47.9 167.3,49.3 168.2,50.8 169.0,52.5 169.9,54.4 170.8,56.5 171.6,58.7 172.5,61.1 173.4,63.7 174.3,66.4 175.1,69.1 176.0,72.1 176.9,75.1 177.8,78.2 178.6,81.4 179.5,84.6 180.4,87.9 181.3,91.3 182.1,94.6 183.0,98.0 183.9,101.4 184.7,104.7 185.6,108.1 186.5,111.4 187.4,114.6 188.2,117.8 189.1,120.9 190.0,123.9 190.9,126.9 191.7,129.6 192.6,132.3 193.5,134.9 194.4,137.3 195.2,139.5 196.1,141.6 197.0,143.5 197.8,145.2 198.7,146.7 199.6,148.1 200.5,149.2 201.3,150.2 202.2,150.9 203.1,151.4 204.0,151.7 204.8,151.8 205.7,151.7 206.6,151.4 207.5,150.9 208.3,150.2 209.2,149.2 210.1,148.1 210.9,146.7 211.8,145.2 212.7,143.5 213.6,141.6 214.4,139.5 215.3,137.3 216.2,134.9 217.1,132.3 217.9,129.6 218.8,126.9 219.7,123.9 220.6,120.9 221.4,117.8 222.3,114.6 223.2,111.4 224.0,108.1 224.9,104.7 225.8,101.4 226.7,98.0 227.5,94.6 228.4,91.3 229.3,87.9 230.2,84.6 231.0,81.4 231.9,78.2 232.8,75.1 233.7,72.1 234.5,69.1 235.4,66.4 236.3,63.7 237.1,61.1 238.0,58.7 238.9,56.5 239.8,54.4 240.6,52.5 241.5,50.8 242.4,49.3 243.3,47.9 244.1,46.8 245.0,45.8 245.9,45.1 246.8,44.6 247.6,44.3 248.5,44.2 249.4,44.3 250.2,44.6 251.1,45.1 252.0,45.8 252.9,46.8 253.7,47.9 254.6,49.3 255.5,50.8 256.4,52.5 257.2,54.4 258.1,56.5 259.0,58.7 259.9,61.1 260.7,63.7 261.6,66.4 262.5,69.1 263.3,72.1 264.2,75.1 265.1,78.2 266.0,81.4 266.8,84.6 267.7,87.9 268.6,91.3 269.5,94.6 270.3,98.0 271.2,101.4 272.1,104.7 273.0,108.1 273.8,111.4 274.7,114.6 275.6,117.8 276.4,120.9 277.3,123.9 278.2,126.9 279.1,129.6 279.9,132.3 280.8,134.9 281.7,137.3 282.6,139.5 283.4,141.6 284.3,143.5 285.2,145.2 286.1,146.7 286.9,148.1 287.8,149.2 288.7,150.2 289.5,150.9 290.4,151.4 291.3,151.7 292.2,151.8 293.0,151.7 293.9,151.4 294.8,150.9 295.7,150.2 296.5,149.2 297.4,148.1 298.3,146.7 299.2,145.2 300.0,143.5 300.9,141.6 301.8,139.5 302.6,137.3 303.5,134.9 304.4,132.3 305.3,129.6 306.1,126.9 307.0,123.9 307.9,120.9 308.8,117.8 309.6,114.6 310.5,111.4 311.4,108.1 312.3,104.7 313.1,101.4 314.0,98.0' fill='none' stroke='#1D6FD6' stroke-width='2.2'/></svg>",
+   "alt": "Niveau de l'eau (m) en fonction du temps de 0 à 12 s : sinusoïde oscillant entre −0,3 m et +0,3 m, avec 3 oscillations complètes sur 12 s."
+  },
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : deux maxima successifs sont séparés de 4 s. Vrai.",
+   "II : l'amplitude se mesure depuis la position moyenne : 0,3 m. Faux.",
+   "III : f = 1/4 = 0,25 Hz. Vrai. Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "III est juste aussi : f = 1/T = 1/4 = 0,25 Hz.",
+   "1": "II est faux : 0,6 m est la distance du creux à la crête, le double de l'amplitude.",
+   "2": "II est faux (l'amplitude vaut 0,3 m) et I est juste."
+  },
+  "methode_flash": "Amplitude = du milieu au sommet, pas du creux à la crête.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c11be0acb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0043",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "onde transversale",
+   "onde progressive",
+   "mouvement d'un point"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Une onde sinusoïdale avance vers la droite le long d'une corde (figure). Lequel des points A, B, C ou D monte à cet instant ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 210' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='360' height='210' fill='#ffffff'/><line x1='16' y1='120' x2='344' y2='120' stroke='#9a9a9a' stroke-width='1' stroke-dasharray='5,4'/><polyline points='16,161.5 18,161.9 20,162.0 22,161.9 24,161.5 26,160.8 28,159.9 30,158.8 32,157.4 34,155.8 36,154.0 38,151.9 40,149.7 42,147.3 44,144.7 46,141.9 48,139.1 50,136.1 52,133.0 54,129.8 56,126.6 58,123.3 60,120.0 62,116.7 64,113.4 66,110.2 68,107.0 70,103.9 72,100.9 74,98.1 76,95.3 78,92.7 80,90.3 82,88.1 84,86.0 86,84.2 88,82.6 90,81.2 92,80.1 94,79.2 96,78.5 98,78.1 100,78.0 102,78.1 104,78.5 106,79.2 108,80.1 110,81.2 112,82.6 114,84.2 116,86.0 118,88.1 120,90.3 122,92.7 124,95.3 126,98.1 128,100.9 130,103.9 132,107.0 134,110.2 136,113.4 138,116.7 140,120.0 142,123.3 144,126.6 146,129.8 148,133.0 150,136.1 152,139.1 154,141.9 156,144.7 158,147.3 160,149.7 162,151.9 164,154.0 166,155.8 168,157.4 170,158.8 172,159.9 174,160.8 176,161.5 178,161.9 180,162.0 182,161.9 184,161.5 186,160.8 188,159.9 190,158.8 192,157.4 194,155.8 196,154.0 198,151.9 200,149.7 202,147.3 204,144.7 206,141.9 208,139.1 210,136.1 212,133.0 214,129.8 216,126.6 218,123.3 220,120.0 222,116.7 224,113.4 226,110.2 228,107.0 230,103.9 232,100.9 234,98.1 236,95.3 238,92.7 240,90.3 242,88.1 244,86.0 246,84.2 248,82.6 250,81.2 252,80.1 254,79.2 256,78.5 258,78.1 260,78.0 262,78.1 264,78.5 266,79.2 268,80.1 270,81.2 272,82.6 274,84.2 276,86.0 278,88.1 280,90.3 282,92.7 284,95.3 286,98.1 288,100.9 290,103.9 292,107.0 294,110.2 296,113.4 298,116.7 300,120.0 302,123.3 304,126.6 306,129.8 308,133.0 310,136.1 312,139.1 314,141.9 316,144.7 318,147.3 320,149.7 322,151.9 324,154.0 326,155.8 328,157.4 330,158.8 332,159.9 334,160.8 336,161.5 338,161.9 340,162.0 342,161.9 344,161.5' fill='none' stroke='#1D6FD6' stroke-width='2.6'/><circle cx='60' cy='120.0' r='5' fill='#c0392b'/><text x='46' y='114.0' font-size='14' text-anchor='middle' fill='#c0392b' font-weight='bold'>A</text><circle cx='100' cy='78.0' r='5' fill='#c0392b'/><text x='100' y='64.0' font-size='14' text-anchor='middle' fill='#c0392b' font-weight='bold'>B</text><circle cx='140' cy='120.0' r='5' fill='#c0392b'/><text x='154' y='114.0' font-size='14' text-anchor='middle' fill='#c0392b' font-weight='bold'>C</text><circle cx='180' cy='162.0' r='5' fill='#c0392b'/><text x='180' y='188.0' font-size='14' text-anchor='middle' fill='#c0392b' font-weight='bold'>D</text><line x1='200' y1='34' x2='280' y2='34' stroke='#1b1b1b' stroke-width='2'/><polygon points='280,34 272.6,30.9 272.6,37.1' fill='#1b1b1b'/><text x='290' y='38' font-size='14' fill='#1b1b1b' font-style='italic'>v</text><text x='20' y='200' font-size='12' fill='#1b1b1b'>pointillés : position de repos de la corde</text></svg>",
+   "alt": "Corde à un instant : sinusoïde qui avance vers la droite (flèche v), position de repos en pointillés. A est sur un flanc montant vers la droite, à la hauteur du repos ; B au sommet d'une crête ; C sur un flanc descendant vers la droite, à la hauteur du repos ; D au fond d'un creux."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le point A",
+   "Le point B",
+   "Le point C",
+   "Le point D"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Fais glisser la forme de la corde un peu vers la droite.",
+   "En C, sur un flanc qui descend vers la droite, c'est la partie plus haute, située à sa gauche, qui arrive : C monte.",
+   "A descend ; B et D, sur une crête et dans un creux, sont un instant immobiles. Réponse : C."
+  ],
+  "pourquoi": {
+   "0": "A est sur un flanc qui monte vers la droite : la partie plus basse, à sa gauche, arrive sur lui. Il descend.",
+   "1": "B est sur une crête : à cet instant, sa vitesse est nulle ; il va ensuite redescendre.",
+   "3": "D est au fond d'un creux : sa vitesse y est nulle à cet instant."
+  },
+  "methode_flash": "Fais glisser la forme dans le sens de v et regarde où se retrouve le point.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Onde progressive",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/Onde-progressive/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7ed87f4d01"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0044",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "impulsion",
+   "célérité",
+   "onde transversale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une impulsion longue de 40 cm avance à 2 m/s le long d'une corde tendue. Pendant combien de temps un point donné de la corde est-il en mouvement au passage de l'impulsion ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,2 s",
+   "0,1 s",
+   "0,8 s",
+   "5 s"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le point bouge dès que l'avant de l'impulsion l'atteint, et jusqu'à ce que l'arrière l'ait dépassé.",
+   "Pendant ce temps, l'impulsion avance de sa propre longueur : 0,40 m.",
+   "Δt = 0,40 / 2 = 0,2 s."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris la moitié de la longueur (20 cm), comme si le point ne bougeait que pendant la montée.",
+   "2": "Tu as multiplié la longueur par la vitesse au lieu de diviser.",
+   "3": "Tu as calculé v/L = 2/0,4 : c'est l'inverse de la durée."
+  },
+  "methode_flash": "Durée du passage = longueur de l'impulsion / célérité.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7ed87f4d01"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0045",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "onde transversale",
+   "onde longitudinale"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans une onde transversale, comment se déplacent les points du milieu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parallèlement à la direction de propagation",
+   "Perpendiculairement à la direction de propagation",
+   "Avec l'onde, à la même vitesse qu'elle",
+   "Sur des cercles autour de la source"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Une onde transporte de l'énergie sans transporter de matière : les points oscillent sur place.",
+   "Transversale : oscillation perpendiculaire à la propagation (corde, vagues, lumière).",
+   "Réponse : perpendiculairement."
+  ],
+  "pourquoi": {
+   "0": "C'est la définition d'une onde longitudinale (son, ressort comprimé).",
+   "2": "Le milieu ne voyage pas avec l'onde : seule l'énergie se propage.",
+   "3": "Les points oscillent autour de leur position de repos, sans tourner autour de la source."
+  },
+  "methode_flash": "Transversale ⊥ ; longitudinale ∥.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7ed87f4d01"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0046",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "vitesse du son",
+   "milieux"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Classe ces milieux selon la vitesse du son, de la plus faible à la plus grande.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "air < acier < eau",
+   "acier < eau < air",
+   "eau < air < acier",
+   "air < eau < acier"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ordres de grandeur : air ≈ 340 m/s, eau ≈ 1 500 m/s, acier ≈ 5 000 m/s.",
+   "Réponse : air < eau < acier."
+  ],
+  "pourquoi": {
+   "0": "Le son est plus rapide dans l'acier (≈ 5 000 m/s) que dans l'eau (≈ 1 500 m/s).",
+   "1": "Inversion : le son est d'autant plus rapide que le milieu est rigide.",
+   "2": "Le son va environ 4 fois plus vite dans l'eau que dans l'air."
+  },
+  "methode_flash": "Gaz < liquide < solide pour la vitesse du son.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-cf0516c5d4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0047",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "onde mécanique",
+   "son",
+   "vide"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Deux astronautes en sortie dans l'espace, loin de toute atmosphère, voient une petite pièce exploser près d'eux sans rien entendre. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le son a besoin d'un milieu matériel pour se propager",
+   "Le froid de l'espace arrête les vibrations",
+   "La lumière de l'explosion couvre le son",
+   "Le son produit est trop aigu pour l'oreille"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le son est une onde mécanique : une vibration de la matière qui se transmet de proche en proche.",
+   "Dans le vide, il n'y a pas de matière à faire vibrer.",
+   "Réponse : le son ne se propage pas dans le vide."
+  ],
+  "pourquoi": {
+   "1": "Ce n'est pas la température : il n'y a simplement aucune matière pour vibrer.",
+   "2": "La lumière et le son ne se gênent pas.",
+   "3": "Le problème n'est pas la fréquence : aucun son ne traverse le vide."
+  },
+  "methode_flash": "Son = onde mécanique ; lumière = onde électromagnétique (passe dans le vide).",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le son : un haut-parleur pousse l’air",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-son-onde-pression/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf0516c5d4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0048",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "vitesse du son",
+   "milieux"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Une ouvrière frappe un long rail d'acier. À 1 700 m de là, un collègue, oreille contre le rail, entend deux coups : l'un arrive par le rail (5 000 m/s), l'autre par l'air (340 m/s). Quelle durée sépare les deux coups ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,34 s",
+   "4,66 s",
+   "5 s",
+   "5,34 s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Par l'air : 1 700/340 = 5 s.",
+   "Par le rail : 1 700/5 000 = 0,34 s.",
+   "Écart : 5 − 0,34 = 4,66 s."
+  ],
+  "pourquoi": {
+   "0": "C'est seulement la durée du trajet dans le rail.",
+   "2": "C'est seulement la durée du trajet dans l'air ; il faut la différence.",
+   "3": "Tu as additionné les deux durées au lieu de les soustraire."
+  },
+  "methode_flash": "Deux chemins, deux durées : l'écart est la différence.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf0516c5d4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0049",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "longueur d'onde",
+   "déphasage",
+   "onde progressive"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une onde de fréquence 2,5 Hz avance à 1,5 m/s le long d'un ruban. Deux pinces à linge sont accrochées au ruban, à 1,2 m l'une de l'autre dans le sens de propagation. Comment bougent-elles l'une par rapport à l'autre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En opposition de phase",
+   "En phase",
+   "Avec un décalage d'un quart de période",
+   "L'une bouge, l'autre reste immobile"
+  ],
+  "bonne": 1,
+  "correction": [
+   "λ = v/f = 1,5 / 2,5 = 0,6 m.",
+   "Écart entre les pinces : 1,2 m = 2λ, un nombre entier de longueurs d'onde.",
+   "Les pinces vibrent en phase."
+  ],
+  "pourquoi": {
+   "0": "L'opposition de phase demande un écart de λ/2, 3λ/2… ; ici l'écart vaut exactement 2λ.",
+   "2": "Un décalage d'un quart de période demanderait un écart de λ/4 (plus un multiple de λ/2) ; ici 1,2 m = 2λ.",
+   "3": "Dans une onde progressive, tous les points atteints par l'onde oscillent."
+  },
+  "methode_flash": "Écart = nombre entier de λ : en phase ; nombre entier + ½ : en opposition.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2d6c3372e2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0050",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "fréquence",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphe donne la pression de l'air, mesurée par un capteur, au passage d'un son. Quelle est la fréquence du son ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 208' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='380' height='208' fill='#ffffff'/><line x1='52.0' y1='28.0' x2='52.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='73.8' y1='28.0' x2='73.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='95.7' y1='28.0' x2='95.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='117.5' y1='28.0' x2='117.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='139.3' y1='28.0' x2='139.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='161.2' y1='28.0' x2='161.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='183.0' y1='28.0' x2='183.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='204.8' y1='28.0' x2='204.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='226.7' y1='28.0' x2='226.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='248.5' y1='28.0' x2='248.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='270.3' y1='28.0' x2='270.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='292.2' y1='28.0' x2='292.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='314.0' y1='28.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='168.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='141.1' x2='314.0' y2='141.1' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='114.2' x2='314.0' y2='114.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='87.2' x2='314.0' y2='87.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='60.3' x2='314.0' y2='60.3' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='33.4' x2='314.0' y2='33.4' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='98.0' x2='328.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='328.0,98.0 321.6,100.7 321.6,95.3' fill='#1b1b1b'/><line x1='52.0' y1='168.0' x2='52.0' y2='16.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='52.0,16.0 54.7,22.4 49.3,22.4' fill='#1b1b1b'/><line x1='52.0' y1='95.0' x2='52.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='52.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0</text><line x1='139.3' y1='95.0' x2='139.3' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='139.3' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>10</text><line x1='226.7' y1='95.0' x2='226.7' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='226.7' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>20</text><line x1='314.0' y1='95.0' x2='314.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='314.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>30</text><line x1='49.0' y1='151.8' x2='55.0' y2='151.8' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='155.8' font-size='12' text-anchor='end' fill='#1b1b1b'>−1</text><line x1='49.0' y1='44.2' x2='55.0' y2='44.2' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='48.2' font-size='12' text-anchor='end' fill='#1b1b1b'>1</text><text x='332.0' y='102.0' font-size='13' text-anchor='start' fill='#1b1b1b'>t (ms)</text><text x='58.0' y='24.0' font-size='13' text-anchor='start' fill='#1b1b1b'>y (Pa)</text><polyline points='52.0,98.0 52.9,91.3 53.7,84.6 54.6,78.2 55.5,72.1 56.4,66.4 57.2,61.1 58.1,56.5 59.0,52.5 59.9,49.3 60.7,46.8 61.6,45.1 62.5,44.3 63.4,44.3 64.2,45.1 65.1,46.8 66.0,49.3 66.8,52.5 67.7,56.5 68.6,61.1 69.5,66.4 70.3,72.1 71.2,78.2 72.1,84.6 73.0,91.3 73.8,98.0 74.7,104.7 75.6,111.4 76.5,117.8 77.3,123.9 78.2,129.6 79.1,134.9 79.9,139.5 80.8,143.5 81.7,146.7 82.6,149.2 83.4,150.9 84.3,151.7 85.2,151.7 86.1,150.9 86.9,149.2 87.8,146.7 88.7,143.5 89.6,139.5 90.4,134.9 91.3,129.6 92.2,123.9 93.0,117.8 93.9,111.4 94.8,104.7 95.7,98.0 96.5,91.3 97.4,84.6 98.3,78.2 99.2,72.1 100.0,66.4 100.9,61.1 101.8,56.5 102.7,52.5 103.5,49.3 104.4,46.8 105.3,45.1 106.1,44.3 107.0,44.3 107.9,45.1 108.8,46.8 109.6,49.3 110.5,52.5 111.4,56.5 112.3,61.1 113.1,66.4 114.0,72.1 114.9,78.2 115.8,84.6 116.6,91.3 117.5,98.0 118.4,104.7 119.2,111.4 120.1,117.8 121.0,123.9 121.9,129.6 122.7,134.9 123.6,139.5 124.5,143.5 125.4,146.7 126.2,149.2 127.1,150.9 128.0,151.7 128.9,151.7 129.7,150.9 130.6,149.2 131.5,146.7 132.3,143.5 133.2,139.5 134.1,134.9 135.0,129.6 135.8,123.9 136.7,117.8 137.6,111.4 138.5,104.7 139.3,98.0 140.2,91.3 141.1,84.6 142.0,78.2 142.8,72.1 143.7,66.4 144.6,61.1 145.4,56.5 146.3,52.5 147.2,49.3 148.1,46.8 148.9,45.1 149.8,44.3 150.7,44.3 151.6,45.1 152.4,46.8 153.3,49.3 154.2,52.5 155.1,56.5 155.9,61.1 156.8,66.4 157.7,72.1 158.5,78.2 159.4,84.6 160.3,91.3 161.2,98.0 162.0,104.7 162.9,111.4 163.8,117.8 164.7,123.9 165.5,129.6 166.4,134.9 167.3,139.5 168.2,143.5 169.0,146.7 169.9,149.2 170.8,150.9 171.6,151.7 172.5,151.7 173.4,150.9 174.3,149.2 175.1,146.7 176.0,143.5 176.9,139.5 177.8,134.9 178.6,129.6 179.5,123.9 180.4,117.8 181.3,111.4 182.1,104.7 183.0,98.0 183.9,91.3 184.7,84.6 185.6,78.2 186.5,72.1 187.4,66.4 188.2,61.1 189.1,56.5 190.0,52.5 190.9,49.3 191.7,46.8 192.6,45.1 193.5,44.3 194.4,44.3 195.2,45.1 196.1,46.8 197.0,49.3 197.8,52.5 198.7,56.5 199.6,61.1 200.5,66.4 201.3,72.1 202.2,78.2 203.1,84.6 204.0,91.3 204.8,98.0 205.7,104.7 206.6,111.4 207.5,117.8 208.3,123.9 209.2,129.6 210.1,134.9 210.9,139.5 211.8,143.5 212.7,146.7 213.6,149.2 214.4,150.9 215.3,151.7 216.2,151.7 217.1,150.9 217.9,149.2 218.8,146.7 219.7,143.5 220.6,139.5 221.4,134.9 222.3,129.6 223.2,123.9 224.0,117.8 224.9,111.4 225.8,104.7 226.7,98.0 227.5,91.3 228.4,84.6 229.3,78.2 230.2,72.1 231.0,66.4 231.9,61.1 232.8,56.5 233.7,52.5 234.5,49.3 235.4,46.8 236.3,45.1 237.1,44.3 238.0,44.3 238.9,45.1 239.8,46.8 240.6,49.3 241.5,52.5 242.4,56.5 243.3,61.1 244.1,66.4 245.0,72.1 245.9,78.2 246.8,84.6 247.6,91.3 248.5,98.0 249.4,104.7 250.2,111.4 251.1,117.8 252.0,123.9 252.9,129.6 253.7,134.9 254.6,139.5 255.5,143.5 256.4,146.7 257.2,149.2 258.1,150.9 259.0,151.7 259.9,151.7 260.7,150.9 261.6,149.2 262.5,146.7 263.3,143.5 264.2,139.5 265.1,134.9 266.0,129.6 266.8,123.9 267.7,117.8 268.6,111.4 269.5,104.7 270.3,98.0 271.2,91.3 272.1,84.6 273.0,78.2 273.8,72.1 274.7,66.4 275.6,61.1 276.4,56.5 277.3,52.5 278.2,49.3 279.1,46.8 279.9,45.1 280.8,44.3 281.7,44.3 282.6,45.1 283.4,46.8 284.3,49.3 285.2,52.5 286.1,56.5 286.9,61.1 287.8,66.4 288.7,72.1 289.5,78.2 290.4,84.6 291.3,91.3 292.2,98.0 293.0,104.7 293.9,111.4 294.8,117.8 295.7,123.9 296.5,129.6 297.4,134.9 298.3,139.5 299.2,143.5 300.0,146.7 300.9,149.2 301.8,150.9 302.6,151.7 303.5,151.7 304.4,150.9 305.3,149.2 306.1,146.7 307.0,143.5 307.9,139.5 308.8,134.9 309.6,129.6 310.5,123.9 311.4,117.8 312.3,111.4 313.1,104.7 314.0,98.0' fill='none' stroke='#7A3FC9' stroke-width='2.2'/></svg>",
+   "alt": "Surpression de l'air (Pa, entre −1 et 1) en fonction du temps de 0 à 30 ms : sinusoïde régulière comptant exactement 6 oscillations complètes."
+  },
+  "texte_long": null,
+  "propositions": [
+   "33 Hz",
+   "100 Hz",
+   "200 Hz",
+   "400 Hz"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On compte 6 oscillations complètes en 30 ms : T = 5 ms.",
+   "f = 1/T = 1/0,005.",
+   "Réponse : 200 Hz."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris toute la durée affichée (30 ms) comme période.",
+   "1": "Tu as compté 3 oscillations au lieu de 6.",
+   "3": "Tu as compté chaque demi-oscillation comme une oscillation."
+  },
+  "methode_flash": "f = nombre d'oscillations / durée.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2d6c3372e2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0051",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "amplitude",
+   "période",
+   "lecture de graphe"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le graphe montre l'élongation d'un point d'une corde au cours du temps. Quelles sont l'amplitude et la période de son mouvement ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 208' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='380' height='208' fill='#ffffff'/><line x1='52.0' y1='28.0' x2='52.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='62.9' y1='28.0' x2='62.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='73.8' y1='28.0' x2='73.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='84.8' y1='28.0' x2='84.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='95.7' y1='28.0' x2='95.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='106.6' y1='28.0' x2='106.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='117.5' y1='28.0' x2='117.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='128.4' y1='28.0' x2='128.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='139.3' y1='28.0' x2='139.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='150.2' y1='28.0' x2='150.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='161.2' y1='28.0' x2='161.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='172.1' y1='28.0' x2='172.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='183.0' y1='28.0' x2='183.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='193.9' y1='28.0' x2='193.9' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='204.8' y1='28.0' x2='204.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='215.8' y1='28.0' x2='215.8' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='226.7' y1='28.0' x2='226.7' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='237.6' y1='28.0' x2='237.6' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='248.5' y1='28.0' x2='248.5' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='259.4' y1='28.0' x2='259.4' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='270.3' y1='28.0' x2='270.3' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='281.2' y1='28.0' x2='281.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='292.2' y1='28.0' x2='292.2' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='303.1' y1='28.0' x2='303.1' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='314.0' y1='28.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='168.0' x2='314.0' y2='168.0' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='141.1' x2='314.0' y2='141.1' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='114.2' x2='314.0' y2='114.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='87.2' x2='314.0' y2='87.2' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='60.3' x2='314.0' y2='60.3' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='33.4' x2='314.0' y2='33.4' stroke='#e3e3e3' stroke-width='1'/><line x1='52.0' y1='98.0' x2='328.0' y2='98.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='328.0,98.0 321.6,100.7 321.6,95.3' fill='#1b1b1b'/><line x1='52.0' y1='168.0' x2='52.0' y2='16.0' stroke='#1b1b1b' stroke-width='1.3'/><polygon points='52.0,16.0 54.7,22.4 49.3,22.4' fill='#1b1b1b'/><line x1='52.0' y1='95.0' x2='52.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='52.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0</text><line x1='95.7' y1='95.0' x2='95.7' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='95.7' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0,4</text><line x1='139.3' y1='95.0' x2='139.3' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='139.3' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>0,8</text><line x1='183.0' y1='95.0' x2='183.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='183.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>1,2</text><line x1='226.7' y1='95.0' x2='226.7' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='226.7' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>1,6</text><line x1='270.3' y1='95.0' x2='270.3' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='270.3' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>2</text><line x1='314.0' y1='95.0' x2='314.0' y2='101.0' stroke='#1b1b1b' stroke-width='1.2'/><text x='314.0' y='184.0' font-size='12' text-anchor='middle' fill='#1b1b1b'>2,4</text><line x1='49.0' y1='151.8' x2='55.0' y2='151.8' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='155.8' font-size='12' text-anchor='end' fill='#1b1b1b'>−6</text><line x1='49.0' y1='44.2' x2='55.0' y2='44.2' stroke='#1b1b1b' stroke-width='1.2'/><text x='46.0' y='48.2' font-size='12' text-anchor='end' fill='#1b1b1b'>6</text><text x='332.0' y='102.0' font-size='13' text-anchor='start' fill='#1b1b1b'>t (s)</text><text x='58.0' y='24.0' font-size='13' text-anchor='start' fill='#1b1b1b'>y (mm)</text><polyline points='52.0,44.2 52.9,44.3 53.7,44.6 54.6,45.1 55.5,45.8 56.4,46.8 57.2,47.9 58.1,49.3 59.0,50.8 59.9,52.5 60.7,54.4 61.6,56.5 62.5,58.7 63.4,61.1 64.2,63.7 65.1,66.4 66.0,69.1 66.8,72.1 67.7,75.1 68.6,78.2 69.5,81.4 70.3,84.6 71.2,87.9 72.1,91.3 73.0,94.6 73.8,98.0 74.7,101.4 75.6,104.7 76.5,108.1 77.3,111.4 78.2,114.6 79.1,117.8 79.9,120.9 80.8,123.9 81.7,126.9 82.6,129.6 83.4,132.3 84.3,134.9 85.2,137.3 86.1,139.5 86.9,141.6 87.8,143.5 88.7,145.2 89.6,146.7 90.4,148.1 91.3,149.2 92.2,150.2 93.0,150.9 93.9,151.4 94.8,151.7 95.7,151.8 96.5,151.7 97.4,151.4 98.3,150.9 99.2,150.2 100.0,149.2 100.9,148.1 101.8,146.7 102.7,145.2 103.5,143.5 104.4,141.6 105.3,139.5 106.1,137.3 107.0,134.9 107.9,132.3 108.8,129.6 109.6,126.9 110.5,123.9 111.4,120.9 112.3,117.8 113.1,114.6 114.0,111.4 114.9,108.1 115.8,104.7 116.6,101.4 117.5,98.0 118.4,94.6 119.2,91.3 120.1,87.9 121.0,84.6 121.9,81.4 122.7,78.2 123.6,75.1 124.5,72.1 125.4,69.1 126.2,66.4 127.1,63.7 128.0,61.1 128.9,58.7 129.7,56.5 130.6,54.4 131.5,52.5 132.3,50.8 133.2,49.3 134.1,47.9 135.0,46.8 135.8,45.8 136.7,45.1 137.6,44.6 138.5,44.3 139.3,44.2 140.2,44.3 141.1,44.6 142.0,45.1 142.8,45.8 143.7,46.8 144.6,47.9 145.4,49.3 146.3,50.8 147.2,52.5 148.1,54.4 148.9,56.5 149.8,58.7 150.7,61.1 151.6,63.7 152.4,66.4 153.3,69.1 154.2,72.1 155.1,75.1 155.9,78.2 156.8,81.4 157.7,84.6 158.5,87.9 159.4,91.3 160.3,94.6 161.2,98.0 162.0,101.4 162.9,104.7 163.8,108.1 164.7,111.4 165.5,114.6 166.4,117.8 167.3,120.9 168.2,123.9 169.0,126.9 169.9,129.6 170.8,132.3 171.6,134.9 172.5,137.3 173.4,139.5 174.3,141.6 175.1,143.5 176.0,145.2 176.9,146.7 177.8,148.1 178.6,149.2 179.5,150.2 180.4,150.9 181.3,151.4 182.1,151.7 183.0,151.8 183.9,151.7 184.7,151.4 185.6,150.9 186.5,150.2 187.4,149.2 188.2,148.1 189.1,146.7 190.0,145.2 190.9,143.5 191.7,141.6 192.6,139.5 193.5,137.3 194.4,134.9 195.2,132.3 196.1,129.6 197.0,126.9 197.8,123.9 198.7,120.9 199.6,117.8 200.5,114.6 201.3,111.4 202.2,108.1 203.1,104.7 204.0,101.4 204.8,98.0 205.7,94.6 206.6,91.3 207.5,87.9 208.3,84.6 209.2,81.4 210.1,78.2 210.9,75.1 211.8,72.1 212.7,69.1 213.6,66.4 214.4,63.7 215.3,61.1 216.2,58.7 217.1,56.5 217.9,54.4 218.8,52.5 219.7,50.8 220.6,49.3 221.4,47.9 222.3,46.8 223.2,45.8 224.0,45.1 224.9,44.6 225.8,44.3 226.7,44.2 227.5,44.3 228.4,44.6 229.3,45.1 230.2,45.8 231.0,46.8 231.9,47.9 232.8,49.3 233.7,50.8 234.5,52.5 235.4,54.4 236.3,56.5 237.1,58.7 238.0,61.1 238.9,63.7 239.8,66.4 240.6,69.1 241.5,72.1 242.4,75.1 243.3,78.2 244.1,81.4 245.0,84.6 245.9,87.9 246.8,91.3 247.6,94.6 248.5,98.0 249.4,101.4 250.2,104.7 251.1,108.1 252.0,111.4 252.9,114.6 253.7,117.8 254.6,120.9 255.5,123.9 256.4,126.9 257.2,129.6 258.1,132.3 259.0,134.9 259.9,137.3 260.7,139.5 261.6,141.6 262.5,143.5 263.3,145.2 264.2,146.7 265.1,148.1 266.0,149.2 266.8,150.2 267.7,150.9 268.6,151.4 269.5,151.7 270.3,151.8 271.2,151.7 272.1,151.4 273.0,150.9 273.8,150.2 274.7,149.2 275.6,148.1 276.4,146.7 277.3,145.2 278.2,143.5 279.1,141.6 279.9,139.5 280.8,137.3 281.7,134.9 282.6,132.3 283.4,129.6 284.3,126.9 285.2,123.9 286.1,120.9 286.9,117.8 287.8,114.6 288.7,111.4 289.5,108.1 290.4,104.7 291.3,101.4 292.2,98.0 293.0,94.6 293.9,91.3 294.8,87.9 295.7,84.6 296.5,81.4 297.4,78.2 298.3,75.1 299.2,72.1 300.0,69.1 300.9,66.4 301.8,63.7 302.6,61.1 303.5,58.7 304.4,56.5 305.3,54.4 306.1,52.5 307.0,50.8 307.9,49.3 308.8,47.9 309.6,46.8 310.5,45.8 311.4,45.1 312.3,44.6 313.1,44.3 314.0,44.2' fill='none' stroke='#1D6FD6' stroke-width='2.2'/></svg>",
+   "alt": "Élongation (mm) en fonction du temps de 0 à 2,4 s : sinusoïde oscillant entre −6 mm et +6 mm, maxima en t = 0 ; 0,8 ; 1,6 et 2,4 s, minima en 0,4 ; 1,2 et 2,0 s."
+  },
+  "texte_long": null,
+  "propositions": [
+   "12 mm et 0,8 s",
+   "6 mm et 0,4 s",
+   "12 mm et 0,4 s",
+   "6 mm et 0,8 s"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Amplitude : écart entre la position moyenne (0) et un maximum : 6 mm.",
+   "Période : durée entre deux maxima successifs : 0,8 s.",
+   "Réponse : 6 mm et 0,8 s."
+  ],
+  "pourquoi": {
+   "0": "12 mm est la distance du creux à la crête : l'amplitude en est la moitié.",
+   "1": "0,4 s sépare un maximum du minimum suivant : c'est une demi-période.",
+   "2": "Deux erreurs : creux-crête au lieu de l'amplitude, demi-période au lieu de la période."
+  },
+  "methode_flash": "Amplitude depuis l'axe ; période de maximum à maximum.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2d6c3372e2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0052",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "écho",
+   "célérité du son",
+   "réflexion"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour qu'on entende un écho séparé de son propre claquement de mains, il doit revenir au moins 0,1 s après le son direct. Le son va à 340 m/s. À quelle distance minimale du mur d'un grand gymnase faut-il se placer ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "34 m",
+   "17 m",
+   "8,5 m",
+   "3 400 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "En 0,1 s, le son parcourt 340 × 0,1 = 34 m.",
+   "Ce trajet est un aller-retour jusqu'au mur.",
+   "Distance minimale : 34/2 = 17 m."
+  ],
+  "pourquoi": {
+   "0": "34 m est le trajet aller-retour ; la distance jusqu'au mur en est la moitié.",
+   "2": "Tu as divisé deux fois par 2 : le trajet aller-retour (34 m) ne se divise qu'une fois.",
+   "3": "Tu as divisé 340 par 0,1 au lieu de multiplier."
+  },
+  "methode_flash": "Écho : distance = v·t/2 (aller-retour).",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réflexion sur un obstacle libre ou fixe",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/reflexion-obstacle/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a2adf9c303"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0053",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "écho",
+   "écholocation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une chauve-souris vole à 17 m d'un mur et émet un cri. Combien de temps après l'émission reçoit-elle l'écho (son : 340 m/s) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,05 s",
+   "0,1 s",
+   "0,2 s",
+   "20 s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Distance parcourue : aller-retour, 2 × 17 = 34 m.",
+   "t = 34/340.",
+   "Réponse : 0,1 s."
+  ],
+  "pourquoi": {
+   "0": "C'est la durée de l'aller seul.",
+   "2": "Tu as compté deux fois l'aller-retour.",
+   "3": "Tu as divisé 340 par 17."
+  },
+  "methode_flash": "t = 2d/v pour un écho.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a2adf9c303"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0054",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "sonar",
+   "écho",
+   "ultrasons"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le sonar d'un bateau émet une impulsion vers le fond et reçoit l'écho 0,04 s plus tard. Dans l'eau de mer, les ultrasons se propagent à 1 500 m/s. Quelle est la profondeur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 m",
+   "30 m",
+   "60 m",
+   "37 500 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Distance parcourue : 1 500 × 0,04 = 60 m.",
+   "C'est un aller-retour : profondeur = 60/2.",
+   "Réponse : 30 m."
+  ],
+  "pourquoi": {
+   "0": "Erreur de puissance de 10 dans le produit 1 500 × 0,04.",
+   "2": "Tu as oublié de diviser par 2 l'aller-retour.",
+   "3": "Tu as divisé v par t."
+  },
+  "methode_flash": "Sonar : profondeur = v·t/2.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échographie : le trajet d’une impulsion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-echographie/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a2adf9c303"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0055",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "échographie",
+   "écho",
+   "célérité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour étalonner un échographe, on place une petite bille à 3 cm de la sonde, dans un gel. L'écho de la bille revient 40 µs après l'émission. Quelle est la célérité des ultrasons dans ce gel ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "750 m/s",
+   "1 500 m/s",
+   "3 000 m/s",
+   "1,5 m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les ultrasons font l'aller-retour : 2 × 3 cm = 6 cm = 0,06 m.",
+   "Durée : 40 µs = 4 × 10⁻⁵ s.",
+   "v = 0,06 / (4 × 10⁻⁵) = 1 500 m/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié l'aller-retour : la distance parcourue est 6 cm, pas 3 cm.",
+   "2": "Tu as compté deux allers-retours (12 cm) au lieu d'un seul.",
+   "3": "Erreur d'unité : 40 µs vaut 4 × 10⁻⁵ s, pas 4 × 10⁻² s."
+  },
+  "methode_flash": "Écho : v = 2d/t.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échographie : le trajet d’une impulsion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-echographie/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-02f151f7f2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0056",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "échographie",
+   "écho",
+   "ultrasons"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Lors d'une échographie, la sonde reçoit deux échos : celui de la face avant d'un organe 40 µs après l'émission, celui de sa face arrière 100 µs après. Les ultrasons vont à 1 500 m/s. Quelle est l'épaisseur de l'organe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2,25 cm",
+   "4,5 cm",
+   "9 cm",
+   "15 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Retard supplémentaire de l'écho arrière : 100 − 40 = 60 µs.",
+   "Pendant ce temps, l'onde traverse l'épaisseur deux fois : 1 500 × 60 × 10⁻⁶ = 0,09 m.",
+   "Épaisseur : 0,09/2 = 0,045 m = 4,5 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé deux fois par 2.",
+   "2": "Tu as oublié de diviser par 2 : la différence de 60 µs couvre l'épaisseur à l'aller et au retour.",
+   "3": "Tu as utilisé 100 µs, la durée totale, au lieu de la différence entre les deux échos, et tu as oublié de diviser par 2 (1 500 × 100 µs = 15 cm)."
+  },
+  "methode_flash": "Épaisseur = v × (différence des retards)/2.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échographie : le trajet d’une impulsion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-echographie/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-02f151f7f2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0057",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "ultrasons",
+   "nature des ondes"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Les ultrasons utilisés en échographie sont…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "des ondes électromagnétiques de fréquence supérieure à 20 kHz",
+   "des ondes mécaniques de fréquence inférieure à 20 Hz",
+   "des ondes mécaniques de fréquence supérieure à 20 kHz",
+   "des ondes électromagnétiques invisibles, proches des rayons X"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les ultrasons sont des sons trop aigus pour l'oreille : onde mécanique, f > 20 kHz.",
+   "En échographie, on utilise quelques MHz.",
+   "Réponse : ondes mécaniques de fréquence supérieure à 20 kHz."
+  ],
+  "pourquoi": {
+   "0": "Ce sont des ondes mécaniques, comme le son : elles font vibrer les tissus.",
+   "1": "En dessous de 20 Hz, ce sont des infrasons.",
+   "3": "Les ultrasons ne sont pas des rayonnements ionisants : ce sont des vibrations mécaniques."
+  },
+  "methode_flash": "Ultrason = son au-delà de 20 kHz.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-02f151f7f2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0058",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "vitesse du son",
+   "chute libre",
+   "durée de trajet"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Du haut d'une falaise de 45 m, tu lâches un caillou sans vitesse au-dessus d'un rocher. Au bout de combien de temps environ entends-tu, en haut, le bruit du choc ? (g = 10 m/s², son : 340 m/s)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,13 s",
+   "3,0 s",
+   "3,13 s",
+   "3,26 s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chute : h = ½gt², 45 = 5t², t = 3 s.",
+   "Remontée du son : 45/340 ≈ 0,13 s.",
+   "Total : 3 + 0,13 ≈ 3,13 s."
+  ],
+  "pourquoi": {
+   "0": "C'est seulement la remontée du son ; il faut d'abord que le caillou tombe.",
+   "1": "C'est seulement la durée de la chute ; le son met encore un peu de temps à remonter.",
+   "3": "Tu as compté le trajet du son deux fois : il ne fait que remonter."
+  },
+  "methode_flash": "Chute puis son : durée de la chute + durée de remontée du son.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a3f535c97e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0059",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "écho",
+   "réflexion du son"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Dans une gorge, un randonneur se tient entre deux falaises parallèles et crie. Il entend un premier écho après 1 s, puis un deuxième, venant de l'autre falaise, après 1,5 s. Quelle distance sépare les deux falaises (son : 340 m/s) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "212,5 m",
+   "255 m",
+   "425 m",
+   "850 m"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Falaise proche : 340 × 1/2 = 170 m.",
+   "Falaise éloignée : 340 × 1,5/2 = 255 m.",
+   "Écart : 170 + 255 = 425 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 2 la somme déjà divisée.",
+   "1": "C'est seulement la distance à la falaise la plus éloignée.",
+   "3": "Tu as oublié que chaque écho fait l'aller et le retour."
+  },
+  "methode_flash": "Chaque écho donne une distance v·t/2 ; ajoute-les si tu es entre les deux.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a3f535c97e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0060",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "vitesse du son",
+   "orage"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pendant un orage, tu vois un éclair et tu entends le tonnerre 6 s plus tard. À quelle distance environ est tombée la foudre (son : 340 m/s) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "57 m",
+   "1 km",
+   "2 km",
+   "6 km"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La lumière arrive quasi instantanément : les 6 s sont le trajet du son.",
+   "d = 340 × 6 = 2 040 m.",
+   "Réponse : environ 2 km."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 340 par 6.",
+   "1": "Tu as divisé par 2 comme pour un écho, mais le son ne fait ici qu'un aller.",
+   "3": "Tu as pris 1 km par seconde : le son parcourt environ 1 km en 3 s."
+  },
+  "methode_flash": "Orage : environ 1 km toutes les 3 secondes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a3f535c97e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0061",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "période",
+   "longueur d'onde",
+   "célérité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une onde de longueur d'onde 2 m avance à 5 m/s le long d'une corde. Au bout de combien de temps, au minimum, la corde reprend-elle exactement le même aspect ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 s",
+   "2,5 s",
+   "0,4 s",
+   "0,2 s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La corde reprend le même aspect quand l'onde a avancé d'une longueur d'onde.",
+   "Cette durée est la période : T = λ/v = 2/5.",
+   "T = 0,4 s."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié λ par v : le résultat (en m²/s) n'est pas une durée.",
+   "1": "Tu as calculé v/λ = 2,5 : c'est la fréquence (en Hz), pas une durée.",
+   "3": "Après une demi-période (0,2 s), la corde a la forme inversée : les crêtes ont pris la place des creux."
+  },
+  "methode_flash": "Même aspect toutes les périodes : T = λ/v.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Onde progressive",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/Onde-progressive/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d8e901760d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0062",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "période",
+   "mouvement d'un point",
+   "onde progressive"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une onde de 10 Hz parcourt une corde. À un instant donné, un point P de la corde est au sommet d'une crête. Où est P 0,05 s plus tard ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À sa position de repos, en train de monter",
+   "Au fond d'un creux",
+   "De nouveau au sommet d'une crête",
+   "À sa position de repos, en train de descendre"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Période : T = 1/f = 0,1 s.",
+   "0,05 s correspond à une demi-période.",
+   "Après une demi-période, P est au fond d'un creux."
+  ],
+  "pourquoi": {
+   "0": "P repasse par sa position de repos en montant 3/4 de période après la crête, soit à 0,075 s.",
+   "2": "P revient au sommet après une période entière, soit 0,1 s.",
+   "3": "P passe par le repos en descendant un quart de période après la crête, soit à 0,025 s."
+  },
+  "methode_flash": "Compare la durée à la période : ¼, ½, ¾ de période.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d8e901760d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0063",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "fréquence"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Sur une corde, tu suis une crête : elle avance de 1,2 m en 0,4 s. Deux crêtes voisines sont à 0,6 m l'une de l'autre. Quelle est la fréquence de l'onde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,2 Hz",
+   "1,8 Hz",
+   "2 Hz",
+   "5 Hz"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Célérité : v = 1,2/0,4 = 3 m/s.",
+   "f = v/λ = 3/0,6.",
+   "Réponse : 5 Hz."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé λ/v au lieu de v/λ.",
+   "1": "Tu as multiplié v par λ.",
+   "2": "Tu as divisé 1,2 m par 0,6 m : c'est le nombre de longueurs d'onde parcourues, pas une fréquence."
+  },
+  "methode_flash": "Un déplacement chronométré donne v ; puis f = v/λ.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d8e901760d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0064",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "diffraction",
+   "longueur d'onde",
+   "ouverture"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Des vagues rectilignes arrivent sur une digue percée d'une ouverture (figure). Derrière l'ouverture, elles s'étalent en arcs de cercle. Dans quel cas cet étalement est-il le plus marqué ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='360' height='200' fill='#ffffff'/><rect x='0' y='0' width='360' height='200' fill='#e9f3fb'/><line x1='20.0' y1='12.0' x2='20.0' y2='188.0' stroke='#1D6FD6' stroke-width='2.2'/><line x1='42.0' y1='12.0' x2='42.0' y2='188.0' stroke='#1D6FD6' stroke-width='2.2'/><line x1='64.0' y1='12.0' x2='64.0' y2='188.0' stroke='#1D6FD6' stroke-width='2.2'/><line x1='86.0' y1='12.0' x2='86.0' y2='188.0' stroke='#1D6FD6' stroke-width='2.2'/><line x1='108.0' y1='12.0' x2='108.0' y2='188.0' stroke='#1D6FD6' stroke-width='2.2'/><line x1='130.0' y1='12.0' x2='130.0' y2='188.0' stroke='#1D6FD6' stroke-width='2.2'/><line x1='152.0' y1='12.0' x2='152.0' y2='188.0' stroke='#1D6FD6' stroke-width='2.2'/><rect x='164' y='0' width='12' height='88.0' fill='#6b5b4b'/><rect x='164' y='112.0' width='12' height='88.0' fill='#6b5b4b'/><path d='M 179.8 78.3 A 22 22 0 0 1 179.8 121.7' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><path d='M 183.6 56.7 A 44 44 0 0 1 183.6 143.3' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><path d='M 187.5 35.0 A 66 66 0 0 1 187.5 165.0' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><path d='M 191.3 13.3 A 88 88 0 0 1 191.3 186.7' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><path d='M 195.1 -8.3 A 110 110 0 0 1 195.1 208.3' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><path d='M 198.9 -30.0 A 132 132 0 0 1 198.9 230.0' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><path d='M 202.7 -51.7 A 154 154 0 0 1 202.7 251.7' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><line x1='40.0' y1='180.0' x2='110.0' y2='180.0' stroke='#1b1b1b' stroke-width='1.6'/><polygon points='110.0,180.0 103.6,182.7 103.6,177.3' fill='#1b1b1b'/></svg>",
+   "alt": "Vue de dessus d'un bassin : des vagues rectilignes arrivent de la gauche sur une digue percée d'une ouverture étroite ; derrière l'ouverture, les vagues forment des arcs de cercle qui s'étalent dans toutes les directions."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Quand l'ouverture est plus étroite que la longueur d'onde, ou comparable à elle",
+   "Quand l'ouverture est beaucoup plus large que la longueur d'onde",
+   "Quand les vagues sont plus courtes, à ouverture égale",
+   "Jamais plus qu'ailleurs : il ne dépend pas de l'ouverture"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ce phénomène est la diffraction.",
+   "Elle est d'autant plus marquée que l'ouverture est petite devant la longueur d'onde.",
+   "Étalement maximal : ouverture plus étroite que λ, ou comparable à λ."
+  ],
+  "pourquoi": {
+   "1": "Avec une ouverture très large devant λ, les vagues passent presque sans s'étaler.",
+   "2": "Des vagues plus courtes (λ plus petit) sont moins diffractées par la même ouverture.",
+   "3": "L'étalement dépend du rapport entre la longueur d'onde et la largeur de l'ouverture."
+  },
+  "methode_flash": "Diffraction marquée quand l'ouverture a est petite devant λ ou comparable (angle ≈ λ/a).",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Diffraction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/diffraction/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3f3beb8648"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0065",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "diffraction",
+   "largeur de fente"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un faisceau laser traverse une fente fine et donne une tache centrale sur un écran. Que devient cette tache si l'on rend la fente plus étroite ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle s'élargit",
+   "Elle disparaît complètement",
+   "Elle rétrécit",
+   "Elle ne change pas"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'écart angulaire de diffraction vaut environ θ ≈ λ/a (a : largeur de la fente).",
+   "a diminue, donc θ augmente.",
+   "Réponse : la tache s'élargit."
+  ],
+  "pourquoi": {
+   "1": "La lumière passe toujours ; elle s'étale davantage.",
+   "2": "Inversion : plus l'ouverture est petite, plus l'onde s'étale.",
+   "3": "La largeur de la tache dépend du rapport λ/a : si a diminue, elle change."
+  },
+  "methode_flash": "Diffraction : plus c'est étroit, plus ça s'étale.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Diffraction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/diffraction/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3f3beb8648"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0066",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "diffraction",
+   "écart angulaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un laser (λ = 600 nm) éclaire une fente de largeur 0,1 mm. L'écran est à 2 m. On admet que la demi-largeur angulaire de la tache centrale vaut θ ≈ λ/a (en rad). Quelle est la demi-largeur de la tache sur l'écran ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,6 cm",
+   "1,2 cm",
+   "2,4 cm",
+   "12 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "θ = 600 × 10⁻⁹ / (0,1 × 10⁻³) = 6 × 10⁻³ rad.",
+   "Sur l'écran : demi-largeur ≈ θ × D = 6 × 10⁻³ × 2 = 0,012 m.",
+   "Réponse : 1,2 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié de multiplier θ par la distance de 2 m.",
+   "2": "C'est la largeur totale de la tache, pas sa demi-largeur.",
+   "3": "Erreur de puissance de 10 dans 600 × 10⁻⁹ / 10⁻⁴."
+  },
+  "methode_flash": "Petits angles : distance sur l'écran = θ × D.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3f3beb8648"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0067",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "amplitude résultante",
+   "déphasage"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Deux ondes de même fréquence arrivent en un point, chacune avec l'amplitude <i>a</i>. La différence de marche vaut λ/3. On admet que l'amplitude résultante vaut A = 2<i>a</i>·|cos(Δφ/2)|. Que vaut A ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "<i>a</i>/2",
+   "<i>a</i>",
+   "<i>a</i>√3"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Déphasage : Δφ = 2π × (λ/3)/λ = 2π/3.",
+   "Δφ/2 = π/3, et cos(π/3) = 1/2.",
+   "A = 2a × 1/2 = a."
+  ],
+  "pourquoi": {
+   "0": "Une amplitude nulle demande un décalage de λ/2.",
+   "1": "Tu as multiplié cos(π/3) = 1/2 par a au lieu de 2a.",
+   "3": "Tu as utilisé Δφ = π/3 (oubli du facteur 2 dans 2π δ/λ), d'où cos(π/6) = √3/2."
+  },
+  "methode_flash": "Δφ = 2π δ/λ, puis A = 2a|cos(Δφ/2)|.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d6bf8b2804"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0068",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "amplitude résultante"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Deux ondes de même fréquence, d'amplitudes 2 cm et 5 cm, se superposent. Selon le point considéré, entre quelles valeurs l'amplitude résultante peut-elle varier ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Entre 3 cm et 10 cm",
+   "Entre 2 cm et 5 cm",
+   "Entre 0 et 7 cm",
+   "Entre 3 cm et 7 cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En phase : amplitudes additionnées, 2 + 5 = 7 cm.",
+   "En opposition : amplitudes soustraites, 5 − 2 = 3 cm.",
+   "Réponse : entre 3 cm et 7 cm."
+  ],
+  "pourquoi": {
+   "0": "En phase, les amplitudes s'additionnent : 2 + 5 = 7 cm, pas 10.",
+   "1": "L'amplitude résultante peut dépasser la plus grande des deux.",
+   "2": "Des amplitudes différentes ne peuvent pas s'annuler totalement."
+  },
+  "methode_flash": "Résultante entre |a₁ − a₂| et a₁ + a₂.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d6bf8b2804"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0069",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "interférences",
+   "amplitude résultante",
+   "déphasage"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Deux ondes identiques d'amplitude <i>a</i> se superposent avec un certain décalage. Quelles affirmations sont exactes ?<br>I. Avec un décalage égal à λ, l'amplitude obtenue vaut 2<i>a</i>.<br>II. Avec un décalage égal à λ/2, l'amplitude obtenue est nulle.<br>III. Avec un décalage égal à λ/4, l'amplitude obtenue vaut <i>a</i>.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : décalage λ, ondes en phase, A = 2a. Vrai.",
+   "II : décalage λ/2, opposition, A = 0. Vrai.",
+   "III : décalage λ/4, Δφ = π/2, A = 2a cos(π/4) = a√2. Faux. Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "II est juste aussi : un décalage λ/2 met les ondes en opposition.",
+   "2": "I est juste et III est faux : pour λ/4, A = 2a cos(π/4) = a√2 ≈ 1,4a.",
+   "3": "III est faux : l'amplitude vaut a√2, pas a."
+  },
+  "methode_flash": "λ : double ; λ/2 : nul ; entre les deux : entre 0 et 2a.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d6bf8b2804"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0070",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "période",
+   "longueur d'onde",
+   "onde progressive"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une onde de fréquence 5 Hz se propage le long d'une corde. Combien de temps une crête met-elle pour parcourir une distance égale à 3 longueurs d'onde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,2 s",
+   "0,6 s",
+   "1,67 s",
+   "15 s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Une crête avance d'une longueur d'onde pendant une période.",
+   "T = 1/f = 0,2 s.",
+   "Pour 3λ : 3 × 0,2 = 0,6 s."
+  ],
+  "pourquoi": {
+   "0": "0,2 s est la durée pour une seule longueur d'onde.",
+   "2": "Tu as calculé 5/3 ≈ 1,67 : il faut multiplier la période par 3, pas diviser la fréquence par 3.",
+   "3": "Tu as multiplié la fréquence par 3 : 15 est un nombre d'oscillations, pas une durée."
+  },
+  "methode_flash": "Une période = une longueur d'onde parcourue.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f5f38dd30f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0071",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "onde progressive",
+   "période"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une onde se propage vers la droite. À un instant donné, un maximum de la corde se trouve en x₀. Où se trouve ce maximum un quart de période plus tard ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En x₀ − λ/4",
+   "En x₀ + λ/2",
+   "Toujours en x₀",
+   "En x₀ + λ/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En une période, l'onde avance d'une longueur d'onde.",
+   "En T/4, elle avance de λ/4, dans le sens de propagation.",
+   "Réponse : en x₀ + λ/4."
+  ],
+  "pourquoi": {
+   "0": "Le maximum avance dans le sens de propagation, ici vers la droite.",
+   "1": "En un quart de période, l'onde avance d'un quart de longueur d'onde.",
+   "2": "C'est la forme de la corde qui avance : le maximum se déplace."
+  },
+  "methode_flash": "Fraction de période = même fraction de longueur d'onde.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f5f38dd30f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0072",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "longueur d'onde",
+   "période"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pendant une période, de quelle distance une onde progressive avance-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "D'une demi-longueur d'onde",
+   "D'une longueur d'onde",
+   "De deux longueurs d'onde",
+   "D'une distance égale à l'amplitude"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Par définition, la longueur d'onde est la distance parcourue par l'onde en une période.",
+   "λ = v × T.",
+   "Réponse : d'une longueur d'onde."
+  ],
+  "pourquoi": {
+   "0": "En une demi-période seulement, l'onde avance de λ/2.",
+   "2": "Cela prendrait deux périodes.",
+   "3": "L'amplitude est une hauteur, sans lien avec la distance parcourue."
+  },
+  "methode_flash": "λ = vT : la distance d'une période.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Longueur d’onde ou période ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/longueur-onde-periode/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f5f38dd30f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0073",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "onde mécanique",
+   "transport d'énergie",
+   "ondes à la surface de l'eau"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Une goutte tombe régulièrement en un point S d'un bassin et crée des rides circulaires. Un petit bouchon flotte à 10 cm de S. Que fait-il au passage des rides ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est emporté par les rides et s'éloigne peu à peu de S",
+   "Il reste immobile, car seule l'énergie se propage",
+   "Il monte et descend sur place, sans s'éloigner de S",
+   "Il est attiré vers S entre deux gouttes"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une onde transporte de l'énergie sans transporter de matière.",
+   "Chaque point de la surface oscille autour de sa position de repos.",
+   "Le bouchon monte et descend sur place."
+  ],
+  "pourquoi": {
+   "0": "Les rides avancent, mais l'eau, et donc le bouchon, n'avance pas avec elles.",
+   "1": "C'est justement l'énergie de l'onde qui met le bouchon en mouvement : il oscille.",
+   "3": "Rien ne ramène le bouchon vers S : il oscille autour de sa position."
+  },
+  "methode_flash": "Une onde transporte de l'énergie, pas de matière.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-aa1a5b4657"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0074",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "opposition de phase",
+   "crêtes et creux"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Sur un étang, deux bouchons sont alignés avec la source des rides, à 3λ/2 l'un de l'autre. Comment oscillent-ils l'un par rapport à l'autre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En opposition de phase",
+   "Sans relation, car ils sont trop éloignés",
+   "En quadrature (décalés d'un quart de période)",
+   "En phase"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Déphasage : 2π × (3λ/2)/λ = 3π, équivalent à π.",
+   "Un bouchon est sur une crête quand l'autre est dans un creux.",
+   "Réponse : en opposition de phase."
+  ],
+  "pourquoi": {
+   "1": "Pour une onde sinusoïdale, la distance fixe toujours le déphasage.",
+   "2": "Il faudrait un écart de λ/4 ou 3λ/4.",
+   "3": "Il faudrait une distance multiple de λ."
+  },
+  "methode_flash": "Nombre impair de λ/2 : opposition.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aa1a5b4657"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0075",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "longueur d'onde",
+   "célérité",
+   "comptage"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un vibreur de 10 Hz crée des rides rectilignes. Sur une photo, la 1re et la 6e crête sont distantes de 15 cm. À quelle vitesse les rides avancent-elles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25 cm/s",
+   "30 cm/s",
+   "60 cm/s",
+   "150 cm/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "De la 1re à la 6e crête : 5 intervalles, donc 5λ = 15 cm, λ = 3 cm.",
+   "v = λ × f = 3 × 10.",
+   "Réponse : 30 cm/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 15 cm par 6 crêtes ; entre la 1re et la 6e, il n'y a que 5 intervalles.",
+   "2": "Tu as pris l'intervalle entre deux crêtes pour une demi-longueur d'onde.",
+   "3": "Tu as multiplié la distance totale par f, comme si elle valait λ."
+  },
+  "methode_flash": "n crêtes = n − 1 longueurs d'onde.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aa1a5b4657"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0076",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "niveau sonore",
+   "décibels"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Le niveau sonore dans une rue passe de 60 dB à 80 dB. Par combien l'intensité sonore est-elle multipliée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100",
+   "2",
+   "20",
+   "1,33"
+  ],
+  "bonne": 0,
+  "correction": [
+   "+10 dB ⇔ intensité × 10.",
+   "+20 dB ⇔ × 10 × 10.",
+   "Réponse : × 100."
+  ],
+  "pourquoi": {
+   "1": "20 dB de plus ne multiplient pas l'intensité par 2 : il faut 3 dB pour un doublement.",
+   "2": "Chaque tranche de 10 dB multiplie I par 10 : 20 dB, c'est 10 × 10.",
+   "3": "Tu as fait 80/60 : les décibels sont une échelle logarithmique."
+  },
+  "methode_flash": "+10 dB : × 10 ; +3 dB : × 2.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Son : intensité et décibels",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/son-decibels/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0077",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "niveau sonore",
+   "décibels",
+   "addition d'intensités"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une machine produit, à un poste de travail, un niveau sonore de 70 dB. On en met en marche une seconde, identique, à côté. Quel est le nouveau niveau sonore ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "70 dB",
+   "73 dB",
+   "80 dB",
+   "140 dB"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les intensités s'additionnent : I devient 2I.",
+   "Doubler l'intensité ajoute 10 log 2 ≈ 3 dB.",
+   "Réponse : 73 dB."
+  ],
+  "pourquoi": {
+   "0": "Deux sources identiques doublent l'intensité : le niveau augmente.",
+   "2": "+10 dB correspondrait à 10 machines, pas à 2.",
+   "3": "On additionne les intensités, pas les décibels."
+  },
+  "methode_flash": "Deux sources identiques : + 3 dB, jamais le double.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Son : intensité et décibels",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/son-decibels/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0078",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "niveau sonore",
+   "décibels",
+   "intensité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une conversation animée produit une intensité sonore de 10⁻⁵ W/m². Avec L = 10 log(I/I₀) et I₀ = 10⁻¹² W/m², quel est le niveau sonore ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7 dB",
+   "70 dB",
+   "120 dB",
+   "170 dB"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I/I₀ = 10⁻⁵ / 10⁻¹² = 10⁷.",
+   "log(10⁷) = 7.",
+   "L = 10 × 7 = 70 dB."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le facteur 10 devant le log.",
+   "2": "120 dB est le seuil de douleur ; tu as utilisé l'exposant de I₀ seul.",
+   "3": "Tu as additionné les exposants 5 et 12 au lieu de les soustraire."
+  },
+  "methode_flash": "L = 10 × (exposant de I/I₀).",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Son : intensité et décibels",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/son-decibels/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0079",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "intensité sonore",
+   "distance",
+   "décibels"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "À 2 m d'une sirène, le niveau sonore est de 90 dB. On suppose que l'intensité décroît comme 1/d². Quel niveau mesure-t-on à 20 m ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9 dB",
+   "70 dB",
+   "80 dB",
+   "87 dB"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Distance × 10 ⇒ intensité ÷ 10² = ÷ 100.",
+   "÷ 100 ⇔ −20 dB.",
+   "Niveau : 90 − 20 = 70 dB."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé les décibels par 10 : ce sont les intensités qui se divisent.",
+   "2": "Tu as divisé l'intensité par 10 (loi en 1/d) au lieu de 100 (loi en 1/d²).",
+   "3": "−3 dB correspond seulement à une intensité divisée par 2."
+  },
+  "methode_flash": "Distance × 10 : −20 dB (loi en 1/d²).",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Son : intensité et décibels",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/son-decibels/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0080",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "intensité sonore",
+   "distance"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "L'intensité sonore d'une petite source diminue comme 1/d². Si tu t'éloignes de la source jusqu'à une distance deux fois plus grande, l'intensité reçue est…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "divisée par 2",
+   "divisée par 4",
+   "divisée par 8",
+   "inchangée"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I ∝ 1/d² : si d est multipliée par 2, I est divisée par 2².",
+   "Réponse : divisée par 4."
+  ],
+  "pourquoi": {
+   "0": "Ce serait vrai pour une loi en 1/d ; ici la distance est au carré.",
+   "2": "Il n'y a pas de cube : 2² = 4.",
+   "3": "L'énergie se répartit sur une sphère de plus en plus grande : I diminue."
+  },
+  "methode_flash": "Double distance, quart d'intensité.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0081",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "effet Doppler"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une ambulance passe devant toi, sirène allumée. Comment perçois-tu le son ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Plus aigu à l'approche comme à l'éloignement",
+   "Plus grave quand elle approche, plus aigu quand elle s'éloigne",
+   "Toujours à la même hauteur, seulement plus fort quand elle approche",
+   "Plus aigu quand elle approche, plus grave quand elle s'éloigne"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Source qui approche : les fronts d'onde arrivent plus serrés, fréquence perçue plus grande.",
+   "Source qui s'éloigne : fronts plus espacés, fréquence perçue plus petite.",
+   "Réponse : plus aigu puis plus grave."
+  ],
+  "pourquoi": {
+   "0": "À l'éloignement, les fronts d'onde sont étirés : le son paraît plus grave.",
+   "1": "Inversion : à l'approche, les fronts d'onde sont resserrés, la fréquence perçue augmente.",
+   "2": "Le volume change, mais la hauteur aussi : c'est l'effet Doppler."
+  },
+  "methode_flash": "Doppler : approche = aigu, éloignement = grave.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Effet Doppler",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/Doppler/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0082",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "effet Doppler"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Quelles affirmations sur l'effet Doppler sont exactes ?<br>I. Si la source s'approche, la fréquence perçue est plus grande que la fréquence émise.<br>II. L'effet vient de la variation de l'intensité du son avec la distance.<br>III. Il existe aussi pour la lumière.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : approche ⇒ fronts resserrés ⇒ fréquence perçue plus grande. Vrai.",
+   "II : c'est la fréquence qui change, à cause du mouvement, pas l'intensité. Faux.",
+   "III : l'effet existe pour toutes les ondes, lumière comprise. Vrai. Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "III est juste aussi : la lumière d'une galaxie qui s'éloigne est décalée vers le rouge.",
+   "1": "II est faux : l'effet vient du resserrement ou de l'étirement des fronts d'onde.",
+   "3": "II est faux : un son plus fort n'est pas un son plus aigu."
+  },
+  "methode_flash": "Doppler = mouvement ⇒ fréquence perçue différente, pour toute onde.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Effet Doppler",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/Doppler/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0083",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "effet Doppler",
+   "échographie Doppler"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "En échographie Doppler, la sonde envoie des ultrasons vers une artère. Le sang s'écoule vers la sonde. Comment est la fréquence de l'onde renvoyée par les globules rouges ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Plus grande que la fréquence émise",
+   "Égale à la fréquence émise",
+   "Nulle, car les globules absorbent les ultrasons",
+   "Plus petite que la fréquence émise"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les globules jouent le rôle d'un réflecteur en mouvement.",
+   "S'ils se rapprochent de la sonde, l'onde renvoyée a une fréquence plus grande.",
+   "Réponse : plus grande que la fréquence émise."
+  ],
+  "pourquoi": {
+   "1": "Un réflecteur en mouvement modifie la fréquence : c'est ce qui permet de mesurer la vitesse du sang.",
+   "2": "Les globules renvoient une partie des ultrasons ; c'est ce signal qui est analysé.",
+   "3": "Ce serait le cas si le sang s'éloignait de la sonde."
+  },
+  "methode_flash": "Réflecteur qui s'approche : fréquence en hausse.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Doppler sanguin : mesurer la vitesse du sang",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-doppler-sanguin/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0084",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "son",
+   "onde longitudinale"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le son qui se propage dans l'air est…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "une onde longitudinale électromagnétique",
+   "une onde transversale électromagnétique",
+   "une onde transversale mécanique",
+   "une onde longitudinale mécanique"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le son est une suite de compressions et de dilatations de l'air : onde mécanique.",
+   "Les molécules oscillent parallèlement à la propagation : onde longitudinale.",
+   "Réponse : longitudinale mécanique."
+  ],
+  "pourquoi": {
+   "0": "Le son est une onde mécanique, pas électromagnétique.",
+   "1": "Le son n'est pas électromagnétique : il a besoin d'un milieu matériel.",
+   "2": "Dans l'air, les molécules vibrent dans le sens de propagation : l'onde est longitudinale."
+  },
+  "methode_flash": "Son dans l'air : compressions ⇒ longitudinal.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le son : un haut-parleur pousse l’air",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-son-onde-pression/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0085",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "onde longitudinale",
+   "onde transversale"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Parmi ces ondes, laquelle est longitudinale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une « ola » dans les gradins d'un stade",
+   "La lumière d'une lampe",
+   "Une vague qui court le long d'une corde secouée de haut en bas",
+   "Une compression qui avance le long d'un ressort"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Longitudinale : le milieu se déplace dans la direction de propagation.",
+   "Dans un ressort comprimé, les spires avancent et reculent dans l'axe du ressort.",
+   "Réponse : la compression le long du ressort."
+  ],
+  "pourquoi": {
+   "0": "Les spectateurs se lèvent (vertical) alors que l'onde avance horizontalement : transversale.",
+   "1": "La lumière est une onde électromagnétique transversale.",
+   "2": "Les points de la corde bougent perpendiculairement : onde transversale."
+  },
+  "methode_flash": "Longitudinale : ça se pousse dans l'axe.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0086",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "réflexion d'une onde",
+   "extrémité fixe"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une bosse se propage sur une corde dont l'extrémité est fixée à un mur. Que devient-elle après réflexion sur le mur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle revient retournée, de l'autre côté de la corde",
+   "Elle est entièrement absorbée par le mur",
+   "Elle revient du même côté de la corde",
+   "Elle revient deux fois plus vite"
+  ],
+  "bonne": 0,
+  "correction": [
+   "À l'extrémité fixe, la corde ne peut pas bouger : le mur exerce une force opposée.",
+   "L'impulsion réfléchie est inversée.",
+   "Réponse : elle revient retournée."
+  ],
+  "pourquoi": {
+   "1": "Une extrémité fixe renvoie l'onde ; elle n'absorbe pas l'énergie.",
+   "2": "C'est le cas d'une extrémité libre ; une extrémité fixe retourne l'impulsion.",
+   "3": "La célérité dépend de la corde : elle est la même à l'aller et au retour."
+  },
+  "methode_flash": "Extrémité fixe : réflexion inversée ; extrémité libre : réflexion à l'endroit.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réflexion sur un obstacle libre ou fixe",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/reflexion-obstacle/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0087",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "échographie",
+   "réflexion des ultrasons",
+   "gel"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Avant une échographie, on étale un gel entre la sonde et la peau. À quoi sert-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À rendre les ultrasons visibles sur l'écran",
+   "À refroidir la sonde, qui chauffe pendant l'examen",
+   "À augmenter la fréquence des ultrasons",
+   "À éviter une couche d'air, qui réfléchirait presque tous les ultrasons"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Au passage air/peau, presque toute l'onde serait réfléchie, rien n'entrerait dans le corps.",
+   "Le gel remplace l'air par un milieu proche des tissus : les ultrasons pénètrent.",
+   "Réponse : il supprime la couche d'air."
+  ],
+  "pourquoi": {
+   "0": "L'image vient des échos, pas d'une coloration.",
+   "1": "Les ultrasons de diagnostic chauffent très peu ; le gel a un rôle acoustique.",
+   "2": "La fréquence est imposée par la sonde, pas par le gel."
+  },
+  "methode_flash": "Gel = pas d'air entre sonde et peau.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échographie : le trajet d’une impulsion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-echographie/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0088",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "échographie",
+   "longueur d'onde",
+   "ultrasons"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une sonde d'échographie fonctionne à 3 MHz. Les ultrasons vont à 1 500 m/s dans les tissus. Quelle est leur longueur d'onde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,05 mm",
+   "0,5 mm",
+   "5 mm",
+   "0,5 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "λ = v/f = 1 500 / (3 × 10⁶).",
+   "= 5 × 10⁻⁴ m.",
+   "Réponse : 0,5 mm (assez petite pour distinguer des détails millimétriques)."
+  ],
+  "pourquoi": {
+   "0": "Erreur de puissance de 10 : 1 500 / 3 × 10⁶ = 5 × 10⁻⁴ m.",
+   "2": "Erreur de puissance de 10 : 1 500 / 3 × 10⁶ = 0,0005 m.",
+   "3": "Tu as oublié le « méga » : 3 MHz = 3 × 10⁶ Hz."
+  },
+  "methode_flash": "Petite λ ⇒ détails fins : c'est pourquoi on travaille en MHz.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échographie : le trajet d’une impulsion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-echographie/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0089",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "intensité sonore",
+   "distance",
+   "décibels"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "À 1 m d'une enceinte de concert, le niveau sonore atteint 100 dB. L'intensité décroît comme 1/d². À quelle distance minimale faut-il se placer pour ne pas dépasser 80 dB ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,25 m",
+   "10 m",
+   "20 m",
+   "100 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "−20 dB ⇔ intensité divisée par 100.",
+   "I ∝ 1/d² : pour diviser I par 100, il faut multiplier d par √100 = 10.",
+   "Réponse : 10 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 100/80 : les décibels ne se divisent pas comme des distances.",
+   "2": "Tu as traduit « −20 dB » par « 20 m » : il faut passer par les intensités.",
+   "3": "Tu as appliqué une loi en 1/d : avec 1/d², diviser I par 100 demande une distance × 10 seulement."
+  },
+  "methode_flash": "−20 dB = I ÷ 100 = distance × 10.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Son : intensité et décibels",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/son-decibels/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0090",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "échographie",
+   "écho",
+   "cadence des impulsions"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Une sonde d'échographie émet une impulsion toutes les 0,2 ms. Pour que l'image reste lisible, l'écho le plus lointain doit revenir avant l'impulsion suivante. Les ultrasons vont à 1 500 m/s. Quelle profondeur maximale peut-on explorer ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7,5 cm",
+   "15 cm",
+   "30 cm",
+   "300 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "En 0,2 ms, l'onde parcourt 1 500 × 2 × 10⁻⁴ = 0,3 m.",
+   "Ce trajet est un aller-retour : profondeur = 0,3/2 = 0,15 m.",
+   "Réponse : 15 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé deux fois par 2.",
+   "2": "Tu as oublié que l'écho fait l'aller et le retour pendant les 0,2 ms.",
+   "3": "Tu as pris 0,2 ms = 2 × 10⁻³ s au lieu de 2 × 10⁻⁴ s et oublié l’aller-retour : 1 500 × 2 × 10⁻³ = 3 m."
+  },
+  "methode_flash": "Durée entre impulsions = durée d'un aller-retour maximal.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échographie : le trajet d’une impulsion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-echographie/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p7-0091",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "niveau sonore",
+   "décibels",
+   "intensité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un casque audio produit 94 dB. On réduit l'intensité sonore d'un facteur 8. Quel niveau obtient-on, environ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "11,75 dB",
+   "70 dB",
+   "85 dB",
+   "91 dB"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Diviser par 8, c'est diviser trois fois par 2.",
+   "Chaque division par 2 retire environ 3 dB : 3 × 3 = 9 dB.",
+   "Niveau : 94 − 9 = 85 dB."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé les décibels par 8 : on soustrait des décibels quand on divise l'intensité.",
+   "1": "Tu as retiré 3 dB par unité du facteur (8 × 3 = 24 dB).",
+   "3": "−3 dB correspond seulement à une intensité divisée par 2."
+  },
+  "methode_flash": "÷ 2 : −3 dB ; ÷ 10 : −10 dB.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Son : intensité et décibels",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/son-decibels/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p7-0092",
+  "matiere": "physique",
+  "chapitre": "P7",
+  "notions": [
+   "célérité",
+   "période",
+   "onde progressive"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Sur une corde, un point met 0,05 s pour passer de sa position la plus haute à sa position la plus basse. La longueur d'onde vaut 40 cm. Quelle est la célérité de l'onde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,4 m/s",
+   "2 m/s",
+   "4 m/s",
+   "8 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Du plus haut au plus bas : une demi-période, donc T = 2 × 0,05 = 0,1 s.",
+   "v = λ/T = 0,40/0,1.",
+   "Réponse : 4 m/s."
+  ],
+  "pourquoi": {
+   "0": "Erreur de conversion : 40 cm valent 0,40 m, et 0,40/0,1 = 4.",
+   "1": "Tu as pris la demi-longueur d'onde (20 cm) avec la période entière.",
+   "3": "Tu as pris 0,05 s pour la période : du haut au bas, c'est une demi-période."
+  },
+  "methode_flash": "Haut → bas : T/2 ; haut → haut : T.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

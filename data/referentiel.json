@@ -1,0 +1,236 @@
+{
+ "matieres": [
+  {
+   "id": "maths",
+   "nom": "Mathématiques",
+   "couleur": "#7A3FC9",
+   "encre": "#6a35b3",
+   "bloc": "sciences",
+   "n_concours": 10,
+   "chapitres": [
+    {
+     "id": "M1",
+     "titre": "Algèbre : équations, inéquations, systèmes"
+    },
+    {
+     "id": "M2",
+     "titre": "Fonctions et second degré"
+    },
+    {
+     "id": "M3",
+     "titre": "Exponentielles et logarithmes"
+    },
+    {
+     "id": "M4",
+     "titre": "Trigonométrie"
+    },
+    {
+     "id": "M5",
+     "titre": "Géométrie et calcul vectoriel"
+    },
+    {
+     "id": "M6",
+     "titre": "Analyse : limites et dérivées"
+    },
+    {
+     "id": "M7",
+     "titre": "Analyse : intégrales"
+    },
+    {
+     "id": "M8",
+     "titre": "Statistiques et probabilités"
+    }
+   ]
+  },
+  {
+   "id": "physique",
+   "nom": "Physique",
+   "couleur": "#1D6FD6",
+   "encre": "#1a63c0",
+   "bloc": "sciences",
+   "n_concours": 10,
+   "chapitres": [
+    {
+     "id": "P1",
+     "titre": "Cinématique"
+    },
+    {
+     "id": "P2",
+     "titre": "Dynamique : lois de Newton"
+    },
+    {
+     "id": "P3",
+     "titre": "Travail, énergie, puissance"
+    },
+    {
+     "id": "P4",
+     "titre": "Statique, gravitation et fluides"
+    },
+    {
+     "id": "P5",
+     "titre": "Électricité"
+    },
+    {
+     "id": "P6",
+     "titre": "Électromagnétisme"
+    },
+    {
+     "id": "P7",
+     "titre": "Ondes et son"
+    },
+    {
+     "id": "P8",
+     "titre": "Optique géométrique"
+    }
+   ]
+  },
+  {
+   "id": "chimie",
+   "nom": "Chimie",
+   "couleur": "#B4551F",
+   "encre": "#9c4519",
+   "bloc": "sciences",
+   "n_concours": 10,
+   "chapitres": [
+    {
+     "id": "C1",
+     "titre": "Atome et tableau périodique"
+    },
+    {
+     "id": "C2",
+     "titre": "Liaisons chimiques et molécules"
+    },
+    {
+     "id": "C3",
+     "titre": "Nomenclature et fonctions inorganiques"
+    },
+    {
+     "id": "C4",
+     "titre": "Mole et stœchiométrie"
+    },
+    {
+     "id": "C5",
+     "titre": "États, mélanges et solutions"
+    },
+    {
+     "id": "C6",
+     "titre": "Vitesse de réaction et équilibres"
+    },
+    {
+     "id": "C7",
+     "titre": "Acides, bases et pH"
+    },
+    {
+     "id": "C8",
+     "titre": "Oxydoréduction"
+    },
+    {
+     "id": "C9",
+     "titre": "Chimie organique"
+    }
+   ]
+  },
+  {
+   "id": "biologie",
+   "nom": "Biologie",
+   "couleur": "#1E8A5A",
+   "encre": "#187349",
+   "bloc": "sciences",
+   "n_concours": 10,
+   "chapitres": [
+    {
+     "id": "B1",
+     "titre": "La cellule"
+    },
+    {
+     "id": "B2",
+     "titre": "Biomolécules et métabolisme"
+    },
+    {
+     "id": "B3",
+     "titre": "Divisions cellulaires"
+    },
+    {
+     "id": "B4",
+     "titre": "Génétique moléculaire"
+    },
+    {
+     "id": "B5",
+     "titre": "Génétique mendélienne et hérédité"
+    },
+    {
+     "id": "B6",
+     "titre": "Évolution, diversité et classification"
+    },
+    {
+     "id": "B7",
+     "titre": "Écologie"
+    }
+   ]
+  },
+  {
+   "id": "partie2",
+   "nom": "Partie 2",
+   "couleur": "#D22D22",
+   "encre": "#b3261e",
+   "bloc": "partie2",
+   "n_concours": 40,
+   "chapitres": [
+    {
+     "id": "K1",
+     "titre": "Communication avec le patient"
+    },
+    {
+     "id": "K2",
+     "titre": "Éthique et déontologie"
+    },
+    {
+     "id": "K3",
+     "titre": "Empathie, écoute et équité"
+    },
+    {
+     "id": "R1",
+     "titre": "Logique et syllogismes"
+    },
+    {
+     "id": "R2",
+     "titre": "Corrélation, causalité et biais"
+    },
+    {
+     "id": "R3",
+     "titre": "Lire et interpréter des données"
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "definition",
+   "nom": "Définition ou loi"
+  },
+  {
+   "id": "calcul-mental",
+   "nom": "Calcul mental"
+  },
+  {
+   "id": "lecture-graphe",
+   "nom": "Lecture de graphe ou de schéma"
+  },
+  {
+   "id": "piege",
+   "nom": "Piège classique"
+  },
+  {
+   "id": "vrai-faux-combine",
+   "nom": "Vrai / faux combiné"
+  },
+  {
+   "id": "raisonnement",
+   "nom": "Raisonnement"
+  },
+  {
+   "id": "mise-en-situation",
+   "nom": "Mise en situation"
+  }
+ ]
+}

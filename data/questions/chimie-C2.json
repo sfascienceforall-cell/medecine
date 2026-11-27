@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "ch-c2-0001",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "règle de l'octet",
+   "valence"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Combien de liaisons covalentes simples un atome d'azote forme-t-il habituellement pour respecter la règle de l'octet ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "bonne": 1,
+  "correction": [
+   "N a 5 électrons de valence ; il lui en manque 3 pour l'octet.",
+   "Chaque liaison covalente lui apporte un électron : il forme 3 liaisons (comme dans NH₃) et garde un doublet non liant."
+  ],
+  "pourquoi": {
+   "0": "Un seul électron partagé ne lui donnerait que 6 électrons autour de lui.",
+   "2": "Avec 4 liaisons, N n'aurait plus de doublet non liant et porterait une charge + (comme dans NH₄⁺).",
+   "3": "5 est le nombre d'électrons de valence de N, pas le nombre de liaisons."
+  },
+  "methode_flash": "Nombre de liaisons usuel = 8 − électrons de valence (H : 1, C : 4, N : 3, O : 2, halogènes : 1).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0002",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "différence d'électronégativité",
+   "type de liaison"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Électronégativités : H = 2,1 ; Na = 0,9 ; Cl = 3,0. Quelle est la nature des liaisons dans Cl₂, HCl et NaCl (dans cet ordre) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "covalente polaire, covalente polaire, ionique",
+   "covalente apolaire, ionique, ionique",
+   "covalente apolaire, covalente polaire, covalente polaire",
+   "covalente apolaire, covalente polaire, ionique"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Cl–Cl : ΔEN = 0, covalente apolaire.",
+   "H–Cl : ΔEN = 3,0 − 2,1 = 0,9, covalente polaire.",
+   "Na–Cl : ΔEN = 3,0 − 0,9 = 2,1 > 1,7, ionique."
+  ],
+  "pourquoi": {
+   "0": "Dans Cl₂, les deux atomes sont identiques : ΔEN = 0, la liaison est apolaire.",
+   "1": "Pour HCl, ΔEN = 0,9 < 1,7 : la liaison est covalente polaire, pas ionique.",
+   "2": "Pour NaCl, ΔEN = 2,1 > 1,7 : la liaison est ionique."
+  },
+  "methode_flash": "ΔEN = 0 : apolaire ; entre 0 et 1,7 : polaire ; au-delà de 1,7 : ionique.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0003",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "polarité d'une liaison",
+   "électronégativité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Électronégativités : H = 2,1 ; C = 2,5 ; N = 3,0 ; O = 3,5 ; Cl = 3,0. Quelle liaison est la plus polaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "O–H",
+   "C–Cl",
+   "C–H",
+   "N–H"
+  ],
+  "bonne": 0,
+  "correction": [
+   "ΔEN : O–H 1,4 ; N–H 0,9 ; C–Cl 0,5 ; C–H 0,4.",
+   "La plus grande différence donne la liaison la plus polaire : O–H."
+  ],
+  "pourquoi": {
+   "1": "ΔEN(C–Cl) = 0,5 seulement : le chlore est moins électronégatif que l'oxygène.",
+   "2": "ΔEN(C–H) = 0,4 : c'est la liaison la moins polaire des quatre.",
+   "3": "ΔEN(N–H) = 0,9, plus petit que ΔEN(O–H) = 1,4."
+  },
+  "methode_flash": "Liaison la plus polaire = plus grand écart d'électronégativité.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0004",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "structure de Lewis",
+   "doublets non liants"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans la structure de Lewis du dioxyde de carbone O=C=O, combien y a-t-il de doublets non liants au total ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Électrons de valence : 4 + 2 × 6 = 16, soit 8 doublets.",
+   "Deux liaisons doubles : 4 doublets liants.",
+   "Il reste 8 − 4 = 4 doublets non liants (2 sur chaque oxygène)."
+  ],
+  "pourquoi": {
+   "0": "Tu as mis un seul doublet non liant par oxygène : chaque O doit compléter son octet avec 2 doublets.",
+   "2": "Tu as compté 3 doublets par oxygène comme avec des liaisons simples, mais les liaisons sont doubles.",
+   "3": "8 est le nombre d'électrons non liants, pas de doublets."
+  },
+  "methode_flash": "Doublets non liants = (électrons de valence − 2 × nombre de liaisons) / 2.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0005",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "structure de Lewis",
+   "ion polyatomique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Combien d'électrons de valence faut-il répartir pour écrire la structure de Lewis de l'ion ammonium NH₄<sup>+</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "bonne": 1,
+  "correction": [
+   "N : 5 ; 4 H : 4 ; total 9.",
+   "La charge + retire un électron : 9 − 1 = 8 électrons, soit 4 doublets (les 4 liaisons N–H)."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté 4 électrons pour l'azote au lieu de 5.",
+   "2": "Tu as oublié la charge + : l'ion a un électron en moins.",
+   "3": "Tu as ajouté un électron pour la charge + au lieu d'en retirer un."
+  },
+  "methode_flash": "Ion : retire un électron par charge +, ajoute-en un par charge −.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0006",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "polarité d'une molécule",
+   "géométrie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Laquelle de ces molécules est polaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "CCl₄",
+   "CH₄",
+   "CO₂",
+   "H₂O"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une molécule est polaire si ses liaisons sont polaires et si leurs effets ne s'annulent pas.",
+   "H₂O est coudée : les deux liaisons O–H ne s'annulent pas, la molécule est polaire."
+  ],
+  "pourquoi": {
+   "0": "CCl₄ est tétraédrique et symétrique : les quatre liaisons polaires s'annulent.",
+   "1": "CH₄ est tétraédrique et ses liaisons C–H sont peu polaires : la molécule est apolaire.",
+   "2": "CO₂ est linéaire : les deux liaisons C=O polaires s'annulent."
+  },
+  "methode_flash": "Liaisons polaires + molécule non symétrique = molécule polaire.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0007",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "polarité d'une molécule",
+   "symétrie"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Les liaisons C–Cl sont polaires. Que peux-tu dire de la molécule de tétrachlorométhane CCl₄ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle est apolaire, car les effets des quatre liaisons s'annulent.",
+   "Elle est polaire, car le chlore porte des doublets non liants.",
+   "Elle est polaire, car chaque liaison C–Cl est polaire.",
+   "Elle est apolaire, car C et Cl ont la même électronégativité."
+  ],
+  "bonne": 0,
+  "correction": [
+   "CCl₄ est tétraédrique, avec 4 liaisons identiques.",
+   "Les 4 polarités se compensent exactement.",
+   "La molécule est apolaire bien que ses liaisons soient polaires."
+  ],
+  "pourquoi": {
+   "1": "Ce sont les doublets de l'atome central qui peuvent rompre la symétrie ; C n'en a pas ici.",
+   "2": "Une liaison polaire ne suffit pas : il faut aussi une géométrie non symétrique.",
+   "3": "Cl (3,0) est plus électronégatif que C (2,5) : les liaisons sont bien polaires."
+  },
+  "methode_flash": "Liaison polaire ≠ molécule polaire : regarde toujours la géométrie.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0008",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "liaison hydrogène",
+   "forces intermoléculaires"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Entre les molécules de quelle substance pure s'établissent des liaisons hydrogène ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le chlorométhane CH₃Cl",
+   "le méthane CH₄",
+   "le sulfure d'hydrogène H₂S",
+   "le méthanol CH₃OH"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une liaison hydrogène demande un H lié à un atome très électronégatif (N, O ou F).",
+   "Dans le méthanol, le H du groupe –OH est lié à O : les molécules forment des liaisons hydrogène entre elles."
+  ],
+  "pourquoi": {
+   "0": "Les H sont liés au carbone, pas au chlore : pas de liaison hydrogène.",
+   "1": "Les H de CH₄ sont liés à C, trop peu électronégatif.",
+   "2": "S n'est pas assez électronégatif ni assez petit : il faut H lié à N, O ou F."
+  },
+  "methode_flash": "Liaison hydrogène : H lié à N, O ou F, face à un doublet de N, O ou F.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0009",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "liaison hydrogène",
+   "température d'ébullition",
+   "hydrures"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphe donne la température d'ébullition des hydrures des colonnes 14 et 16. Pourquoi l'eau bout-elle à une température beaucoup plus élevée que ne le laisse prévoir la tendance des autres hydrures de sa colonne ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 252' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='252' fill='#ffffff'/><line x1='64' y1='190.8' x2='300' y2='190.8' stroke='#e0e0e0'/><text x='58' y='194.8' text-anchor='end' font-size='12' fill='#333'>−150</text><line x1='64' y1='158.8' x2='300' y2='158.8' stroke='#e0e0e0'/><text x='58' y='162.8' text-anchor='end' font-size='12' fill='#333'>−100</text><line x1='64' y1='126.8' x2='300' y2='126.8' stroke='#e0e0e0'/><text x='58' y='130.8' text-anchor='end' font-size='12' fill='#333'>−50</text><line x1='64' y1='94.8' x2='300' y2='94.8' stroke='#e0e0e0'/><text x='58' y='98.8' text-anchor='end' font-size='12' fill='#333'>0</text><line x1='64' y1='62.8' x2='300' y2='62.8' stroke='#e0e0e0'/><text x='58' y='66.8' text-anchor='end' font-size='12' fill='#333'>50</text><line x1='64' y1='30.8' x2='300' y2='30.8' stroke='#e0e0e0'/><text x='58' y='34.8' text-anchor='end' font-size='12' fill='#333'>100</text><line x1='64' y1='210' x2='300' y2='210' stroke='#222' stroke-width='1.5'/><line x1='64' y1='18' x2='64' y2='210' stroke='#222' stroke-width='1.5'/><text x='89.0' y='226' text-anchor='middle' font-size='12' fill='#333'>2</text><text x='151.0' y='226' text-anchor='middle' font-size='12' fill='#333'>3</text><text x='213.0' y='226' text-anchor='middle' font-size='12' fill='#333'>4</text><text x='275.0' y='226' text-anchor='middle' font-size='12' fill='#333'>5</text><polyline points='89.0,30.8 151.0,133.2 213.0,121.0 275.0,96.1' fill='none' stroke='#B4551F' stroke-width='2.2'/><circle cx='89.0' cy='30.8' r='4' fill='#B4551F'/><text x='89.0' y='21.8' text-anchor='middle' font-size='12' fill='#B4551F'>H₂O</text><circle cx='151.0' cy='133.2' r='4' fill='#B4551F'/><text x='151.0' y='153.2' text-anchor='middle' font-size='12' fill='#B4551F'>H₂S</text><circle cx='213.0' cy='121.0' r='4' fill='#B4551F'/><text x='213.0' y='112.0' text-anchor='middle' font-size='12' fill='#B4551F'>H₂Se</text><circle cx='275.0' cy='96.1' r='4' fill='#B4551F'/><text x='275.0' y='87.1' text-anchor='middle' font-size='12' fill='#B4551F'>H₂Te</text><polyline points='89.0,197.8 151.0,166.5 213.0,151.1 275.0,128.1' fill='none' stroke='#1D6FD6' stroke-width='2.2' stroke-dasharray='6 4'/><circle cx='89.0' cy='197.8' r='4' fill='#1D6FD6'/><text x='115.0' y='201.8' text-anchor='middle' font-size='12' fill='#1D6FD6'>CH₄</text><circle cx='151.0' cy='166.5' r='4' fill='#1D6FD6'/><text x='151.0' y='185.5' text-anchor='middle' font-size='12' fill='#1D6FD6'>SiH₄</text><circle cx='213.0' cy='151.1' r='4' fill='#1D6FD6'/><text x='213.0' y='170.1' text-anchor='middle' font-size='12' fill='#1D6FD6'>GeH₄</text><circle cx='275.0' cy='128.1' r='4' fill='#1D6FD6'/><text x='275.0' y='147.1' text-anchor='middle' font-size='12' fill='#1D6FD6'>SnH₄</text><text x='182.0' y='244' text-anchor='middle' font-size='13' fill='#222'>période</text><text x='14' y='114.0' text-anchor='middle' font-size='13' fill='#222' transform='rotate(-90 14 114.0)'>T d'ébullition (°C)</text><line x1='306' y1='60' x2='326' y2='60' stroke='#B4551F' stroke-width='2.2'/><text x='306' y='78' font-size='12' fill='#B4551F'>col. 16</text><line x1='306' y1='110' x2='326' y2='110' stroke='#1D6FD6' stroke-width='2.2' stroke-dasharray='6 4'/><text x='306' y='128' font-size='12' fill='#1D6FD6'>col. 14</text></svg>",
+   "alt": "Températures d'ébullition des hydrures en fonction de la période. Colonne 16 : H₂O 100 °C, H₂S −60 °C, H₂Se −41 °C, H₂Te −2 °C. Colonne 14 : CH₄ −161 °C, SiH₄ −112 °C, GeH₄ −88 °C, SnH₄ −52 °C."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Ses molécules sont unies par des liaisons hydrogène.",
+   "Sa molécule est linéaire, donc plus compacte.",
+   "Sa masse molaire est la plus grande de la série.",
+   "L'ébullition rompt ses liaisons O–H, très solides."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pour les colonnes 14 et 16, la température d'ébullition croît avec la taille des molécules (forces de Van der Waals).",
+   "L'eau fait exception : d'après la tendance, elle devrait bouillir bien en dessous de −60 °C, or elle bout à 100 °C.",
+   "Les liaisons hydrogène entre ses molécules (H lié à O) demandent plus d'énergie pour être rompues."
+  ],
+  "pourquoi": {
+   "1": "La molécule d'eau est coudée, et la forme ne l'explique pas ici.",
+   "2": "C'est l'inverse : H₂O (18 g/mol) est la plus légère de sa colonne.",
+   "3": "Bouillir sépare les molécules, sans casser les liaisons O–H à l'intérieur des molécules."
+  },
+  "methode_flash": "Un point « anormalement haut » sur un graphe d'ébullition pour N, O ou F : pense liaisons hydrogène.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c2-0010",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "forces de Van der Waals",
+   "état physique"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "À 25 °C, le difluor F₂ est un gaz et le diiode I₂ un solide. Comment l'expliquer ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les molécules de I₂ sont unies par des liaisons hydrogène.",
+   "I₂ est une molécule polaire, alors que F₂ est apolaire.",
+   "Les forces de Van der Waals sont plus intenses entre les grosses molécules de I₂.",
+   "La liaison covalente I–I est plus forte que la liaison F–F."
+  ],
+  "bonne": 2,
+  "correction": [
+   "F₂ et I₂ sont apolaires : seules les forces de Van der Waals (dispersion) les attirent.",
+   "Ces forces augmentent avec la taille du nuage électronique.",
+   "I₂, bien plus gros, est donc solide à 25 °C."
+  ],
+  "pourquoi": {
+   "0": "I₂ ne contient pas d'hydrogène : aucune liaison hydrogène possible.",
+   "1": "Les deux molécules sont formées de deux atomes identiques : elles sont toutes deux apolaires.",
+   "3": "L'état physique dépend des forces entre molécules, pas de la liaison à l'intérieur de la molécule."
+  },
+  "methode_flash": "Molécules apolaires : plus elles sont grosses, plus elles s'attirent (Van der Waals).",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0011",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "composé ionique",
+   "électroneutralité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le magnésium (colonne 2) et l'azote (colonne 15) forment un composé ionique. Quelle est sa formule ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Mg₃N₂",
+   "MgN",
+   "MgN₂",
+   "Mg₂N₃"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Mg perd 2 électrons : Mg²⁺. N en gagne 3 : N³⁻.",
+   "Il faut autant de charges + que de charges − : 3 Mg²⁺ apportent +6 et 2 N³⁻ apportent −6.",
+   "Formule : Mg₃N₂."
+  ],
+  "pourquoi": {
+   "1": "Les charges ne se compensent pas : Mg²⁺ et N³⁻ donnent +2 − 3 ≠ 0.",
+   "2": "Tu as pris N⁻ au lieu de N³⁻.",
+   "3": "Tu as recopié les charges sans les croiser : 2 × (+2) + 3 × (−3) = −5."
+  },
+  "methode_flash": "Croise les charges : la charge de l'un devient l'indice de l'autre, puis simplifie si possible.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0012",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "configuration électronique",
+   "composé ionique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "L'atome X a la configuration K² L⁸ M² et l'atome Y la configuration K² L⁷. Quel composé forment-ils et de quel type est la liaison ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "XY₂, liaison covalente",
+   "X₂Y, liaison ionique",
+   "XY₂, liaison ionique",
+   "XY, liaison ionique"
+  ],
+  "bonne": 2,
+  "correction": [
+   "X : 2 électrons externes, il forme X²⁺ (c'est Mg). Y : 7 électrons externes, il forme Y⁻ (c'est F).",
+   "Électroneutralité : X²⁺ + 2 Y⁻ → XY₂.",
+   "Métal + non-métal très électronégatif (ΔEN ≈ 2,8) : liaison ionique."
+  ],
+  "pourquoi": {
+   "0": "X est un métal (Mg) et Y un non-métal très électronégatif (F) : la liaison est ionique.",
+   "1": "X perd 2 électrons et Y n'en gagne qu'un : il faut 2 Y pour un X.",
+   "3": "X²⁺ et Y⁻ : il faut deux anions pour compenser une charge 2+."
+  },
+  "methode_flash": "Configuration → électrons externes → ion → formule.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0013",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "doublet non liant",
+   "structure de Lewis"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Combien de doublets non liants porte l'atome d'azote dans la molécule d'ammoniac NH₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "bonne": 1,
+  "correction": [
+   "N a 5 électrons de valence ; 3 servent aux liaisons avec H.",
+   "Les 2 restants forment 1 doublet non liant."
+  ],
+  "pourquoi": {
+   "0": "Avec 3 liaisons, N n'utilise que 3 de ses 5 électrons : il lui reste une paire.",
+   "2": "Tu as raisonné comme pour l'oxygène de l'eau, qui a 2 doublets.",
+   "3": "3 est le nombre de liaisons N–H, pas de doublets non liants."
+  },
+  "methode_flash": "Doublets non liants d'un atome = (électrons de valence − liaisons) / 2.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0014",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "structure de Lewis",
+   "liaison triple"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans la structure de Lewis du cyanure d'hydrogène H–C≡N, combien y a-t-il de doublets liants et de doublets non liants ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 liants et 2 non liants",
+   "4 liants et 2 non liants",
+   "2 liants et 3 non liants",
+   "4 liants et 1 non liant"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Électrons de valence : 1 + 4 + 5 = 10, soit 5 doublets.",
+   "Liants : 1 (H–C) + 3 (C≡N) = 4.",
+   "Il reste 1 doublet non liant, sur l'azote."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté la triple liaison comme une liaison double.",
+   "1": "Cela ferait 12 électrons ; HCN n'a que 1 + 4 + 5 = 10 électrons de valence.",
+   "2": "Une triple liaison contient 3 doublets liants, pas un seul."
+  },
+  "methode_flash": "Vérifie toujours : doublets liants + non liants = électrons de valence / 2.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0015",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "liaison covalente de coordination",
+   "ion hydronium"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quand une molécule d'eau capte un ion H<sup>+</sup> pour former H₃O<sup>+</sup>, la nouvelle liaison O–H est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "une liaison métallique",
+   "une liaison ionique",
+   "une liaison hydrogène",
+   "une liaison covalente dative"
+  ],
+  "bonne": 3,
+  "correction": [
+   "H⁺ n'a aucun électron.",
+   "L'oxygène lui « prête » l'un de ses doublets non liants : les deux électrons de la liaison viennent du même atome.",
+   "C'est une liaison covalente de coordination (dative)."
+  ],
+  "pourquoi": {
+   "0": "Il n'y a aucun métal ici.",
+   "1": "O et H restent liés par un doublet partagé : c'est une liaison covalente.",
+   "2": "Une liaison hydrogène unit deux molécules ; ici H⁺ devient partie de l'ion H₃O⁺."
+  },
+  "methode_flash": "Liaison dative : un seul atome fournit le doublet ; ensuite, elle est identique aux autres.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0016",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "forces intermoléculaires",
+   "changement d'état"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quand l'eau bout, quelles liaisons sont rompues ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les liaisons hydrogène entre les molécules d'eau",
+   "Les liaisons ioniques entre H⁺ et O²⁻",
+   "Les liaisons covalentes O–H des molécules",
+   "Les liaisons covalentes et les liaisons hydrogène"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un changement d'état ne change pas les molécules : la vapeur contient toujours des molécules H₂O.",
+   "On sépare seulement les molécules : on rompt les liaisons hydrogène (et les forces de Van der Waals)."
+  ],
+  "pourquoi": {
+   "1": "L'eau n'est pas un composé ionique.",
+   "2": "Si on cassait O–H, on obtiendrait H₂ et O₂ : la vapeur d'eau est encore H₂O.",
+   "3": "Les liaisons covalentes O–H restent intactes : les molécules ne changent pas."
+  },
+  "methode_flash": "Changement d'état : on rompt des forces entre molécules, jamais les liaisons dans les molécules.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0017",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "géométrie moléculaire",
+   "structure de Lewis",
+   "VSEPR"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Voici la structure de Lewis du méthanal (formaldéhyde). Quelle est la géométrie autour de l'atome de carbone ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 170' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='320' height='170' fill='#ffffff'/><line x1='140' y1='77' x2='95' y2='43' stroke='#222' stroke-width='2.2'/><line x1='140' y1='93' x2='95' y2='127' stroke='#222' stroke-width='2.2'/><line x1='163' y1='80' x2='227' y2='80' stroke='#222' stroke-width='2.2'/><line x1='163' y1='90' x2='227' y2='90' stroke='#222' stroke-width='2.2'/><text x='150' y='93' text-anchor='middle' font-size='24' font-weight='bold' fill='#222'>C</text><text x='240' y='93' text-anchor='middle' font-size='24' font-weight='bold' fill='#222'>O</text><text x='85' y='43' text-anchor='middle' font-size='24' font-weight='bold' fill='#222'>H</text><text x='85' y='143' text-anchor='middle' font-size='24' font-weight='bold' fill='#222'>H</text><circle cx='251' cy='66' r='3' fill='#B4551F'/><circle cx='261' cy='66' r='3' fill='#B4551F'/><circle cx='251' cy='104' r='3' fill='#B4551F'/><circle cx='261' cy='104' r='3' fill='#B4551F'/></svg>",
+   "alt": "Structure de Lewis du méthanal : un atome de carbone central lié à deux atomes d'hydrogène par des liaisons simples et à un atome d'oxygène par une liaison double ; l'oxygène porte deux doublets non liants."
+  },
+  "texte_long": null,
+  "propositions": [
+   "tétraédrique, angles d'environ 109°",
+   "triangulaire plane, angles d'environ 120°",
+   "pyramidale, angles d'environ 107°",
+   "linéaire, angle de 180°"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Autour du C : 2 liaisons simples et 1 double, aucun doublet non liant.",
+   "Une liaison double compte comme un seul domaine : 3 domaines au total.",
+   "3 domaines s'écartent au maximum dans un plan : triangle, angles d'environ 120°."
+  ],
+  "pourquoi": {
+   "0": "Le carbone n'a que 3 domaines électroniques (2 simples, 1 double) : pas de tétraèdre.",
+   "2": "La pyramide vient de 3 liaisons et 1 doublet non liant sur l'atome central, comme N dans NH₃ ; C n'en a pas.",
+   "3": "Il faudrait seulement 2 domaines autour du carbone."
+  },
+  "methode_flash": "Compte les domaines autour de l'atome central (liaison multiple = 1) : 2 → linéaire, 3 → plan, 4 → tétraèdre.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0018",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "liaison métallique",
+   "conductivité"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pourquoi un fil de cuivre conduit-il le courant électrique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ses atomes sont unis par des liaisons covalentes polaires.",
+   "Il forme des liaisons hydrogène avec l'air humide.",
+   "Ses électrons de valence sont délocalisés et mobiles dans tout le métal.",
+   "Il contient des ions Cu²⁺ qui se déplacent dans le fil."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Dans un métal, les cations forment un réseau baigné par un « nuage » d'électrons libres.",
+   "Ces électrons délocalisés se déplacent sous l'effet d'une tension : c'est le courant."
+  ],
+  "pourquoi": {
+   "0": "Le cuivre est un métal : sa liaison est métallique.",
+   "1": "Aucun rapport : la conduction vient de la structure du métal.",
+   "3": "Les ions du métal restent fixes dans le réseau ; ce sont les électrons qui bougent."
+  },
+  "methode_flash": "Métal = réseau de cations + électrons libres → conducteur.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0019",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "composé ionique",
+   "conductivité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le chlorure de sodium solide ne conduit pas le courant, mais il le conduit une fois fondu. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le solide ne contient pas d'ions, seulement des atomes neutres.",
+   "Dans le liquide, les ions Na⁺ et Cl⁻ deviennent mobiles.",
+   "En fondant, NaCl se transforme en molécules polaires.",
+   "En fondant, NaCl libère des électrons libres."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le courant demande des particules chargées et mobiles.",
+   "Dans le cristal, les ions sont immobiles ; fondus (ou dissous), ils peuvent se déplacer."
+  ],
+  "pourquoi": {
+   "0": "Le solide contient déjà des ions, mais ils sont bloqués dans le réseau cristallin.",
+   "2": "NaCl fondu reste formé d'ions, pas de molécules.",
+   "3": "La fusion ne crée pas d'électrons libres : ce sont les ions qui portent le courant."
+  },
+  "methode_flash": "Composé ionique : conducteur seulement fondu ou dissous.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0020",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "géométrie moléculaire",
+   "polarité",
+   "liaison hydrogène"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "À propos de l'ammoniac NH₃, quelles affirmations sont exactes ?<br>I. La molécule est pyramidale.<br>II. La molécule est polaire.<br>III. Des liaisons hydrogène s'établissent entre ses molécules.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "II et III seulement",
+   "I seulement",
+   "I et II seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "N : 3 liaisons + 1 doublet non liant → pyramide (I vraie).",
+   "Liaisons N–H polaires, molécule non symétrique → polaire (II vraie).",
+   "H lié à N, doublet sur N → liaisons hydrogène entre molécules (III vraie)."
+  ],
+  "pourquoi": {
+   "1": "I est vraie : 3 liaisons et 1 doublet non liant donnent une pyramide.",
+   "2": "NH₃ n'est pas symétrique et contient des liaisons N–H : II et III sont vraies.",
+   "3": "III est vraie aussi : H est lié à N, et N porte un doublet non liant."
+  },
+  "methode_flash": "NH₃ coche toutes les cases : pyramidale, polaire, liaisons hydrogène.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0021",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "structure de Lewis",
+   "liaison multiple"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans l'éthyne (acétylène) C₂H₂, chaque carbone est lié à un hydrogène. Comment les deux atomes de carbone sont-ils liés ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "par une liaison double, avec un doublet non liant sur chaque C",
+   "par une liaison double",
+   "par une liaison simple, avec deux doublets non liants sur chaque C",
+   "par une liaison triple"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Électrons de valence : 2 × 4 + 2 × 1 = 10, soit 5 doublets.",
+   "2 doublets pour les liaisons C–H ; il en reste 3.",
+   "Pour que chaque C ait 4 liaisons (octet), les 3 doublets forment une triple liaison H–C≡C–H."
+  ],
+  "pourquoi": {
+   "0": "Il faudrait 12 électrons de valence ; C₂H₂ n'en a que 10.",
+   "1": "Chaque C n'aurait que 6 électrons autour de lui : l'octet n'est pas atteint.",
+   "2": "Cette structure demanderait 14 électrons de valence ; C₂H₂ n'en a que 10."
+  },
+  "methode_flash": "Le carbone forme toujours 4 liaisons : compte-les autour de chaque C.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0022",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "solubilité",
+   "polarité",
+   "liaison hydrogène"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Laquelle de ces substances se dissout le mieux dans l'eau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le tétrachlorométhane CCl₄",
+   "l'hexane C₆H₁₄",
+   "l'éthanol C₂H₅OH",
+   "le diiode I₂"
+  ],
+  "bonne": 2,
+  "correction": [
+   "« Le semblable dissout le semblable » : l'eau, polaire, dissout les substances polaires.",
+   "L'éthanol possède un groupe –OH qui forme des liaisons hydrogène avec l'eau.",
+   "Il est miscible à l'eau en toutes proportions."
+  ],
+  "pourquoi": {
+   "0": "CCl₄ est apolaire (molécule symétrique).",
+   "1": "L'hexane, formé seulement de C et H, est apolaire et ne se mélange pas à l'eau.",
+   "3": "I₂ est apolaire : il se dissout mal dans l'eau, très polaire."
+  },
+  "methode_flash": "Groupe –OH (ou –NH) = affinité pour l'eau ; chaîne de C et H seule = insoluble dans l'eau.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0023",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "électronégativité"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "L'électronégativité d'un élément mesure :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'énergie nécessaire pour arracher un électron à l'atome isolé",
+   "le nombre d'électrons sur la couche externe de l'atome",
+   "l'aptitude d'un atome lié à attirer vers lui les électrons de la liaison",
+   "l'aptitude d'un atome à céder ses électrons de valence"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'électronégativité concerne un atome engagé dans une liaison.",
+   "Plus elle est grande, plus l'atome attire le doublet de liaison vers lui."
+  ],
+  "pourquoi": {
+   "0": "C'est l'énergie d'ionisation, une autre grandeur.",
+   "1": "C'est le nombre d'électrons de valence.",
+   "3": "C'est presque l'inverse : un élément électronégatif attire les électrons."
+  },
+  "methode_flash": "Électronégatif = « avide d'électrons » dans une liaison ; le fluor est le champion (4,0).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0024",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "valence",
+   "formule moléculaire"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelle est la formule de la molécule formée de soufre et d'hydrogène ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "H₂S",
+   "H₄S",
+   "H₆S",
+   "HS"
+  ],
+  "bonne": 0,
+  "correction": [
+   "S (colonne 16) a 6 électrons de valence : il lui en manque 2.",
+   "Il forme 2 liaisons S–H : H₂S (comme H₂O)."
+  ],
+  "pourquoi": {
+   "1": "S n'a besoin que de 2 électrons pour compléter son octet.",
+   "2": "6 est le nombre d'électrons de valence de S ; il lui en manque seulement 2 pour l'octet.",
+   "3": "S aurait 7 électrons : il lui faut 2 liaisons."
+  },
+  "methode_flash": "Même colonne, même formule avec l'hydrogène : H₂O, H₂S ; NH₃, PH₃ ; CH₄, SiH₄.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0025",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "structure de Lewis",
+   "ion hydroxyde"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans la structure de Lewis de l'ion hydroxyde OH<sup>−</sup>, combien de doublets non liants porte l'oxygène ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Électrons : 6 + 1 + 1 (charge −) = 8, soit 4 doublets.",
+   "1 doublet forme la liaison O–H.",
+   "Les 3 autres sont non liants, sur l'oxygène."
+  ],
+  "pourquoi": {
+   "0": "O doit avoir 8 électrons autour de lui : 1 doublet liant + 3 non liants.",
+   "1": "Tu as raisonné comme pour l'eau ; la charge − ajoute un électron, et O n'a ici qu'une liaison.",
+   "3": "Il n'y a que 4 doublets en tout, dont un est la liaison O–H."
+  },
+  "methode_flash": "Ion négatif : ajoute les électrons de la charge avant de répartir les doublets.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0026",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "solubilité",
+   "liaison hydrogène",
+   "vitamines"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "La vitamine C porte plusieurs groupes –OH, alors que la vitamine A est formée surtout de carbone et d'hydrogène. Un excès de vitamine C est éliminé dans les urines, alors que la vitamine A s'accumule dans les graisses. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La vitamine C est apolaire, comme l'eau.",
+   "La vitamine C, polaire, forme des liaisons hydrogène avec l'eau.",
+   "La vitamine C contient des liaisons ioniques avec l'eau.",
+   "La vitamine A forme des liaisons hydrogène avec les graisses."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les groupes –OH rendent la vitamine C polaire et capable de liaisons hydrogène : elle est hydrosoluble.",
+   "La vitamine A, peu polaire, est liposoluble : elle se stocke dans les graisses."
+  ],
+  "pourquoi": {
+   "0": "L'eau est très polaire ; c'est justement la polarité de la vitamine C qui la rend soluble.",
+   "2": "La vitamine C est une molécule covalente ; elle s'associe à l'eau par des liaisons hydrogène.",
+   "3": "Une molécule faite surtout de C et H forme peu ou pas de liaisons hydrogène ; elle se dissout dans les graisses parce qu'elle est apolaire."
+  },
+  "methode_flash": "Beaucoup de –OH → hydrosoluble ; surtout C et H → liposoluble.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0027",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "température d'ébullition",
+   "liaison hydrogène",
+   "masse molaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Masses molaires : propane C₃H₈ 44 g/mol ; éthanol C₂H₅OH 46 g/mol ; eau 18 g/mol. Classe ces substances par température d'ébullition <b>croissante</b>.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "eau < propane < éthanol",
+   "éthanol < propane < eau",
+   "propane < eau < éthanol",
+   "propane < éthanol < eau"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Propane : apolaire, seulement des forces de Van der Waals → le plus bas (−42 °C).",
+   "Éthanol : un seul H lié à O par molécule → liaisons hydrogène (78 °C).",
+   "Eau : deux H liés à O et deux doublets → réseau de liaisons hydrogène plus dense (100 °C)."
+  ],
+  "pourquoi": {
+   "0": "Tu as classé par masse molaire : ici les liaisons hydrogène comptent bien plus que la masse.",
+   "1": "Le propane, sans liaison hydrogène, est le plus volatil (c'est un gaz à 25 °C).",
+   "2": "L'eau forme plus de liaisons hydrogène par molécule que l'éthanol (2 H sur O contre 1)."
+  },
+  "methode_flash": "Pour classer des ébullitions : d'abord les liaisons hydrogène, ensuite la taille des molécules.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0028",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "liaison covalente"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une liaison covalente simple correspond à :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'attraction entre deux molécules voisines",
+   "la mise en commun d'une paire d'électrons par deux atomes",
+   "l'attraction entre deux ions de charges opposées",
+   "le transfert d'un électron d'un atome à l'autre"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Dans une liaison covalente, chaque atome apporte (en général) un électron.",
+   "Le doublet ainsi formé est partagé entre les deux noyaux."
+  ],
+  "pourquoi": {
+   "0": "C'est une force intermoléculaire, pas une liaison covalente.",
+   "2": "C'est la liaison ionique.",
+   "3": "C'est ce qui forme des ions, donc une liaison ionique."
+  },
+  "methode_flash": "Covalente = partage ; ionique = transfert puis attraction.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0029",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "structure de Lewis",
+   "ion polyatomique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Combien d'électrons de valence faut-il répartir pour écrire la structure de Lewis de l'ion sulfate SO₄<sup>2−</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "28",
+   "30",
+   "32",
+   "34"
+  ],
+  "bonne": 2,
+  "correction": [
+   "S : 6 ; 4 O : 4 × 6 = 24 ; total 30.",
+   "La charge 2− ajoute 2 électrons : 32 électrons, soit 16 doublets."
+  ],
+  "pourquoi": {
+   "0": "Tu as retiré 2 électrons au lieu d'en ajouter : une charge négative ajoute des électrons.",
+   "1": "Tu as oublié les 2 électrons apportés par la charge 2−.",
+   "3": "Tu as compté 8 électrons pour le soufre (l'octet) au lieu de ses 6 électrons de valence."
+  },
+  "methode_flash": "Électrons de valence d'un ion = somme des électrons de valence − charge (algébrique).",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c2-0030",
+  "matiere": "chimie",
+  "chapitre": "C2",
+  "notions": [
+   "polarité d'une molécule",
+   "géométrie",
+   "doublet non liant"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "CO₂ est apolaire alors que SO₂ est polaire, bien que les liaisons C=O et S=O soient toutes polaires. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les liaisons S=O sont ioniques, les liaisons C=O covalentes.",
+   "CO₂ est coudée, alors que SO₂ est linéaire.",
+   "SO₂ est coudée (doublet non liant sur S), CO₂ est linéaire.",
+   "Le soufre est plus électronégatif que le carbone."
+  ],
+  "bonne": 2,
+  "correction": [
+   "CO₂ : C sans doublet non liant, 2 domaines → linéaire, les polarités s'annulent.",
+   "SO₂ : S porte un doublet non liant, 3 domaines → molécule coudée.",
+   "Les polarités ne s'annulent pas : SO₂ est polaire."
+  ],
+  "pourquoi": {
+   "0": "S=O est une liaison covalente polaire, pas ionique.",
+   "1": "C'est l'inverse : CO₂ est linéaire, SO₂ est coudée.",
+   "3": "Même si c'était le cas, une molécule linéaire symétrique resterait apolaire : c'est la géométrie qui compte."
+  },
+  "methode_flash": "Un doublet non liant sur l'atome central peut casser la symétrie et rendre la molécule polaire (H₂O, NH₃, SO₂).",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ }
+]

@@ -1,0 +1,1355 @@
+[
+ {
+  "id": "ch-c3-0001",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "oxyde",
+   "nomenclature"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel est le nom du composé Na₂O ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "oxyde de sodium",
+   "peroxyde de sodium",
+   "dioxyde de sodium",
+   "hydroxyde de sodium"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Na₂O contient l'ion sodium Na⁺ et l'ion oxyde O²⁻.",
+   "C'est un oxyde métallique : l'oxyde de sodium."
+  ],
+  "pourquoi": {
+   "1": "Le peroxyde de sodium est Na₂O₂, avec l'ion O₂²⁻.",
+   "2": "« Dioxyde » voudrait dire 2 atomes d'oxygène ; ici il y en a un seul.",
+   "3": "L'hydroxyde de sodium est NaOH : il contient le groupe OH."
+  },
+  "methode_flash": "Métal + O²⁻ : « oxyde de + métal » ; avec OH⁻ : « hydroxyde de + métal ».",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0002",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "hydroxyde",
+   "formule"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la formule de l'hydroxyde de calcium ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ca(OH)₂",
+   "CaOH",
+   "CaO",
+   "CaH₂"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ion calcium : Ca²⁺ (colonne 2). Ion hydroxyde : OH⁻.",
+   "Il faut 2 OH⁻ pour 1 Ca²⁺ : Ca(OH)₂."
+  ],
+  "pourquoi": {
+   "1": "Ca forme l'ion Ca²⁺ : il faut deux ions OH⁻ pour compenser sa charge.",
+   "2": "CaO est l'oxyde de calcium, pas l'hydroxyde.",
+   "3": "CaH₂ est un hydrure : il ne contient pas d'oxygène."
+  },
+  "methode_flash": "Hydroxyde : autant de groupes OH que la charge du cation.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0003",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "oxacide",
+   "nomenclature"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel est le nom de l'acide H₂SO₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "acide persulfurique",
+   "acide sulfhydrique",
+   "acide sulfurique",
+   "acide sulfureux"
+  ],
+  "bonne": 3,
+  "correction": [
+   "H₂SO₄ : acide sulfurique (S à +6).",
+   "H₂SO₃ a un oxygène de moins (S à +4) : terminaison « -eux », acide sulfureux."
+  ],
+  "pourquoi": {
+   "0": "Le préfixe « per » désigne un acide encore plus oxygéné que l'acide en « -ique ».",
+   "1": "L'acide sulfhydrique est H₂S, sans oxygène.",
+   "2": "L'acide sulfurique est H₂SO₄, avec un oxygène de plus."
+  },
+  "methode_flash": "Oxacides : « -ique » (plus d'O), « -eux » (moins d'O) ; les sels correspondants : « -ate » et « -ite ».",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0004",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "nombre d'oxydation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel est le nombre d'oxydation de l'azote dans l'acide nitrique HNO₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−3",
+   "+3",
+   "+5",
+   "+6"
+  ],
+  "bonne": 2,
+  "correction": [
+   "H : +1 ; O : −2, donc 3 O : −6.",
+   "La somme est nulle : +1 + x − 6 = 0, donc x = +5."
+  ],
+  "pourquoi": {
+   "0": "−3 est le nombre d'oxydation de N dans NH₃.",
+   "1": "+3 est le nombre d'oxydation de N dans HNO₂ (acide nitreux).",
+   "3": "Tu as oublié l'hydrogène (+1) : 3 × 2 = 6, mais il faut retirer le +1 de H."
+  },
+  "methode_flash": "Somme des nombres d'oxydation = charge de l'espèce ; H = +1, O = −2 (en général).",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0005",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "nombre d'oxydation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Quel est le nombre d'oxydation du chrome dans le dichromate de potassium K₂Cr₂O₇ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+3",
+   "+6",
+   "+7",
+   "+12"
+  ],
+  "bonne": 1,
+  "correction": [
+   "K : +1, donc 2 K : +2 ; O : −2, donc 7 O : −14.",
+   "2x + 2 − 14 = 0, donc 2x = +12.",
+   "Chaque chrome est à +6."
+  ],
+  "pourquoi": {
+   "0": "+3 est le nombre d'oxydation du chrome dans l'ion Cr³⁺, pas dans le dichromate.",
+   "2": "Tu as raisonné comme pour Mn dans KMnO₄.",
+   "3": "+12 est la somme pour les deux atomes de chrome ; il faut diviser par 2."
+  },
+  "methode_flash": "Quand l'élément apparaît plusieurs fois, divise la somme par son indice.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0006",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "sel",
+   "formule",
+   "ion nitrate"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la formule du nitrate de magnésium ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Mg₂NO₃",
+   "MgNO₃",
+   "Mg(NO₂)₂",
+   "Mg(NO₃)₂"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ion magnésium : Mg²⁺ ; ion nitrate : NO₃⁻.",
+   "1 Mg²⁺ pour 2 NO₃⁻ : Mg(NO₃)₂."
+  ],
+  "pourquoi": {
+   "0": "Tu as mis l'indice 2 sur le magnésium au lieu de le mettre sur le nitrate.",
+   "1": "Mg²⁺ porte 2 charges + : il faut 2 ions NO₃⁻.",
+   "2": "NO₂⁻ est l'ion nitrite ; le nitrate est NO₃⁻."
+  },
+  "methode_flash": "Ion polyatomique en plusieurs exemplaires : entre parenthèses, avec l'indice dehors.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0007",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "oxyde basique",
+   "oxyde acide"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Lequel de ces oxydes donne une solution basique lorsqu'on le dissout dans l'eau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "K₂O",
+   "SO₂",
+   "CO₂",
+   "N₂O₅"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les oxydes de métaux sont basiques, ceux de non-métaux sont acides.",
+   "K₂O + H₂O → 2 KOH : solution basique."
+  ],
+  "pourquoi": {
+   "1": "SO₂ est un oxyde de non-métal : il donne l'acide sulfureux.",
+   "2": "CO₂ est un oxyde de non-métal : il donne un acide (H₂CO₃).",
+   "3": "N₂O₅ est un oxyde de non-métal : il donne l'acide nitrique."
+  },
+  "methode_flash": "Oxyde de métal → hydroxyde (base) ; oxyde de non-métal → oxacide.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0008",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "oxyde acide",
+   "nombre d'oxydation",
+   "oxacide"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Quel oxyde faut-il faire réagir avec l'eau pour obtenir l'acide nitrique HNO₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "NO₃",
+   "N₂O",
+   "N₂O₃",
+   "N₂O₅"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Dans HNO₃, N est à +5.",
+   "L'oxyde doit garder N à +5 : N₂O₅ (2x = 10).",
+   "N₂O₅ + H₂O → 2 HNO₃."
+  ],
+  "pourquoi": {
+   "0": "NO₃⁻ est l'ion nitrate, pas un oxyde neutre ; tu as recopié la partie « NO₃ » de l'acide.",
+   "1": "Dans N₂O, N est à +1, pas à +5 comme dans HNO₃.",
+   "2": "Dans N₂O₃, N est à +3 : avec l'eau, il donne l'acide nitreux HNO₂."
+  },
+  "methode_flash": "Un oxacide et son oxyde ont le même nombre d'oxydation de l'élément central.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0009",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "oxacide",
+   "nomenclature",
+   "préfixes et suffixes"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel est le nom de HClO₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "acide chlorique",
+   "acide hypochloreux",
+   "acide perchlorique",
+   "acide chloreux"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Série du chlore : HClO hypochloreux, HClO₂ chloreux, HClO₃ chlorique, HClO₄ perchlorique.",
+   "HClO₃ est l'acide chlorique."
+  ],
+  "pourquoi": {
+   "1": "L'acide hypochloreux est HClO, le moins oxygéné.",
+   "2": "L'acide perchlorique est HClO₄, le plus oxygéné.",
+   "3": "L'acide chloreux est HClO₂."
+  },
+  "methode_flash": "Du moins au plus oxygéné : hypo…eux, …eux, …ique, per…ique.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0010",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "dissociation ionique",
+   "sel"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On dissout 1 mol de sulfate d'aluminium Al₂(SO₄)₃ dans l'eau. Combien de moles d'ions obtient-on (dissociation totale) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 mol",
+   "5 mol",
+   "6 mol",
+   "17 mol"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Al₂(SO₄)₃ → 2 Al³⁺ + 3 SO₄²⁻.",
+   "2 + 3 = 5 mol d'ions par mole de sel."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté les deux sortes d'ions (Al³⁺ et SO₄²⁻), pas leur nombre.",
+   "2": "Il y a 2 Al³⁺ et 3 SO₄²⁻ : 2 + 3 = 5, pas 2 × 3.",
+   "3": "Tu as compté les atomes (2 + 3 + 12) : l'ion sulfate reste entier en solution."
+  },
+  "methode_flash": "Un ion polyatomique (SO₄²⁻, NO₃⁻…) ne se casse pas en solution.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0011",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "dissociation ionique",
+   "concentration des ions"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On dissout 0,1 mol de chlorure de fer(III) FeCl₃ dans de l'eau pour obtenir 500 mL de solution. Quelle est la concentration en ions chlorure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,15 mol/L",
+   "0,2 mol/L",
+   "0,3 mol/L",
+   "0,6 mol/L"
+  ],
+  "bonne": 3,
+  "correction": [
+   "C(FeCl₃) = 0,1 mol / 0,5 L = 0,2 mol/L.",
+   "FeCl₃ → Fe³⁺ + 3 Cl⁻.",
+   "[Cl⁻] = 3 × 0,2 = 0,6 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par le volume au lieu de diviser.",
+   "1": "C'est la concentration du sel ; chaque FeCl₃ libère 3 ions Cl⁻.",
+   "2": "Tu as multiplié par 3 mais oublié de diviser par le volume (0,5 L)."
+  },
+  "methode_flash": "[ion] = indice de l'ion × concentration du sel.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0012",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "neutralisation",
+   "acide fort",
+   "base forte"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel volume de soude NaOH à 0,1 mol/L faut-il pour neutraliser exactement 20 mL d'acide chlorhydrique HCl à 0,05 mol/L ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 mL",
+   "10 mL",
+   "20 mL",
+   "40 mL"
+  ],
+  "bonne": 1,
+  "correction": [
+   "n(HCl) = 0,020 L × 0,05 mol/L = 1 mmol.",
+   "HCl + NaOH → NaCl + H₂O : il faut 1 mmol de NaOH.",
+   "V = 1 mmol / 0,1 mol/L = 10 mL."
+  ],
+  "pourquoi": {
+   "0": "1 est la quantité d'acide en mmol, pas le volume de base.",
+   "2": "Des volumes égaux ne suffisent que si les concentrations sont égales.",
+   "3": "Tu as inversé le rapport des concentrations."
+  },
+  "methode_flash": "À l'équivalence (acide et base à 1 H⁺/1 OH⁻) : C_a × V_a = C_b × V_b.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0013",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "neutralisation",
+   "diacide"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Quel volume de soude NaOH à 0,2 mol/L faut-il pour neutraliser complètement 10 mL d'acide sulfurique H₂SO₄ à 0,1 mol/L ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2,5 mL",
+   "5 mL",
+   "10 mL",
+   "20 mL"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(H₂SO₄) = 0,010 L × 0,1 mol/L = 1 mmol.",
+   "H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O : il faut 2 mmol de NaOH.",
+   "V = 2 mmol / 0,2 mol/L = 10 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 2 au lieu de multiplier : il faut 2 NaOH pour 1 H₂SO₄.",
+   "1": "Tu as oublié que H₂SO₄ libère 2 H⁺ : il faut 2 OH⁻ par molécule d'acide.",
+   "3": "Tu as doublé le volume d'acide sans tenir compte de la concentration plus forte de la base."
+  },
+  "methode_flash": "Compte les H⁺ de l'acide et les OH⁻ de la base avant d'égaler les quantités.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0014",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "neutralisation",
+   "sel"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quels sont les produits de la réaction entre l'acide chlorhydrique HCl et l'hydroxyde de potassium KOH ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "KClO + H₂",
+   "KCl + H₂O",
+   "K₂O + HCl",
+   "KCl + H₂"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Acide + base → sel + eau.",
+   "HCl + KOH → KCl + H₂O."
+  ],
+  "pourquoi": {
+   "0": "L'oxygène ne passe pas sur le chlore et il ne se forme pas de dihydrogène : acide + base donnent un sel et de l'eau.",
+   "2": "L'acide n'est pas un produit : il est consommé.",
+   "3": "Le dihydrogène se forme avec un métal, pas avec une base : ici il se forme de l'eau."
+  },
+  "methode_flash": "Neutralisation : H⁺ de l'acide + OH⁻ de la base → H₂O ; les autres ions forment le sel.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0015",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "équation de neutralisation",
+   "pondération"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On pondère l'équation : … H₃PO₄ + … Ca(OH)₂ → … Ca₃(PO₄)₂ + … H₂O, avec les plus petits coefficients entiers. Quel est le coefficient de l'eau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "3",
+   "6",
+   "12"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Ca₃(PO₄)₂ demande 3 Ca(OH)₂ et 2 H₃PO₄.",
+   "2 H₃PO₄ apportent 6 H⁺ ; 3 Ca(OH)₂ apportent 6 OH⁻.",
+   "6 H⁺ + 6 OH⁻ → 6 H₂O : coefficient 6."
+  ],
+  "pourquoi": {
+   "0": "2 est le coefficient de H₃PO₄, pas celui de l'eau.",
+   "1": "Tu as égalisé le calcium sans compter tous les H⁺ et OH⁻ échangés.",
+   "3": "12 est le nombre d'atomes d'hydrogène à placer, soit 6 molécules d'eau."
+  },
+  "methode_flash": "Dans une neutralisation, le nombre d'H₂O = nombre de H⁺ (ou de OH⁻) échangés.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0016",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "sel",
+   "ion ammonium",
+   "ion phosphate"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle est la formule du phosphate d'ammonium ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(NH₄)₂PO₄",
+   "(NH₄)₃PO₄",
+   "NH₄PO₄",
+   "NH₄(PO₄)₃"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Ion ammonium : NH₄⁺ ; ion phosphate : PO₄³⁻.",
+   "3 × (+1) + (−3) = 0 : (NH₄)₃PO₄."
+  ],
+  "pourquoi": {
+   "0": "Il faut 3 NH₄⁺ pour un PO₄³⁻ ; tu as utilisé une charge 2−.",
+   "2": "Les charges ne se compensent pas : NH₄⁺ et PO₄³⁻ donnent −2.",
+   "3": "Tu as mis l'indice sur l'anion : c'est le cation, de charge 1+, qu'il faut multiplier."
+  },
+  "methode_flash": "Retiens les charges des ions courants : NH₄⁺, NO₃⁻, OH⁻, CO₃²⁻, SO₄²⁻, PO₄³⁻.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0017",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "nomenclature",
+   "nombre d'oxydation",
+   "oxyde"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel est le nom de l'oxyde Fe₂O₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "oxyde de fer(III)",
+   "trioxyde de fer",
+   "oxyde de fer(VI)",
+   "oxyde de fer(II)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "3 O²⁻ apportent −6.",
+   "2 Fe doivent apporter +6 : chaque fer est Fe³⁺.",
+   "Nom : oxyde de fer(III)."
+  ],
+  "pourquoi": {
+   "1": "« Trioxyde de fer » voudrait dire FeO₃, avec un seul fer.",
+   "2": "Tu as pris la charge totale des 3 O (−6) sans la partager entre les 2 Fe.",
+   "3": "Tu as pris l'indice 2 du fer pour sa charge."
+  },
+  "methode_flash": "Métal à plusieurs charges : indique-la en chiffres romains entre parenthèses.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0018",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "précipitation",
+   "équation ionique"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On mélange une solution de nitrate d'argent AgNO₃ et une solution de chlorure de sodium NaCl. Un précipité blanc de chlorure d'argent apparaît. Quelle équation ionique décrit la réaction ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "AgNO₃(s) + NaCl(s) → AgCl(s) + NaNO₃(s)",
+   "Ag⁺ + NO₃⁻ → AgNO₃(s)",
+   "Na⁺ + NO₃⁻ → NaNO₃(s)",
+   "Ag⁺ + Cl⁻ → AgCl(s)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En solution : Ag⁺, NO₃⁻, Na⁺ et Cl⁻.",
+   "Seul AgCl, insoluble, se forme ; Na⁺ et NO₃⁻ sont spectateurs.",
+   "Équation ionique : Ag⁺ + Cl⁻ → AgCl(s)."
+  ],
+  "pourquoi": {
+   "0": "Les sels sont dissous : ils sont dissociés en ions dans les solutions de départ.",
+   "1": "Le nitrate d'argent est soluble : ses ions restent en solution.",
+   "2": "Ce n'est pas le nitrate de sodium qui précipite : l'énoncé parle de chlorure d'argent."
+  },
+  "methode_flash": "Équation ionique : n'écris que les ions qui réagissent, sans les spectateurs.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0019",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "nomenclature des ions",
+   "hydrogénocarbonate"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment s'appelle l'ion HCO₃<sup>−</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "ion dihydrogénocarbonate",
+   "ion hydrogénocarbonite",
+   "ion hydrogénocarbonate",
+   "ion carbonate"
+  ],
+  "bonne": 2,
+  "correction": [
+   "CO₃²⁻ : carbonate.",
+   "Avec un H en plus (charge −1) : hydrogénocarbonate, HCO₃⁻ (le « bicarbonate »)."
+  ],
+  "pourquoi": {
+   "0": "Il n'y a qu'un seul H dans HCO₃⁻.",
+   "1": "La terminaison « -ite » désigne un ion moins oxygéné (dérivé d'un acide en « -eux »).",
+   "3": "L'ion carbonate est CO₃²⁻, sans hydrogène."
+  },
+  "methode_flash": "Ion avec un H restant : préfixe « hydrogéno- » (HCO₃⁻, HSO₄⁻, HPO₄²⁻).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0020",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "oxyde acide",
+   "oxyde basique"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Quelles affirmations sont exactes ?<br>I. CO₂ + H₂O → H₂CO₃.<br>II. Na₂O + H₂O → 2 NaOH.<br>III. L'oxyde de magnésium MgO est un oxyde acide.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "II et III seulement",
+   "I seulement",
+   "I et II seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : oxyde de non-métal + eau → acide : vraie.",
+   "II : oxyde de métal + eau → hydroxyde : vraie et pondérée.",
+   "III : Mg est un métal, MgO est basique : fausse. Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "III est fausse : MgO est un oxyde de métal, donc basique.",
+   "1": "I est vraie (CO₂ donne l'acide carbonique) et III est fausse.",
+   "2": "II est vraie : l'oxyde de sodium donne l'hydroxyde de sodium."
+  },
+  "methode_flash": "Le caractère d'un oxyde suit celui de l'élément : métal → basique, non-métal → acide.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0021",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "dissociation ionique",
+   "électroneutralité"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le schéma représente les ions présents dans une solution obtenue en dissolvant un seul sel dans l'eau (les molécules d'eau ne sont pas dessinées). Quel sel a-t-on dissous ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 220' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='320' height='220' fill='#ffffff'/><path d='M60 30 L60 190 Q60 204 74 204 L246 204 Q260 204 260 190 L260 30' fill='none' stroke='#555' stroke-width='3'/><rect x='63' y='70' width='194' height='131' fill='#e6f1fb'/><line x1='63' y1='70' x2='257' y2='70' stroke='#7fb0dd' stroke-width='2'/><circle cx='100' cy='105' r='15' fill='#B4551F'/><text x='100' y='110' text-anchor='middle' font-size='13' font-weight='bold' fill='#fff'>2+</text><circle cx='175' cy='160' r='15' fill='#B4551F'/><text x='175' y='165' text-anchor='middle' font-size='13' font-weight='bold' fill='#fff'>2+</text><circle cx='215' cy='100' r='15' fill='#B4551F'/><text x='215' y='105' text-anchor='middle' font-size='13' font-weight='bold' fill='#fff'>2+</text><circle cx='130' cy='95' r='11' fill='#1D6FD6'/><text x='130' y='100' text-anchor='middle' font-size='15' font-weight='bold' fill='#fff'>−</text><circle cx='85' cy='150' r='11' fill='#1D6FD6'/><text x='85' y='155' text-anchor='middle' font-size='15' font-weight='bold' fill='#fff'>−</text><circle cx='140' cy='180' r='11' fill='#1D6FD6'/><text x='140' y='185' text-anchor='middle' font-size='15' font-weight='bold' fill='#fff'>−</text><circle cx='200' cy='135' r='11' fill='#1D6FD6'/><text x='200' y='140' text-anchor='middle' font-size='15' font-weight='bold' fill='#fff'>−</text><circle cx='235' cy='175' r='11' fill='#1D6FD6'/><text x='235' y='180' text-anchor='middle' font-size='15' font-weight='bold' fill='#fff'>−</text><circle cx='160' cy='125' r='11' fill='#1D6FD6'/><text x='160' y='130' text-anchor='middle' font-size='15' font-weight='bold' fill='#fff'>−</text></svg>",
+   "alt": "Bécher contenant une solution : 3 ions portant la charge 2+ (grands disques orange) et 6 ions portant la charge − (petits disques bleus). Les molécules d'eau ne sont pas représentées."
+  },
+  "texte_long": null,
+  "propositions": [
+   "MgCl₂",
+   "Na₂SO₄",
+   "NaCl",
+   "AlCl₃"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On compte 3 cations 2+ et 6 anions 1− : rapport 1 pour 2.",
+   "Charges : 3 × (+2) + 6 × (−1) = 0.",
+   "Un cation 2+ pour deux anions 1− : MgCl₂ → Mg²⁺ + 2 Cl⁻."
+  ],
+  "pourquoi": {
+   "1": "Na₂SO₄ donnerait deux fois plus de cations 1+ que d'anions 2− : c'est l'inverse du schéma.",
+   "2": "NaCl donnerait des ions 1+ et 1− en nombres égaux.",
+   "3": "AlCl₃ donnerait des cations 3+ avec trois fois plus d'anions."
+  },
+  "methode_flash": "Compte les ions et leurs charges : le rapport donne les indices de la formule.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0022",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "fonctions inorganiques",
+   "oxacide",
+   "sel"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Dans ce schéma, le métal est le calcium et le non-métal est le carbone. Que représente W ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='200' fill='#ffffff'/><rect x='8' y='20' width='84' height='30' rx='6' fill='#f6e3d6' stroke='#9c4519' stroke-width='1.5'/><text x='50.0' y='40' text-anchor='middle' font-size='13' fill='#222'>métal</text><line x1='92' y1='35' x2='148' y2='35' stroke='#333' stroke-width='1.6'/><path d='M148 35 l-7 -4 l0 8 z' fill='#333'/><text x='120.0' y='28' text-anchor='middle' font-size='12' fill='#555'>+ O₂</text><rect x='150' y='20' width='44' height='30' rx='6' fill='#f6e3d6' stroke='#9c4519' stroke-width='1.5'/><text x='172.0' y='40' text-anchor='middle' font-size='15' font-weight='bold' fill='#222'>X</text><line x1='194' y1='35' x2='250' y2='35' stroke='#333' stroke-width='1.6'/><path d='M250 35 l-7 -4 l0 8 z' fill='#333'/><text x='222.0' y='28' text-anchor='middle' font-size='12' fill='#555'>+ H₂O</text><rect x='252' y='20' width='44' height='30' rx='6' fill='#f6e3d6' stroke='#9c4519' stroke-width='1.5'/><text x='274.0' y='40' text-anchor='middle' font-size='15' font-weight='bold' fill='#222'>Y</text><rect x='8' y='90' width='84' height='30' rx='6' fill='#f6e3d6' stroke='#9c4519' stroke-width='1.5'/><text x='50.0' y='110' text-anchor='middle' font-size='13' fill='#222'>non-métal</text><line x1='92' y1='105' x2='148' y2='105' stroke='#333' stroke-width='1.6'/><path d='M148 105 l-7 -4 l0 8 z' fill='#333'/><text x='120.0' y='98' text-anchor='middle' font-size='12' fill='#555'>+ O₂</text><rect x='150' y='90' width='44' height='30' rx='6' fill='#f6e3d6' stroke='#9c4519' stroke-width='1.5'/><text x='172.0' y='110' text-anchor='middle' font-size='15' font-weight='bold' fill='#222'>Z</text><line x1='194' y1='105' x2='250' y2='105' stroke='#333' stroke-width='1.6'/><path d='M250 105 l-7 -4 l0 8 z' fill='#333'/><text x='222.0' y='98' text-anchor='middle' font-size='12' fill='#555'>+ H₂O</text><rect x='252' y='90' width='44' height='30' rx='6' fill='#f6e3d6' stroke='#9c4519' stroke-width='1.5'/><text x='274.0' y='110' text-anchor='middle' font-size='15' font-weight='bold' fill='#222'>W</text><line x1='296' y1='35' x2='326' y2='35' stroke='#333' stroke-width='1.6'/><line x1='296' y1='105' x2='326' y2='105' stroke='#333' stroke-width='1.6'/><line x1='326' y1='35' x2='326' y2='105' stroke='#333' stroke-width='1.6'/><line x1='326' y1='105' x2='326' y2='150' stroke='#333' stroke-width='1.6'/><path d='M326 150 l-4 -7 l8 0 z' fill='#333'/><rect x='262' y='152' width='92' height='30' rx='6' fill='#f6e3d6' stroke='#9c4519' stroke-width='1.5'/><text x='308.0' y='172' text-anchor='middle' font-size='13' fill='#222'>sel + eau</text></svg>",
+   "alt": "Schéma : un métal réagit avec le dioxygène pour donner X, puis X réagit avec l'eau pour donner Y. Un non-métal réagit avec le dioxygène pour donner Z, puis Z réagit avec l'eau pour donner W. Y et W réagissent ensemble pour donner un sel et de l'eau."
+  },
+  "texte_long": null,
+  "propositions": [
+   "C(OH)₄",
+   "H₂CO₃",
+   "CO₂",
+   "CaCO₃"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Carbone + O₂ → CO₂ (Z).",
+   "CO₂ + H₂O → H₂CO₃ (W), l'acide carbonique.",
+   "Ensuite Ca(OH)₂ (Y) + H₂CO₃ (W) → CaCO₃ + 2 H₂O."
+  ],
+  "pourquoi": {
+   "0": "Tu as appliqué au non-métal la règle des hydroxydes ; un oxyde de non-métal donne un oxacide.",
+   "2": "CO₂ est Z, l'oxyde obtenu avant la réaction avec l'eau.",
+   "3": "CaCO₃ est le sel obtenu à la fin, en combinant Y et W."
+  },
+  "methode_flash": "Métal → oxyde basique → hydroxyde ; non-métal → oxyde acide → oxacide ; hydroxyde + acide → sel + eau.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0023",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "neutralisation",
+   "masse molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle masse d'hydroxyde de sodium NaOH faut-il pour neutraliser 100 mL d'acide chlorhydrique à 1 mol/L ? Lis les masses atomiques dans le tableau périodique.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,4 g",
+   "2 g",
+   "4 g",
+   "40 g"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(HCl) = 0,100 L × 1 mol/L = 0,1 mol.",
+   "HCl + NaOH → NaCl + H₂O : 0,1 mol de NaOH.",
+   "M(NaOH) = 23 + 16 + 1 = 40 g/mol ; m = 0,1 × 40 = 4 g."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé une fois de trop par 10 (0,01 mol au lieu de 0,1 mol).",
+   "1": "HCl et NaOH réagissent mole à mole : il ne faut pas diviser par 2.",
+   "3": "40 g correspond à 1 mol ; il n'y a que 0,1 mol d'acide dans 100 mL."
+  },
+  "methode_flash": "Volume en litres × concentration = moles ; moles × masse molaire = grammes.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0024",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "neutralisation",
+   "équation ionique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle équation ionique résume la neutralisation d'un acide fort par une base forte en solution aqueuse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 H₂O → H₃O⁺ + OH⁻",
+   "H⁺ + Cl⁻ → HCl",
+   "H₃O⁺ + OH⁻ → 2 H₂O",
+   "Na⁺ + Cl⁻ → NaCl"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un acide fort libère H₃O⁺ ; une base forte libère OH⁻.",
+   "Ils se combinent : H₃O⁺ + OH⁻ → 2 H₂O. Les autres ions sont spectateurs."
+  ],
+  "pourquoi": {
+   "0": "C'est l'autoprotolyse de l'eau, la réaction inverse.",
+   "1": "C'est l'inverse de la dissociation de l'acide, pas une neutralisation.",
+   "3": "Les ions du sel restent dissous : ils sont spectateurs."
+  },
+  "methode_flash": "Toute neutralisation acide fort / base forte se résume à H₃O⁺ + OH⁻ → 2 H₂O.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0025",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "sel",
+   "formule",
+   "ion sulfate"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle est la formule du sulfate d'aluminium ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Al₂(SO₄)₃",
+   "Al₂SO₄",
+   "AlSO₄",
+   "Al₃(SO₄)₂"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ion aluminium : Al³⁺ ; ion sulfate : SO₄²⁻.",
+   "2 Al³⁺ apportent +6 et 3 SO₄²⁻ apportent −6.",
+   "Formule : Al₂(SO₄)₃."
+  ],
+  "pourquoi": {
+   "1": "Il manque les parenthèses et l'indice 3 sur le sulfate : 2 Al³⁺ donnent +6.",
+   "2": "Al³⁺ et SO₄²⁻ ne se compensent pas : +3 − 2 ≠ 0.",
+   "3": "Tu as recopié les charges sans les croiser : 3 × (+3) + 2 × (−2) = +5."
+  },
+  "methode_flash": "Croise les charges : 3+ et 2− donnent les indices 2 et 3.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0026",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "neutralisation",
+   "antiacide",
+   "pondération"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un médicament contre les brûlures d'estomac contient de l'hydroxyde de magnésium, qui neutralise l'acide chlorhydrique du suc gastrique. Quelle équation est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "MgOH + HCl → MgCl + H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + 2 H₂O",
+   "Mg(OH)₂ + HCl → MgCl + H₂O",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + H₂"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Mg²⁺ : hydroxyde Mg(OH)₂, chlorure MgCl₂.",
+   "2 OH⁻ réagissent avec 2 H⁺ : il faut 2 HCl et il se forme 2 H₂O.",
+   "Bilan : Mg(OH)₂ + 2 HCl → MgCl₂ + 2 H₂O."
+  ],
+  "pourquoi": {
+   "0": "L'hydroxyde de magnésium est Mg(OH)₂, car Mg forme Mg²⁺.",
+   "2": "MgCl n'existe pas : Mg²⁺ s'associe à deux Cl⁻.",
+   "3": "Une neutralisation produit de l'eau, pas du dihydrogène."
+  },
+  "methode_flash": "Vérifie la formule de chaque composé avec les charges, puis pondère les H₂O.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0027",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "neutralisation",
+   "stœchiométrie",
+   "antiacide"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un comprimé antiacide contient 580 mg d'hydroxyde de magnésium Mg(OH)₂ (M = 58 g/mol). Combien de moles de HCl de l'estomac peut-il neutraliser au maximum ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,005 mol",
+   "0,01 mol",
+   "0,02 mol",
+   "0,2 mol"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(Mg(OH)₂) = 0,580 g / 58 g/mol = 0,01 mol.",
+   "Mg(OH)₂ + 2 HCl → MgCl₂ + 2 H₂O.",
+   "n(HCl) = 2 × 0,01 = 0,02 mol."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 2 au lieu de multiplier.",
+   "1": "C'est la quantité de Mg(OH)₂ ; chaque Mg(OH)₂ neutralise 2 HCl.",
+   "3": "Tu as converti 580 mg en 5,8 g au lieu de 0,58 g."
+  },
+  "methode_flash": "Une base qui porte 2 OH⁻ neutralise 2 H⁺.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0028",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "nomenclature des ions",
+   "sulfite",
+   "sulfate"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle est la formule du sulfite de potassium ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "K₂S",
+   "KSO₃",
+   "K₂SO₄",
+   "K₂SO₃"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Sulfite : SO₃²⁻ (dérivé de l'acide sulfureux H₂SO₃).",
+   "2 K⁺ pour 1 SO₃²⁻ : K₂SO₃."
+  ],
+  "pourquoi": {
+   "0": "K₂S est le sulfure de potassium (ion S²⁻, sans oxygène).",
+   "1": "L'ion sulfite porte la charge 2− : il faut 2 K⁺.",
+   "2": "K₂SO₄ est le sulfate de potassium ; le sulfite a un oxygène de moins."
+  },
+  "methode_flash": "« -ure » : sans oxygène ; « -ite » : moins d'oxygène ; « -ate » : plus d'oxygène.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0029",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "nombre d'oxydation",
+   "soufre"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Dans lequel de ces composés le soufre a-t-il le nombre d'oxydation +6 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "H₂S",
+   "Na₂SO₃",
+   "SO₂",
+   "SO₃"
+  ],
+  "bonne": 3,
+  "correction": [
+   "H₂S : −2 ; SO₂ : +4 ; Na₂SO₃ : +2 + x − 6 = 0, x = +4.",
+   "SO₃ : x − 6 = 0, x = +6."
+  ],
+  "pourquoi": {
+   "0": "Dans H₂S, S est à −2.",
+   "1": "Dans Na₂SO₃, S est à +4 : +2 (Na) + x − 6 = 0.",
+   "2": "Dans SO₂, S est à +4 (2 O : −4)."
+  },
+  "methode_flash": "Ne te fie pas au nombre d'O : calcule toujours avec les autres atomes (Na, H…).",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c3-0030",
+  "matiere": "chimie",
+  "chapitre": "C3",
+  "notions": [
+   "hydroxyde",
+   "base",
+   "dissociation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "En se dissolvant dans l'eau, un hydroxyde métallique comme NaOH libère :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "des ions O²⁻",
+   "des ions H⁺",
+   "des ions OH⁻",
+   "des ions H⁻"
+  ],
+  "bonne": 2,
+  "correction": [
+   "NaOH → Na⁺ + OH⁻.",
+   "Les ions OH⁻ rendent la solution basique."
+  ],
+  "pourquoi": {
+   "0": "Le groupe OH reste entier : il ne se casse pas en O²⁻ et H⁺.",
+   "1": "Ce sont les acides qui libèrent des ions H⁺ (H₃O⁺).",
+   "3": "H⁻ est l'ion hydrure, présent dans des composés comme NaH, pas dans NaOH."
+  },
+  "methode_flash": "Hydroxyde dans l'eau → cation métallique + OH⁻ (base) ; acide → H₃O⁺.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

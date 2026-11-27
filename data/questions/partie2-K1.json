@@ -1,0 +1,2704 @@
+[
+ {
+  "id": "p2-k1-0001",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "ouverture de l'entretien",
+   "question ouverte"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle première question est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste dans une maison médicale à Liège. M. Lambert, 52 ans, chauffeur de bus, entre dans ton cabinet pour la première fois. Il s'assied, pose sa veste sur ses genoux et te regarde sans rien dire. Son dossier ne contient aucune information sur le motif de la visite : l'accueil a seulement noté « consultation ». Tu veux commencer l'entretien en lui laissant exprimer librement ce qui le préoccupe, sans orienter tout de suite la conversation.",
+  "propositions": [
+   "« Vous avez mal quelque part, en ce moment ? »",
+   "« C'est pour un certificat, je suppose ? »",
+   "« Depuis quand avez-vous ce problème ? »",
+   "« Qu'est-ce qui vous amène aujourd'hui ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Au début de l'entretien, on ouvre le récit du patient avec une question ouverte, qui n'impose ni thème ni réponse.",
+   "Les questions fermées ou suggestives réduisent la réponse à oui/non ou orientent le patient vers l'idée du médecin ; elles servent plus tard, pour préciser.",
+   "Conclusion : « Qu'est-ce qui vous amène aujourd'hui ? » est la meilleure ouverture."
+  ],
+  "pourquoi": {
+   "0": "Question fermée (oui/non) qui suppose déjà une douleur : elle oriente le patient au lieu d'ouvrir son récit.",
+   "1": "Question suggestive : tu proposes ta propre hypothèse, le patient risque de ne pas oser dire le vrai motif.",
+   "2": "Tu demandes un détail (la durée) avant même de connaître le problème : on saute l'étape d'ouverture."
+  },
+  "methode_flash": "Début d'entretien : question ouverte d'abord, questions fermées ensuite pour préciser.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0002",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "écoute active",
+   "ne pas interrompre"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée à ce moment de l'entretien ?",
+  "figure": null,
+  "texte_long": "Mme Dupont, 67 ans, vient pour des vertiges. Dès ta question d'ouverture, elle se met à parler : ses vertiges le matin, sa fatigue, la mort de son mari il y a quatre mois, ses nuits difficiles. Après trente secondes, tu as déjà une idée de diagnostic et tu as envie de lui poser des questions précises sur la position de sa tête. Ta salle d'attente est pleine, mais elle n'a pas encore terminé ce qu'elle voulait dire.",
+  "propositions": [
+   "L'interrompre poliment pour lui poser tout de suite tes questions sur la position de sa tête.",
+   "Lui dire que le deuil n'est pas le sujet du jour et recentrer sur les vertiges.",
+   "Lui proposer un autre rendez-vous pour parler de son mari, puis passer à l'examen.",
+   "La laisser terminer son récit en montrant que tu écoutes, puis résumer avant de préciser."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les premières minutes appartiennent au patient : l'interrompre trop tôt fait perdre des informations utiles (ici le deuil et le sommeil).",
+   "Laisser parler prend en général peu de temps ; des relances (« hm », « continuez ») et un résumé montrent l'écoute et structurent la suite.",
+   "Conclusion : on la laisse finir, on résume, puis on pose les questions précises."
+  ],
+  "pourquoi": {
+   "0": "Interrompre trop tôt fait perdre des informations (deuil, sommeil) et donne au patient l'impression de ne pas être écouté.",
+   "1": "Tu juges à sa place ce qui est important ; le deuil et le manque de sommeil peuvent compter dans ses symptômes.",
+   "2": "Évitement : tu repousses l'émotion à plus tard sans l'avoir accueillie, au moment où elle en parle."
+  },
+  "methode_flash": "Ne coupe pas le récit d'ouverture : écoute, résume, puis précise.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0003",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "reformulation",
+   "inquiétude du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est une reformulation adaptée ?",
+  "figure": null,
+  "texte_long": "Yassine, 34 ans, consulte pour des palpitations. Il parle vite : « Ça me prend surtout le soir, quand je suis seul. Mon père est mort d'une crise cardiaque à 50 ans. J'ai lu que ça commence comme ça. Je n'arrive plus à me concentrer au travail, je vérifie mon pouls dix fois par jour. » Il se tait et te regarde, attendant ta réaction. Tu veux lui montrer que tu as bien compris ce qu'il vit avant d'aller plus loin.",
+  "propositions": [
+   "« Ne vous inquiétez pas : à 34 ans, une crise cardiaque reste vraiment une chose très rare. »",
+   "« Il ne faut pas lire n'importe quoi sur Internet, cela vous angoisse vraiment pour rien. »",
+   "« Ces palpitations le soir, combien de fois par semaine environ ? »",
+   "« Si je comprends bien, ces palpitations vous font craindre la même maladie que votre père. »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Reformuler, c'est redire avec ses propres mots l'essentiel du message, y compris l'inquiétude, et laisser le patient confirmer ou corriger.",
+   "Ici, le cœur du message est la peur de mourir comme son père : la nommer lui montre qu'il est entendu et ouvre la discussion.",
+   "Conclusion : « Si je comprends bien, … la même maladie que votre père » est la reformulation adaptée."
+  ],
+  "pourquoi": {
+   "0": "Rassurance prématurée : tu n'as encore rien examiné, et la phrase ne montre pas que tu as compris sa peur.",
+   "1": "Jugement et reproche : le patient se sent critiqué au lieu d'être entendu.",
+   "2": "Question fermée utile plus tard, mais qui ignore l'inquiétude qu'il vient d'exprimer : ce n'est pas une reformulation."
+  },
+  "methode_flash": "Reformuler = rendre le message (faits + inquiétude) et laisser le patient corriger.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0004",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "demander avant d'informer",
+   "éducation du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Après lui avoir annoncé le résultat, que fais-tu en premier ?",
+  "figure": null,
+  "texte_long": "Tu reçois les résultats de prise de sang de Mme Ferreira, 45 ans : son taux de sucre à jeun confirme un diabète de type 2. Elle revient en consultation pour en parler. Tu disposes d'une brochure détaillée sur le diabète, l'alimentation et les médicaments. Tu ne sais pas encore ce qu'elle connaît de cette maladie : sa mère en était peut-être atteinte, mais ce n'est pas noté clairement dans le dossier.",
+  "propositions": [
+   "« Que savez-vous déjà du diabète, et qu'est-ce que ce mot évoque pour vous ? »",
+   "« Voici une brochure : tout y est expliqué, vous la lirez tranquillement chez vous. »",
+   "« Je vais vous expliquer en détail la maladie, l'alimentation et les traitements. »",
+   "« Rassurez-vous, avec quelques efforts, ce diabète disparaîtra vite. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Avant d'informer, on explore ce que le patient sait déjà, ce qu'il croit et ce qu'il craint : demander, informer, puis vérifier.",
+   "On peut alors partir de ses connaissances (peut-être l'expérience de sa mère), corriger les fausses idées et doser la quantité d'informations.",
+   "Conclusion : la bonne première étape est de lui demander ce qu'elle sait du diabète."
+  ],
+  "pourquoi": {
+   "1": "Une brochure seule ne remplace pas l'échange : tu évites la discussion et tu ne sais pas ce qu'elle a compris.",
+   "2": "Informer sans savoir ce qu'elle sait déjà expose à la surcharge, aux répétitions et laisse ses fausses idées en place.",
+   "3": "Fausse rassurance : le diabète de type 2 est une maladie chronique, on ne promet pas sa disparition."
+  },
+  "methode_flash": "Demander, informer, vérifier : on part toujours de ce que le patient sait.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0005",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "annonce d'une mauvaise nouvelle",
+   "phrase d'avertissement"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle façon de commencer l'annonce est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Verhaegen, 61 ans, a passé un scanner pour une toux persistante. Le pneumologue t'a confirmé qu'il s'agit d'une tumeur du poumon. Le patient entre dans le bureau, souriant : « Alors, docteur, c'est juste une bronchite qui traîne, j'imagine ? » Tu t'es assuré qu'il est assis, que personne ne vous dérangera et que tu as du temps. Tu dois maintenant lui annoncer le résultat.",
+  "propositions": [
+   "« Oui, c'est sans doute une bronchite, mais on va quand même faire quelques examens de plus. »",
+   "« J'ai reçu les résultats, et malheureusement, ils sont plus inquiétants que nous l'espérions. »",
+   "« Le scanner montre un carcinome bronchique de 4 cm, avec une atteinte des ganglions voisins. »",
+   "« Ce n'est pas à moi de vous en parler, le pneumologue vous expliquera tout. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le patient a déjà dit ce qu'il croit (une bronchite) : il faut maintenant le préparer à une mauvaise nouvelle par une phrase d'avertissement.",
+   "Cette phrase laisse un temps d'adaptation avant le mot précis, sans jargon, sans brutalité et sans mentir ; on observe ensuite sa réaction et on avance à son rythme.",
+   "Conclusion : on commence par « … ils sont plus inquiétants que nous l'espérions », puis on laisse un silence."
+  ],
+  "pourquoi": {
+   "0": "Mensonge : tu entretiens une fausse croyance, ce qui rendra l'annonce plus brutale et cassera la confiance.",
+   "2": "Annonce brutale et jargonneuse, sans préparation : le patient reçoit le choc sans pouvoir le comprendre.",
+   "3": "Évitement : tu as les résultats et le cadre est prêt ; le renvoyer ailleurs l'angoisse sans l'aider."
+  },
+  "methode_flash": "Annonce : cadre calme, ce que sait le patient, phrase d'avertissement, mots simples, silence.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0006",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "annonce d'une mauvaise nouvelle",
+   "respect du silence"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu viens d'annoncer à Mme Kabongo, 39 ans, que la biopsie de son sein montre un cancer. Elle baisse les yeux, serre son sac contre elle et ne dit plus rien. Les secondes passent. Tu as préparé toutes les explications sur les traitements possibles, l'opération et la chimiothérapie, et tu sens monter l'envie de remplir ce silence qui te met mal à l'aise.",
+  "propositions": [
+   "Enchaîner aussitôt sur le plan de traitement, pour lui montrer qu'il existe des solutions efficaces.",
+   "Respecter le silence, rester présent, puis lui demander doucement ce qui lui vient à l'esprit.",
+   "Lui dire que beaucoup de femmes guérissent très bien de ce cancer aujourd'hui.",
+   "Lui proposer de revenir plus tard avec son mari et terminer la consultation."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Après une mauvaise nouvelle, le silence est un temps nécessaire pour que le patient absorbe le choc ; le remplir sert souvent à calmer le soignant.",
+   "On reste présent, on observe, puis on ouvre avec une question douce (« À quoi pensez-vous ? ») ; les explications techniques viendront à son rythme.",
+   "Conclusion : respecter le silence et rester présent est l'attitude adaptée."
+  ],
+  "pourquoi": {
+   "0": "Juste après le choc, la patiente n'enregistre plus les informations techniques : c'est surtout ton malaise que tu soulages.",
+   "2": "Rassurance prématurée et généralisation : tu ne sais pas encore ce qu'elle ressent ni le pronostic de son cas.",
+   "3": "Évitement : tu la laisses seule avec le choc, au moment où elle a le plus besoin de présence."
+  },
+  "methode_flash": "Après une mauvaise nouvelle, le silence travaille pour le patient : reste présent.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0007",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "jargon médical",
+   "vérifier la compréhension"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Tu expliques à M. Ouedraogo, 58 ans, ouvrier retraité, les résultats de son bilan : « Vous avez une hypertension artérielle essentielle avec une légère hypertrophie ventriculaire gauche. » Il hoche la tête poliment, dit « d'accord » et se lève déjà pour partir. Tu as un doute : il n'a posé aucune question et son visage reste fermé, comme s'il n'osait pas avouer qu'il n'a pas suivi.",
+  "propositions": [
+   "« Parfait, je vois que c'est clair, on se revoit dans trois mois. »",
+   "« Vous avez des questions ? Non ? Alors c'est réglé. »",
+   "« Je vous le répète : hypertension essentielle et hypertrophie ventriculaire gauche. »",
+   "« Pouvez-vous me redire avec vos mots ce que vous retenez de mes explications ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les termes techniques (« essentielle », « hypertrophie ventriculaire ») sont rarement compris ; on les traduit en mots simples.",
+   "Pour vérifier, on demande au patient de reformuler lui-même ce qu'il a retenu : c'est plus fiable que « Vous avez compris ? ».",
+   "Conclusion : lui demander de redire avec ses mots est la bonne attitude, avant de réexpliquer simplement."
+  ],
+  "pourquoi": {
+   "0": "Un hochement de tête poli ne prouve pas la compréhension, surtout après un vocabulaire technique.",
+   "1": "Question fermée : beaucoup de patients répondent « non » par gêne, même sans avoir compris.",
+   "2": "Répéter le même jargon n'aide pas : il faut changer de mots, pas seulement redire."
+  },
+  "methode_flash": "Vérifie en faisant redire, pas en demandant « vous avez compris ? ».",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0008",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "vérifier la compréhension",
+   "respect de la personne âgée"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle formulation est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Nowak, 76 ans, vit seule et gère elle-même ses affaires. Tu viens de lui prescrire un nouveau médicament contre la coagulation du sang, à prendre une fois par jour à heure fixe, avec des consignes précises en cas d'oubli. Tu lui as tout expliqué et tu veux vérifier qu'elle saura le prendre correctement, sans qu'elle ait l'impression de passer un examen ou d'être prise pour une personne incapable.",
+  "propositions": [
+   "« Voyons maintenant si vous avez bien suivi : répétez-moi exactement ce que j'ai dit. »",
+   "« Vous avez bien compris, n'est-ce pas ? Ce n'est vraiment pas compliqué. »",
+   "« À votre âge, il vaudrait mieux que votre fille gère vos médicaments. »",
+   "« Pour voir si j'ai bien expliqué, pouvez-vous me redire comment vous le prendrez ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La vérification par reformulation est utile, mais sa formulation compte : elle doit porter sur la clarté de ton explication, pas sur les capacités de la patiente.",
+   "Ainsi, la patiente ne se sent pas jugée et ose montrer ce qu'elle n'a pas retenu.",
+   "Conclusion : « Pour voir si j'ai bien expliqué, pouvez-vous me redire… » est la formulation adaptée."
+  ],
+  "pourquoi": {
+   "0": "Formulation scolaire qui met la patiente en position d'élève évaluée : elle peut se sentir infantilisée.",
+   "1": "Question fermée et suggestive, plus une banalisation : elle n'osera pas dire qu'elle a un doute.",
+   "2": "Paternalisme lié à l'âge : rien n'indique qu'elle en est incapable, tu contournes son autonomie."
+  },
+  "methode_flash": "Fais porter la vérification sur ton explication, pas sur l'intelligence du patient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0009",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "barrière de langue",
+   "interprète professionnel"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Hassani, 41 ans, arrivée de Syrie depuis trois mois, consulte avec son fils de 11 ans, qui parle bien le français. Elle ne parle qu'arabe. Elle vient pour des douleurs dans le bas du ventre et des saignements inhabituels. Le fils propose de traduire. Ton service peut organiser un interprète professionnel par téléphone dans les dix minutes. La consultation a lieu en fin de matinée.",
+  "propositions": [
+   "Faire appel à l'interprète professionnel par téléphone pour la consultation.",
+   "Accepter que le fils traduise, puisqu'il parle bien français et qu'il est déjà là.",
+   "Utiliser des gestes et quelques mots simples pour ne pas perdre de temps.",
+   "Reporter la consultation jusqu'à ce qu'elle parle suffisamment le français."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pour bien soigner et obtenir un consentement éclairé, la patiente doit pouvoir s'exprimer et comprendre : un interprète professionnel est la solution de référence.",
+   "Un enfant comme interprète pose trois problèmes : charge émotionnelle, sujet intime que la mère n'osera pas aborder, et traduction peu fiable.",
+   "Conclusion : on attend dix minutes et on fait appel à l'interprète professionnel."
+  ],
+  "pourquoi": {
+   "1": "Un enfant ne doit pas traduire un sujet intime : c'est une charge pour lui, la mère peut taire des choses et la traduction n'est pas fiable.",
+   "2": "Pour des symptômes gynécologiques, les gestes ne suffisent pas : risque d'erreur de diagnostic et pas de consentement éclairé.",
+   "3": "Retard de soin injuste : les saignements doivent être évalués, et la langue n'est pas une condition d'accès aux soins."
+  },
+  "methode_flash": "Barrière de langue : interprète professionnel, jamais un enfant, surtout pour un sujet intime.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0010",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "consultation avec interprète",
+   "s'adresser au patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle façon de poser la question est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu reçois M. Petrov, 70 ans, qui ne parle que bulgare. Une interprète professionnelle est assise à côté de lui. La consultation porte sur des douleurs dans les jambes quand il marche. Au début, tu te surprends à regarder l'interprète et à dire : « Demandez-lui depuis quand il a mal. » M. Petrov suit l'échange des yeux, sans trop savoir à qui s'adresser.",
+  "propositions": [
+   "Continuer à t'adresser à l'interprète : « Demandez-lui depuis quand il a mal. »",
+   "Demander à l'interprète de te résumer à la fin ce que le patient a dit.",
+   "Parler plus fort et plus lentement en français pour qu'il comprenne un peu.",
+   "Regarder M. Petrov et lui dire : « Depuis quand avez-vous mal en marchant ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Avec un interprète, la relation reste entre le soignant et le patient : on le regarde et on lui parle directement, à la deuxième personne.",
+   "L'interprète traduit tout, fidèlement, sans résumer ni ajouter.",
+   "Conclusion : regarder M. Petrov et lui demander « Depuis quand avez-vous mal ? »."
+  ],
+  "pourquoi": {
+   "0": "Parler du patient à la troisième personne l'exclut de sa propre consultation et abîme la relation.",
+   "1": "Un résumé fait perdre des détails et des nuances : l'interprète doit traduire fidèlement, phrase par phrase.",
+   "2": "Il ne parle pas français : parler plus fort ne change rien et peut paraître méprisant."
+  },
+  "methode_flash": "Avec un interprète, regarde le patient et parle-lui directement (« vous »).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0011",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "adolescent",
+   "secret professionnel du mineur"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Inès, 16 ans, vient seule à ta consultation. Elle te demande une contraception et ajoute : « Mes parents ne doivent surtout pas le savoir. Vous allez leur dire ? » Elle semble tendue, prête à partir si ta réponse ne lui convient pas. Elle comprend bien les informations que tu lui donnes, pose des questions pertinentes, et rien n'indique qu'elle soit en danger.",
+  "propositions": [
+   "« À ton âge, je dois obligatoirement prévenir tes parents avant toute prescription. »",
+   "« Tu ne crois pas que tu es un peu jeune pour avoir besoin de ça ? »",
+   "« Je ne dirai rien, mais à condition que tu en parles toi-même à ta mère cette semaine. »",
+   "« Ce que tu me dis ici reste confidentiel, sauf si ta sécurité était gravement menacée. »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un mineur capable de discernement peut consulter seul et a droit au secret médical, y compris face à ses parents.",
+   "Il faut être honnête sur la seule limite (un danger grave), pour qu'elle sache à quoi s'attendre.",
+   "Conclusion : « Ce que tu me dis ici reste confidentiel, sauf si ta sécurité était gravement menacée »."
+  ],
+  "pourquoi": {
+   "0": "Faux : un mineur capable de comprendre sa situation a droit au secret médical, y compris vis-à-vis de ses parents.",
+   "1": "Jugement moral : il fait fuir l'adolescente et ne répond pas à sa question.",
+   "2": "Le secret n'est pas un marché : le soumettre à une condition est faux et met une pression injuste."
+  },
+  "methode_flash": "Un mineur capable de discernement a droit au secret médical, sauf danger grave.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0012",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "adolescent",
+   "entretien seul avec l'adolescent"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Thomas, 15 ans, est amené par sa mère pour des maux de ventre répétés et des absences à l'école. La mère répond à toutes les questions à sa place ; Thomas regarde son téléphone et répond par monosyllabes. Tu te demandes s'il pourrait y avoir autre chose derrière ces symptômes (harcèlement, consommation de drogue, anxiété), mais rien n'a été dit pour l'instant.",
+  "propositions": [
+   "Lui demander devant sa mère : « Est-ce que tu fumes du cannabis ou on te harcèle ? »",
+   "Continuer l'entretien avec la mère, puisqu'elle connaît mieux que son fils l'histoire de ses symptômes.",
+   "Lui reprocher gentiment de ne pas lâcher son téléphone, pour qu'il participe enfin à la consultation.",
+   "Dire que tu vois toujours les adolescents seuls un moment et proposer à la mère d'attendre dehors."
+  ],
+  "bonne": 3,
+  "correction": [
+   "À l'adolescence, une partie de la consultation se fait seul avec le jeune : il parle plus librement de sujets intimes.",
+   "Présenter ce moment comme une habitude (et non comme un soupçon) évite d'inquiéter le parent et d'humilier le jeune.",
+   "Conclusion : proposer à la mère d'attendre dehors un moment, en le présentant comme la règle habituelle."
+  ],
+  "pourquoi": {
+   "0": "Question intime posée devant le parent, fermée et accusatrice : il ne répondra pas honnêtement.",
+   "1": "Tu exclus l'adolescent, qui est le patient : tu risques de passer à côté de la vraie cause.",
+   "2": "Reproche qui le braque : son attitude est peut-être un signe de malaise, pas d'impolitesse."
+  },
+  "methode_flash": "Avec un adolescent : un temps seul, présenté comme normal, pas comme un soupçon.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0013",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "personne âgée",
+   "trouble de l'audition"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Claes, 84 ans, porte un appareil auditif mais entend mal dans le bruit. Il est hospitalisé dans une chambre double ; la télévision de son voisin est allumée. Tu dois lui expliquer l'examen prévu demain matin, pour lequel il devra rester à jeun. Il te fait répéter deux fois en mettant la main derrière l'oreille. Son voisin accepte volontiers de couper le son si on le lui demande.",
+  "propositions": [
+   "Crier les explications, pour être certain qu'il entende malgré le bruit de la télévision.",
+   "Couper le bruit, te placer face à lui, à sa hauteur, et parler posément par phrases courtes.",
+   "Expliquer l'examen à son voisin de chambre, qui pourra lui répéter tout cela plus tard au calme.",
+   "Lui remettre un papier détaillé sans rien expliquer, pour éviter de le fatiguer davantage."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Avec une personne malentendante, on supprime le bruit de fond, on se met face à elle (elle lit aussi sur les lèvres) et on parle posément.",
+   "Crier n'aide pas et la confidentialité doit être respectée.",
+   "Conclusion : réduire le bruit, se placer face à lui et parler posément avec des phrases courtes."
+  ],
+  "pourquoi": {
+   "0": "Crier déforme les sons, gêne le patient, et tout le monde entend des informations médicales qui le concernent.",
+   "2": "Violation de la confidentialité et exclusion du patient, qui est capable de comprendre si on s'adapte.",
+   "3": "L'écrit peut compléter, mais le donner seul revient à éviter l'échange : il ne pourra pas poser de questions."
+  },
+  "methode_flash": "Malentendant : bruit coupé, face à face, débit posé ; ne crie pas.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0014",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "démence",
+   "s'adresser au patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Mertens, 82 ans, atteinte d'une maladie d'Alzheimer modérée, vient avec sa fille pour une plaie à la jambe. Quand tu demandes à Mme Mertens si elle a mal, sa fille répond aussitôt : « Elle ne sait plus, docteur, ne vous fatiguez pas. » Mme Mertens se tait et regarde ses mains. La fille est épuisée mais très présente pour sa mère.",
+  "propositions": [
+   "Poursuivre l'entretien avec la fille, puisque sa mère ne peut plus répondre de façon fiable.",
+   "Reprocher à la fille, devant sa mère, de lui couper la parole.",
+   "Remercier la fille, puis reposer la question à Mme Mertens simplement, en la regardant.",
+   "Ne plus poser de question et évaluer la douleur seulement par l'examen."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une personne atteinte de démence garde souvent la capacité d'exprimer une douleur ou un souhait si on lui parle simplement.",
+   "On s'adresse d'abord à elle, puis l'aidante complète ; remercier la fille préserve l'alliance avec elle.",
+   "Conclusion : remercier la fille, puis reposer la question à la patiente avec des mots simples."
+  ],
+  "pourquoi": {
+   "0": "Une personne atteinte de démence modérée peut encore dire si elle a mal : l'exclure fait perdre une information et sa dignité.",
+   "1": "Reproche qui humilie l'aidante, déjà épuisée, et crée un conflit inutile.",
+   "3": "L'examen aide, mais renoncer à lui parler revient à l'exclure ; on combine parole simple et observation."
+  },
+  "methode_flash": "Une personne démente garde une parole : adresse-toi d'abord à elle, l'aidant complète.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0015",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "refus de traitement",
+   "explorer les craintes"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Moreau, 63 ans, a un cholestérol élevé et a fait un petit infarctus il y a un an. Il refuse le médicament que tu lui proposes : « Pas question, mon beau-frère a pris ça et il avait des douleurs partout. » Il croise les bras. Tu sais que ce traitement réduirait nettement son risque de refaire un infarctus, mais tu ne connais pas encore les raisons précises de son refus.",
+  "propositions": [
+   "« Votre beau-frère est un cas isolé : ce médicament est en général très bien toléré. »",
+   "« Si vous refusez, vous referez sans doute un infarctus, et ce sera votre responsabilité. »",
+   "« Très bien, c'est votre choix, on n'en parle plus. »",
+   "« Ce qui est arrivé à votre beau-frère vous inquiète. Qu'est-ce qui vous fait peur ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Face à un refus, on commence par explorer les raisons et les craintes, sans contredire ni menacer.",
+   "On peut ensuite informer de façon adaptée (effets indésirables possibles, solutions) ; la décision finale, éclairée, reste au patient.",
+   "Conclusion : valider son inquiétude et lui demander ce qui lui fait peur."
+  ],
+  "pourquoi": {
+   "0": "Tu rejettes son expérience et tu argumentes trop vite : il se sent contredit et se braque davantage.",
+   "1": "Menace et culpabilisation : la peur ne mène pas à une décision libre et éclairée.",
+   "2": "Le respect de l'autonomie suppose un choix éclairé : on doit d'abord comprendre ses craintes et l'informer."
+  },
+  "methode_flash": "Face à un refus : explorer les craintes avant d'informer ; le choix éclairé reste au patient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0016",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "colère du patient",
+   "validation de l'émotion"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle première réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Aux urgences, M. Diallo attend depuis trois heures avec son fils de 6 ans qui a de la fièvre. Quand tu entres enfin dans le box, il lance d'une voix forte : « C'est inadmissible ! Trois heures pour un enfant malade ! » L'enfant pleure doucement sur ses genoux. Tu viens toi-même d'enchaîner plusieurs patients dans un état grave, et la fatigue se fait sentir.",
+  "propositions": [
+   "« Trois heures avec un enfant fiévreux, je comprends que vous soyez à bout. Je suis là. »",
+   "« Nous avons eu plusieurs urgences vitales ce soir, vous n'êtes pas le seul patient ici. »",
+   "« Calmez-vous d'abord, monsieur, sinon je ne pourrai pas examiner votre fils correctement. »",
+   "« Ce n'est pas ma faute, plaignez-vous à l'accueil si vous voulez. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Face à la colère, on reconnaît d'abord l'émotion et ce qui la cause (la longue attente avec un enfant malade), sans se justifier.",
+   "Une fois le parent apaisé, on peut s'occuper de l'enfant et, si besoin, expliquer brièvement le fonctionnement du service.",
+   "Conclusion : « Trois heures avec un enfant fiévreux, je comprends que vous soyez à bout. Je suis là »."
+  ],
+  "pourquoi": {
+   "1": "Réponse défensive : même si elle est vraie, elle nie son vécu et fait monter la colère.",
+   "2": "Injonction et menace : on ne calme pas quelqu'un en lui ordonnant de se calmer.",
+   "3": "Tu te défends et tu le renvoies ailleurs : tu montres que son vécu ne te concerne pas."
+  },
+  "methode_flash": "Colère : valide l'émotion d'abord, explique ensuite seulement si c'est utile.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0017",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "question sur la mort",
+   "explorer avant de répondre"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Leroy, 72 ans, est hospitalisée pour une insuffisance cardiaque avancée. Un soir, alors que tu passes vérifier sa perfusion, elle te prend la main : « Dites-moi franchement, docteur… je vais mourir ? » Son pronostic est réservé, mais l'équipe n'a pas encore parlé avec elle de la suite des soins. Tu ne sais ni ce qu'elle a compris de sa maladie ni ce qu'elle cherche à savoir.",
+  "propositions": [
+   "« Mais non, ne pensez pas à ça, vous allez bientôt pouvoir rentrer chez vous. »",
+   "« Avec une insuffisance cardiaque à ce stade, il vous reste sans doute quelques mois. »",
+   "« Je ne peux pas vous répondre, demandez au cardiologue demain. »",
+   "« C'est une question importante. Qu'est-ce qui vous amène à vous la poser ce soir ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une question grave mérite d'être accueillie, pas esquivée ni expédiée : on explore d'abord ce qui la motive et ce que la patiente sait déjà.",
+   "Cela permet ensuite de répondre honnêtement, à son rythme, et d'organiser rapidement une discussion avec l'équipe.",
+   "Conclusion : « C'est une question importante. Qu'est-ce qui vous amène à vous la poser ce soir ? »."
+  ],
+  "pourquoi": {
+   "0": "Fausse rassurance : c'est un mensonge qui ferme la discussion au moment où elle cherche à parler.",
+   "1": "Réponse brutale, sans savoir ce qu'elle veut entendre, et pronostic que l'équipe n'a pas encore discuté.",
+   "2": "Évitement complet : elle reste seule avec sa peur pour la nuit."
+  },
+  "methode_flash": "Question grave : l'accueillir, explorer ce qui la motive, puis répondre honnêtement à son rythme.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0018",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "demande d'antibiotiques",
+   "attentes du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Julie, 28 ans, a le nez qui coule, mal à la gorge et un peu de fièvre depuis deux jours. Ton examen évoque une infection virale. Elle insiste : « Je veux des antibiotiques, je ne peux pas me permettre d'être malade, j'ai une présentation importante lundi. » Tu sais qu'un antibiotique n'agirait pas sur un virus et pourrait lui donner des effets indésirables.",
+  "propositions": [
+   "« Votre présentation compte beaucoup. Voyons ce qui peut vraiment vous soulager d'ici lundi. »",
+   "« D'accord, je vous en prescris, comme ça vous serez tranquille et en forme pour lundi. »",
+   "« Les antibiotiques ne servent à rien ici, c'est non. Au suivant. »",
+   "« Vous êtes jeune, ce n'est qu'un petit rhume, ça ne méritait vraiment pas de consulter. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Derrière la demande d'antibiotiques se trouve une attente réelle : être en forme pour lundi.",
+   "On reconnaît cette attente, on explique simplement pourquoi un antibiotique n'aiderait pas contre un virus, et on propose ce qui soulage vraiment.",
+   "Conclusion : partir de sa présentation de lundi et chercher avec elle ce qui la soulagera."
+  ],
+  "pourquoi": {
+   "1": "Prescription inutile par complaisance : aucun bénéfice, des effets indésirables possibles et plus de résistances bactériennes.",
+   "2": "Refus sec : l'information est juste, mais sa vraie attente (être en forme lundi) est ignorée.",
+   "3": "Banalisation et jugement : elle se sent ridicule d'être venue."
+  },
+  "methode_flash": "Réponds à l'attente du patient, pas forcément à sa demande de médicament.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0019",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "informations trouvées sur Internet",
+   "explorer les craintes"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Janssens, 47 ans, arrive avec des pages imprimées : « J'ai cherché mes symptômes sur Internet, et il paraît que ça pourrait être une sclérose en plaques. » Il a des fourmillements dans la main droite depuis une semaine. Tu trouves que certains des sites qu'il a consultés sont peu fiables, mais tu ne l'as pas encore examiné. Il semble très inquiet.",
+  "propositions": [
+   "« Internet, c'est le meilleur moyen de se faire peur. Laissez ça aux médecins. »",
+   "« Vous avez cherché à comprendre. Qu'avez-vous lu qui vous inquiète le plus ? »",
+   "« Rassurez-vous, ce n'est certainement pas une sclérose en plaques. »",
+   "« Posez vos feuilles, on va faire comme si vous n'aviez rien lu. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les recherches du patient montrent ce qu'il craint : c'est une porte d'entrée vers ses inquiétudes.",
+   "On les accueille sans juger, on explore ce qui l'inquiète, puis on examine et on corrige les informations fausses.",
+   "Conclusion : lui demander ce qu'il a lu qui l'inquiète le plus."
+  ],
+  "pourquoi": {
+   "0": "Paternalisme : tu dévalorises sa démarche et il n'osera plus parler de ses recherches.",
+   "2": "Rassurance prématurée : tu ne l'as pas encore examiné et tu ne peux pas l'affirmer.",
+   "3": "Tu ignores ses préoccupations : sa peur restera là, même après la consultation."
+  },
+  "methode_flash": "Les recherches du patient révèlent ses craintes : accueille-les sans les juger.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0020",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "erreur médicale",
+   "honnêteté et excuses"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin assistant en chirurgie. M. Lemaire, 55 ans, opéré hier, a reçu par erreur une double dose d'antidouleur à cause d'une confusion de prescription. Il a été très somnolent pendant quelques heures, la surveillance a été renforcée et il va bien maintenant. Il te demande : « Je ne comprends pas, pourquoi est-ce que j'ai dormi toute la journée hier ? »",
+  "propositions": [
+   "« C'est fréquent après une anesthésie générale, il n'y a rien de particulier à signaler. »",
+   "« Une erreur de dose a été commise ; nous vous présentons nos excuses. Je vous explique. »",
+   "« L'infirmière de nuit s'est trompée de dose, il faudra voir directement avec elle. »",
+   "« Vous allez bien maintenant, c'est le principal, n'y pensons plus. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Après une erreur médicale, le patient a droit à une information honnête : ce qui s'est passé, les conséquences, la surveillance, et ce qui sera fait pour éviter que cela se reproduise.",
+   "On présente des excuses au nom de l'équipe, sans accuser un collègue et sans minimiser.",
+   "Conclusion : reconnaître l'erreur de dose, s'excuser et expliquer."
+  ],
+  "pourquoi": {
+   "0": "Mensonge par dissimulation : le patient a droit à la vérité, et la découvrir plus tard détruirait la confiance.",
+   "2": "Tu désignes un coupable au lieu d'assumer au nom de l'équipe ; l'erreur venait d'ailleurs de la prescription.",
+   "3": "Banalisation et évitement : il pose une question précise et mérite une réponse honnête."
+  },
+  "methode_flash": "Erreur médicale : les faits, des excuses, les suites ; ni dissimulation ni bouc émissaire.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0021",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "demande de la famille de cacher le diagnostic",
+   "droit à l'information"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Benali, 74 ans, parfaitement lucide, vient d'avoir une biopsie qui confirme un cancer de l'estomac. Avant que tu le voies, son fils t'arrête dans le couloir : « Surtout, ne lui dites pas que c'est un cancer. Chez nous, on ne dit pas ce mot à un père, ça le tuerait. » Il est sincèrement inquiet pour son père. Tu n'as encore rien dit au patient.",
+  "propositions": [
+   "Écouter les craintes du fils, puis demander à M. Benali ce qu'il veut savoir et qui informer.",
+   "Promettre au fils de ne rien dire, et parler au patient seulement d'une « petite inflammation ».",
+   "Dire au fils que la loi t'oblige à tout annoncer en détail à son père, dès aujourd'hui, sans exception.",
+   "Annoncer le diagnostic à toute la famille réunie pour que le fils ne puisse plus s'y opposer."
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'information médicale appartient au patient : ce n'est pas à la famille de décider de ce qu'il saura.",
+   "On écoute la peur du fils (elle est sincère et culturelle), puis on demande au patient lui-même ce qu'il veut savoir et avec qui il veut partager l'information.",
+   "Conclusion : écouter le fils, puis laisser M. Benali dire ce qu'il souhaite savoir."
+  ],
+  "pourquoi": {
+   "1": "Mensonge au patient : il a droit à l'information sur sa santé, et on ne peut pas décider de son traitement sans lui.",
+   "2": "Réponse rigide : elle ignore les craintes du fils et le fait que le patient peut, lui, choisir de ne pas tout savoir.",
+   "3": "Le patient doit être informé en premier et choisir qui partage l'information : c'est une atteinte au secret."
+  },
+  "methode_flash": "L'information appartient au patient : c'est lui qui dit ce qu'il veut savoir et qui peut savoir.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0022",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "secret professionnel",
+   "demande d'un employeur"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Le directeur de l'entreprise de Mme Garcia, 38 ans, te téléphone : « Elle est en arrêt maladie depuis trois semaines. J'ai besoin de savoir ce qu'elle a exactement, pour organiser son remplacement. » Il se montre courtois mais insistant. Mme Garcia ne t'a donné aucune autorisation de parler de sa santé à qui que ce soit. Il précise qu'il a déjà appelé deux fois cette semaine.",
+  "propositions": [
+   "« Je peux seulement vous dire que c'est psychologique, rien de grave. »",
+   "« Le secret médical m'interdit de vous dire quoi que ce soit sur sa santé. »",
+   "« Envoyez-moi votre demande par écrit et je verrai ce que je peux dire. »",
+   "« Elle reprendra dans deux semaines, mais ne dites pas que je vous l'ai dit. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le secret médical protège tout ce que le médecin apprend sur la santé du patient, y compris le diagnostic et la durée prévue de l'arrêt.",
+   "Il s'applique aussi face à l'employeur ; seul le patient peut donner lui-même les informations qu'il souhaite.",
+   "Conclusion : on ne donne aucune information sur sa santé."
+  ],
+  "pourquoi": {
+   "0": "Même une information partielle est une violation du secret médical.",
+   "2": "Tu laisses croire qu'une réponse est possible : une demande écrite ne lève pas le secret.",
+   "3": "Violation du secret : même la durée probable de l'arrêt concerne sa santé."
+  },
+  "methode_flash": "Le secret médical vaut face à l'employeur, la famille et les amis, sauf accord du patient ou exception légale.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0023",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "secret professionnel",
+   "secret partagé"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Une chanteuse connue est hospitalisée dans ton service. À la cafétéria, une infirmière d'un autre service, qui ne la soigne pas, te demande à voix basse : « Alors, c'est vrai qu'elle est chez vous ? Elle a quoi ? Je ne le répéterai à personne, promis. » Plusieurs personnes sont assises à la table voisine et la conversation pourrait être entendue. Tu connais bien cette collègue et tu l'apprécies.",
+  "propositions": [
+   "« Je ne peux pas en parler : tu ne la soignes pas, c'est couvert par le secret. »",
+   "« Je te dis juste que c'est pour son cœur, mais surtout tu gardes ça pour toi. »",
+   "« Pas ici, il y a du monde ; je t'expliquerai tout au vestiaire. »",
+   "« Entre soignants, on peut en parler, mais surtout ne le mets pas sur les réseaux. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le secret professionnel s'applique aussi entre soignants : seuls ceux qui participent aux soins du patient peuvent partager les informations utiles à ces soins.",
+   "Même confirmer que la personne est hospitalisée dans le service est déjà une information protégée.",
+   "Conclusion : refuser d'en parler, en rappelant qu'elle ne la soigne pas."
+  ],
+  "pourquoi": {
+   "1": "Violation du secret, même « en confiance » : ta collègue ne participe pas à ses soins.",
+   "2": "Le problème n'est pas le lieu : la collègue n'a pas à connaître ces informations, nulle part.",
+   "3": "Faux : le secret ne se partage qu'entre soignants qui participent aux soins, et seulement pour ce qui est utile."
+  },
+  "methode_flash": "Le secret ne se partage qu'avec les soignants qui participent aux soins, et seulement pour ce qui est utile.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0024",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "patient anxieux",
+   "consentement au geste",
+   "soins dentaires"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es dentiste. Lucas, 24 ans, vient pour une carie et te prévient d'emblée : « J'ai très peur du dentiste, la dernière fois on m'a fait mal sans prévenir. » Il agrippe les accoudoirs du fauteuil et respire vite. Tu dois lui faire une anesthésie locale, puis soigner la dent, ce qui prendra une vingtaine de minutes. C'est sa première visite à ton cabinet.",
+  "propositions": [
+   "Faire l'anesthésie très vite, sans en parler, pour qu'il n'ait pas le temps d'avoir peur.",
+   "Lui dire qu'à son âge il serait temps de surmonter cette peur un peu exagérée.",
+   "Annoncer chaque geste avant de le faire et convenir avec lui d'un signe pour arrêter.",
+   "Lui promettre qu'il ne sentira absolument rien pendant tout le soin."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un patient anxieux a besoin de prévisibilité et de contrôle : annoncer chaque geste avant de le faire lui permet de s'y préparer.",
+   "Le signe d'arrêt lui rend du pouvoir sur la situation et respecte son consentement tout au long du soin.",
+   "Conclusion : annoncer chaque geste et convenir d'un signe pour arrêter."
+  ],
+  "pourquoi": {
+   "0": "Tu reproduis exactement ce qui l'a traumatisé (un geste sans prévenir) et tu agis sans son accord.",
+   "1": "Jugement et minimisation : sa peur vient d'une mauvaise expérience réelle.",
+   "3": "Promesse impossible à garantir : s'il a mal, il perdra confiance en toi."
+  },
+  "methode_flash": "Patient anxieux : annoncer avant d'agir et lui rendre du contrôle (signe d'arrêt).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0025",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "consentement éclairé",
+   "information avant une intervention"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "La veille d'une opération du genou, Mme Peeters, 66 ans, te tend le formulaire de consentement déjà signé : « Je n'ai pas lu, c'est trop long, je vous fais confiance. » Le formulaire décrit l'intervention, ses risques principaux (infection, phlébite, raideur) et les autres options possibles. Tu as un quart d'heure devant toi avant ton prochain patient. Elle a l'air sereine et pressée d'en finir.",
+  "propositions": [
+   "Ranger le formulaire : sa signature suffit pour que son consentement soit juridiquement valable.",
+   "Refuser de l'opérer tant qu'elle n'aura pas lu seule, et en entier, chaque page du document.",
+   "Lui expliquer simplement l'intervention, ses principaux risques et les autres options possibles.",
+   "Lui lire à voix haute tout le formulaire, mot pour mot, sans commentaire."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le consentement éclairé suppose une information claire, adaptée et comprise : la signature n'en est que la trace.",
+   "On respecte sa confiance, mais on lui donne l'essentiel oralement (intervention, risques principaux, autres options) et on vérifie qu'elle a compris.",
+   "Conclusion : lui expliquer simplement l'intervention, les risques et les autres options."
+  ],
+  "pourquoi": {
+   "0": "Une signature ne prouve pas que la patiente a compris : le consentement éclairé repose sur l'information reçue.",
+   "1": "Rigide : c'est au médecin d'informer oralement et de façon adaptée, le document n'est qu'un support.",
+   "3": "La lecture brute n'est pas adaptée à la patiente et ne vérifie pas sa compréhension."
+  },
+  "methode_flash": "Consentement éclairé = information claire et comprise, pas une simple signature.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0026",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "clôture de l'entretien",
+   "plainte de dernière minute"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "La consultation de M. Simon, 59 ans, pour un renouvellement d'ordonnance se termine. Tu as fait le résumé et tu te lèves. La main sur la poignée de la porte, il ajoute : « Ah, au fait, j'ai parfois une douleur dans la poitrine quand je monte les escaliers, mais ce n'est sûrement rien. » Ton patient suivant attend déjà depuis dix minutes.",
+  "propositions": [
+   "« Notez-le bien et parlez-m'en à la prochaine consultation, dans trois mois. »",
+   "« Vous avez raison, à votre âge c'est sûrement de la fatigue. »",
+   "« C'est important, rasseyez-vous, je préfère qu'on en parle maintenant. »",
+   "« Il fallait le dire au début, maintenant je n'ai plus le temps. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une plainte dite « sur le pas de la porte » est souvent la vraie raison de la visite, que le patient n'osait pas aborder.",
+   "Ici, une douleur dans la poitrine à l'effort doit être évaluée sans attendre ; pour éviter ce scénario, on demande « Y a-t-il autre chose ? » dès le début.",
+   "Conclusion : le faire rasseoir et en parler maintenant."
+  ],
+  "pourquoi": {
+   "0": "Une douleur thoracique à l'effort peut être le signe d'une maladie du cœur : on ne la reporte pas de trois mois.",
+   "1": "Banalisation : tu reprends sa minimisation au lieu d'évaluer un symptôme potentiellement grave.",
+   "3": "Reproche : il hésitait sans doute à en parler, et le symptôme reste à évaluer."
+  },
+  "methode_flash": "Demande « Y a-t-il autre chose ? » dès le début ; une plainte de dernière minute peut être la plus importante.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0027",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "communication non verbale",
+   "discordance verbal / non verbal"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Van Damme, 50 ans, vient pour un contrôle de tension. Quand tu lui demandes comment elle va, elle répond : « Ça va, ça va. » Mais sa voix tremble, ses yeux se remplissent de larmes et elle triture son mouchoir. Sa tension est un peu plus élevée que d'habitude. Elle n'a rien dit d'autre depuis le début de la consultation. Elle évite ton regard.",
+  "propositions": [
+   "« Très bien, alors passons à la prise de tension. »",
+   "« Vous me dites que ça va, mais j'ai l'impression que quelque chose vous touche. »",
+   "« Allons, ne pleurez pas, ce n'est qu'une tension un peu plus haute que d'habitude. »",
+   "« Vous êtes sûrement stressée par le travail en ce moment, comme tout le monde. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Quand les mots et le corps disent deux choses différentes, le non-verbal est souvent le plus fiable.",
+   "On nomme doucement l'écart, sans interpréter, et on laisse la patiente libre d'en parler.",
+   "Conclusion : « Vous me dites que ça va, mais j'ai l'impression que quelque chose vous touche »."
+  ],
+  "pourquoi": {
+   "0": "Tu ignores tous les signes non verbaux : elle repartira avec ce qui la préoccupe.",
+   "2": "Tu interdis l'émotion et tu supposes à tort qu'elle pleure à cause de la tension.",
+   "3": "Interprétation et généralisation : tu proposes ta propre explication au lieu de la laisser dire la sienne."
+  },
+  "methode_flash": "Quand les mots et le corps se contredisent, nomme doucement l'écart sans interpréter.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0028",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "question ouverte",
+   "question fermée"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un patient consulte pour un mal de dos. Parmi ces questions, laquelle est une question <b>ouverte</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "« La douleur descend-elle dans la jambe ? »",
+   "« Comment décririez-vous cette douleur ? »",
+   "« Avez-vous mal plutôt le matin ou le soir ? »",
+   "« Vous avez soulevé quelque chose de lourd, non ? »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Une question ouverte laisse le patient choisir les mots et le contenu de sa réponse.",
+   "Les questions à réponse oui/non, à choix imposé ou suggestives sont fermées.",
+   "Conclusion : « Comment décririez-vous cette douleur ? » est la seule question ouverte."
+  ],
+  "pourquoi": {
+   "0": "Question fermée : on y répond par oui ou par non.",
+   "2": "Question à choix imposé : le patient doit choisir entre deux réponses proposées, c'est une question fermée.",
+   "3": "Question suggestive : elle contient la réponse attendue."
+  },
+  "methode_flash": "Ouverte : le patient choisit sa réponse ; fermée : oui/non ou choix imposé.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0029",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "question multiple",
+   "question suggestive"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une étudiante demande à un patient qui a de la fièvre : « Vous toussez, vous avez des frissons, et vous ne fumez pas, hein ? » Quel est le principal défaut de cette question ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle est trop ouverte et laisse le patient parler de tout et de n'importe quoi.",
+   "Elle regroupe plusieurs questions et suggère les réponses attendues.",
+   "Elle aborde le tabac, sujet qu'un soignant doit éviter.",
+   "Elle utilise un vocabulaire trop technique pour un patient."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Cette phrase contient trois questions à la fois : le patient ne répondra qu'à une partie.",
+   "Le « hein ? » final suggère la réponse attendue (« non, je ne fume pas »), ce qui fausse l'information.",
+   "Conclusion : le défaut est le regroupement de questions et leur caractère suggestif."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : elle est fermée et oriente fortement les réponses.",
+   "2": "Le tabac fait partie de l'anamnèse normale ; le problème est la forme, pas le sujet.",
+   "3": "Aucun mot technique ici : « tousser » et « frissons » sont des mots courants."
+  },
+  "methode_flash": "Une question à la fois, sans suggérer la réponse.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0030",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "décision partagée",
+   "valeurs du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle démarche est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Wouters, 68 ans, a une arthrose de la hanche. Deux options sont raisonnables : continuer les antidouleurs et la kinésithérapie, ou envisager une prothèse. Chacune a des avantages et des inconvénients, et aucune n'est clairement meilleure pour lui. Il te dit : « Moi, je veux surtout pouvoir continuer à garder mes petits-enfants le mercredi. » Il n'a pas d'avis tranché sur l'opération.",
+  "propositions": [
+   "Choisir à sa place l'option que tu juges la meilleure, pour lui éviter d'avoir à trancher tout seul.",
+   "Lui présenter la liste des options et le laisser décider seul, sans jamais donner ton propre avis.",
+   "Présenter les options et leurs risques, les relier à ce qui compte pour lui, puis décider ensemble.",
+   "L'orienter d'emblée vers la prothèse, puisque c'est l'option la plus moderne et la plus définitive."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Quand plusieurs options sont raisonnables, on pratique la décision partagée : le médecin apporte les données, le patient ses valeurs et ses priorités.",
+   "Ici, son objectif concret (garder ses petits-enfants) aide à comparer les options ; la décision se prend ensemble.",
+   "Conclusion : présenter les options, les relier à ce qui compte pour lui, puis décider ensemble."
+  ],
+  "pourquoi": {
+   "0": "Paternalisme : la décision le concerne et dépend de ses priorités, pas seulement de ton avis.",
+   "1": "Abandon : la décision partagée inclut l'expertise du médecin ; il ne doit pas choisir seul sans repères.",
+   "3": "Biais : « moderne » ne veut pas dire meilleur pour lui ; tu ne tiens pas compte de ses valeurs."
+  },
+  "methode_flash": "Décision partagée : données du médecin + valeurs du patient = choix commun.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0031",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "entretien motivationnel",
+   "ambivalence",
+   "tabac"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Karim, 42 ans, fume un paquet par jour. Il te dit : « Je sais que je devrais arrêter, ma fille me le demande tout le temps… mais la cigarette, c'est mon seul moment de calme dans la journée. » Il ne t'a pas demandé d'aide pour arrêter, mais il en parle spontanément pendant une consultation pour une entorse du poignet. Il a l'air sincère et un peu fatigué.",
+  "propositions": [
+   "« Vous savez bien que le tabac donne des cancers : il faut absolument arrêter maintenant. »",
+   "« Je vous prescris des patchs, et vous commencez lundi. »",
+   "« Un seul paquet par jour, ce n'est pas énorme, vous avez encore le temps d'y penser. »",
+   "« D'un côté, vous voulez arrêter pour votre fille ; de l'autre, la cigarette vous calme. »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le patient exprime une ambivalence : il veut et ne veut pas arrêter en même temps.",
+   "Dans l'entretien motivationnel, on reflète les deux côtés sans juger ; c'est le patient qui formule ses propres raisons de changer.",
+   "Conclusion : refléter les deux côtés de son ambivalence."
+  ],
+  "pourquoi": {
+   "0": "Sermon : face à l'ambivalence, insister sur les risques provoque souvent la résistance.",
+   "1": "Solution non demandée : il n'a pas décidé d'arrêter, tu décides à sa place.",
+   "2": "Banalisation : un paquet par jour est une consommation importante."
+  },
+  "methode_flash": "Face à l'ambivalence, reflète les deux côtés : c'est le patient qui trouve ses raisons de changer.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0032",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "sujet sensible",
+   "demander la permission"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Lejeune, 45 ans, consulte pour une entorse de la cheville. Son indice de masse corporelle est de 36. Tu penses qu'il serait utile de parler un jour de son poids, en lien avec sa tension un peu élevée, mais elle n'aborde pas le sujet. La consultation sur l'entorse est terminée et il vous reste un peu de temps. Elle ne t'a jamais parlé de son poids.",
+  "propositions": [
+   "« Seriez-vous d'accord pour qu'on parle un moment de votre tension et de votre poids ? »",
+   "« Votre entorse vient sûrement de votre poids : il faudrait vraiment penser à un régime. »",
+   "« Vous ne pensez pas qu'il serait grand temps de vous reprendre un peu en main ? »",
+   "Ne jamais aborder le poids avec elle, car c'est un sujet trop sensible."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un sujet sensible que le patient n'a pas amené peut être abordé, mais en demandant d'abord sa permission.",
+   "La demande respecte son autonomie et rend l'échange possible sans jugement ; si elle refuse, on pourra y revenir plus tard.",
+   "Conclusion : lui demander si elle est d'accord pour parler de sa tension et de son poids."
+  ],
+  "pourquoi": {
+   "1": "Lien hâtif et conseil non demandé : elle se sent jugée et risque de ne plus revenir.",
+   "2": "Jugement moralisateur : le poids est présenté comme un manque de volonté.",
+   "3": "Évitement : tu la prives d'une information utile pour sa santé (sa tension)."
+  },
+  "methode_flash": "Sujet sensible non demandé : demande la permission avant d'en parler.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0033",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "consommation d'alcool",
+   "question non jugeante"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle question est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Dubois, 52 ans, a des analyses du foie perturbées. Quand tu abordes sa consommation d'alcool, elle se raidit : « Je bois comme tout le monde, un verre ou deux le soir, pas plus. » Tu as besoin d'une information plus précise pour comprendre ses résultats, mais tu ne veux pas qu'elle se ferme ou qu'elle se sente accusée. Elle a l'air pressée de changer de sujet.",
+  "propositions": [
+   "« Soyez honnête avec moi, s'il vous plaît : vous buvez sûrement plus que ça, non ? »",
+   "« Vous savez quand même que l'alcool abîme le foie, n'est-ce pas ? »",
+   "« Pouvez-vous me décrire une semaine habituelle : quels jours, quelles boissons ? »",
+   "« Pourquoi est-ce que vous avez besoin de boire un verre tous les soirs ? »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Sur un sujet délicat, on obtient plus d'informations avec une question ouverte, concrète et neutre.",
+   "Décrire une semaine type aide la patiente à préciser sans se sentir accusée.",
+   "Conclusion : lui demander de décrire une semaine habituelle."
+  ],
+  "pourquoi": {
+   "0": "Accusation à peine voilée : elle se sentira traitée de menteuse et se fermera.",
+   "1": "Sermon sous forme de question fermée : aucune information nouvelle, et elle se sent jugée.",
+   "3": "Le « pourquoi » sonne comme un reproche et l'oblige à se justifier."
+  },
+  "methode_flash": "Sujet délicat : question ouverte, concrète, neutre ; évite « pourquoi » et les accusations.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0034",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "adhésion au traitement",
+   "attitude non jugeante"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Nguyen, 66 ans, diabétique, revient avec une glycémie mal équilibrée. En discutant, il admet qu'il ne prend son médicament du soir qu'une fois sur deux. Il semble gêné et s'attend visiblement à se faire gronder. Il travaille encore à temps partiel dans le restaurant de sa fille, souvent jusque tard le soir. Il a peur de ta réaction et baisse les yeux en parlant.",
+  "propositions": [
+   "« Si vous ne prenez pas votre traitement, ce n'est vraiment pas la peine de venir. »",
+   "« Ce n'est pas grave, l'important est de prendre celui du matin. »",
+   "« Je double la dose du matin, comme ça le problème est réglé. »",
+   "« Merci de me le dire. Qu'est-ce qui rend la prise du soir difficile pour vous ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un patient qui avoue ne pas suivre son traitement fait preuve d'honnêteté : on le remercie pour qu'il continue à le faire.",
+   "On cherche ensuite les obstacles concrets (horaires, oublis, effets indésirables) pour trouver une solution avec lui.",
+   "Conclusion : le remercier et lui demander ce qui rend la prise du soir difficile."
+  ],
+  "pourquoi": {
+   "0": "Menace et rupture : il n'osera plus dire la vérité.",
+   "1": "Banalisation et information fausse : la dose du soir compte pour l'équilibre.",
+   "2": "Solution décidée sans comprendre l'obstacle, et potentiellement dangereuse."
+  },
+  "methode_flash": "Une mauvaise observance s'explore sans reproche : cherche les obstacles concrets.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0035",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "enfant patient",
+   "explication adaptée à l'âge"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Emma, 6 ans, est amenée par son père pour une douleur à l'oreille. Elle se cache derrière lui et regarde ton otoscope avec méfiance. Tu dois examiner son oreille. Le père propose : « Je la tiens et vous faites vite, elle ne se laissera pas faire de toute façon. » Rien ne presse : l'enfant n'est pas en détresse. Elle tient fort la main de son père.",
+  "propositions": [
+   "Accepter la proposition du père et examiner rapidement l'oreille pendant qu'il la tient.",
+   "Expliquer l'examen seulement au père, puisque c'est lui qui décide.",
+   "Lui dire que les grandes filles courageuses ne pleurent jamais quand elles vont chez le docteur.",
+   "Te mettre à sa hauteur, lui montrer l'instrument et lui expliquer simplement ce que tu vas faire."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un enfant a droit à une explication adaptée à son âge avant un geste, même simple.",
+   "Se mettre à sa hauteur, lui montrer l'objet (par exemple sur la main ou sur l'oreille du parent) diminue la peur et facilite l'examen.",
+   "Conclusion : lui expliquer avec des mots d'enfant avant d'examiner."
+  ],
+  "pourquoi": {
+   "0": "Contention d'emblée, sans explication : l'enfant aura peur, et les prochains examens seront plus difficiles.",
+   "1": "Tu exclus l'enfant : même à 6 ans, elle a droit à une explication à sa mesure.",
+   "2": "Injonction qui nie sa peur et la culpabilise si elle pleure."
+  },
+  "methode_flash": "Un enfant aussi a droit à une explication à sa mesure avant un geste.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0036",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "surcharge d'informations",
+   "informer par petites parties"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu expliques à M. Rousseau, 57 ans, qu'il a fait un petit accident vasculaire cérébral. Tu enchaînes sur les causes, les examens, les quatre nouveaux médicaments et les changements d'habitudes de vie. Au bout de quelques minutes, il te coupe : « Excusez-moi, docteur, je ne suis plus. Ça fait beaucoup d'un coup. » Il a l'air perdu et fatigué. Sa femme, assise à côté de lui, ne dit rien.",
+  "propositions": [
+   "T'arrêter, lui demander ce qu'il a retenu, puis reprendre l'essentiel par petites parties.",
+   "Terminer rapidement tes explications, puis lui remettre un résumé écrit de tout ce que tu as dit.",
+   "Reprendre depuis le début toutes tes explications, mais en parlant plus lentement.",
+   "Lui dire que c'est normal et que sa femme comprendra pour lui."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un patient ne retient qu'une petite partie de ce qu'on lui dit, surtout après une nouvelle inquiétante.",
+   "On donne l'information par petites parties, en vérifiant la compréhension entre chacune, et on garde le reste pour plus tard ou on l'écrit en complément.",
+   "Conclusion : s'arrêter, demander ce qu'il a retenu et reprendre l'essentiel par petites parties."
+  ],
+  "pourquoi": {
+   "1": "Tu continues à le surcharger : ce qui est dit après « je ne suis plus » n'est pas retenu.",
+   "2": "Plus lent, mais toujours trop d'informations à la fois.",
+   "3": "Paternalisme : il est capable de comprendre si l'on adapte la quantité d'informations."
+  },
+  "methode_flash": "Informe par petites parties et vérifie entre chacune : trois messages compris valent mieux que dix oubliés.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0037",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "incertitude",
+   "honnêteté"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Sofia, 30 ans, a des maux de tête et des troubles de la vue depuis deux semaines. Ton examen est normal, mais tu as demandé une IRM pour exclure une cause rare. Elle te demande : « Franchement, vous pensez que c'est grave ? » Tu ne peux pas encore répondre avec certitude : la plupart des causes possibles sont bénignes, mais il faut le confirmer.",
+  "propositions": [
+   "« Je ne peux pas encore l'affirmer. C'est souvent bénin, et l'IRM nous aidera à en être sûrs. »",
+   "« Non, ce n'est sûrement rien du tout : l'IRM n'est qu'une simple formalité. »",
+   "« En médecine, on ne peut jamais savoir : il faut toujours se préparer à tout. »",
+   "« Ne me posez pas de questions tant que nous n'avons pas les résultats de l'IRM. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Face à l'incertitude, on dit honnêtement ce que l'on sait, ce que l'on ne sait pas encore et comment on va le savoir.",
+   "Cela rassure sans mentir et garde la confiance, quel que soit le résultat.",
+   "Conclusion : « Je ne peux pas encore l'affirmer. C'est souvent bénin… »."
+  ],
+  "pourquoi": {
+   "1": "Fausse certitude : si l'IRM montre quelque chose, la confiance sera perdue ; et une IRM utile n'est pas une formalité.",
+   "2": "Réponse vague et angoissante, qui ne dit pas ce que tu sais déjà (la plupart des causes sont bénignes).",
+   "3": "Fermeture : elle reste seule avec son inquiétude jusqu'au résultat."
+  },
+  "methode_flash": "Incertitude : ce que tu sais, ce que tu ne sais pas encore, et comment vous allez le savoir.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0038",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "rassurance prématurée",
+   "attente d'un résultat"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Martin, 48 ans, attend les résultats d'une biopsie de la thyroïde, prévus dans une semaine. Très anxieuse, elle te demande à la fin de la consultation : « Vous pensez que ce sera bon ? » Tu n'as aucun élément pour prédire le résultat, dans un sens ou dans l'autre. Elle dit qu'elle dort mal depuis le prélèvement. Elle est venue seule. Aucun autre rendez-vous n'est prévu avant le résultat.",
+  "propositions": [
+   "« Mais oui, ne vous inquiétez pas, ce sera bon, comme dans la plupart des cas. »",
+   "« L'attente est dure, je le comprends. Je vous appelle dès que j'ai le résultat. »",
+   "« Il ne sert à rien de vous inquiéter, ça ne changera pas le résultat. »",
+   "« Je préfère qu'on n'en parle pas tant que je n'ai pas les résultats. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "« Ne vous inquiétez pas » ne calme pas une personne anxieuse et engage le soignant sur un résultat inconnu.",
+   "On reconnaît la difficulté de l'attente et on donne un repère concret (quand et comment elle aura la réponse).",
+   "Conclusion : valider l'émotion et promettre de l'appeler dès réception du résultat."
+  ],
+  "pourquoi": {
+   "0": "Rassurance prématurée : tu n'en sais rien, et si le résultat est mauvais, elle ne te fera plus confiance.",
+   "2": "Argument logique qui nie l'émotion : elle se sentira incomprise.",
+   "3": "Évitement : son angoisse et ses nuits difficiles ne sont pas prises en compte."
+  },
+  "methode_flash": "« Ne vous inquiétez pas » n'apaise pas : reconnais l'attente et donne un repère concret.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0039",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "question personnelle au soignant",
+   "limites de la relation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Lambot, 35 ans, enceinte de son premier enfant, te demande au milieu de la consultation : « Et vous, docteur, vous avez des enfants ? Vous savez ce que c'est, une première grossesse ? » Elle semble surtout chercher à savoir si tu peux comprendre ce qu'elle vit. Tu préfères ne pas parler de ta vie privée avec tes patients. La consultation se passe bien jusque-là.",
+  "propositions": [
+   "« Ça ne vous regarde pas, madame ; revenons plutôt à votre grossesse. »",
+   "Lui raconter en détail ta propre expérience, pour qu'elle se sente davantage en confiance.",
+   "« Ma vie privée reste privée, mais vous semblez avoir des questions. Lesquelles ? »",
+   "« Pas besoin d'avoir des enfants pour être un bon médecin, vous savez. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une question personnelle cache souvent un besoin : ici, être comprise et rassurée sur sa grossesse.",
+   "On pose sa limite avec douceur et on ramène vers la préoccupation de la patiente.",
+   "Conclusion : garder sa vie privée et lui demander quelles questions elle se pose."
+  ],
+  "pourquoi": {
+   "0": "Réponse sèche : la limite est posée, mais elle se sent rejetée et n'osera plus poser ses questions.",
+   "1": "Tu centres l'échange sur toi et tu dépasses le cadre que tu voulais garder.",
+   "3": "Réponse défensive : tu entends un doute sur ta compétence au lieu de son besoin d'être comprise."
+  },
+  "methode_flash": "Question personnelle : pose ta limite avec douceur et reviens à la préoccupation du patient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0040",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "crise d'angoisse",
+   "urgence",
+   "communication en situation de crise"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Aux urgences, Laura, 26 ans, est assise sur un brancard. Elle respire très vite, se tient la poitrine et répète : « Je vais mourir, mon cœur va lâcher ! » L'électrocardiogramme et les premiers examens viennent de revenir normaux. Le médecin pense à une crise d'angoisse et te demande de rester avec elle. Autour de vous, le bruit et les allées et venues l'agitent davantage.",
+  "propositions": [
+   "Lui dire fermement qu'elle n'a rien et qu'elle occupe un lit pour rien ce soir.",
+   "Rester près d'elle, parler calmement par phrases courtes et respirer lentement avec elle.",
+   "Lui expliquer en détail le mécanisme d'une crise d'angoisse et toutes ses causes possibles.",
+   "La laisser seule le temps qu'elle se calme, pour ne pas entretenir la crise."
+  ],
+  "bonne": 1,
+  "correction": [
+   "En situation de crise, le patient n'assimile que peu d'informations : il a besoin d'une présence calme et de consignes simples.",
+   "Respirer lentement avec elle l'aide à reprendre le contrôle ; les explications viendront quand la crise sera passée.",
+   "Conclusion : rester près d'elle, parler calmement et l'aider à ralentir sa respiration."
+  ],
+  "pourquoi": {
+   "0": "Jugement : sa peur est réelle, et se sentir rejetée aggrave l'angoisse.",
+   "2": "Pendant la crise, elle ne peut pas suivre une longue explication ; on la donnera après.",
+   "3": "Abandon : la présence calme d'un soignant aide à faire baisser l'angoisse."
+  },
+  "methode_flash": "En situation de crise : présence, voix calme, consignes courtes et concrètes.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0041",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "famille qui demande des informations",
+   "accord du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Gilles, 45 ans, est arrivé aux urgences après un malaise ; il est conscient et peut parler. Son frère surgit au poste de soins, très agité : « Je veux savoir tout de suite ce qu'il a ! Je suis son frère, j'ai le droit ! » Le patient ne t'a encore rien dit sur les personnes qu'il souhaite voir informées. Deux autres patients attendent dans le couloir.",
+  "propositions": [
+   "« Je comprends votre inquiétude. Je vais demander à votre frère ce que je peux vous dire. »",
+   "« Il a fait un malaise cardiaque, il est en observation, mais je ne peux pas en dire plus. »",
+   "« Je n'ai rien à vous dire, monsieur, et vous devez sortir du poste de soins. »",
+   "« Calmez-vous d'abord, sinon j'appelle tout de suite la sécurité. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un patient conscient et capable décide lui-même des informations que sa famille peut recevoir.",
+   "On reconnaît l'inquiétude du proche, puis on demande l'accord du patient avant de dire quoi que ce soit.",
+   "Conclusion : accueillir l'inquiétude du frère et demander au patient ce qu'il accepte que l'on partage."
+  ],
+  "pourquoi": {
+   "1": "Tu donnes déjà une information médicale sans l'accord du patient, qui est capable de décider.",
+   "2": "Le secret est respecté, mais l'inquiétude du frère est ignorée : la tension va monter.",
+   "3": "Menace d'emblée, sans reconnaître son inquiétude."
+  },
+  "methode_flash": "Patient conscient : c'est lui qui décide de ce que sa famille peut savoir.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0042",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "difficulté de lecture",
+   "adapter l'information"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Da Silva, 60 ans, diabétique, doit apprendre à surveiller et soigner ses pieds. Tu lui tends une fiche de conseils. Elle la plie aussitôt et la range dans son sac : « Je lirai ça à la maison, j'ai oublié mes lunettes. » Ce n'est pas la première fois qu'elle évite de lire devant toi, et c'est sa voisine qui remplit ses papiers.",
+  "propositions": [
+   "Lui expliquer les conseils oralement, avec des mots simples et des gestes, puis vérifier.",
+   "Lui demander devant l'assistante si elle sait lire, afin d'adapter les documents remis.",
+   "Insister pour qu'elle lise la fiche tout de suite, en lui prêtant tes propres lunettes de lecture.",
+   "Ne rien changer : la fiche est complète, et elle la lira tranquillement chez elle."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Plusieurs indices font penser à une difficulté de lecture, que les patients cachent souvent par honte.",
+   "On passe par l'oral, la démonstration et la vérification, sans mettre la personne en difficulté ; on peut aussi proposer des pictogrammes.",
+   "Conclusion : expliquer oralement, montrer les gestes et vérifier."
+  ],
+  "pourquoi": {
+   "1": "Question humiliante posée devant une autre personne : elle risque de nier et de se sentir honteuse.",
+   "2": "Tu la mets en échec : si elle ne sait pas lire, elle se sentira piégée.",
+   "3": "Tu ignores des indices clairs : elle repartira sans les consignes utiles."
+  },
+  "methode_flash": "Doute sur la lecture : oral, gestes et vérification, sans mettre la personne en difficulté.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0043",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "violences conjugales",
+   "entretien seul",
+   "accompagnant envahissant"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Rahimi, 29 ans, consulte pour une grande fatigue. Son mari l'accompagne et répond à toutes les questions à sa place, en lui coupant la parole. Elle garde les yeux baissés. Tu remarques un hématome sur son avant-bras, qu'elle cache avec sa manche. Tu ne veux ni accuser le mari sans preuve ni passer à côté d'une situation de danger.",
+  "propositions": [
+   "Prévoir un moment seule avec elle, présenté comme habituel, et lui poser des questions ouvertes.",
+   "Demander au mari, devant elle, s'il lui arrive d'être violent quand il se met en colère.",
+   "Continuer l'entretien avec le mari, puisqu'il semble bien connaître la situation de sa femme.",
+   "Ne rien dire : la vie de ce couple et sa culture ne te regardent pas en tant que médecin."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un accompagnant qui parle à la place de la patiente et un hématome caché sont des signes d'alerte possibles de violences.",
+   "Il faut voir la patiente seule, sous un prétexte habituel, pour lui laisser une occasion de parler, sans confronter le mari.",
+   "Conclusion : prévoir un moment seule avec elle et lui poser des questions ouvertes."
+  ],
+  "pourquoi": {
+   "1": "Confrontation qui peut la mettre en danger à la sortie, et qui n'amènera aucune réponse honnête.",
+   "2": "Tu exclus la patiente et tu passes à côté de signes d'alerte.",
+   "3": "Évitement : la culture n'explique pas un hématome caché, et la santé de la patiente te concerne."
+  },
+  "methode_flash": "Suspicion de violences : voir la personne seule, sans confronter l'accompagnant.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0044",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "plusieurs motifs de consultation",
+   "négocier les priorités"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Dupuis, 70 ans, sort une liste de sa poche dès le début de la consultation : douleurs au genou, toux, renouvellement de ses médicaments, un grain de beauté qui a changé d'aspect et des insomnies. Tu disposes de vingt minutes. Il commence à parler de son genou en détail, et il reste quatre points sur sa feuille. Il a l'air très organisé.",
+  "propositions": [
+   "Traiter les points un par un, dans l'ordre de sa liste, jusqu'à la fin du temps disponible.",
+   "Lui demander de lire toute sa liste d'abord, puis convenir avec lui des priorités du jour.",
+   "Lui dire qu'on ne voit qu'un problème par consultation et qu'il doit choisir.",
+   "Choisir toi-même le genou, puisqu'il a commencé par là."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Quand un patient a plusieurs motifs, on fait d'abord l'inventaire complet, avant d'approfondir l'un d'eux.",
+   "On négocie ensuite les priorités avec lui, en tenant compte de ce qui l'inquiète et de ce qui est médicalement urgent (ici le grain de beauté) ; le reste peut être reprogrammé.",
+   "Conclusion : faire lire toute la liste, puis fixer ensemble les priorités."
+  ],
+  "pourquoi": {
+   "0": "Le grain de beauté qui a changé, peut-être le point le plus important, risque de ne jamais être abordé.",
+   "2": "Règle rigide et unilatérale : il risque de choisir un point bénin et de taire le plus important.",
+   "3": "L'ordre de parole ne dit rien de l'importance : tu risques de passer à côté d'un problème sérieux."
+  },
+  "methode_flash": "Plusieurs plaintes : l'inventaire complet d'abord, puis les priorités ensemble.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0045",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "modèle de Calgary-Cambridge",
+   "structure de la consultation"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans le modèle de Calgary-Cambridge, dans quel ordre se suivent les grandes étapes d'une consultation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Examiner, recueillir l'information, débuter l'entretien, expliquer et planifier, clôturer.",
+   "Débuter l'entretien, expliquer et planifier, recueillir l'information, examiner, clôturer.",
+   "Débuter l'entretien, recueillir l'information, examiner, expliquer et planifier, clôturer.",
+   "Débuter l'entretien, recueillir l'information, expliquer et planifier, clôturer, examiner."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le modèle de Calgary-Cambridge décrit cinq étapes successives : débuter, recueillir l'information, examiner, expliquer et planifier, clôturer.",
+   "Deux tâches durent toute la consultation : construire la relation et structurer l'entretien.",
+   "Conclusion : débuter, recueillir, examiner, expliquer et planifier, clôturer."
+  ],
+  "pourquoi": {
+   "0": "On n'examine pas un patient avant d'avoir ouvert l'entretien et compris son motif.",
+   "1": "On ne peut pas expliquer ni planifier avant d'avoir recueilli l'information et examiné.",
+   "3": "L'examen se fait avant les explications, pas après la clôture de l'entretien."
+  },
+  "methode_flash": "Calgary-Cambridge : débuter, recueillir, examiner, expliquer-planifier, clôturer.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0046",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "résumé",
+   "techniques d'entretien"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pendant l'entretien, le médecin dit : « Je résume : vous avez de la fièvre depuis trois jours, une toux sèche, et ce qui vous inquiète, c'est votre asthme. Est-ce bien ça ? » Comment s'appelle cette technique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le résumé, qui vérifie la compréhension et structure l'entretien.",
+   "L'interprétation, qui donne au patient le sens caché de ses symptômes.",
+   "La confrontation, qui met le patient face à ses contradictions.",
+   "La question suggestive, qui oriente le patient vers une réponse attendue."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le médecin rassemble les éléments principaux (symptômes et inquiétude) et demande au patient de confirmer.",
+   "Le résumé permet au patient de corriger ou de compléter, et au médecin de structurer la suite.",
+   "Conclusion : c'est un résumé."
+  ],
+  "pourquoi": {
+   "1": "Le médecin n'ajoute aucun sens nouveau : il reprend fidèlement ce que le patient a dit.",
+   "2": "Il n'y a aucune contradiction relevée : le médecin rassemble les informations.",
+   "3": "Le médecin ne suggère pas d'élément nouveau : il demande si son résumé est correct."
+  },
+  "methode_flash": "Résume régulièrement : le patient corrige, et toi tu structures l'entretien.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0047",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "question « pourquoi »",
+   "question non jugeante"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un patient asthmatique a arrêté son traitement de fond. Quelle question permet le mieux d'en comprendre la raison sans qu'il se sente accusé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "« Pourquoi avez-vous arrêté ce traitement sans m'en parler ? »",
+   "« Vous l'avez arrêté parce qu'il ne servait à rien, c'est ça ? »",
+   "« Vous savez que c'est dangereux d'arrêter, non ? »",
+   "« Qu'est-ce qui vous a amené à arrêter ce traitement ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "« Pourquoi… » sonne souvent comme une demande de justification, surtout quand on ajoute un reproche.",
+   "« Qu'est-ce qui vous a amené à… » est une question ouverte et neutre : elle invite à raconter sans se défendre.",
+   "Conclusion : « Qu'est-ce qui vous a amené à arrêter ce traitement ? »."
+  ],
+  "pourquoi": {
+   "0": "Le « pourquoi » et le reproche (« sans m'en parler ») le mettent sur la défensive.",
+   "1": "Question suggestive : tu lui proposes une raison toute faite au lieu de le laisser dire la sienne.",
+   "2": "Sermon fermé : il n'apprend rien et ne dira pas pourquoi il a arrêté."
+  },
+  "methode_flash": "« Qu'est-ce qui… » ouvre ; « Pourquoi… » sonne souvent comme un reproche.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0048",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "second avis",
+   "droits du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es le chirurgien de M. Haddad, 64 ans, à qui tu as proposé une opération du dos. Il te dit, un peu gêné : « Je ne veux pas vous vexer, docteur, mais j'aimerais demander l'avis d'un autre chirurgien avant de décider. » Tu penses pourtant que ton indication est la bonne et que l'opération ne devrait pas trop attendre. Il a toujours suivi tes conseils jusqu'ici.",
+  "propositions": [
+   "« Si vous ne me faites pas confiance, il vaudrait peut-être mieux changer de médecin. »",
+   "« Un autre chirurgien vous dira exactement la même chose, et vous allez perdre du temps. »",
+   "« C'est votre droit, et c'est sage pour une décision importante. Je transmets votre dossier. »",
+   "« D'accord, mais dans ce cas je ne pourrai pas vous garder votre place au bloc opératoire. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Demander un second avis est un droit du patient, surtout avant une opération.",
+   "Le médecin facilite la démarche (transmission du dossier) sans le prendre comme un affront ; il peut dire honnêtement s'il y a un délai à respecter.",
+   "Conclusion : accepter, valoriser sa démarche et transmettre le dossier."
+  ],
+  "pourquoi": {
+   "0": "Réaction blessée qui transforme une démarche légitime en rupture de la relation.",
+   "1": "Tu le dissuades d'exercer un droit : il risque de décider sous pression.",
+   "3": "Pression déguisée : tu fais payer au patient sa demande de second avis."
+  },
+  "methode_flash": "Le second avis est un droit du patient : facilite-le au lieu de t'en défendre.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0049",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "pleurs du patient",
+   "accueillir l'émotion"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Pendant une consultation de suivi, M. Fontaine, 58 ans, se met soudain à pleurer en parlant de son licenciement récent. Il cache son visage dans ses mains et s'excuse : « Pardon, je ne sais pas ce qui me prend, c'est ridicule. » En dix ans de suivi, c'est la première fois que tu le vois ainsi. Il venait aujourd'hui pour ses analyses de cholestérol.",
+  "propositions": [
+   "« Allons, un homme comme vous retrouvera vite du travail. »",
+   "« Revenons au cholestérol, on reparlera de ça une autre fois. »",
+   "« Ce n'est pas ridicule. Prenez votre temps, je vous écoute. »",
+   "« Je vais vous prescrire un antidépresseur pour vous aider. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les larmes ne sont pas un problème à faire cesser : elles disent l'importance de ce que vit le patient.",
+   "On les accueille, on le déculpabilise et on lui laisse du temps ; on explorera ensuite son humeur, son sommeil et son soutien.",
+   "Conclusion : « Ce n'est pas ridicule. Prenez votre temps, je vous écoute »."
+  ],
+  "pourquoi": {
+   "0": "Rassurance non fondée et stéréotype (« un homme comme vous ») : son émotion n'est pas accueillie.",
+   "1": "Évitement : ce qui le bouleverse aujourd'hui est sans doute plus important que le cholestérol.",
+   "3": "Solution prématurée : tu n'as encore rien exploré de ce qu'il vit."
+  },
+  "methode_flash": "Les larmes ne sont pas à arrêter : laisse-leur de la place.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0050",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "droit de ne pas savoir",
+   "personne de confiance"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Hendrickx, 80 ans, parfaitement lucide, est hospitalisée pour des examens. Avant même que tu parles des résultats, elle te dit : « Docteur, je ne veux pas connaître les détails. Faites ce qu'il faut et parlez-en avec ma fille, elle s'occupera de tout. » Les résultats montrent une maladie grave, avec plusieurs choix de traitement possibles. Sa fille habite à côté et vient la voir tous les jours.",
+  "propositions": [
+   "Lui annoncer quand même tout en détail, car un patient doit toujours tout savoir sur sa santé.",
+   "Décider seul du meilleur traitement pour elle, puisqu'elle te fait entièrement confiance.",
+   "Respecter ce souhait, voir ce qu'elle veut savoir malgré tout, et noter qu'elle désigne sa fille.",
+   "Lui dire qu'elle doit s'informer elle-même, sinon tu ne pourras pas la soigner correctement."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le patient a le droit d'être informé, mais aussi le droit de ne pas savoir, s'il l'exprime clairement.",
+   "On respecte ce souhait, on vérifie jusqu'où il va (veut-elle connaître les grandes lignes ? participer aux choix ?) et on note dans le dossier la personne qu'elle désigne.",
+   "Conclusion : respecter son souhait, préciser ce qu'elle veut savoir et noter qu'elle désigne sa fille."
+  ],
+  "pourquoi": {
+   "0": "Le patient a aussi le droit de ne pas savoir : lui imposer l'information ne respecte pas sa volonté.",
+   "1": "Paternalisme : elle a désigné sa fille pour en parler, et elle peut vouloir donner son avis sur certains choix.",
+   "3": "Chantage : tu conditionnes les soins à une information qu'elle refuse."
+  },
+  "methode_flash": "Le patient a aussi le droit de ne pas savoir : respecte-le et clarifie qui sera informé.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0051",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "violences conjugales",
+   "accueillir une révélation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Pendant une consultation pour des maux de tête, Sarah, 33 ans, te confie à voix basse : « Mon compagnon me frappe quand il a bu. Mais je ne veux pas porter plainte, je ne veux pas qu'on le sache. » Elle te regarde, inquiète de ta réaction. Elle n'a pas de blessure grave aujourd'hui et ses enfants sont chez leur grand-mère. Elle a déjà annulé deux rendez-vous ce mois-ci.",
+  "propositions": [
+   "« Il faut absolument porter plainte dès aujourd'hui, sinon ça ne s'arrêtera jamais. »",
+   "« Merci de me le dire. Ce qu'il fait n'est pas acceptable. Parlons de votre sécurité. »",
+   "« Vous êtes sûre ? Il n'est pas plutôt très stressé en ce moment, avec son travail ? »",
+   "« Pourquoi est-ce que vous restez encore avec un homme pareil, après tout ça ? »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Quand une personne révèle des violences, on la croit, on la remercie et on dit clairement que la violence n'est pas acceptable.",
+   "On respecte son choix de ne pas porter plainte maintenant, et on cherche avec elle comment se protéger (plan de sécurité, ressources d'aide).",
+   "Conclusion : remercier, nommer l'inacceptable et parler de sa sécurité."
+  ],
+  "pourquoi": {
+   "0": "Pression : tu ne respectes pas son rythme ni son choix, et elle risque de ne plus en parler.",
+   "2": "Tu doutes de sa parole et tu excuses la violence : elle a l'impression de ne pas être crue.",
+   "3": "Jugement qui la culpabilise, alors qu'elle est la victime."
+  },
+  "methode_flash": "Violences : croire, nommer l'inacceptable, sans pression, et penser sécurité.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0052",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "risque suicidaire",
+   "poser la question directement"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Kevin, 19 ans, étudiant, consulte pour des insomnies. Il dit qu'il ne voit plus l'intérêt de rien depuis son échec aux examens, qu'il se sent un poids pour ses parents et qu'il a donné sa console à son petit frère « parce que moi, je n'en aurai plus besoin ». Il évite ton regard et répond par phrases courtes. Il est venu seul.",
+  "propositions": [
+   "Lui demander directement et calmement s'il pense à se suicider.",
+   "Ne pas parler du suicide, pour ne pas lui en donner l'idée.",
+   "Lui dire qu'un échec aux examens ne vaut pas d'être aussi triste.",
+   "Lui prescrire un somnifère pour ses insomnies et le revoir dans un mois."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Désespoir, sentiment d'être un poids et don d'objets personnels sont des signes d'alerte d'un risque suicidaire.",
+   "Il faut poser la question clairement : en parler soulage souvent le patient et permet d'évaluer le danger ; cela ne pousse pas à l'acte.",
+   "Conclusion : lui demander directement s'il pense à se suicider."
+  ],
+  "pourquoi": {
+   "1": "Idée fausse : parler du suicide ne pousse pas à l'acte, et se taire laisse le risque sans évaluation.",
+   "2": "Minimisation : il se sentira incompris et se fermera.",
+   "3": "Tu passes à côté de signes d'alerte graves, et un délai d'un mois est trop long."
+  },
+  "methode_flash": "Signes de détresse : pose la question du suicide clairement ; en parler protège.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0053",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "fin de vie",
+   "laisser parler de la mort"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Laurent, 77 ans, est suivi à domicile pour un cancer avancé. Pendant ta visite, il regarde par la fenêtre et dit : « Je crois bien que je ne verrai pas Noël cette année. » Sa femme, dans la pièce, s'exclame aussitôt : « Arrête de dire des bêtises ! » Il se tait. Noël est dans deux mois environ. Il garde les yeux fixés sur la fenêtre, et sa femme quitte la pièce.",
+  "propositions": [
+   "« Votre femme a raison, il faut rester positif, quoi qu'il arrive. »",
+   "« Ne dites pas ça, vous avez encore de belles années devant vous. »",
+   "« Vous semblez y penser souvent. Vous voulez qu'on en parle ? »",
+   "« Avec votre maladie, c'est effectivement tout à fait possible. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Quand un patient parle de sa mort, il cherche souvent à en parler : l'en empêcher le laisse seul avec ses peurs.",
+   "On ouvre la porte avec douceur, sans confirmer ni démentir trop vite ; on pourra aussi entendre la peur de sa femme.",
+   "Conclusion : « Vous semblez y penser souvent. Vous voulez qu'on en parle ? »."
+  ],
+  "pourquoi": {
+   "0": "Tu le fais taire à ton tour : il reste seul avec ses pensées sur sa mort.",
+   "1": "Fausse rassurance, contraire à sa situation médicale.",
+   "3": "Réponse factuelle et abrupte, donnée sans savoir ce qu'il veut dire ni ce qu'il veut savoir."
+  },
+  "methode_flash": "Quand un patient parle de sa mort, ouvre la porte au lieu de la fermer.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0054",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "consentement éclairé"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Parmi ces affirmations sur le consentement aux soins, lesquelles sont exactes ?<br>I. Un patient peut retirer son consentement à tout moment.<br>II. La signature d'un formulaire suffit à prouver que le patient a été bien informé.<br>III. L'information doit être donnée dans un langage clair, adapté au patient.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "II et III seulement",
+   "III seulement",
+   "I et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I est vrai : le consentement est libre et peut être retiré à tout moment.",
+   "II est faux : la signature n'est qu'une trace ; ce qui compte, c'est une information comprise. III est vrai : l'information doit être claire et adaptée.",
+   "Conclusion : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "II est faux : une signature ne garantit pas que le patient a compris l'information.",
+   "1": "II est faux (signature ≠ compréhension) et I est vrai : le consentement peut être retiré à tout moment.",
+   "2": "I est vrai aussi : le patient garde le droit de changer d'avis."
+  },
+  "methode_flash": "Consentement : libre, éclairé, révocable ; la signature n'en est que la trace.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0055",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "secret professionnel"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Parmi ces affirmations sur le secret professionnel du médecin, lesquelles sont exactes ?<br>I. Le secret médical continue après la mort du patient.<br>II. Le médecin peut parler de l'état d'un patient adulte et lucide à son conjoint sans son accord.<br>III. Une information déjà connue de tout le village n'est plus couverte par le secret.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I est vrai : le secret médical ne s'arrête pas au décès du patient.",
+   "II est faux : l'accord du patient est nécessaire pour informer un proche. III est faux : même si « tout le monde sait », le médecin ne confirme rien.",
+   "Conclusion : I seulement."
+  ],
+  "pourquoi": {
+   "0": "II est faux : un patient adulte et capable décide lui-même de ce que son conjoint peut savoir.",
+   "2": "III est faux : une rumeur ne libère pas le médecin ; confirmer une information est déjà une violation.",
+   "3": "II et III sont faux : ni le lien familial ni la rumeur ne lèvent le secret."
+  },
+  "methode_flash": "Le secret ne cède ni au lien familial, ni à la rumeur, ni au décès.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0056",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "annonce d'une mauvaise nouvelle"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Parmi ces affirmations sur l'annonce d'une mauvaise nouvelle, lesquelles sont exactes ?<br>I. Il est utile de savoir ce que le patient a déjà compris avant d'annoncer.<br>II. Il est utile de demander au patient jusqu'où il souhaite être informé.<br>III. Après l'annonce, un silence peut aider le patient à réagir.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I et III seulement",
+   "I, II et III",
+   "II et III seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : on explore d'abord ce que le patient sait (sa perception) pour ajuster l'annonce.",
+   "II : on lui demande quelle quantité d'information il souhaite ; III : après l'annonce, on respecte le silence et on accueille l'émotion.",
+   "Conclusion : les trois affirmations sont exactes."
+  ],
+  "pourquoi": {
+   "0": "III est vrai aussi : le silence laisse au patient le temps d'absorber le choc.",
+   "1": "II est vrai aussi : certains patients veulent tout savoir, d'autres seulement l'essentiel.",
+   "3": "I est vrai aussi : on part de ce que le patient sait et croit déjà."
+  },
+  "methode_flash": "Annonce : perception, invitation, information, émotion ; on avance au rythme du patient.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0057",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "barrière de langue",
+   "interprète professionnel"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 1,
+  "enonce": "Parmi ces affirmations sur la consultation avec un interprète, lesquelles sont exactes ?<br>I. Un membre de la famille est l'interprète idéal, car il connaît bien le patient.<br>II. Avec un interprète, on regarde le patient et on lui parle directement.<br>III. Un interprète professionnel est tenu au secret.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I et II seulement",
+   "II et III seulement",
+   "II seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I est faux : un proche n'est ni neutre ni formé, et le patient peut taire des choses devant lui.",
+   "II et III sont vrais : on s'adresse au patient lui-même, et l'interprète professionnel respecte le secret.",
+   "Conclusion : II et III seulement."
+  ],
+  "pourquoi": {
+   "0": "I est faux : un proche filtre, interprète ou censure, surtout sur les sujets intimes.",
+   "1": "I est faux et III est vrai : l'interprète professionnel est tenu au secret.",
+   "3": "III est vrai aussi : le secret de l'interprète professionnel permet au patient de parler librement."
+  },
+  "methode_flash": "Interprète professionnel : neutre, fidèle, tenu au secret ; tu parles au patient, pas à l'interprète.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0058",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "appel téléphonique",
+   "confidentialité",
+   "identité du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu avant de parler du résultat ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Tu appelles M. Bastin, 50 ans, pour lui communiquer le résultat de sa prise de sang, qui montre une anémie à explorer, sans urgence. Une voix d'homme répond : « Oui, allô ? » On entend du bruit et des collègues qui parlent : il semble être sur son lieu de travail. Tu n'as jamais eu M. Bastin au téléphone auparavant.",
+  "propositions": [
+   "Vérifier que c'est bien M. Bastin et lui demander s'il peut parler librement maintenant.",
+   "Lui donner tout de suite le résultat, puisque tu as appelé le numéro de son dossier.",
+   "Laisser un message détaillé à la personne qui a répondu, pour gagner du temps.",
+   "Lui dire que c'est grave et qu'il doit venir tout de suite au cabinet, sans attendre."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Au téléphone, on commence par vérifier l'identité de l'interlocuteur.",
+   "On lui demande ensuite s'il peut parler librement, pour qu'il choisisse un lieu où personne n'entend.",
+   "Conclusion : vérifier son identité et sa disponibilité avant de parler du résultat."
+  ],
+  "pourquoi": {
+   "1": "L'identité n'est pas vérifiée et ses collègues pourraient entendre : risque pour la confidentialité.",
+   "2": "Tu ne sais pas à qui tu parles : un message détaillé à un tiers viole le secret.",
+   "3": "Message alarmiste et faux : l'anémie est à explorer, mais sans urgence."
+  },
+  "methode_flash": "Au téléphone : vérifier l'identité et la confidentialité avant toute information médicale.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0059",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "accès au dossier médical",
+   "droits du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Kowalski, 62 ans, a été hospitalisé le mois dernier. En consultation, il te demande : « Est-ce que je peux voir ce qu'il y a dans mon dossier ? J'ai l'impression qu'on ne me dit pas tout. » Il semble méfiant, mais calme. Il veut surtout comprendre ce qui a été écrit sur son séjour. Rien ne justifie de lui refuser l'accès à son dossier.",
+  "propositions": [
+   "« Le dossier est un outil de travail pour les médecins, il n'est pas fait pour les patients. »",
+   "« Pourquoi ? Vous ne me faites pas confiance ? »",
+   "« Oui, c'est votre droit. Je peux vous le montrer et vous expliquer ce qui est flou. »",
+   "« Vous pouvez le voir, mais seulement avec l'accord écrit de la direction de l'hôpital. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le patient a le droit de consulter son dossier médical.",
+   "Proposer de le parcourir avec lui permet d'expliquer les termes techniques et répond à sa méfiance par la transparence.",
+   "Conclusion : accepter et proposer d'expliquer ce qui n'est pas clair."
+  ],
+  "pourquoi": {
+   "0": "Faux : le patient a le droit de consulter son dossier.",
+   "1": "Réaction défensive : tu prends sa demande comme une attaque, ce qui renforce sa méfiance.",
+   "3": "Condition inventée : l'accès au dossier est un droit du patient, pas une faveur."
+  },
+  "methode_flash": "L'accès au dossier est un droit du patient : réponds à la méfiance par la transparence.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-0060",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "fausse empathie",
+   "rassurance prématurée"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "La veille de son opération, un patient dit : « J'ai peur de ne pas me réveiller. » Laquelle de ces réponses <b>semble</b> empathique mais ferme en réalité la discussion ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "« Qu'est-ce qui vous fait le plus peur dans l'anesthésie ? »",
+   "« Je comprends, mais vous verrez, tout se passera bien. »",
+   "« Cette idée de ne pas vous réveiller vous fait peur. »",
+   "« Vous voulez qu'on en parle un moment ensemble ? »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "« Je comprends, mais… » annule la première partie de la phrase : le « mais » efface la reconnaissance de l'émotion.",
+   "« Tout se passera bien » est une rassurance prématurée qui ne laisse plus de place à la peur du patient.",
+   "Conclusion : « Je comprends, mais vous verrez, tout se passera bien » ferme la discussion."
+  ],
+  "pourquoi": {
+   "0": "Question ouverte : elle invite le patient à préciser sa peur, elle ouvre la discussion.",
+   "2": "Reflet de son émotion : il se sent compris et peut continuer à parler.",
+   "3": "Invitation explicite à parler : elle ouvre la discussion."
+  },
+  "methode_flash": "« Je comprends, mais… » efface l'empathie : le « mais » annule ce qui précède.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

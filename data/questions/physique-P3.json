@@ -1,0 +1,2406 @@
+[
+ {
+  "id": "ph-p3-0001",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "théorème de l’énergie cinétique",
+   "travail",
+   "force moyenne"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une trottinette électrique et sa conductrice (80 kg en tout) passent de 3 m/s à 5 m/s sur 32 m de piste cyclable plate. En négligeant les frottements, quelle force motrice moyenne le moteur a-t-il exercée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 N",
+   "31 N",
+   "20 N",
+   "640 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Théorème de l’énergie cinétique : W = ½·m·(v<sub>f</sub>² − v<sub>i</sub>²) = 40 × (25 − 9) = 640 J.",
+   "W = F·d, donc F = 640/32.",
+   "F = 20 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé ½·m·(Δv)² = 160 J : il faut la différence des carrés des vitesses, pas le carré de la différence.",
+   "1": "Tu as pris l’énergie cinétique finale (1 000 J) : la trottinette avait déjà 360 J au départ.",
+   "3": "640 J est le travail : pour obtenir la force, divise-le par la distance (32 m)."
+  },
+  "methode_flash": "ΔEc = ½·m·(v<sub>f</sub>² − v<sub>i</sub>²), puis F = W/d.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Doubler la vitesse : l'énergie cinétique ×4",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-ec-vitesse/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-84a2a3f213"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0002",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "théorème de l’énergie cinétique",
+   "travail résistant",
+   "freinage"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une voiture de 800 kg roule à 20 m/s. Elle freine jusqu’à l’arrêt complet. Que vaut le travail des forces de freinage ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+160 kJ",
+   "−320 kJ",
+   "−8 kJ",
+   "−160 kJ"
+  ],
+  "bonne": 3,
+  "correction": [
+   "ΔEc = 0 − ½ × 800 × 20² = −160 000 J.",
+   "Théorème de l’énergie cinétique : W<sub>freins</sub> = ΔEc.",
+   "W = −160 kJ."
+  ],
+  "pourquoi": {
+   "0": "Les freins s’opposent au mouvement : leur travail est négatif (résistant).",
+   "1": "Tu as oublié le ½ de l’énergie cinétique.",
+   "2": "Tu as oublié d’élever la vitesse au carré : ½ × 800 × 20."
+  },
+  "methode_flash": "Une force qui freine fait un travail négatif.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-84a2a3f213"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0003",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "théorème de l’énergie cinétique",
+   "énergie cinétique ∝ v²"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pour faire passer un chariot de 0 à v sur un sol sans frottement, il faut fournir un travail W. Quel travail faut-il ensuite fournir pour le faire passer de v à 2v ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3W",
+   "W",
+   "2W",
+   "4W"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ec(v) = W.",
+   "Ec(2v) = ½·m·(2v)² = 4W.",
+   "Travail à fournir : 4W − W = 3W."
+  ],
+  "pourquoi": {
+   "1": "L’énergie cinétique n’est pas proportionnelle à v : chaque m/s supplémentaire coûte plus cher que le précédent.",
+   "2": "L’énergie à 2v vaut 4W ; il ne faut fournir que la différence avec ce qu’il a déjà.",
+   "3": "C’est l’énergie cinétique totale à 2v ; le chariot possède déjà W."
+  },
+  "methode_flash": "Ec ∝ v² : doubler la vitesse quadruple l’énergie.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Doubler la vitesse : l'énergie cinétique ×4",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-ec-vitesse/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-84a2a3f213"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0004",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "théorème de l’énergie cinétique",
+   "travail du poids",
+   "travail des frottements"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un camion de 10 tonnes monte une côte à vitesse constante et s’élève de 50 m. Sur ce trajet, les frottements dissipent 200 kJ. Quel travail la force motrice a-t-elle fourni ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 J",
+   "5,2 MJ",
+   "0,2 MJ",
+   "4,8 MJ"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vitesse constante : ΔEc = 0, donc W<sub>moteur</sub> + W<sub>poids</sub> + W<sub>frottements</sub> = 0.",
+   "W<sub>poids</sub> = −m·g·h = −10 000 × 10 × 50 = −5 MJ ; W<sub>frottements</sub> = −0,2 MJ.",
+   "W<sub>moteur</sub> = 5 + 0,2 = 5,2 MJ."
+  ],
+  "pourquoi": {
+   "0": "C’est la somme de tous les travaux qui est nulle à vitesse constante, pas celui de la force motrice.",
+   "2": "Tu as oublié le poids : en montée, son travail est négatif (−5 MJ) et le moteur doit le compenser.",
+   "3": "Tu as retranché le travail des frottements : le moteur doit compenser à la fois le poids et les frottements."
+  },
+  "methode_flash": "Vitesse constante : la somme de tous les travaux est nulle.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0a1139b5e4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0005",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "théorème de l’énergie cinétique",
+   "travail du poids"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Un cycliste pédale sur une route plate sans que sa vitesse change. On considère :<br>I. La somme des travaux de toutes les forces qui agissent sur lui est nulle.<br>II. Le travail de son poids est nul.<br>III. Son énergie cinétique augmente, puisqu’il pédale.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : ΔEc = 0, donc vrai.",
+   "II : poids ⊥ déplacement, W = 0 : vrai.",
+   "III : faux."
+  ],
+  "pourquoi": {
+   "1": "II est vrai aussi : le poids est perpendiculaire au déplacement horizontal.",
+   "2": "III est faux : la vitesse est constante, l’énergie fournie en pédalant compense les frottements.",
+   "3": "III est faux : Ec = ½·m·v² ne change pas si v ne change pas."
+  },
+  "methode_flash": "Force perpendiculaire au déplacement : travail nul.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0a1139b5e4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0006",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail d’une force",
+   "vitesse constante"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une voiture roule à vitesse constante (25 m/s) sur 2 km d’autoroute plate. L’ensemble des frottements vaut 800 N. Quel travail la force motrice fournit-elle sur ce trajet ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 J",
+   "1,6 MJ",
+   "1,6 kJ",
+   "20 kJ"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vitesse constante : force motrice = frottements = 800 N.",
+   "W = F·d = 800 × 2 000.",
+   "W = 1,6·10⁶ J = 1,6 MJ."
+  ],
+  "pourquoi": {
+   "0": "C’est le travail total qui est nul ; la force motrice compense les frottements, elle travaille.",
+   "2": "Tu as compté 2 m au lieu de 2 000 m.",
+   "3": "Tu as multiplié la force par la vitesse : cela donne une puissance (20 kW), pas un travail."
+  },
+  "methode_flash": "W = F·d (avec d en mètres) ; F·v donne une puissance.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0a1139b5e4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0007",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie cinétique",
+   "masse et poids"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un robot de 100 kg roule à 2 m/s sur le sol de Mars, où le poids est environ 2,6 fois plus faible que sur Terre. Que vaut son énergie cinétique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "77 J",
+   "200 J",
+   "520 J",
+   "400 J"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Ec = ½·m·v² : ni g ni le poids n’interviennent.",
+   "Ec = ½ × 100 × 4 = 200 J, comme sur Terre."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 2,6 : l’énergie cinétique ne dépend pas de g, seulement de la masse et de la vitesse.",
+   "2": "Multiplier par 2,6 n’a pas de sens ici : g n’apparaît pas dans ½·m·v².",
+   "3": "Tu as oublié le ½."
+  },
+  "methode_flash": "Ec dépend de m et v ; Ep dépend de m, g et h.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0749f019c4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0008",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie potentielle de pesanteur",
+   "intensité de pesanteur"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Un astronaute soulève une caisse de 1 m sur la Lune, où g est 6 fois plus faible que sur Terre. Par rapport au même geste sur Terre, la variation d’énergie potentielle de la caisse est…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "la même",
+   "6 fois plus grande",
+   "36 fois plus petite",
+   "6 fois plus petite"
+  ],
+  "bonne": 3,
+  "correction": [
+   "ΔEp = m·g·h.",
+   "m et h identiques, g divisé par 6.",
+   "ΔEp divisée par 6."
+  ],
+  "pourquoi": {
+   "0": "Ep = m·g·h : contrairement à Ec, elle dépend de g.",
+   "1": "Une pesanteur plus faible rend l’élévation moins coûteuse, pas plus.",
+   "2": "g intervient à la puissance 1, pas au carré."
+  },
+  "methode_flash": "Ep ∝ g ; Ec indépendante de g.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0749f019c4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0009",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie cinétique",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un camion de 8 t et une voiture de 2 t ont exactement la même énergie cinétique. Comment se comparent leurs vitesses ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La voiture va 2 fois plus vite que le camion",
+   "La voiture va 4 fois plus vite que le camion",
+   "Ils ont la même vitesse",
+   "Le camion va 2 fois plus vite que la voiture"
+  ],
+  "bonne": 0,
+  "correction": [
+   "½·8·v<sub>c</sub>² = ½·2·v<sub>v</sub>².",
+   "v<sub>v</sub>² = 4·v<sub>c</sub>².",
+   "v<sub>v</sub> = 2·v<sub>c</sub>."
+  ],
+  "pourquoi": {
+   "1": "Il faudrait v² 4 fois plus grand, donc v seulement 2 fois plus grand.",
+   "2": "À même vitesse, le camion aurait 4 fois plus d’énergie.",
+   "3": "Le plus lourd doit aller moins vite pour avoir la même énergie."
+  },
+  "methode_flash": "Même Ec : v ∝ 1/√m.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0749f019c4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0010",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "puissance",
+   "puissance instantanée",
+   "deuxième loi de Newton"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un scooter (150 kg avec son pilote) accélère de façon constante de 0 à 20 m/s en 10 s ; on néglige les frottements. Quelle puissance le moteur fournit-il à l’instant où le scooter atteint 20 m/s ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 kW",
+   "3 kW",
+   "30 kW",
+   "0,3 kW"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Accélération : a = 20/10 = 2 m/s² ; force motrice : F = 150 × 2 = 300 N.",
+   "Puissance instantanée : P = F·v = 300 × 20.",
+   "P = 6 000 W = 6 kW."
+  ],
+  "pourquoi": {
+   "1": "C’est la puissance moyenne (30 kJ en 10 s) : à force constante, P = F·v grandit avec la vitesse et vaut, à la fin, le double de la moyenne.",
+   "2": "C’est l’énergie cinétique finale (30 kJ) : une puissance est une énergie par seconde.",
+   "3": "C’est la force motrice (300 N) lue comme des watts : il faut encore la multiplier par la vitesse."
+  },
+  "methode_flash": "Puissance instantanée : P = F·v ; puissance moyenne : ΔE/Δt.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-de896891b9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0011",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "puissance",
+   "P = F·v"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un cycliste roule à vitesse constante de 10 m/s ; les frottements totaux valent 30 N. Quelle puissance mécanique fournit-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 W",
+   "30 W",
+   "3 000 W",
+   "300 W"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Vitesse constante : force fournie = 30 N.",
+   "P = F·v = 30 × 10 = 300 W."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé la force par la vitesse : P = F·v.",
+   "1": "C’est la valeur de la force, pas la puissance.",
+   "2": "Tu as ajouté un facteur 10 : 30 × 10 = 300."
+  },
+  "methode_flash": "À vitesse constante : P = F·v.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-de896891b9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0012",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "puissance",
+   "énergie cinétique",
+   "durée"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une voiture électrique de 1 200 kg délivre aux roues une puissance constante de 45 kW. Sans frottement, combien de temps lui faut-il pour passer de 0 à 15 m/s ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 s",
+   "0,2 s",
+   "3 s",
+   "30 s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Énergie à fournir : ½ × 1 200 × 225 = 135 000 J.",
+   "t = E/P = 135 000/45 000.",
+   "t = 3 s."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le ½ dans l’énergie cinétique (270 kJ au lieu de 135 kJ).",
+   "1": "Tu as oublié d’élever la vitesse au carré : ½ × 1 200 × 15 = 9 kJ.",
+   "3": "Erreur d’un facteur 10 : 135 000/45 000 = 3."
+  },
+  "methode_flash": "Δt = ΔE/P.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-de896891b9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0013",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie potentielle de pesanteur",
+   "chute libre",
+   "graphe E(t)"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Une pomme se détache d’une branche et tombe jusqu’au sol, sans vitesse initiale ; on néglige l’air et on prend Ep = 0 au sol. Quel graphe représente le mieux son énergie potentielle en fonction du temps, jusqu’à ce qu’elle touche le sol ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='280' fill='#fff'/><text x='16' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='30' y1='134' x2='173' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='180,134 173,130.8 173,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='134' x2='30' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='30,34 26.9,41 33.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ep</text><polyline points='30.0,56.7 32.3,58.0 34.5,59.3 36.8,60.6 39.1,61.9 41.3,63.1 43.6,64.4 45.9,65.7 48.1,67.0 50.4,68.3 52.7,69.6 54.9,70.9 57.2,72.2 59.5,73.4 61.7,74.7 64.0,76.0 66.3,77.3 68.5,78.6 70.8,79.9 73.1,81.2 75.3,82.5 77.6,83.8 79.9,85.0 82.1,86.3 84.4,87.6 86.7,88.9 88.9,90.2 91.2,91.5 93.5,92.8 95.7,94.1 98.0,95.3 100.3,96.6 102.5,97.9 104.8,99.2 107.1,100.5 109.3,101.8 111.6,103.1 113.9,104.4 116.1,105.7 118.4,106.9 120.7,108.2 122.9,109.5 125.2,110.8 127.5,112.1 129.7,113.4 132.0,114.7 134.3,116.0 136.5,117.3 138.8,118.5 141.1,119.8 143.3,121.1 145.6,122.4 147.9,123.7 150.1,125.0 152.4,126.3 154.7,127.6 156.9,128.8 159.2,130.1 161.5,131.4 163.7,132.7 166.0,134.0' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><line x1='205' y1='134' x2='348' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='355,134 348,130.8 348,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='134' x2='205' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='205,34 201.9,41 208.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ep</text><polyline points='205.0,56.7 207.3,59.3 209.5,61.8 211.8,64.2 214.1,66.7 216.3,69.0 218.6,71.4 220.9,73.7 223.1,75.9 225.4,78.2 227.7,80.3 229.9,82.4 232.2,84.5 234.5,86.6 236.7,88.6 239.0,90.5 241.3,92.4 243.5,94.3 245.8,96.1 248.1,97.9 250.3,99.6 252.6,101.3 254.9,103.0 257.1,104.6 259.4,106.2 261.7,107.7 263.9,109.2 266.2,110.6 268.5,112.0 270.7,113.4 273.0,114.7 275.3,115.9 277.5,117.2 279.8,118.3 282.1,119.5 284.3,120.6 286.6,121.6 288.9,122.6 291.1,123.6 293.4,124.5 295.7,125.4 297.9,126.2 300.2,127.0 302.5,127.8 304.7,128.5 307.0,129.2 309.3,129.8 311.5,130.4 313.8,130.9 316.1,131.4 318.3,131.9 320.6,132.3 322.9,132.6 325.1,132.9 327.4,133.2 329.7,133.5 331.9,133.7 334.2,133.8 336.5,133.9 338.7,134.0 341.0,134.0' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='16' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='30' y1='269' x2='173' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='180,269 173,265.8 173,272.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='269' x2='30' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='30,169 26.9,176 33.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ep</text><polyline points='30.0,211.0 32.3,211.0 34.5,211.0 36.8,211.0 39.1,211.0 41.3,211.0 43.6,211.0 45.9,211.0 48.1,211.0 50.4,211.0 52.7,211.0 54.9,211.0 57.2,211.0 59.5,211.0 61.7,211.0 64.0,211.0 66.3,211.0 68.5,211.0 70.8,211.0 73.1,211.0 75.3,211.0 77.6,211.0 79.9,211.0 82.1,211.0 84.4,211.0 86.7,211.0 88.9,211.0 91.2,211.0 93.5,211.0 95.7,211.0 98.0,211.0 100.3,211.0 102.5,211.0 104.8,211.0 107.1,211.0 109.3,211.0 111.6,211.0 113.9,211.0 116.1,211.0 118.4,211.0 120.7,211.0 122.9,211.0 125.2,211.0 127.5,211.0 129.7,211.0 132.0,211.0 134.3,211.0 136.5,211.0 138.8,211.0 141.1,211.0 143.3,211.0 145.6,211.0 147.9,211.0 150.1,211.0 152.4,211.0 154.7,211.0 156.9,211.0 159.2,211.0 161.5,211.0 163.7,211.0 166.0,211.0' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>4</text><line x1='205' y1='269' x2='348' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='355,269 348,265.8 348,272.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='269' x2='205' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='205,169 201.9,176 208.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ep</text><polyline points='205.0,191.7 207.3,191.7 209.5,191.8 211.8,191.9 214.1,192.0 216.3,192.2 218.6,192.5 220.9,192.8 223.1,193.1 225.4,193.4 227.7,193.8 229.9,194.3 232.2,194.8 234.5,195.3 236.7,195.9 239.0,196.5 241.3,197.2 243.5,197.9 245.8,198.7 248.1,199.5 250.3,200.3 252.6,201.2 254.9,202.1 257.1,203.1 259.4,204.1 261.7,205.1 263.9,206.2 266.2,207.4 268.5,208.5 270.7,209.8 273.0,211.0 275.3,212.3 277.5,213.7 279.8,215.1 282.1,216.5 284.3,218.0 286.6,219.5 288.9,221.1 291.1,222.7 293.4,224.4 295.7,226.1 297.9,227.8 300.2,229.6 302.5,231.4 304.7,233.3 307.0,235.2 309.3,237.1 311.5,239.1 313.8,241.2 316.1,243.3 318.3,245.4 320.6,247.5 322.9,249.8 325.1,252.0 327.4,254.3 329.7,256.7 331.9,259.0 334.2,261.5 336.5,263.9 338.7,266.4 341.0,269.0' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Quatre graphes de l’énergie potentielle en fonction du temps : 1, droite décroissante ; 2, courbe qui chute vite puis s’aplatit vers zéro ; 3, constante ; 4, courbe qui part à l’horizontale puis descend de plus en plus vite jusqu’à zéro."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Graphe 1",
+   "Graphe 2",
+   "Graphe 3",
+   "Graphe 4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ep = m·g·h et h(t) = h₀ − ½·g·t².",
+   "Au départ la vitesse est nulle : la courbe part à l’horizontale, puis descend de plus en plus vite.",
+   "C’est le graphe 4."
+  ],
+  "pourquoi": {
+   "0": "La hauteur ne diminue pas régulièrement : la pomme va de plus en plus vite, la courbe est de plus en plus pentue.",
+   "1": "Cette courbe descend vite au début puis ralentit : c’est l’inverse, la pomme accélère.",
+   "2": "La pomme descend : son énergie potentielle diminue (c’est l’énergie mécanique qui reste constante)."
+  },
+  "methode_flash": "Ep(t) a la forme de h(t) ; Ec(t) a la forme de v(t)².",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une balle lancée : Ec et Ep selon la hauteur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-lancer-energie/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-cd05d8b390"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0014",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie cinétique",
+   "conservation de l’énergie mécanique",
+   "graphe Ec(h)"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Une balle est lancée vers le haut ; on néglige l’air. Pendant la montée, quel graphe représente son énergie cinétique en fonction de sa hauteur h ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='280' fill='#fff'/><text x='16' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='30' y1='134' x2='173' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='180,134 173,130.8 173,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='134' x2='30' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='30,34 26.9,41 33.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>h</text><text x='36' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='30,56.7 32.3,59.3 34.5,61.8 36.8,64.3 39.1,66.7 41.3,69.1 43.6,71.4 45.9,73.7 48.1,76 50.4,78.2 52.7,80.3 54.9,82.5 57.2,84.5 59.5,86.6 61.7,88.6 64,90.5 66.3,92.4 68.5,94.3 70.8,96.1 73.1,97.9 75.3,99.7 77.6,101.3 79.9,103 82.1,104.6 84.4,106.2 86.7,107.7 88.9,109.2 91.2,110.6 93.5,112 95.7,113.4 98,114.7 100.3,115.9 102.5,117.2 104.8,118.4 107.1,119.5 109.3,120.6 111.6,121.6 113.9,122.6 116.1,123.6 118.4,124.5 120.7,125.4 122.9,126.3 125.2,127 127.5,127.8 129.7,128.5 132,129.2 134.3,129.8 136.5,130.4 138.8,130.9 141.1,131.4 143.3,131.9 145.6,132.3 147.9,132.6 150.1,132.9 152.4,133.2 154.7,133.5 156.9,133.7 159.2,133.8 161.5,133.9 163.7,134 166,134' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><line x1='205' y1='134' x2='348' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='355,134 348,130.8 348,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='134' x2='205' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='205,34 201.8,41 208.2,41' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>h</text><text x='211' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='205,56.7 207.3,58 209.5,59.3 211.8,60.6 214.1,61.9 216.3,63.2 218.6,64.4 220.9,65.7 223.1,67 225.4,68.3 227.7,69.6 229.9,70.9 232.2,72.2 234.5,73.5 236.7,74.8 239,76 241.3,77.3 243.5,78.6 245.8,79.9 248.1,81.2 250.3,82.5 252.6,83.8 254.9,85.1 257.1,86.3 259.4,87.6 261.7,88.9 263.9,90.2 266.2,91.5 268.5,92.8 270.7,94.1 273,95.4 275.3,96.6 277.5,97.9 279.8,99.2 282.1,100.5 284.3,101.8 286.6,103.1 288.9,104.4 291.1,105.7 293.4,107 295.7,108.2 297.9,109.5 300.2,110.8 302.5,112.1 304.7,113.4 307,114.7 309.3,116 311.5,117.3 313.8,118.5 316.1,119.8 318.3,121.1 320.6,122.4 322.9,123.7 325.1,125 327.4,126.3 329.7,127.6 331.9,128.8 334.2,130.1 336.5,131.4 338.7,132.7 341,134' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='16' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='30' y1='269' x2='173' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='180,269 173,265.9 173,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='269' x2='30' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='30,169 26.9,176 33.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>h</text><text x='36' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='30,227 32.3,227 34.5,227 36.8,227 39.1,227 41.3,227 43.6,227 45.9,227 48.1,227 50.4,227 52.7,227 54.9,227 57.2,227 59.5,227 61.7,227 64,227 66.3,227 68.5,227 70.8,227 73.1,227 75.3,227 77.6,227 79.9,227 82.1,227 84.4,227 86.7,227 88.9,227 91.2,227 93.5,227 95.7,227 98,227 100.3,227 102.5,227 104.8,227 107.1,227 109.3,227 111.6,227 113.9,227 116.1,227 118.4,227 120.7,227 122.9,227 125.2,227 127.5,227 129.7,227 132,227 134.3,227 136.5,227 138.8,227 141.1,227 143.3,227 145.6,227 147.9,227 150.1,227 152.4,227 154.7,227 156.9,227 159.2,227 161.5,227 163.7,227 166,227' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>4</text><line x1='205' y1='269' x2='348' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='355,269 348,265.9 348,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='269' x2='205' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='205,169 201.8,176 208.2,176' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>h</text><text x='211' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='205,269 207.3,267.7 209.5,266.4 211.8,265.1 214.1,263.8 216.3,262.6 218.6,261.3 220.9,260 223.1,258.7 225.4,257.4 227.7,256.1 229.9,254.8 232.2,253.5 234.5,252.3 236.7,251 239,249.7 241.3,248.4 243.5,247.1 245.8,245.8 248.1,244.5 250.3,243.2 252.6,242 254.9,240.7 257.1,239.4 259.4,238.1 261.7,236.8 263.9,235.5 266.2,234.2 268.5,232.9 270.7,231.6 273,230.4 275.3,229.1 277.5,227.8 279.8,226.5 282.1,225.2 284.3,223.9 286.6,222.6 288.9,221.3 291.1,220.1 293.4,218.8 295.7,217.5 297.9,216.2 300.2,214.9 302.5,213.6 304.7,212.3 307,211 309.3,209.8 311.5,208.5 313.8,207.2 316.1,205.9 318.3,204.6 320.6,203.3 322.9,202 325.1,200.7 327.4,199.4 329.7,198.2 331.9,196.9 334.2,195.6 336.5,194.3 338.7,193 341,191.7' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Quatre graphes de l’énergie cinétique en fonction de la hauteur : 1, courbe décroissante creusée ; 2, droite décroissante qui atteint zéro ; 3, constante ; 4, droite croissante."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Graphe 1",
+   "Graphe 2",
+   "Graphe 3",
+   "Graphe 4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Em conservée : Ec + m·g·h = constante.",
+   "Ec = Em − m·g·h : droite décroissante en fonction de h.",
+   "C’est le graphe 2."
+  ],
+  "pourquoi": {
+   "0": "Ec diminue de m·g pour chaque mètre gagné : la relation avec h est linéaire, pas courbe.",
+   "2": "Ec se transforme en Ep pendant la montée : elle diminue.",
+   "3": "C’est l’énergie potentielle qui augmente avec h."
+  },
+  "methode_flash": "En fonction de h (et non de t), Ec et Ep sont des droites.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une balle lancée : Ec et Ep selon la hauteur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-lancer-energie/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cd05d8b390"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0015",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie cinétique",
+   "chute libre",
+   "graphe Ec(t)"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Une bille est lâchée sans vitesse initiale du haut d’une tour ; on néglige l’air. Quel graphe représente son énergie cinétique en fonction du temps, avant qu’elle touche le sol ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='280' fill='#fff'/><text x='16' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='30' y1='134' x2='173' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='180,134 173,130.8 173,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='134' x2='30' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='30,34 26.9,41 33.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='30,134 32.3,132.7 34.5,131.4 36.8,130.1 39.1,128.8 41.3,127.6 43.6,126.3 45.9,125 48.1,123.7 50.4,122.4 52.7,121.1 54.9,119.8 57.2,118.5 59.5,117.3 61.7,116 64,114.7 66.3,113.4 68.5,112.1 70.8,110.8 73.1,109.5 75.3,108.2 77.6,107 79.9,105.7 82.1,104.4 84.4,103.1 86.7,101.8 88.9,100.5 91.2,99.2 93.5,97.9 95.7,96.6 98,95.4 100.3,94.1 102.5,92.8 104.8,91.5 107.1,90.2 109.3,88.9 111.6,87.6 113.9,86.3 116.1,85.1 118.4,83.8 120.7,82.5 122.9,81.2 125.2,79.9 127.5,78.6 129.7,77.3 132,76 134.3,74.8 136.5,73.5 138.8,72.2 141.1,70.9 143.3,69.6 145.6,68.3 147.9,67 150.1,65.7 152.4,64.4 154.7,63.2 156.9,61.9 159.2,60.6 161.5,59.3 163.7,58 166,56.7' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><line x1='205' y1='134' x2='348' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='355,134 348,130.8 348,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='134' x2='205' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='205,34 201.8,41 208.2,41' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='205,92 207.3,92 209.5,92 211.8,92 214.1,92 216.3,92 218.6,92 220.9,92 223.1,92 225.4,92 227.7,92 229.9,92 232.2,92 234.5,92 236.7,92 239,92 241.3,92 243.5,92 245.8,92 248.1,92 250.3,92 252.6,92 254.9,92 257.1,92 259.4,92 261.7,92 263.9,92 266.2,92 268.5,92 270.7,92 273,92 275.3,92 277.5,92 279.8,92 282.1,92 284.3,92 286.6,92 288.9,92 291.1,92 293.4,92 295.7,92 297.9,92 300.2,92 302.5,92 304.7,92 307,92 309.3,92 311.5,92 313.8,92 316.1,92 318.3,92 320.6,92 322.9,92 325.1,92 327.4,92 329.7,92 331.9,92 334.2,92 336.5,92 338.7,92 341,92' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='16' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='30' y1='269' x2='173' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='180,269 173,265.9 173,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='269' x2='30' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='30,169 26.9,176 33.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='30,269 32.3,259 34.5,254.9 36.8,251.7 39.1,249 41.3,246.7 43.6,244.6 45.9,242.6 48.1,240.8 50.4,239.1 52.7,237.5 54.9,235.9 57.2,234.4 59.5,233 61.7,231.7 64,230.4 66.3,229.1 68.5,227.9 70.8,226.7 73.1,225.5 75.3,224.4 77.6,223.3 79.9,222.2 82.1,221.2 84.4,220.1 86.7,219.1 88.9,218.1 91.2,217.2 93.5,216.2 95.7,215.3 98,214.4 100.3,213.5 102.5,212.6 104.8,211.7 107.1,210.8 109.3,210 111.6,209.1 113.9,208.3 116.1,207.5 118.4,206.7 120.7,205.9 122.9,205.1 125.2,204.3 127.5,203.6 129.7,202.8 132,202.1 134.3,201.3 136.5,200.6 138.8,199.9 141.1,199.2 143.3,198.5 145.6,197.8 147.9,197.1 150.1,196.4 152.4,195.7 154.7,195 156.9,194.3 159.2,193.7 161.5,193 163.7,192.4 166,191.7' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>4</text><line x1='205' y1='269' x2='348' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='355,269 348,265.9 348,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='269' x2='205' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='205,169 201.8,176 208.2,176' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>Ec</text><polyline points='205,269 207.3,269 209.5,268.9 211.8,268.8 214.1,268.7 216.3,268.5 218.6,268.2 220.9,267.9 223.1,267.6 225.4,267.3 227.7,266.9 229.9,266.4 232.2,265.9 234.5,265.4 236.7,264.8 239,264.2 241.3,263.5 243.5,262.8 245.8,262 248.1,261.3 250.3,260.4 252.6,259.5 254.9,258.6 257.1,257.6 259.4,256.6 261.7,255.6 263.9,254.5 266.2,253.4 268.5,252.2 270.7,250.9 273,249.7 275.3,248.4 277.5,247 279.8,245.6 282.1,244.2 284.3,242.7 286.6,241.2 288.9,239.6 291.1,238 293.4,236.3 295.7,234.7 297.9,232.9 300.2,231.1 302.5,229.3 304.7,227.4 307,225.5 309.3,223.6 311.5,221.6 313.8,219.5 316.1,217.5 318.3,215.3 320.6,213.2 322.9,211 325.1,208.7 327.4,206.4 329.7,204.1 331.9,201.7 334.2,199.3 336.5,196.8 338.7,194.3 341,191.7' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Quatre graphes de l’énergie cinétique en fonction du temps : 1, droite croissante ; 2, constante ; 3, croissance qui ralentit ; 4, croissance de plus en plus rapide, en arc de parabole."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Graphe 1",
+   "Graphe 2",
+   "Graphe 3",
+   "Graphe 4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "v = g·t.",
+   "Ec = ½·m·g²·t² : parabole croissante.",
+   "C’est le graphe 4."
+  ],
+  "pourquoi": {
+   "0": "C’est la vitesse qui croît linéairement avec t ; l’énergie cinétique varie comme v², donc comme t².",
+   "1": "La bille accélère : son énergie cinétique augmente.",
+   "2": "Une courbe qui s’aplatit voudrait dire que la bille gagne de moins en moins d’énergie ; en chute libre, elle en gagne de plus en plus vite (Ec ∝ t²)."
+  },
+  "methode_flash": "Ec ∝ v² ; en chute libre v ∝ t, donc Ec ∝ t².",
+  "temps_cible": 55,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cd05d8b390"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0016",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "plan incliné",
+   "proportionnalité"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un enfant part du repos en haut d’un toboggan rectiligne de 4 m de long et glisse sans frottement. À quelle distance du haut, mesurée le long du toboggan, sa vitesse vaut-elle la moitié de sa vitesse en bas ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 m",
+   "1 m",
+   "2,8 m",
+   "3 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sans frottement, l’accélération le long du toboggan est constante : v² = 2·a·d.",
+   "Vitesse divisée par 2 → v² divisé par 4 → distance divisée par 4.",
+   "d = 4/4 = 1 m depuis le haut."
+  ],
+  "pourquoi": {
+   "0": "La vitesse n’est pas proportionnelle à la distance parcourue : c’est v² qui l’est.",
+   "2": "Tu as divisé la longueur par √2 : la moitié de la vitesse correspond au quart de la distance, pas à L/√2.",
+   "3": "Tu as mesuré depuis le bas : le point cherché est à 1 m du haut, donc à 3 m du bas."
+  },
+  "methode_flash": "Depuis le repos et sans frottement : v² est proportionnel à la distance (et au dénivelé).",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Montagnes russes : barres Ec, Ep, Em",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-montagnes-russes/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2e61916816"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0017",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "indépendance du chemin"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Deux toboggans sans frottement partent de la même plateforme, 5 m au-dessus de l’eau : l’un est droit, l’autre fait des virages et des bosses (toujours plus bas que le départ). Avec quelle vitesse un enfant parti du repos arrive-t-il dans l’eau ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 m/s sur le toboggan droit, moins sur l’autre",
+   "Plus de 10 m/s sur le toboggan sinueux, plus long",
+   "On ne peut pas savoir sans la masse de l’enfant",
+   "10 m/s dans les deux cas"
+  ],
+  "bonne": 3,
+  "correction": [
+   "½·m·v² = m·g·h, quel que soit le chemin.",
+   "v² = 2 × 10 × 5 = 100.",
+   "v = 10 m/s pour les deux."
+  ],
+  "pourquoi": {
+   "0": "Sans frottement, les virages et les bosses ne dissipent aucune énergie.",
+   "1": "Un chemin plus long ne donne pas plus d’énergie : seul le dénivelé compte.",
+   "2": "La masse se simplifie dans ½·m·v² = m·g·h."
+  },
+  "methode_flash": "Sans frottement, la vitesse finale ne dépend que du dénivelé.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Montagnes russes : barres Ec, Ep, Em",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-montagnes-russes/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2e61916816"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0018",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "hauteur de départ"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "De quelle hauteur faut-il lâcher un chariot (sans vitesse initiale, sans frottement) pour qu’il atteigne 6 m/s au bas d’une rampe ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,6 m",
+   "1,8 m",
+   "0,6 m",
+   "18 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "m·g·h = ½·m·v².",
+   "h = v²/(2g) = 36/20.",
+   "h = 1,8 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le 2 : h = v²/(2g).",
+   "2": "Tu as divisé v par g : il faut v².",
+   "3": "Erreur de puissance de 10 : 36/20 = 1,8."
+  },
+  "methode_flash": "h = v²/(2g).",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2e61916816"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0019",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie potentielle élastique",
+   "conservation de l’énergie mécanique",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une petite voiture roule sans frottement vers un butoir à ressort, qui l’arrête en se comprimant au maximum de x. On la relance contre le même butoir, deux fois plus vite. Que devient la compression maximale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4x",
+   "2x",
+   "√2·x",
+   "x"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Compression maximale : ½·m·v² = ½·k·x², donc x = v·√(m/k).",
+   "x est proportionnelle à v.",
+   "Vitesse doublée → compression doublée : 2x."
+  ],
+  "pourquoi": {
+   "0": "L’énergie est multipliée par 4, mais elle vaut ½·k·x² : x n’est multipliée que par √4 = 2.",
+   "2": "Tu as pris la racine du facteur des vitesses : c’est l’énergie (×4) dont il faut prendre la racine.",
+   "3": "Plus d’énergie cinétique à absorber : le ressort doit se comprimer davantage."
+  },
+  "methode_flash": "Ressort qui arrête un objet : x est proportionnelle à v (car x² ∝ v²).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-67e0e2c7ec"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0020",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie potentielle élastique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un ressort de raideur 200 N/m est comprimé de 10 cm. Quelle énergie élastique stocke-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 J",
+   "2 J",
+   "10 000 J",
+   "10 J"
+  ],
+  "bonne": 0,
+  "correction": [
+   "x = 0,1 m.",
+   "E = ½ × 200 × 0,01.",
+   "E = 1 J."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié le ½ de ½·k·x².",
+   "2": "Tu as laissé x en centimètres : 10 cm = 0,1 m.",
+   "3": "Tu as calculé ½·k·x sans élever x au carré."
+  },
+  "methode_flash": "Énergie élastique : ½·k·x², avec x en mètres.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-67e0e2c7ec"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0021",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie potentielle élastique",
+   "énergie cinétique",
+   "conservation de l’énergie"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un lance-bille de jouet contient un ressort de raideur 400 N/m, comprimé de 5 cm. On y place une bille de 40 g et on relâche (sans frottement, sur l’horizontale). Avec quelle vitesse la bille part-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 m/s",
+   "25 m/s",
+   "3,5 m/s",
+   "16 m/s"
+  ],
+  "bonne": 0,
+  "correction": [
+   "E = ½ × 400 × 0,05² = 0,5 J.",
+   "½ × 0,04 × v² = 0,5, donc v² = 25.",
+   "v = 5 m/s."
+  ],
+  "pourquoi": {
+   "1": "C’est v² : prends la racine carrée.",
+   "2": "Tu as oublié le 2 en isolant v : v² = 2E/m.",
+   "3": "Tu as converti 40 g en 0,004 kg au lieu de 0,04 kg."
+  },
+  "methode_flash": "Énergie élastique → énergie cinétique : ½·k·x² = ½·m·v².",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-67e0e2c7ec"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0022",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "vitesse"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un wagon de montagnes russes passe au sommet d’une bosse à 15 m/s, puis descend de 20 m. On néglige les frottements. Quelle est sa vitesse au bas de la descente ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 m/s",
+   "25 m/s",
+   "35 m/s",
+   "625 m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Conservation de l’énergie (par kg) : ½·v² = ½·v₀² + g·h.",
+   "v² = 15² + 2 × 10 × 20 = 225 + 400 = 625.",
+   "v = 25 m/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié la vitesse au sommet : √(2 × 10 × 20) = 20 m/s vaudrait pour un départ à l’arrêt.",
+   "2": "Les vitesses ne s’additionnent pas : ce sont les v² (les énergies) qui s’additionnent.",
+   "3": "C’est v² : il faut encore prendre la racine carrée."
+  },
+  "methode_flash": "On additionne les énergies (les v²), pas les vitesses.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Montagnes russes : barres Ec, Ep, Em",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-montagnes-russes/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-774f86e7d3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0023",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "conversion km/h – m/s"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un plongeur de haut vol se laisse tomber, sans vitesse initiale, d’une falaise de 45 m au-dessus de la mer ; on néglige l’air. Quelle est sa vitesse quand il touche l’eau, en km/h ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "108 km/h",
+   "30 km/h",
+   "76 km/h",
+   "8,3 km/h"
+  ],
+  "bonne": 0,
+  "correction": [
+   "v² = 2 × 10 × 45 = 900, v = 30 m/s.",
+   "30 × 3,6 = 108 km/h."
+  ],
+  "pourquoi": {
+   "1": "C’est la vitesse en m/s : il faut la multiplier par 3,6.",
+   "2": "Tu as oublié le 2 dans v² = 2·g·h (v ≈ 21 m/s).",
+   "3": "Tu as divisé par 3,6 au lieu de multiplier."
+  },
+  "methode_flash": "m/s → km/h : × 3,6.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Montagnes russes : barres Ec, Ep, Em",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-montagnes-russes/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-774f86e7d3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0024",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie mécanique",
+   "énergie dissipée",
+   "frottements"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une luge part du repos et descend un dénivelé de 40 m. En bas, elle roule à 20 m/s. Quelle fraction de l’énergie potentielle perdue a été dissipée par les frottements ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "50 %",
+   "0 %",
+   "30 %",
+   "100 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Par kg : énergie potentielle perdue g·h = 400 J/kg.",
+   "Énergie cinétique finale par kg : ½ × 400 = 200 J/kg.",
+   "Dissipé : 200/400 = 50 %."
+  ],
+  "pourquoi": {
+   "1": "Sans frottement, elle arriverait à √(2·10·40) ≈ 28 m/s, pas à 20 m/s.",
+   "2": "Tu as comparé les vitesses (20 m/s au lieu d’environ 28 m/s) : il faut comparer les énergies, qui varient comme v².",
+   "3": "Elle roule encore à 20 m/s : une partie de l’énergie est restée sous forme cinétique."
+  },
+  "methode_flash": "Fraction dissipée = 1 − Ec<sub>finale</sub>/Ep<sub>perdue</sub>.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-774f86e7d3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0025",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail du poids",
+   "indépendance du chemin",
+   "signe du travail"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un livreur descend un escalier en portant un colis de 15 kg : 12 m de marches pour 4 m de dénivelé. Que vaut le travail du poids du colis pendant cette descente ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−600 J",
+   "+1 800 J",
+   "0 J",
+   "+600 J"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Travail du poids : W = m·g·(h<sub>départ</sub> − h<sub>arrivée</sub>).",
+   "W = 15 × 10 × 4.",
+   "W = +600 J (positif : le colis descend)."
+  ],
+  "pourquoi": {
+   "0": "Le colis descend : le poids est dans le sens du déplacement vertical, son travail est positif.",
+   "1": "Tu as utilisé la longueur de l’escalier : pour le poids, seul le dénivelé compte.",
+   "2": "Le travail du poids n’est nul que si l’altitude d’arrivée est celle du départ."
+  },
+  "methode_flash": "Travail du poids : m·g·Δh, quel que soit le chemin.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Grimper un escalier : énergie ou puissance ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-puissance-escalier/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a3c8ad1ef3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0026",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail du poids",
+   "force conservative",
+   "machines simples"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour hisser un tonneau sur un camion, on peut utiliser une rampe courte et raide ou une rampe longue et douce (sans frottement). Que peux-tu dire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La rampe longue demande moins de travail",
+   "La rampe longue demande plus de travail, car le trajet est plus long",
+   "Le travail est le même ; avec la rampe longue, la force à exercer est plus petite",
+   "Le travail et la force sont les mêmes"
+  ],
+  "bonne": 2,
+  "correction": [
+   "W = m·g·h, indépendant de la rampe.",
+   "Force le long de la rampe : m·g·h/L.",
+   "Rampe longue : même travail, force plus faible."
+  ],
+  "pourquoi": {
+   "0": "Elle demande moins de force, mais sur une plus grande distance : le travail est le même.",
+   "1": "Le travail contre la pesanteur ne dépend que de la hauteur du camion.",
+   "3": "La force nécessaire vaut m·g·h/L : elle diminue quand L augmente."
+  },
+  "methode_flash": "Une machine simple économise de la force, jamais du travail.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Plan incliné : moins de force, plus de distance",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-plan-incline/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a3c8ad1ef3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0027",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail du poids",
+   "travail moteur"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un sac de 5 kg tombe d’une étagère située à 3 m du sol jusqu’au sol. Que vaut le travail de son poids pendant cette chute ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−150 J",
+   "0 J",
+   "+150 J",
+   "+15 J"
+  ],
+  "bonne": 2,
+  "correction": [
+   "W = m·g·(h<sub>départ</sub> − h<sub>arrivée</sub>).",
+   "W = 5 × 10 × 3 = +150 J.",
+   "Positif : le poids est dans le sens du mouvement."
+  ],
+  "pourquoi": {
+   "0": "Le poids et le déplacement sont tous deux vers le bas : le travail est moteur, donc positif.",
+   "1": "Le travail du poids n’est nul que si l’altitude finale égale l’altitude initiale.",
+   "3": "Tu as oublié g."
+  },
+  "methode_flash": "Descente : travail du poids > 0 ; montée : < 0.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a3c8ad1ef3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0028",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail du poids",
+   "force conservative",
+   "mouvement circulaire"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une balle de 200 g, attachée à une ficelle de 50 cm, tourne dans un plan vertical. Elle passe du point le plus bas au point situé à la hauteur du centre du cercle (un quart de tour). Quel travail son poids effectue-t-il pendant ce quart de tour ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+1 J",
+   "−2 J",
+   "−1 J",
+   "−1,6 J"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Si l’objet monte de Δh, le travail du poids vaut −m·g·Δh.",
+   "Du point le plus bas à la hauteur du centre : Δh = R = 0,5 m.",
+   "W = −0,2 × 10 × 0,5 = −1 J."
+  ],
+  "pourquoi": {
+   "0": "La balle monte : le poids s’oppose au déplacement vertical, son travail est négatif.",
+   "1": "Tu as pris le diamètre (1 m) : sur un quart de tour depuis le bas, la balle ne monte que d’un rayon.",
+   "3": "Tu as utilisé la longueur de l’arc (π·R/2 ≈ 0,79 m) : seul le dénivelé compte."
+  },
+  "methode_flash": "Travail du poids : seul le dénivelé compte, pas la longueur du trajet.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-bfc1f70c7f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0029",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "force conservative",
+   "travail des frottements",
+   "trajet fermé"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Par temps calme, un enfant fait un tour complet de piste avec son vélo et revient à son point de départ, sur une piste qui monte et descend. On considère :<br>I. Le travail de son poids sur le tour est nul.<br>II. Le travail de la résistance de l’air sur le tour est nul.<br>III. Le travail de la résistance de l’air sur le tour est négatif.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I seulement",
+   "I et III seulement",
+   "II et III seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai, même altitude au départ et à l’arrivée.",
+   "II : faux, la résistance de l’air est toujours opposée au mouvement.",
+   "III : vrai."
+  ],
+  "pourquoi": {
+   "0": "La résistance de l’air s’oppose au mouvement à chaque instant : ses travaux ne se compensent jamais.",
+   "1": "III est vrai aussi : la résistance de l’air fait toujours un travail négatif.",
+   "3": "II et III se contredisent, et I est vrai (poids : force conservative)."
+  },
+  "methode_flash": "Poids : travail nul sur une boucle. Frottements : toujours négatif.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bfc1f70c7f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0030",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail du poids",
+   "travail résistant"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une passagère de 60 kg monte en téléphérique de la station du bas à celle du haut : la cabine parcourt 800 m de câble et s’élève de 300 m. Quel travail le poids de la passagère effectue-t-il pendant ce trajet ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−180 kJ",
+   "−480 kJ",
+   "+180 kJ",
+   "0 J"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Dénivelé : 300 m, vers le haut.",
+   "W = −m·g·Δh = −60 × 10 × 300.",
+   "W = −180 000 J = −180 kJ."
+  ],
+  "pourquoi": {
+   "1": "Tu as utilisé la longueur du câble : pour le poids, seul le dénivelé compte.",
+   "2": "Elle monte : le poids s’oppose au déplacement vertical, le travail est négatif.",
+   "3": "Le travail du poids n’est nul que sur un aller-retour ; ici l’altitude a augmenté de 300 m."
+  },
+  "methode_flash": "Le travail du poids ne dépend que des altitudes de départ et d’arrivée.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bfc1f70c7f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0031",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "lancer vertical"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un jongleur lance une balle de 0,5 kg verticalement vers le haut à 6 m/s ; on néglige l’air. Quelle est l’énergie cinétique de la balle quand elle est montée de 1 m ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9 J",
+   "5 J",
+   "14 J",
+   "4 J"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ec au départ : ½ × 0,5 × 36 = 9 J.",
+   "Ep gagnée sur 1 m : 0,5 × 10 × 1 = 5 J.",
+   "Ec = 9 − 5 = 4 J."
+  ],
+  "pourquoi": {
+   "0": "C’est l’énergie cinétique au départ : en montant, la balle en transforme une partie en énergie potentielle.",
+   "1": "C’est l’énergie potentielle gagnée (m·g·h), pas l’énergie cinétique qui reste.",
+   "2": "Tu as ajouté l’énergie potentielle au lieu de la retrancher : la balle ralentit en montant."
+  },
+  "methode_flash": "Em constante : Ec + Ep = Ec au départ.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une balle lancée : Ec et Ep selon la hauteur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-lancer-energie/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5e724d8be6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0032",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "Ec = Ep"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une balle est lancée verticalement vers le haut depuis le sol à 8 m/s (air négligé, g = 10 m/s², Ep = 0 au sol). À quelle hauteur son énergie cinétique est-elle égale à son énergie potentielle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,2 m",
+   "0,8 m",
+   "1,6 m",
+   "2,4 m"
+  ],
+  "bonne": 2,
+  "correction": [
+   "h<sub>max</sub> = 64/20 = 3,2 m (là, Ep = Em).",
+   "Ec = Ep ⇔ Ep = Em/2 ⇔ h = h<sub>max</sub>/2.",
+   "h = 1,6 m."
+  ],
+  "pourquoi": {
+   "0": "C’est la hauteur maximale, où Ec = 0.",
+   "1": "Tu as divisé la hauteur maximale par 4 : Ec = Ep correspond à la moitié de l’énergie, donc à la moitié de h<sub>max</sub>.",
+   "3": "À cette hauteur, Ep vaut déjà les trois quarts de l’énergie totale."
+  },
+  "methode_flash": "Ec = Ep à mi-hauteur maximale (Ep = 0 au départ).",
+  "temps_cible": 55,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une balle lancée : Ec et Ep selon la hauteur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-lancer-energie/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5e724d8be6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0033",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "vitesse",
+   "racine carrée"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une balle lancée verticalement vers le haut depuis le sol à 16 m/s monte jusqu’à 12,8 m (air négligé). Quelle est sa vitesse quand elle passe à 6,4 m de haut ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 m/s",
+   "Environ 11 m/s",
+   "6,4 m/s",
+   "0 m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À mi-hauteur, l’énergie cinétique vaut la moitié de celle du départ.",
+   "v² = 256/2 = 128.",
+   "v = √128 ≈ 11 m/s."
+  ],
+  "pourquoi": {
+   "0": "La vitesse n’est pas proportionnelle à la hauteur restante : c’est l’énergie (∝ v²) qui est divisée par 2.",
+   "2": "Tu as confondu hauteur et vitesse.",
+   "3": "La vitesse ne s’annule qu’au sommet, à 12,8 m."
+  },
+  "methode_flash": "Énergie divisée par 2 → vitesse divisée par √2 ≈ 1,4.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5e724d8be6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0034",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "lancer vertical",
+   "origine des hauteurs"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Depuis un balcon situé à 5 m au-dessus du jardin, tu veux lancer verticalement une clé à un ami installé sur le toit, à 8,2 m au-dessus du jardin. Quelle vitesse minimale dois-tu donner à la clé ? (air négligé, g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Environ 12,8 m/s",
+   "6,4 m/s",
+   "8 m/s",
+   "64 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Montée nécessaire depuis le balcon : 8,2 − 5 = 3,2 m.",
+   "Vitesse minimale : la clé arrive au toit avec une vitesse nulle, v² = 2·g·h = 2 × 10 × 3,2 = 64.",
+   "v = 8 m/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris la hauteur du toit depuis le jardin (8,2 m) : la clé part du balcon, elle ne doit monter que de 3,2 m.",
+   "1": "Tu as écrit v = 2·h : la bonne relation est v² = 2·g·h.",
+   "3": "C’est v² : il faut encore prendre la racine carrée."
+  },
+  "methode_flash": "Mesure la hauteur à partir du point de lancer, puis v² = 2·g·h.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une balle lancée : Ec et Ep selon la hauteur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-lancer-energie/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a1d092c8d2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0035",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "vitesse à l’impact"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Tu lances un ballon verticalement vers le haut à 8 m/s depuis une terrasse située à 4 m au-dessus de la rue ; il retombe ensuite dans la rue. Avec quelle vitesse touche-t-il la rue ? (g = 10 m/s², air négligé)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 m/s",
+   "Environ 9 m/s",
+   "12 m/s",
+   "Environ 17 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Énergie par kg : ½ × 8² + 10 × 4 = 32 + 40 = 72 J/kg.",
+   "½·v² = 72, donc v² = 144.",
+   "v = 12 m/s."
+  ],
+  "pourquoi": {
+   "0": "C’est la vitesse quand il repasse au niveau de la terrasse ; il descend encore de 4 m.",
+   "1": "Tu as ignoré la vitesse de lancer : √(2 × 10 × 4) ≈ 9 m/s vaut pour un ballon simplement lâché.",
+   "3": "Tu as additionné les vitesses (8 + 9) : ce sont les énergies (les v²) qui s’additionnent, pas les vitesses."
+  },
+  "methode_flash": "On additionne les énergies, pas les vitesses.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a1d092c8d2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p3-0036",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie mécanique",
+   "rebond",
+   "énergie dissipée"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une balle lâchée de 2 m de haut rebondit sur le sol et remonte à 1,5 m. Quelle fraction de son énergie mécanique a été perdue lors du rebond ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "75 %",
+   "50 %",
+   "25 %",
+   "0,5 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L’énergie mécanique est proportionnelle à la hauteur atteinte (au sommet, Ec = 0).",
+   "Conservé : 1,5/2 = 75 %.",
+   "Perdu : 25 %."
+  ],
+  "pourquoi": {
+   "0": "C’est la fraction conservée (1,5/2).",
+   "1": "La perte de hauteur (0,5 m) représente un quart des 2 m de départ, pas la moitié.",
+   "3": "Tu as pris la différence de hauteur (0,5 m) comme un pourcentage."
+  },
+  "methode_flash": "Au sommet d’un rebond, Em = m·g·h : compare les hauteurs.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une balle qui rebondit : où va l'énergie ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c06-rebonds/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a1d092c8d2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0037",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie mécanique",
+   "énergie dissipée",
+   "frottements"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un cycliste (80 kg avec son vélo) aborde une descente à 5 m/s et se laisse rouler sans pédaler. Après un dénivelé de 20 m, il roule à 15 m/s. Quelle énergie les frottements ont-ils dissipée pendant la descente ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 kJ",
+   "7 kJ",
+   "16 kJ",
+   "9 kJ"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ep perdue : 80 × 10 × 20 = 16 kJ.",
+   "Ec gagnée : ½ × 80 × (15² − 5²) = 40 × 200 = 8 kJ.",
+   "Dissipée : 16 − 8 = 8 kJ."
+  ],
+  "pourquoi": {
+   "1": "Tu as comparé l’Ep perdue à l’Ec finale (9 kJ) : le cycliste avait déjà 1 kJ d’énergie cinétique au départ.",
+   "2": "C’est l’énergie potentielle perdue ; une partie est devenue énergie cinétique.",
+   "3": "C’est l’énergie cinétique finale, pas l’énergie perdue."
+  },
+  "methode_flash": "Énergie dissipée = Em<sub>initiale</sub> − Em<sub>finale</sub>.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ddd9edadc6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0038",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail des frottements",
+   "énergie dissipée",
+   "force moyenne"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une luge et son passager (40 kg) partent du repos et descendent une piste de 50 m de long, avec un dénivelé de 10 m. Ils arrivent en bas à 10 m/s. Quelle est la force de frottement moyenne le long de la piste ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "200 N",
+   "40 N",
+   "80 N",
+   "400 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Énergie perdue : 40 × 10 × 10 − ½ × 40 × 100 = 4 000 − 2 000 = 2 000 J.",
+   "Travail du frottement : −f·d = −2 000 J, avec d = 50 m.",
+   "f = 2 000/50 = 40 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé l’énergie dissipée par le dénivelé (10 m) : le frottement agit sur les 50 m de piste.",
+   "2": "Tu as pris toute l’énergie potentielle (4 000 J) au lieu de l’énergie perdue.",
+   "3": "C’est le poids ; le frottement n’en est qu’une petite partie."
+  },
+  "methode_flash": "Énergie dissipée = f × distance parcourue.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ddd9edadc6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0039",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie mécanique",
+   "conversion d’énergie",
+   "v ∝ √E"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un wagonnet de montagnes russes part du repos à 20 m au-dessus du point le plus bas du circuit, où il passe à 18 m/s. Quelle part de son énergie potentielle initiale (mesurée depuis ce point) est devenue énergie cinétique ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "90 %",
+   "81 %",
+   "19 %",
+   "100 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sans frottement : v² = 2 × 10 × 20 = 400 (v = 20 m/s).",
+   "Réel : v² = 324.",
+   "Part : 324/400 = 0,81 = 81 %."
+  ],
+  "pourquoi": {
+   "0": "C’est le rapport des vitesses (18 sur 20 m/s) ; les énergies varient comme le carré des vitesses.",
+   "2": "C’est la part dissipée, pas la part transformée en énergie cinétique.",
+   "3": "Sans frottement, il passerait à 20 m/s ; il ne passe qu’à 18 m/s."
+  },
+  "methode_flash": "Comparer des énergies : compare les v², pas les v.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ddd9edadc6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p3-0040",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail d’une force",
+   "W = F·d·cos θ"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Tu tires une valise sur 10 m de quai horizontal, avec une force de 50 N qui fait 60° avec le sol. Quel travail fournit cette force ? (cos 60° = 0,5)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "500 J",
+   "433 J",
+   "0 J",
+   "250 J"
+  ],
+  "bonne": 3,
+  "correction": [
+   "W = F·d·cos θ.",
+   "W = 50 × 10 × 0,5.",
+   "W = 250 J."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le cos 60° : seule la composante dans le sens du déplacement travaille.",
+   "1": "Tu as utilisé sin 60° au lieu de cos 60°.",
+   "2": "La force n’est pas perpendiculaire au déplacement : seul un angle de 90° annule le travail."
+  },
+  "methode_flash": "W = F·d·cos θ, θ = angle entre la force et le déplacement.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Tirer une valise : le travail W = F·d·cos θ",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-valise/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0041",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail d’une force",
+   "force perpendiculaire au déplacement"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un serveur porte un plateau de 2 kg à hauteur constante et traverse la salle à vitesse constante sur 8 m. Quel travail la force qu’il exerce sur le plateau effectue-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 J",
+   "160 J",
+   "16 J",
+   "−160 J"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La force du serveur est verticale (elle compense le poids).",
+   "Le déplacement est horizontal : angle de 90°.",
+   "W = F·d·cos 90° = 0."
+  ],
+  "pourquoi": {
+   "1": "Tu as multiplié le poids (20 N) par 8 m ; or la force du serveur est verticale et le déplacement horizontal.",
+   "2": "Tu as oublié g, mais surtout cette force est perpendiculaire au déplacement.",
+   "3": "Le travail est nul, ni positif ni négatif : cos 90° = 0."
+  },
+  "methode_flash": "Porter à hauteur constante : aucun travail mécanique sur l’objet.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0042",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "unités d’énergie",
+   "kilowattheure"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "À combien de joules correspond 1 kWh ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,6·10⁶ J",
+   "10³ J",
+   "3,6·10³ J",
+   "6·10⁴ J"
+  ],
+  "bonne": 0,
+  "correction": [
+   "1 kWh = 1 000 W × 3 600 s.",
+   "= 3 600 000 J = 3,6·10⁶ J."
+  ],
+  "pourquoi": {
+   "1": "C’est 1 kJ : le kWh contient aussi des heures (3 600 s).",
+   "2": "C’est 1 Wh : il manque le facteur 1 000 du kilo.",
+   "3": "Tu as compté 60 s dans une heure au lieu de 3 600 s."
+  },
+  "methode_flash": "1 kWh = 3,6 MJ.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0043",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "rendement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un moteur électrique reçoit 2 kW et fournit 1,5 kW de puissance mécanique. Quel est son rendement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "133 %",
+   "25 %",
+   "33 %",
+   "75 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "η = P<sub>utile</sub>/P<sub>reçue</sub>.",
+   "η = 1,5/2 = 0,75.",
+   "η = 75 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé l’entrée par la sortie : un rendement ne peut pas dépasser 100 %.",
+   "1": "C’est la part perdue (0,5 kW sur 2 kW).",
+   "2": "Tu as divisé les pertes (0,5 kW) par la puissance utile (1,5 kW)."
+  },
+  "methode_flash": "Rendement = utile/reçu, toujours ≤ 100 %.",
+  "temps_cible": 30,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Chaîne énergétique et rendement global",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-sankey/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0044",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "rendement",
+   "chaîne énergétique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans une centrale, la chaudière transfère 80 % de l’énergie du combustible à la vapeur, puis la turbine et l’alternateur transforment 50 % de l’énergie de la vapeur en électricité. Quel est le rendement global ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "130 %",
+   "65 %",
+   "40 %",
+   "30 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "η = η₁ × η₂.",
+   "η = 0,8 × 0,5 = 0,4.",
+   "η = 40 %."
+  ],
+  "pourquoi": {
+   "0": "Les rendements ne s’additionnent pas : ils se multiplient.",
+   "1": "Faire la moyenne des rendements n’a pas de sens : chaque étape agit sur ce qui reste de la précédente.",
+   "3": "Tu as retranché 50 de 80 au lieu de multiplier."
+  },
+  "methode_flash": "Chaîne d’étapes : on multiplie les rendements.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Chaîne énergétique et rendement global",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-sankey/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0045",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "puissance",
+   "travail du poids"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une élève de 60 kg monte un escalier de 3 m de haut en 6 s. Quelle puissance moyenne développe-t-elle pour s’élever ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 800 W",
+   "30 W",
+   "10 800 W",
+   "300 W"
+  ],
+  "bonne": 3,
+  "correction": [
+   "W = m·g·h = 60 × 10 × 3 = 1 800 J.",
+   "P = W/t = 1 800/6.",
+   "P = 300 W."
+  ],
+  "pourquoi": {
+   "0": "C’est le travail en joules ; la puissance demande de diviser par la durée.",
+   "1": "Tu as oublié g dans m·g·h.",
+   "2": "Tu as multiplié le travail par la durée au lieu de le diviser."
+  },
+  "methode_flash": "P = W/Δt ; courir plus vite ne change pas W, seulement P.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Grimper un escalier : énergie ou puissance ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-puissance-escalier/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0046",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "puissance",
+   "rendement",
+   "travail du poids"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une pompe électrique remonte 500 L d’eau (500 kg) d’un puits de 10 m de profondeur en 50 s. Son rendement est de 50 %. Quelle puissance électrique consomme-t-elle ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 kW",
+   "2 kW",
+   "500 W",
+   "100 kW"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Travail utile : 500 × 10 × 10 = 50 000 J.",
+   "Puissance utile : 50 000/50 = 1 000 W.",
+   "Puissance consommée : 1 000/0,5 = 2 000 W."
+  ],
+  "pourquoi": {
+   "0": "C’est la puissance utile ; avec un rendement de 50 %, la pompe consomme le double.",
+   "2": "Tu as multiplié par le rendement au lieu de diviser : la puissance consommée est plus grande que la puissance utile.",
+   "3": "Tu n’as pas divisé par la durée de 50 s."
+  },
+  "methode_flash": "P<sub>consommée</sub> = P<sub>utile</sub>/η.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Chaîne énergétique et rendement global",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-sankey/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0047",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie cinétique",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On double à la fois la masse et la vitesse d’un objet. Son énergie cinétique est multipliée par…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8",
+   "4",
+   "6",
+   "16"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ec = ½·m·v².",
+   "m × 2 et v² × 4.",
+   "Ec × 8."
+  ],
+  "pourquoi": {
+   "1": "Tu n’as tenu compte que de la vitesse au carré ; la masse double aussi.",
+   "2": "Tu as additionné les effets (× 2 et × 4) au lieu de les multiplier.",
+   "3": "La masse n’intervient pas au carré."
+  },
+  "methode_flash": "Ec ∝ m·v².",
+  "temps_cible": 30,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Doubler la vitesse : l'énergie cinétique ×4",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-ec-vitesse/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0048",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "conservation de l’énergie mécanique",
+   "pendule"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On écarte un pendule de sorte que la masse monte de 20 cm, puis on la lâche sans vitesse. Frottements négligés, quelle est sa vitesse au point le plus bas ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4 m/s",
+   "20 m/s",
+   "2 m/s",
+   "1,4 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "m·g·h = ½·m·v².",
+   "v² = 2 × 10 × 0,2 = 4.",
+   "v = 2 m/s."
+  ],
+  "pourquoi": {
+   "0": "C’est v² ; il faut prendre la racine carrée.",
+   "1": "Tu as laissé 20 cm en centimètres : h = 0,2 m.",
+   "3": "Tu as oublié le 2 de v² = 2·g·h."
+  },
+  "methode_flash": "Pendule : seule la hauteur gagnée compte, pas la longueur du fil.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le pendule : Ec et Ep qui s'échangent",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c04-pendule/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0049",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "énergie potentielle de pesanteur",
+   "niveau de référence"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Un pot de fleurs de 2 kg est posé sur un balcon à 6 m au-dessus de la rue ; la cave est 3 m sous la rue. On considère :<br>I. Avec la rue comme référence, Ep = 120 J.<br>II. Avec la cave comme référence, Ep = 180 J.<br>III. S’il tombe dans la rue, la variation de son Ep dépend de la référence choisie.<br>Lesquelles sont exactes ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I seulement",
+   "II et III seulement",
+   "I et II seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : 2 × 10 × 6 = 120 J, vrai.",
+   "II : 2 × 10 × 9 = 180 J, vrai.",
+   "III : ΔEp = −m·g·6 m dans les deux cas, faux."
+  ],
+  "pourquoi": {
+   "0": "La variation d’Ep (−120 J pour une chute de 6 m) est la même quelle que soit la référence.",
+   "1": "II est vrai : 2 × 10 × (6 + 3) = 180 J.",
+   "2": "I est vrai : 2 × 10 × 6 = 120 J."
+  },
+  "methode_flash": "Ep dépend de la référence ; ΔEp non.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p3-0050",
+  "matiere": "physique",
+  "chapitre": "P3",
+  "notions": [
+   "travail d’une force",
+   "signe du travail"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un objet glisse vers la droite sur un sol. La force de frottement qui agit sur lui pendant ce déplacement fait un travail…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "positif (moteur)",
+   "négatif (résistant)",
+   "nul",
+   "positif ou négatif selon la vitesse"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Angle entre frottement et déplacement : 180°.",
+   "W = f·d·cos 180° = −f·d < 0."
+  ],
+  "pourquoi": {
+   "0": "Le frottement est opposé au déplacement : cos 180° = −1.",
+   "2": "Le frottement est parallèle au déplacement (en sens opposé) : son travail n’est pas nul.",
+   "3": "Le signe dépend de l’angle entre force et déplacement, pas de la vitesse."
+  },
+  "methode_flash": "Force dans le sens du déplacement : W > 0 ; opposée : W < 0 ; perpendiculaire : W = 0.",
+  "temps_cible": 25,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

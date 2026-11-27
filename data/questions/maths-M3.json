@@ -1,0 +1,2420 @@
+[
+ {
+  "id": "ma-m3-0001",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "propriétés du logarithme",
+   "produit, quotient, puissance"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Les réels x, y et z sont strictement positifs, avec log x = 2, log y = 1 et log z = 0,5. On pose T = x³/(y·z²). Que vaut log T ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "6",
+   "0,5",
+   "32"
+  ],
+  "bonne": 0,
+  "correction": [
+   "log T = log(x³) − log y − log(z²) = 3 log x − log y − 2 log z.",
+   "log T = 3 × 2 − 1 − 2 × 0,5 = 6 − 1 − 1 = 4."
+  ],
+  "pourquoi": {
+   "1": "z² est au dénominateur : il donne − 2 log z, pas + 2 log z (3 × 2 − 1 + 1 = 6).",
+   "2": "Tu as oublié les exposants (2 − 1 − 0,5 = 0,5) : log(x³) = 3 log x et log(z²) = 2 log z.",
+   "3": "Tu as appliqué la formule de T aux logarithmes eux-mêmes (2³/(1 × 0,5²) = 32) : le log transforme produits et quotients en sommes et différences."
+  },
+  "methode_flash": "log(ab) = log a + log b ; log(a/b) = log a − log b ; log(aⁿ) = n log a. Rien pour log(a + b).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1c37950d06"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0002",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "propriétés du logarithme",
+   "logarithme en base a"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que vaut log₃ 54 − log₃ 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "log₃ 52",
+   "27",
+   "9"
+  ],
+  "bonne": 0,
+  "correction": [
+   "log₃ 54 − log₃ 2 = log₃(54/2) = log₃ 27.",
+   "27 = 3³, donc log₃ 27 = 3."
+  ],
+  "pourquoi": {
+   "1": "La différence de deux logs est le log du quotient, pas de la différence.",
+   "2": "54/2 = 27 est l'argument : il reste à calculer log₃ 27 = 3.",
+   "3": "3³ = 27, donc log₃ 27 = 3, pas 9."
+  },
+  "methode_flash": "Différence de logs = log du quotient ; puis cherche la puissance de la base.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c37950d06"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0003",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "propriétés du logarithme"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 1,
+  "enonce": "Pour a > 0 et b > 0 (avec b ≠ 1 en III), voici trois égalités.<br>I. ln(a + b) = ln a + ln b<br>II. ln(a³) = 3 ln a<br>III. ln(a/b) = ln a / ln b<br>Lesquelles sont toujours vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III",
+   "II seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : faux. Avec a = b = 1 : ln 2 ≠ 0 + 0.",
+   "II : vrai (règle de la puissance).",
+   "III : faux. Le log d'un quotient est une différence de logs."
+  ],
+  "pourquoi": {
+   "0": "I est fausse : ln a + ln b = ln(ab), pas ln(a + b) (essaie a = b = 1).",
+   "1": "III est fausse : ln(a/b) = ln a − ln b (essaie a = 8, b = 2).",
+   "2": "Seule la règle de la puissance est juste ici."
+  },
+  "methode_flash": "Le ln transforme produits en sommes et puissances en facteurs ; il ne simplifie ni les sommes ni les quotients de logs.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c37950d06"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0004",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "domaine du logarithme",
+   "signe d'un trinôme"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour quels réels x l'expression log(x² − 5x + 6) existe-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−∞ ; 2[ ∪ ]3 ; +∞[",
+   "]−∞ ; 2] ∪ [3 ; +∞[",
+   "]−∞ ; −3[ ∪ ]−2 ; +∞[",
+   "]2 ; 3["
+  ],
+  "bonne": 0,
+  "correction": [
+   "Il faut x² − 5x + 6 > 0 (strictement).",
+   "x² − 5x + 6 = (x − 2)(x − 3) ; a > 0 : positif à l'extérieur des racines.",
+   "Domaine : ]−∞ ; 2[ ∪ ]3 ; +∞["
+  ],
+  "pourquoi": {
+   "1": "En 2 et en 3, l'argument vaut 0 : log 0 n'existe pas.",
+   "2": "Erreur de signe : x² − 5x + 6 = (x − 2)(x − 3), racines 2 et 3.",
+   "3": "Entre les racines, le trinôme (a = 1 > 0) est négatif : le log n'y existe pas."
+  },
+  "methode_flash": "log u existe si et seulement si u > 0 (strictement).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8132f909d8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0005",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "domaine du logarithme",
+   "puissance dans un logarithme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On compare f(x) = ln(x²) et g(x) = 2 ln x. Quelle affirmation est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elles ne sont égales en aucun réel x.",
+   "Elles coïncident sur ℝ ∖ {0}.",
+   "Elles ont le même domaine : ]0 ; +∞[.",
+   "Elles coïncident sur ]0 ; +∞[, mais seule f existe pour x < 0."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Domaine de f : x² > 0 ⇔ x ≠ 0. Domaine de g : x > 0.",
+   "Pour x > 0 : ln(x²) = 2 ln x. Pour x < 0 : ln(x²) = 2 ln|x|, et g n'existe pas."
+  ],
+  "pourquoi": {
+   "0": "Pour x > 0, ln(x²) = 2 ln x : elles sont égales.",
+   "1": "Pour x < 0, 2 ln x n'existe pas : ln d'un négatif.",
+   "2": "x² > 0 pour tout x ≠ 0 : f est définie aussi pour x < 0."
+  },
+  "methode_flash": "ln(aⁿ) = n ln a exige a > 0 ; sinon écris ln(x²) = 2 ln|x|.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8132f909d8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0006",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "domaine du logarithme",
+   "signe d'un quotient"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Sur quel ensemble la fonction h(x) = ln((x − 1)/(x + 2)) est-elle définie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−∞ ; −2[ ∪ ]1 ; +∞[",
+   "]−2 ; 1[",
+   "]1 ; +∞[",
+   "]−∞ ; −2] ∪ [1 ; +∞["
+  ],
+  "bonne": 0,
+  "correction": [
+   "Il faut (x − 1)/(x + 2) > 0.",
+   "Tableau de signes : valeurs critiques −2 et 1 ; le quotient est positif à l'extérieur.",
+   "Domaine : ]−∞ ; −2[ ∪ ]1 ; +∞[."
+  ],
+  "pourquoi": {
+   "1": "Entre −2 et 1, le quotient est négatif : c'est là que h n'existe pas.",
+   "2": "Le quotient est aussi positif si numérateur et dénominateur sont tous deux négatifs (x < −2).",
+   "3": "En x = 1 l'argument vaut 0 et en x = −2 il n'existe pas : bornes exclues."
+  },
+  "methode_flash": "ln d'un quotient : étudie le signe du quotient entier, pas de chaque morceau séparément.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8132f909d8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0007",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "suite géométrique",
+   "racine cubique",
+   "terme général"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Dans un protocole, les doses diminuent pas à pas : la 1re dose vaut 40 mg et chaque dose suivante vaut la précédente divisée par ∛2. Que vaut la 10e dose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "40/2⁹ mg",
+   "40/(8∛2) mg",
+   "5 mg",
+   "10 mg"
+  ],
+  "bonne": 2,
+  "correction": [
+   "De la 1re à la 10e dose : 9 divisions par ∛2.",
+   "(∛2)⁹ = 2³ = 8.",
+   "10e dose : 40/8 = 5 mg."
+  ],
+  "pourquoi": {
+   "0": "Diviser par ∛2 n'est pas diviser par 2 : 9 divisions par ∛2 font une division par (∛2)⁹ = 2³ = 8.",
+   "1": "Tu as compté 10 divisions : de la 1re à la 10e dose, il n'y a que 9 pas.",
+   "3": "10 mg est la 7e dose (6 divisions, soit une division par 4) : il faut encore 3 pas."
+  },
+  "methode_flash": "Suite géométrique : le n-ième terme s'obtient après n − 1 pas ; avec une raison en racine cubique, regroupe les pas par 3.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-fc1b7050be"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0008",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "suite géométrique",
+   "terme général"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une culture compte 3 cellules au premier comptage, puis leur nombre double d'un comptage au suivant. Combien en compte-t-on au 6e comptage ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "36",
+   "48",
+   "96",
+   "192"
+  ],
+  "bonne": 2,
+  "correction": [
+   "u₁ = 3 et chaque terme est le double du précédent : uₙ = 3·2ⁿ⁻¹.",
+   "u₆ = 3·2⁵ = 3·32 = 96."
+  ],
+  "pourquoi": {
+   "0": "Doubler 5 fois multiplie par 2⁵ = 32, pas par 2·6 = 12.",
+   "1": "3·2⁴ = 48 correspond au 5e comptage.",
+   "3": "Au 6e comptage, il y a eu 5 doublements (et non 6) : 3·2⁵."
+  },
+  "methode_flash": "Suite géométrique : uₙ = u₁·qⁿ⁻¹ (n − 1 multiplications depuis le premier terme).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fc1b7050be"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0009",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "puissances de 2",
+   "suite géométrique décroissante"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Chaque filtre d'un dispositif laisse passer la moitié de la lumière qu'il reçoit. Combien de filtres faut-il au minimum, l'un derrière l'autre, pour laisser passer moins de 1 % de la lumière ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6",
+   "7",
+   "8",
+   "50"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Après n filtres, il passe (1/2)ⁿ de la lumière.",
+   "Il faut 2ⁿ > 100 : 2⁶ = 64 ne suffit pas, 2⁷ = 128 convient.",
+   "7 filtres."
+  ],
+  "pourquoi": {
+   "0": "Après 6 filtres : 1/64 ≈ 1,6 %, encore plus de 1 %.",
+   "2": "7 filtres suffisent déjà : 1/128 ≈ 0,8 %.",
+   "3": "Chaque filtre divise par 2, il n'enlève pas 2 % : l'effet est multiplicatif."
+  },
+  "methode_flash": "Repères : 2¹⁰ ≈ 1 000, 2⁷ = 128, 2⁶ = 64.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fc1b7050be"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0010",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "dérivée de ln u",
+   "logarithme d'un quotient"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Soit f(x) = ln((2x − 1)/(x + 3)) sur son domaine. Que vaut f′(1) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7/4",
+   "4",
+   "9/4",
+   "3/4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pour x > 1/2 (autour de x = 1), f(x) = ln(2x − 1) − ln(x + 3), donc f′(x) = 2/(2x − 1) − 1/(x + 3).",
+   "En x = 1 : f′(1) = 2/1 − 1/4 = 7/4."
+  ],
+  "pourquoi": {
+   "1": "Tu as dérivé ln u en 1/u sans multiplier par u′ : (x + 3)/(2x − 1) vaut 4 en x = 1.",
+   "2": "ln(u/v) = ln u − ln v : la dérivée de − ln(x + 3) est − 1/(x + 3), donc 2 − 1/4, pas 2 + 1/4.",
+   "3": "Tu as oublié le facteur 2, dérivée de 2x − 1 : 1/(2x − 1) − 1/(x + 3) donne 1 − 1/4 = 3/4."
+  },
+  "methode_flash": "Avant de dériver ln d'un quotient, sépare-le en différence de deux ln.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9bfdbf0ccb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0011",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "dérivée de ln u"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Soit f(x) = ln(x² + 1). Que vaut f′(1) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "ln 2",
+   "1/2",
+   "2",
+   "1"
+  ],
+  "bonne": 3,
+  "correction": [
+   "(ln u)′ = u′/u avec u = x² + 1, u′ = 2x.",
+   "f′(x) = 2x/(x² + 1), donc f′(1) = 2/2 = 1."
+  ],
+  "pourquoi": {
+   "0": "ln 2 = f(1) ; on demande la dérivée.",
+   "1": "Tu as oublié le facteur u′ = 2x : f′(x) = 2x/(x² + 1).",
+   "2": "f′(1) = 2·1/(1 + 1) = 1 : il faut diviser par x² + 1 = 2."
+  },
+  "methode_flash": "(ln u)′ = u′/u.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9bfdbf0ccb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0012",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "dérivée de ln u",
+   "propriétés du logarithme",
+   "racine carrée"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Pour x > 0, quelle est la dérivée de f(x) = ln(√x) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/(2x)",
+   "1/√x",
+   "1/(2√x)",
+   "2/x"
+  ],
+  "bonne": 0,
+  "correction": [
+   "ln(√x) = ln(x^(1/2)) = (1/2) ln x.",
+   "f′(x) = (1/2)·(1/x) = 1/(2x)."
+  ],
+  "pourquoi": {
+   "1": "Tu as appliqué (ln u)′ = 1/u en oubliant de multiplier par u′.",
+   "2": "C'est la dérivée de √x, pas celle de ln(√x).",
+   "3": "ln(√x) = (1/2) ln x, et non 2 ln x."
+  },
+  "methode_flash": "Simplifie le ln avec ses propriétés avant de dériver.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9bfdbf0ccb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0013",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "décroissance exponentielle",
+   "demi-vie",
+   "modélisation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "La concentration d'un antibiotique dans le sang est divisée par deux toutes les 6 heures. Si C₀ et k sont des constantes positives, quel modèle peut décrire la concentration C au cours du temps t ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C(t) = C₀/(1 + kt)",
+   "C(t) = C₀·t^(−k)",
+   "C(t) = C₀ − kt",
+   "C(t) = C₀·e^(−kt)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "« Divisée par deux toutes les 6 h » : on multiplie par le même facteur sur chaque durée égale.",
+   "C'est la signature d'une décroissance exponentielle : C(t) = C₀·e^(−kt) (avec k = ln 2 / 6 h⁻¹)."
+  ],
+  "pourquoi": {
+   "0": "Avec ce modèle, le temps pour passer de C₀/2 à C₀/4 est plus long que pour passer de C₀ à C₀/2.",
+   "1": "Ce modèle n'est même pas défini en t = 0 et n'a pas de demi-vie constante.",
+   "2": "Une baisse linéaire retire la même quantité chaque heure, pas la même fraction."
+  },
+  "methode_flash": "Durée de doublement (ou de demi-vie) constante ⇔ modèle exponentiel.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7efd945600"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0014",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "croissance exponentielle",
+   "facteur multiplicatif constant"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "On mesure une grandeur aux instants t = 0, 1, 2 et 3. Quelle série de mesures correspond à une croissance exponentielle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4 ; 8 ; 24 ; 96",
+   "4 ; 12 ; 36 ; 108",
+   "4 ; 8 ; 12 ; 16",
+   "4 ; 5 ; 8 ; 13"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Exponentielle : le rapport entre deux mesures successives est constant.",
+   "12/4 = 36/12 = 108/36 = 3 : facteur constant 3."
+  ],
+  "pourquoi": {
+   "0": "Les rapports successifs valent 2, 3 puis 4 : ils ne sont pas constants.",
+   "2": "On ajoute 4 à chaque fois : croissance linéaire (différence constante).",
+   "3": "C'est 4 + t² : les écarts augmentent de 2 en 2, ce n'est pas un rapport constant."
+  },
+  "methode_flash": "Linéaire : on ajoute toujours la même chose. Exponentielle : on multiplie toujours par le même nombre.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7efd945600"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0015",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "temps de doublement",
+   "constante de croissance"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Une population suit N(t) = N₀·e<sup>kt</sup> (t en heures) et double toutes les 5 heures. Que vaut k (en h⁻¹) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "k = 5/ln(2)",
+   "k = ln(2)/5",
+   "k = ln(5)/2",
+   "k = 2/5"
+  ],
+  "bonne": 1,
+  "correction": [
+   "N(5) = 2N₀ ⇔ e^(5k) = 2.",
+   "5k = ln 2, donc k = ln(2)/5 (environ 0,14 h⁻¹)."
+  ],
+  "pourquoi": {
+   "0": "De e^(5k) = 2, on tire 5k = ln 2 : k = ln 2 divisé par 5, pas l'inverse.",
+   "2": "C'est le facteur 2 qui passe dans le ln, pas la durée 5.",
+   "3": "Il faut le logarithme : e^(5k) = 2 ⇔ 5k = ln 2."
+  },
+  "methode_flash": "Temps de doublement T : k = ln 2 / T ; demi-vie T : k = ln 2 / T dans e^(−kt).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7efd945600"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0016",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "domaine du logarithme",
+   "valeur absolue"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Combien de nombres entiers appartiennent au domaine de la fonction x ↦ ln(3 − |2x + 1|) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "4",
+   "2",
+   "Une infinité"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Il faut 3 − |2x + 1| > 0 ⇔ |2x + 1| < 3 ⇔ −3 < 2x + 1 < 3.",
+   "⇔ −2 < x < 1 : le domaine est ]−2 ; 1[ (bornes exclues).",
+   "Entiers dans ce domaine : −1 et 0, soit 2 entiers."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le + 1 dans la valeur absolue : |2x| < 3 donne ]−3/2 ; 3/2[, qui contient −1, 0 et 1.",
+   "1": "Les bornes −2 et 1 sont exclues : ln 0 n'existe pas.",
+   "3": "Il faut |2x + 1| < 3 : x est coincé entre deux bornes, −2 < x < 1."
+  },
+  "methode_flash": "|A| < k ⇔ −k < A < k ; pour un ln, l'inégalité est stricte.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b4757b5776"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0017",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "domaine",
+   "signe du logarithme",
+   "racine carrée"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Sur quel ensemble la fonction f(x) = √(ln x) est-elle définie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "[e ; +∞[",
+   "]0 ; +∞[",
+   "]1 ; +∞[",
+   "[1 ; +∞["
+  ],
+  "bonne": 3,
+  "correction": [
+   "Il faut x > 0 (ln) et ln x ≥ 0 (racine).",
+   "ln x ≥ 0 ⇔ x ≥ 1.",
+   "Domaine : [1 ; +∞[."
+  ],
+  "pourquoi": {
+   "0": "ln x ≥ 0 ⇔ x ≥ 1 ; ln x ≥ 1 donnerait x ≥ e.",
+   "1": "ln x existe pour x > 0, mais la racine exige en plus ln x ≥ 0.",
+   "2": "En x = 1, ln 1 = 0 et √0 = 0 existe : 1 est inclus."
+  },
+  "methode_flash": "ln x est négatif sur ]0 ; 1[, nul en 1, positif après 1.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b4757b5776"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0018",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "domaine",
+   "logarithme au dénominateur"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Sur quel ensemble la fonction g(x) = 1/ln(x + 2) est-elle définie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−2 ; −1[ ∪ ]−1 ; +∞[",
+   "]−2 ; +∞[",
+   "]−1 ; +∞[",
+   "]−∞ ; −1[ ∪ ]−1 ; +∞["
+  ],
+  "bonne": 0,
+  "correction": [
+   "ln(x + 2) existe ⇔ x + 2 > 0 ⇔ x > −2.",
+   "Dénominateur non nul : ln(x + 2) ≠ 0 ⇔ x + 2 ≠ 1 ⇔ x ≠ −1.",
+   "Domaine : ]−2 ; −1[ ∪ ]−1 ; +∞[."
+  ],
+  "pourquoi": {
+   "1": "Il faut aussi que le dénominateur ne s'annule pas : ln(x + 2) = 0 pour x = −1.",
+   "2": "Le dénominateur doit être non nul, pas positif : ]−2 ; −1[ convient aussi.",
+   "3": "Tu as oublié la condition du ln : x + 2 > 0."
+  },
+  "methode_flash": "Un ln au dénominateur : argument > 0 ET argument ≠ 1.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b4757b5776"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0019",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "puissances rationnelles",
+   "exposant négatif"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Que vaut 0,04<sup>−3/2</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−0,06",
+   "0,008",
+   "25",
+   "125"
+  ],
+  "bonne": 3,
+  "correction": [
+   "0,04^(−3/2) = (1/0,04)^(3/2) = 25^(3/2).",
+   "25^(3/2) = (√25)³ = 5³ = 125."
+  ],
+  "pourquoi": {
+   "0": "Une puissance ne se calcule pas en multipliant la base par l'exposant.",
+   "1": "C'est 0,04^(3/2) : l'exposant négatif impose de prendre l'inverse.",
+   "2": "Tu as calculé 0,04^(−1) ; il faut encore la racine puis le cube : (1/0,2)³."
+  },
+  "methode_flash": "a^(p/q) : racine q-ième puis puissance p ; exposant négatif → inverse.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2b09ac434f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0020",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "puissances rationnelles",
+   "racine cubique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que vaut 8<sup>2/3</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "4",
+   "16/3",
+   "16"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'exposant 2/3 signifie : racine cubique, puis carré.",
+   "8^(2/3) = (∛8)² = 2² = 4."
+  ],
+  "pourquoi": {
+   "0": "∛8 = 2 ; il faut encore l'élever au carré.",
+   "2": "On ne multiplie pas la base par l'exposant : 8·(2/3) n'est pas une puissance.",
+   "3": "Tu as élevé au carré une fois de trop : (∛8)² = 2² vaut déjà 4."
+  },
+  "methode_flash": "Dénominateur de l'exposant = indice de la racine ; numérateur = puissance.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2b09ac434f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0021",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "racines n-ièmes",
+   "comparaison de puissances"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Range les nombres √2, ∛3 et ⁶√6 dans l'ordre croissant.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "√2 < ∛3 < ⁶√6",
+   "⁶√6 < ∛3 < √2",
+   "∛3 < √2 < ⁶√6",
+   "⁶√6 < √2 < ∛3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On élève à la puissance 6 (fonction croissante pour les positifs).",
+   "(√2)⁶ = 2³ = 8 ; (∛3)⁶ = 3² = 9 ; (⁶√6)⁶ = 6.",
+   "6 < 8 < 9 : ⁶√6 < √2 < ∛3."
+  ],
+  "pourquoi": {
+   "0": "Un indice de racine plus grand ne donne pas un nombre plus grand : élève tout à la puissance 6.",
+   "1": "(√2)⁶ = 8 et (∛3)⁶ = 9 : ∛3 est plus grand que √2.",
+   "2": "À la puissance 6 : 9, 8 et 6 ; ⁶√6 est le plus petit."
+  },
+  "methode_flash": "Pour comparer des racines d'indices différents, élève-les à une puissance commune.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2b09ac434f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0022",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "croissance exponentielle",
+   "facteur multiplicatif",
+   "racine n-ième"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Lors d'une épidémie modélisée par une croissance exponentielle, le nombre de cas est multiplié par 16 en 8 jours. Par combien est-il multiplié en 2 jours ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "√2",
+   "2",
+   "8",
+   "4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "8 jours = 4 périodes de 2 jours. Si q est le facteur sur 2 jours : q⁴ = 16.",
+   "q = 16^(1/4) = 2."
+  ],
+  "pourquoi": {
+   "0": "√2 est le facteur pour 1 jour (16^(1/8)) ; pour 2 jours, c'est (√2)² = 2.",
+   "2": "Diviser 16 par 2 n'a pas de sens ici : 8 jours = 4 périodes de 2 jours, donc q⁴ = 16.",
+   "3": "Tu as raisonné de façon proportionnelle (16·2/8) ; or les facteurs se multiplient, ils ne s'ajoutent pas."
+  },
+  "methode_flash": "Exponentielle : sur une fraction de la durée, on prend la racine du facteur, pas une fraction du facteur.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1c1e759241"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0023",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "décroissance exponentielle",
+   "demi-vie",
+   "racine cubique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une substance se désintègre de façon exponentielle et la moitié disparaît en 3 heures. Quelle fraction de la quantité de départ reste-t-il après 1 heure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/∛3",
+   "5/6",
+   "1/∛2",
+   "1/6"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Facteur par heure q : q³ = 1/2.",
+   "q = 1/∛2 (environ 0,79)."
+  ],
+  "pourquoi": {
+   "0": "Le facteur sur 3 h est 1/2 : par heure, c'est la racine cubique de 1/2, pas de 1/3.",
+   "1": "Tu as supposé une perte linéaire (1/6 par heure) ; en exponentielle, on multiplie par le même facteur chaque heure.",
+   "3": "Tu as partagé la fraction restante 1/2 en trois ; sur 1 h, il faut la racine cubique du facteur 1/2."
+  },
+  "methode_flash": "Demi-vie T : fraction restante après t = (1/2)^(t/T).",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c1e759241"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0024",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "temps de doublement",
+   "équation exponentielle"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une population suit N(t) = 500·e<sup>0,2t</sup>, avec t en heures. Au bout de combien de temps a-t-elle doublé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5·ln 2 heures",
+   "0,2·ln 2 heures",
+   "5/ln 2 heures",
+   "10 heures"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Doublement : 500·e^(0,2t) = 1 000 ⇔ e^(0,2t) = 2.",
+   "0,2t = ln 2 ⇔ t = ln 2 / 0,2 = 5 ln 2 ≈ 3,5 h."
+  ],
+  "pourquoi": {
+   "1": "De 0,2t = ln 2, on tire t = ln 2 / 0,2 = 5 ln 2 : il faut diviser par 0,2.",
+   "2": "C'est ln 2 qu'on divise par 0,2, pas l'inverse.",
+   "3": "Il faut un logarithme : e^(0,2t) = 2, pas 0,2t = 2."
+  },
+  "methode_flash": "Temps de doublement de N₀e^(kt) : ln 2 / k (indépendant de N₀).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c1e759241"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0025",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "puissances",
+   "mise en évidence"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Pour quel entier n a-t-on 2<sup>n+3</sup> + 2<sup>n−1</sup> − 2<sup>n+1</sup> = 104 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "n = 3",
+   "n = 5",
+   "Aucun entier",
+   "n = 4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Mise en évidence de la plus petite puissance : 2ⁿ⁻¹(2⁴ + 1 − 2²) = 13·2ⁿ⁻¹.",
+   "13·2ⁿ⁻¹ = 104 ⇔ 2ⁿ⁻¹ = 8 = 2³.",
+   "n − 1 = 3, donc n = 4 (vérification : 128 + 8 − 32 = 104)."
+  ],
+  "pourquoi": {
+   "0": "Tu as mis 13·2ⁿ en évidence au lieu de 13·2ⁿ⁻¹ : 2ⁿ⁻¹ = 8 donne n − 1 = 3, donc n = 4.",
+   "1": "Vérifie : pour n = 5, 2⁸ + 2⁴ − 2⁶ = 256 + 16 − 64 = 208, le double de 104.",
+   "2": "Tu as combiné les exposants comme pour un produit (2ⁿ⁺¹ = 104 n'a pas de solution entière) ; or c'est une somme."
+  },
+  "methode_flash": "Somme de puissances de même base : mets en évidence la plus petite.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9df7b726f6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0026",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "puissances",
+   "changement de base"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "n est un entier. Que vaut (4<sup>n</sup>·8) / 2<sup>2n−1</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2⁴ⁿ⁺²",
+   "4",
+   "8",
+   "16"
+  ],
+  "bonne": 3,
+  "correction": [
+   "4ⁿ = 2²ⁿ et 8 = 2³ : le numérateur vaut 2^(2n + 3).",
+   "2^(2n + 3) / 2^(2n − 1) = 2^(2n + 3 − 2n + 1) = 2⁴ = 16."
+  ],
+  "pourquoi": {
+   "0": "Les puissances de n se simplifient : 2^(2n + 3 − (2n − 1)) = 2⁴.",
+   "1": "Erreur de signe dans l'exposant : 2n + 3 − (2n − 1) = 4, pas 2n + 3 − 2n − 1 = 2 (2² = 4).",
+   "2": "Diviser par 2^(2n − 1) revient à multiplier par 2 en plus de diviser par 2^(2n) : 8·2 = 16."
+  },
+  "methode_flash": "Ramène toutes les puissances à la même base (ici 2) avant de simplifier.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9df7b726f6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0027",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "équation exponentielle",
+   "même base"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle est la solution de l'équation 9<sup>x</sup> = 3<sup>x+4</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = 4",
+   "x = 2",
+   "x = 4/3",
+   "x = −4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "9ˣ = (3²)ˣ = 3²ˣ.",
+   "3²ˣ = 3ˣ⁺⁴ ⇔ 2x = x + 4 ⇔ x = 4."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié le x du membre de droite (2x = 4) : 2x = x + 4 donne x = 4.",
+   "2": "Tu as fait passer x du mauvais côté : 2x = x + 4 donne 2x − x = 4, pas 2x + x = 4 (x = 4/3).",
+   "3": "2x = x + 4 donne x = +4."
+  },
+  "methode_flash": "Équation exponentielle : écris les deux membres avec la même base, puis égale les exposants.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9df7b726f6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0028",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "logarithme",
+   "mise en évidence",
+   "ln(eˣ) = x"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Pour tout réel x, on pose f(x) = ln(e<sup>2x</sup> + e<sup>x</sup>). Pour quel réel x a-t-on f(x) = 2x + ln 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = ln 2",
+   "x = 0",
+   "x = 1",
+   "Aucun réel"
+  ],
+  "bonne": 1,
+  "correction": [
+   "e²ˣ + eˣ = eˣ(eˣ + 1), donc f(x) = x + ln(eˣ + 1).",
+   "f(x) = 2x + ln 2 ⇔ ln(eˣ + 1) = x + ln 2 = ln(2eˣ) ⇔ eˣ + 1 = 2eˣ.",
+   "Donc eˣ = 1 et x = 0."
+  ],
+  "pourquoi": {
+   "0": "Tu as écrit ln(e²ˣ + eˣ) = 2x + x = 3x : le ln d'une somme n'est pas la somme des ln.",
+   "2": "Tu as bien trouvé eˣ = 1, mais eˣ = 1 donne x = 0, pas x = 1.",
+   "3": "x = 0 convient : f(0) = ln(1 + 1) = ln 2 = 2 × 0 + ln 2."
+  },
+  "methode_flash": "ln d'une somme : factorise d'abord pour obtenir un produit.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-207ad3372c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0029",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "exp et ln réciproques"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Que vaut e<sup>2 ln 3</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3e²",
+   "6",
+   "9",
+   "e⁶"
+  ],
+  "bonne": 2,
+  "correction": [
+   "2 ln 3 = ln(3²) = ln 9.",
+   "e^(ln 9) = 9."
+  ],
+  "pourquoi": {
+   "0": "e^(2 ln 3) n'est pas un produit 3·e² : e^(a·ln b) = bᵃ.",
+   "1": "2 ln 3 = ln(3²) = ln 9, et e^(ln 9) = 9 : on élève 3 au carré, on ne le double pas.",
+   "3": "On ne multiplie pas 2 par 3 dans l'exposant : 2 ln 3 = ln 9."
+  },
+  "methode_flash": "e^(a ln b) = bᵃ (pour b > 0).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-207ad3372c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0030",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "équation exponentielle",
+   "changement de variable",
+   "second degré"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Quel est l'ensemble des solutions réelles de e<sup>2x</sup> − 3e<sup>x</sup> + 2 = 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{1 ; 2}",
+   "{ln 2}",
+   "{0 ; ln 2}",
+   "{e ; e²}"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On pose X = eˣ > 0 : X² − 3X + 2 = 0, soit (X − 1)(X − 2) = 0.",
+   "eˣ = 1 ⇔ x = 0 ; eˣ = 2 ⇔ x = ln 2.",
+   "Solutions : {0 ; ln 2}."
+  ],
+  "pourquoi": {
+   "0": "1 et 2 sont les valeurs de eˣ ; il faut revenir à x avec le ln.",
+   "1": "eˣ = 1 donne aussi une solution : x = ln 1 = 0.",
+   "3": "Pour revenir à x, on applique ln, pas exp : eˣ = 2 ⇔ x = ln 2."
+  },
+  "methode_flash": "e²ˣ = (eˣ)² : pose X = eˣ, résous en X > 0, puis reviens à x par ln.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-207ad3372c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0031",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "puissances rationnelles",
+   "racines"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour x > 0, on a ∛(x⁷)/x² = x<sup>k</sup>. Que vaut k ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5/3",
+   "1/3",
+   "7/6",
+   "−1/3"
+  ],
+  "bonne": 1,
+  "correction": [
+   "∛(x⁷) = x^(7/3).",
+   "x^(7/3)/x² = x^(7/3 − 2) = x^(1/3).",
+   "k = 1/3."
+  ],
+  "pourquoi": {
+   "0": "Tu as soustrait 2 de 7 avant de diviser par 3 : or x² = x^(6/3), donc k = 7/3 − 6/3.",
+   "2": "Tu as divisé 7/3 par 2 : diviser des puissances revient à soustraire les exposants.",
+   "3": "Erreur de signe : k = 7/3 − 2 = 1/3, pas 2 − 7/3."
+  },
+  "methode_flash": "ⁿ√(xᵖ) = x^(p/n) ; pour un quotient de puissances, soustrais les exposants.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6e1a447176"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0032",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "puissances rationnelles",
+   "produit de puissances"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour x > 0, que vaut (√x · ∛x)⁶ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x⁵",
+   "x³",
+   "x",
+   "x⁶"
+  ],
+  "bonne": 0,
+  "correction": [
+   "√x·∛x = x^(1/2 + 1/3) = x^(5/6).",
+   "(x^(5/6))⁶ = x⁵."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié ∛x : (√x)⁶ = x³, et (∛x)⁶ = x² en plus.",
+   "2": "Tu as multiplié les exposants 1/2 et 1/3 ; pour un produit de puissances, on les additionne.",
+   "3": "√x·∛x n'est pas égal à x : x^(1/2 + 1/3) = x^(5/6)."
+  },
+  "methode_flash": "Produit : on additionne les exposants ; puissance d'une puissance : on les multiplie.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6e1a447176"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0033",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "racines imbriquées",
+   "puissances rationnelles"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour x > 0, à quoi est égal √(x√x) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "⁴√x",
+   "x",
+   "x√x",
+   "⁴√(x³)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "x√x = x¹·x^(1/2) = x^(3/2).",
+   "√(x^(3/2)) = x^(3/4) = ⁴√(x³)."
+  ],
+  "pourquoi": {
+   "0": "x√x = x^(3/2), pas x^(1/2) : il ne faut pas oublier le facteur x.",
+   "1": "√(x√x) n'est pas √(x²) : x√x = x^(3/2).",
+   "2": "La racine extérieure divise l'exposant 3/2 par 2 : on obtient 3/4."
+  },
+  "methode_flash": "Racines imbriquées : passe tout en exposants fractionnaires, de l'intérieur vers l'extérieur.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6e1a447176"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0034",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "demi-vie",
+   "puissances de 2"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Un traceur radioactif utilisé en imagerie perd la moitié de son activité toutes les 8 heures. Après combien de temps ne reste-t-il que 1/16 de l'activité de départ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "24 h",
+   "32 h",
+   "64 h",
+   "128 h"
+  ],
+  "bonne": 1,
+  "correction": [
+   "1/16 = (1/2)⁴ : il faut 4 demi-vies.",
+   "4 × 8 h = 32 h."
+  ],
+  "pourquoi": {
+   "0": "Après 3 demi-vies, il reste 1/8 ; il en faut 4 pour 1/16.",
+   "2": "8 demi-vies laisseraient 1/256, pas 1/16.",
+   "3": "Tu as multiplié 16 par 8 ; il faut 16 = 2⁴, donc 4 demi-vies."
+  },
+  "methode_flash": "Fraction restante 1/2ⁿ ⇔ n demi-vies.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-23686f5ea1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0035",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "temps de doublement",
+   "approximation 2¹⁰ ≈ 1 000"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une population de bactéries double toutes les 3 heures. Au bout de combien de temps environ est-elle multipliée par 1 000 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "environ 10 h",
+   "environ 30 h",
+   "environ 300 h",
+   "environ 3 000 h"
+  ],
+  "bonne": 1,
+  "correction": [
+   "2¹⁰ = 1 024 ≈ 1 000 : il faut environ 10 doublements.",
+   "10 × 3 h = 30 h."
+  ],
+  "pourquoi": {
+   "0": "10 est le nombre de doublements ; chacun dure 3 h.",
+   "2": "Il faut environ 10 doublements (2¹⁰ ≈ 1 000), pas 100.",
+   "3": "Le temps n'est pas proportionnel au facteur : multiplier par 1 000 ne demande pas 1 000 doublements."
+  },
+  "methode_flash": "Repère utile : 2¹⁰ ≈ 10³.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-23686f5ea1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0036",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "demi-vie",
+   "lecture de graphe",
+   "décroissance exponentielle"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphe donne la concentration d'un médicament dans le sang, qui décroît de façon exponentielle. Selon ce modèle, quelle sera la concentration à t = 16 h ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='360' height='290' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='44.4' y1='262.0' x2='44.4' y2='28.0'/><line x1='71.8' y1='262.0' x2='71.8' y2='28.0'/><line x1='99.2' y1='262.0' x2='99.2' y2='28.0'/><line x1='126.6' y1='262.0' x2='126.6' y2='28.0'/><line x1='154.0' y1='262.0' x2='154.0' y2='28.0'/><line x1='181.4' y1='262.0' x2='181.4' y2='28.0'/><line x1='208.8' y1='262.0' x2='208.8' y2='28.0'/><line x1='236.1' y1='262.0' x2='236.1' y2='28.0'/><line x1='263.5' y1='262.0' x2='263.5' y2='28.0'/><line x1='290.9' y1='262.0' x2='290.9' y2='28.0'/><line x1='318.3' y1='262.0' x2='318.3' y2='28.0'/><line x1='28.0' y1='243.3' x2='332.0' y2='243.3'/><line x1='28.0' y1='219.9' x2='332.0' y2='219.9'/><line x1='28.0' y1='196.5' x2='332.0' y2='196.5'/><line x1='28.0' y1='173.1' x2='332.0' y2='173.1'/><line x1='28.0' y1='149.7' x2='332.0' y2='149.7'/><line x1='28.0' y1='126.3' x2='332.0' y2='126.3'/><line x1='28.0' y1='102.9' x2='332.0' y2='102.9'/><line x1='28.0' y1='79.5' x2='332.0' y2='79.5'/><line x1='28.0' y1='56.1' x2='332.0' y2='56.1'/><line x1='28.0' y1='32.7' x2='332.0' y2='32.7'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='243.3' x2='340.0' y2='243.3'/><path d='M340.0,243.3 l-7,-4 l0,8 z' fill='#333'/><text x='340.0' y='234.3' font-size='13' fill='#333' stroke='none' text-anchor='end'>t (h)</text><line x1='44.4' y1='262.0' x2='44.4' y2='20.0'/><path d='M44.4,20.0 l-4,7 l8,0 z' fill='#333'/><text x='51.4' y='26.0' font-size='13' fill='#333' stroke='none'>C (mg/L)</text></g><g font-size='13' fill='#333'><line x1='99.2' y1='240.3' x2='99.2' y2='246.3' stroke='#333'/><text x='99.2' y='259.3' text-anchor='middle'>2</text><line x1='154.0' y1='240.3' x2='154.0' y2='246.3' stroke='#333'/><text x='154.0' y='259.3' text-anchor='middle'>4</text><line x1='208.8' y1='240.3' x2='208.8' y2='246.3' stroke='#333'/><text x='208.8' y='259.3' text-anchor='middle'>6</text><line x1='263.5' y1='240.3' x2='263.5' y2='246.3' stroke='#333'/><text x='263.5' y='259.3' text-anchor='middle'>8</text><line x1='318.3' y1='240.3' x2='318.3' y2='246.3' stroke='#333'/><text x='318.3' y='259.3' text-anchor='middle'>10</text><line x1='41.4' y1='196.5' x2='47.4' y2='196.5' stroke='#333'/><text x='38.4' y='200.5' text-anchor='end'>20</text><line x1='41.4' y1='149.7' x2='47.4' y2='149.7' stroke='#333'/><text x='38.4' y='153.7' text-anchor='end'>40</text><line x1='41.4' y1='102.9' x2='47.4' y2='102.9' stroke='#333'/><text x='38.4' y='106.9' text-anchor='end'>60</text><line x1='41.4' y1='56.1' x2='47.4' y2='56.1' stroke='#333'/><text x='38.4' y='60.1' text-anchor='end'>80</text></g><path d='M44.4,56.1 L45.6,57.4 L46.7,58.8 L47.9,60.1 L49.0,61.4 L50.1,62.7 L51.3,64.0 L52.4,65.3 L53.6,66.6 L54.7,67.9 L55.8,69.1 L57.0,70.4 L58.1,71.6 L59.3,72.9 L60.4,74.1 L61.5,75.3 L62.7,76.5 L63.8,77.7 L65.0,78.9 L66.1,80.1 L67.3,81.3 L68.4,82.4 L69.5,83.6 L70.7,84.7 L71.8,85.9 L73.0,87.0 L74.1,88.1 L75.2,89.2 L76.4,90.3 L77.5,91.4 L78.7,92.5 L79.8,93.6 L80.9,94.7 L82.1,95.8 L83.2,96.8 L84.4,97.9 L85.5,98.9 L86.7,100.0 L87.8,101.0 L88.9,102.0 L90.1,103.0 L91.2,104.0 L92.4,105.0 L93.5,106.0 L94.6,107.0 L95.8,108.0 L96.9,109.0 L98.1,110.0 L99.2,110.9 L100.3,111.9 L101.5,112.8 L102.6,113.7 L103.8,114.7 L104.9,115.6 L106.1,116.5 L107.2,117.4 L108.3,118.3 L109.5,119.2 L110.6,120.1 L111.8,121.0 L112.9,121.9 L114.0,122.8 L115.2,123.6 L116.3,124.5 L117.5,125.4 L118.6,126.2 L119.7,127.0 L120.9,127.9 L122.0,128.7 L123.2,129.5 L124.3,130.4 L125.5,131.2 L126.6,132.0 L127.7,132.8 L128.9,133.6 L130.0,134.4 L131.2,135.1 L132.3,135.9 L133.4,136.7 L134.6,137.5 L135.7,138.2 L136.9,139.0 L138.0,139.7 L139.1,140.5 L140.3,141.2 L141.4,141.9 L142.6,142.7 L143.7,143.4 L144.9,144.1 L146.0,144.8 L147.1,145.5 L148.3,146.2 L149.4,146.9 L150.6,147.6 L151.7,148.3 L152.8,149.0 L154.0,149.7 L155.1,150.4 L156.3,151.0 L157.4,151.7 L158.5,152.3 L159.7,153.0 L160.8,153.6 L162.0,154.3 L163.1,154.9 L164.3,155.6 L165.4,156.2 L166.5,156.8 L167.7,157.4 L168.8,158.1 L170.0,158.7 L171.1,159.3 L172.2,159.9 L173.4,160.5 L174.5,161.1 L175.7,161.7 L176.8,162.3 L177.9,162.8 L179.1,163.4 L180.2,164.0 L181.4,164.6 L182.5,165.1 L183.7,165.7 L184.8,166.3 L185.9,166.8 L187.1,167.4 L188.2,167.9 L189.4,168.5 L190.5,169.0 L191.6,169.5 L192.8,170.1 L193.9,170.6 L195.1,171.1 L196.2,171.6 L197.3,172.1 L198.5,172.7 L199.6,173.2 L200.8,173.7 L201.9,174.2 L203.1,174.7 L204.2,175.2 L205.3,175.6 L206.5,176.1 L207.6,176.6 L208.8,177.1 L209.9,177.6 L211.0,178.0 L212.2,178.5 L213.3,179.0 L214.5,179.4 L215.6,179.9 L216.7,180.4 L217.9,180.8 L219.0,181.3 L220.2,181.7 L221.3,182.1 L222.5,182.6 L223.6,183.0 L224.7,183.5 L225.9,183.9 L227.0,184.3 L228.2,184.7 L229.3,185.2 L230.4,185.6 L231.6,186.0 L232.7,186.4 L233.9,186.8 L235.0,187.2 L236.1,187.6 L237.3,188.0 L238.4,188.4 L239.6,188.8 L240.7,189.2 L241.8,189.6 L243.0,190.0 L244.1,190.4 L245.3,190.7 L246.4,191.1 L247.6,191.5 L248.7,191.9 L249.8,192.2 L251.0,192.6 L252.1,193.0 L253.3,193.3 L254.4,193.7 L255.5,194.1 L256.7,194.4 L257.8,194.8 L259.0,195.1 L260.1,195.5 L261.2,195.8 L262.4,196.1 L263.5,196.5 L264.7,196.8 L265.8,197.2 L267.0,197.5 L268.1,197.8 L269.2,198.1 L270.4,198.5 L271.5,198.8 L272.7,199.1 L273.8,199.4 L274.9,199.7 L276.1,200.1 L277.2,200.4 L278.4,200.7 L279.5,201.0 L280.6,201.3 L281.8,201.6 L282.9,201.9 L284.1,202.2 L285.2,202.5 L286.4,202.8 L287.5,203.1 L288.6,203.4 L289.8,203.6 L290.9,203.9 L292.1,204.2 L293.2,204.5 L294.3,204.8 L295.5,205.0 L296.6,205.3 L297.8,205.6 L298.9,205.9 L300.0,206.1 L301.2,206.4 L302.3,206.7 L303.5,206.9 L304.6,207.2 L305.8,207.5 L306.9,207.7 L308.0,208.0 L309.2,208.2 L310.3,208.5 L311.5,208.7 L312.6,209.0 L313.7,209.2 L314.9,209.5 L316.0,209.7 L317.2,209.9 L318.3,210.2' fill='none' stroke='#1f4e9e' stroke-width='2.4' /><circle cx='44.4' cy='56.1' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><circle cx='154.0' cy='149.7' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><circle cx='263.5' cy='196.5' r='4' fill='#111' stroke='#111' stroke-width='1.5'/></svg>",
+   "alt": "Courbe décroissante de la concentration C (en mg/L) en fonction du temps t (en h), tracée de t = 0 à t = 10 h. Points marqués : (0 ; 80), (4 ; 40) et (8 ; 20)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "2,5 mg/L",
+   "5 mg/L",
+   "10 mg/L",
+   "20 mg/L"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sur le graphe : 80 → 40 en 4 h, 40 → 20 de 4 h à 8 h. La demi-vie vaut 4 h.",
+   "16 h = 4 demi-vies : 80/2⁴ = 80/16 = 5 mg/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté 5 demi-vies ; 16/4 = 4.",
+   "2": "16 h = 4 demi-vies de 4 h, pas 3 : 80 → 40 → 20 → 10 → 5.",
+   "3": "20 mg/L est la valeur à t = 8 h, lue sur le graphe."
+  },
+  "methode_flash": "Lis d'abord la demi-vie sur le graphe (temps pour diviser par 2), puis compte les demi-vies.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-23686f5ea1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0037",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "décroissance exponentielle",
+   "rapport",
+   "demi-vie"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une substance se dégrade de façon exponentielle : sa masse passe de 80 mg à 20 mg en 12 heures. Laquelle de ces diminutions prend, elle aussi, exactement 12 heures ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De 100 mg à 40 mg",
+   "De 80 mg à 40 mg",
+   "De 20 mg à 0 mg",
+   "De 36 mg à 9 mg"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En décroissance exponentielle, la durée ne dépend que du rapport masse initiale / masse finale.",
+   "Ici 80/20 = 4 : il faut une diminution dont le rapport vaut aussi 4.",
+   "36/9 = 4 : de 36 mg à 9 mg."
+  ],
+  "pourquoi": {
+   "0": "La perte est la même (60 mg), mais en exponentielle c'est le rapport qui compte : 100/40 = 2,5, pas 4.",
+   "1": "80 → 40 est une division par 2 : elle prend 6 heures, la moitié du temps.",
+   "2": "Une décroissance exponentielle n'atteint jamais 0 : en 12 h de plus, 20 mg deviennent 5 mg."
+  },
+  "methode_flash": "Exponentielle : compare les rapports, jamais les différences.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3b5ecfe143"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m3-0038",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "croissance exponentielle",
+   "temps de doublement",
+   "rapport"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Une grandeur croît de façon exponentielle. Voici trois affirmations.<br>I. Passer de 10 à 30 prend autant de temps que passer de 50 à 150.<br>II. Passer de 10 à 20 prend autant de temps que passer de 20 à 30.<br>III. Multiplier par 4 prend deux fois plus de temps que doubler.<br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "II et III seulement",
+   "I seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Seul le rapport compte : 30/10 = 150/50 = 3. I vraie.",
+   "20/10 = 2 mais 30/20 = 1,5 : durées différentes. II fausse.",
+   "4 = 2·2 : deux doublements. III vraie."
+  ],
+  "pourquoi": {
+   "0": "I est vraie : dans les deux cas, on multiplie par 3.",
+   "1": "III est vraie aussi : ×4 = ×2 puis ×2, soit deux temps de doublement.",
+   "3": "II est fausse : de 10 à 20 c'est ×2, de 20 à 30 seulement ×1,5."
+  },
+  "methode_flash": "Durée exponentielle ∝ ln(rapport) : même rapport, même durée.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3b5ecfe143"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0039",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "temps de doublement",
+   "rapport"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une colonie croît de façon exponentielle : elle passe de 5 000 à 10 000 individus en 3 jours. Combien de temps lui faut-il pour passer de 2 500 à 20 000 individus ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 jours",
+   "9 jours",
+   "12 jours",
+   "24 jours"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le temps de doublement vaut 3 jours.",
+   "20 000/2 500 = 8 = 2³ : trois doublements.",
+   "3 × 3 = 9 jours."
+  ],
+  "pourquoi": {
+   "0": "De 2 500 à 20 000, on multiplie par 8 = 2³ : trois doublements, pas deux.",
+   "2": "Tu as compté 4 doublements ; 2⁴ = 16, or 20 000/2 500 = 8.",
+   "3": "Tu as multiplié le rapport 8 par 3 jours ; il faut compter les doublements : 2³ = 8."
+  },
+  "methode_flash": "Rapport = 2ⁿ ⇒ durée = n temps de doublement.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3b5ecfe143"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0040",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "suite géométrique",
+   "puissances"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une rumeur se répand par étapes : à l'étape 1, trois personnes l'apprennent ; à chaque étape suivante, chaque personne qui vient de l'apprendre la transmet à trois nouvelles personnes. Combien de personnes l'apprennent à l'étape n ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3ⁿ",
+   "n³",
+   "3ⁿ⁻¹",
+   "3n"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Étape 1 : 3 ; étape 2 : 3·3 = 9 ; étape 3 : 27.",
+   "On multiplie par 3 à chaque étape : 3ⁿ à l'étape n."
+  ],
+  "pourquoi": {
+   "1": "n³ ne donne pas 3 à l'étape 1 ni 9 à l'étape 2 ; il faut 3, 9, 27, …",
+   "2": "3ⁿ⁻¹ vaut 1 à l'étape 1 ; or 3 personnes l'apprennent dès cette étape.",
+   "3": "Le nombre est multiplié par 3 à chaque étape, pas augmenté de 3."
+  },
+  "methode_flash": "Multiplier par q à chaque étape → qⁿ ; ajouter q → q·n.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4c0a4f8e40"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0041",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "somme des termes d'une suite géométrique",
+   "puissances de 2"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On pose 1 grain de riz sur la 1re case d'un plateau, 2 sur la 2e, 4 sur la 3e, et ainsi de suite en doublant. Combien de grains y a-t-il au total sur les n premières cases ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "n·2ⁿ⁻¹",
+   "2ⁿ − 1",
+   "2ⁿ",
+   "2ⁿ⁻¹"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Total : 1 + 2 + 4 + … + 2ⁿ⁻¹.",
+   "Contrôle : n = 1 → 1 ; n = 2 → 3 ; n = 3 → 7 : toujours 2ⁿ − 1.",
+   "(Formule : somme géométrique (2ⁿ − 1)/(2 − 1).)"
+  ],
+  "pourquoi": {
+   "0": "Les cases ne contiennent pas toutes 2ⁿ⁻¹ grains : ce produit surestime la somme.",
+   "2": "2ⁿ dépasse le total d'un grain : pour n = 1, il n'y a qu'1 grain, pas 2.",
+   "3": "2ⁿ⁻¹ est le nombre de grains sur la n-ième case seule, pas le total."
+  },
+  "methode_flash": "1 + q + … + qⁿ⁻¹ = (qⁿ − 1)/(q − 1) ; teste toujours sur n = 1 et n = 2.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4c0a4f8e40"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0042",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "intérêts composés",
+   "coefficient multiplicateur"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un capital de 1 000 € est placé à 10 % par an, intérêts composés. Que vaut-il après 2 ans ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 100 €",
+   "1 200 €",
+   "1 210 €",
+   "1 331 €"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chaque année, on multiplie par 1,1.",
+   "1 000·1,1² = 1 000·1,21 = 1 210 €."
+  ],
+  "pourquoi": {
+   "0": "C'est la valeur après 1 an seulement.",
+   "1": "Ce sont des intérêts simples ; la 2e année, les 10 % portent sur 1 100 €.",
+   "3": "1 000·1,1³ = 1 331 correspond à 3 ans."
+  },
+  "methode_flash": "Hausse de p % répétée n fois : multiplier par (1 + p/100)ⁿ.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4c0a4f8e40"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0043",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "définition du logarithme"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Que vaut log₂(1/8) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−3",
+   "−1/3",
+   "1/3",
+   "3"
+  ],
+  "bonne": 0,
+  "correction": [
+   "log₂(1/8) est l'exposant y tel que 2ʸ = 1/8.",
+   "1/8 = 2⁻³, donc log₂(1/8) = −3."
+  ],
+  "pourquoi": {
+   "1": "2^(−1/3) = 1/∛2, pas 1/8.",
+   "2": "log₂ donne un exposant : 2^? = 1/8, et non une fraction de 8.",
+   "3": "1/8 = 2⁻³ : l'exposant est négatif."
+  },
+  "methode_flash": "logₐ x = y ⇔ aʸ = x.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0044",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "logarithme en base a",
+   "changement de base"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Que vaut log₄ 8 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "2/3",
+   "3/2",
+   "2"
+  ],
+  "bonne": 2,
+  "correction": [
+   "4 = 2² et 8 = 2³.",
+   "4^y = 8 ⇔ 2^(2y) = 2³ ⇔ y = 3/2."
+  ],
+  "pourquoi": {
+   "0": "4^(1/2) = 2, pas 8.",
+   "1": "Tu as inversé : log₄ 8 = log₂ 8 / log₂ 4 = 3/2.",
+   "3": "4² = 16, pas 8."
+  },
+  "methode_flash": "Exprime base et argument comme puissances d'un même nombre.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0045",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "équation logarithmique",
+   "conditions d'existence"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quel est l'ensemble des solutions de log₃(x) + log₃(x − 8) = 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{−1 ; 9}",
+   "{−1}",
+   "{17/2}",
+   "{9}"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Conditions : x > 0 et x − 8 > 0, soit x > 8.",
+   "log₃(x(x − 8)) = 2 ⇔ x(x − 8) = 9 ⇔ x² − 8x − 9 = 0 ⇔ x = 9 ou x = −1.",
+   "Seul x = 9 respecte x > 8 : {9}."
+  ],
+  "pourquoi": {
+   "0": "x = −1 est exclu : log₃(−1) n'existe pas. Vérifie toujours x > 8.",
+   "1": "C'est la valeur à rejeter ; x = 9 convient (9·1 = 9 = 3²).",
+   "2": "La somme de deux logs est le log du produit, pas de la somme : x(x − 8), pas 2x − 8."
+  },
+  "methode_flash": "Équation logarithmique : conditions d'existence d'abord, vérification à la fin.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0046",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "inéquation exponentielle",
+   "base inférieure à 1"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des réels x tels que (1/3)<sup>x</sup> > 9 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x > 2",
+   "x < −2",
+   "x < 2",
+   "x > −2"
+  ],
+  "bonne": 1,
+  "correction": [
+   "(1/3)ˣ = 3⁻ˣ et 9 = 3².",
+   "3⁻ˣ > 3² ⇔ −x > 2 (la base 3 > 1 conserve le sens) ⇔ x < −2."
+  ],
+  "pourquoi": {
+   "0": "(1/3)² = 1/9, pas 9 : il faut un exposant négatif.",
+   "2": "(1/3)ˣ = 3⁻ˣ ; avec 3⁻ˣ > 3², on obtient −x > 2.",
+   "3": "(1/3)ˣ = 3⁻ˣ : 3⁻ˣ > 3² ⇔ −x > 2 ⇔ x < −2. Le sens change en multipliant par −1."
+  },
+  "methode_flash": "Base entre 0 et 1 : la fonction est décroissante, l'inéquation change de sens.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0047",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "logarithme décimal",
+   "échelle logarithmique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Le niveau sonore vaut L = 10·log(I/I₀) décibels, où I est l'intensité du son. Que devient L si l'intensité I est multipliée par 100 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il augmente de 100 dB",
+   "Il est multiplié par 100",
+   "Il augmente de 20 dB",
+   "Il augmente de 2 dB"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Nouveau niveau : 10·log(100·I/I₀) = 10·(log 100 + log(I/I₀)).",
+   "= 10·2 + L = L + 20 : le niveau augmente de 20 dB."
+  ],
+  "pourquoi": {
+   "0": "On ajoute 10·log 100 = 20, pas 100.",
+   "1": "Le log transforme une multiplication en addition : log(100·u) = 2 + log u.",
+   "3": "log 100 = 2, mais il y a le facteur 10 devant : 10·2 = 20 dB."
+  },
+  "methode_flash": "Sur une échelle logarithmique, multiplier la grandeur ajoute une constante.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0048",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "graphe de ln",
+   "graphe de exp"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Laquelle de ces quatre courbes est le graphe de la fonction x ↦ ln x ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 320' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='340' height='320' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='35.5' y1='292.0' x2='35.5' y2='28.0'/><line x1='72.8' y1='292.0' x2='72.8' y2='28.0'/><line x1='110.2' y1='292.0' x2='110.2' y2='28.0'/><line x1='147.6' y1='292.0' x2='147.6' y2='28.0'/><line x1='184.9' y1='292.0' x2='184.9' y2='28.0'/><line x1='222.3' y1='292.0' x2='222.3' y2='28.0'/><line x1='259.7' y1='292.0' x2='259.7' y2='28.0'/><line x1='297.1' y1='292.0' x2='297.1' y2='28.0'/><line x1='28.0' y1='285.1' x2='312.0' y2='285.1'/><line x1='28.0' y1='250.3' x2='312.0' y2='250.3'/><line x1='28.0' y1='215.6' x2='312.0' y2='215.6'/><line x1='28.0' y1='180.8' x2='312.0' y2='180.8'/><line x1='28.0' y1='146.1' x2='312.0' y2='146.1'/><line x1='28.0' y1='111.4' x2='312.0' y2='111.4'/><line x1='28.0' y1='76.6' x2='312.0' y2='76.6'/><line x1='28.0' y1='41.9' x2='312.0' y2='41.9'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='180.8' x2='320.0' y2='180.8'/><path d='M320.0,180.8 l-7,-4 l0,8 z' fill='#333'/><text x='320.0' y='171.8' font-size='13' fill='#333' stroke='none' text-anchor='end'>x</text><line x1='147.6' y1='292.0' x2='147.6' y2='20.0'/><path d='M147.6,20.0 l-4,7 l8,0 z' fill='#333'/><text x='154.6' y='26.0' font-size='13' fill='#333' stroke='none'>y</text></g><g font-size='13' fill='#333'><line x1='35.5' y1='177.8' x2='35.5' y2='183.8' stroke='#333'/><text x='35.5' y='196.8' text-anchor='middle'>−3</text><line x1='72.8' y1='177.8' x2='72.8' y2='183.8' stroke='#333'/><text x='72.8' y='196.8' text-anchor='middle'>−2</text><line x1='110.2' y1='177.8' x2='110.2' y2='183.8' stroke='#333'/><text x='110.2' y='196.8' text-anchor='middle'>−1</text><line x1='184.9' y1='177.8' x2='184.9' y2='183.8' stroke='#333'/><text x='184.9' y='196.8' text-anchor='middle'>1</text><line x1='222.3' y1='177.8' x2='222.3' y2='183.8' stroke='#333'/><text x='222.3' y='196.8' text-anchor='middle'>2</text><line x1='259.7' y1='177.8' x2='259.7' y2='183.8' stroke='#333'/><text x='259.7' y='196.8' text-anchor='middle'>3</text><line x1='297.1' y1='177.8' x2='297.1' y2='183.8' stroke='#333'/><text x='297.1' y='196.8' text-anchor='middle'>4</text><line x1='144.6' y1='285.1' x2='150.6' y2='285.1' stroke='#333'/><text x='141.6' y='289.1' text-anchor='end'>−3</text><line x1='144.6' y1='250.3' x2='150.6' y2='250.3' stroke='#333'/><text x='141.6' y='254.3' text-anchor='end'>−2</text><line x1='144.6' y1='215.6' x2='150.6' y2='215.6' stroke='#333'/><text x='141.6' y='219.6' text-anchor='end'>−1</text><line x1='144.6' y1='146.1' x2='150.6' y2='146.1' stroke='#333'/><text x='141.6' y='150.1' text-anchor='end'>1</text><line x1='144.6' y1='111.4' x2='150.6' y2='111.4' stroke='#333'/><text x='141.6' y='115.4' text-anchor='end'>2</text><line x1='144.6' y1='76.6' x2='150.6' y2='76.6' stroke='#333'/><text x='141.6' y='80.6' text-anchor='end'>3</text><line x1='144.6' y1='41.9' x2='150.6' y2='41.9' stroke='#333'/><text x='141.6' y='45.9' text-anchor='end'>4</text></g><path d='M28.0,179.4 L28.7,179.4 L29.5,179.4 L30.2,179.3 L31.0,179.3 L31.7,179.3 L32.5,179.2 L33.2,179.2 L34.0,179.2 L34.7,179.1 L35.5,179.1 L36.2,179.1 L37.0,179.0 L37.7,179.0 L38.5,179.0 L39.2,178.9 L40.0,178.9 L40.7,178.9 L41.5,178.8 L42.2,178.8 L42.9,178.7 L43.7,178.7 L44.4,178.6 L45.2,178.6 L45.9,178.6 L46.7,178.5 L47.4,178.5 L48.2,178.4 L48.9,178.4 L49.7,178.3 L50.4,178.3 L51.2,178.2 L51.9,178.2 L52.7,178.1 L53.4,178.0 L54.2,178.0 L54.9,177.9 L55.7,177.9 L56.4,177.8 L57.1,177.8 L57.9,177.7 L58.6,177.6 L59.4,177.6 L60.1,177.5 L60.9,177.4 L61.6,177.4 L62.4,177.3 L63.1,177.2 L63.9,177.1 L64.6,177.1 L65.4,177.0 L66.1,176.9 L66.9,176.8 L67.6,176.8 L68.4,176.7 L69.1,176.6 L69.9,176.5 L70.6,176.4 L71.3,176.3 L72.1,176.2 L72.8,176.1 L73.6,176.0 L74.3,175.9 L75.1,175.9 L75.8,175.7 L76.6,175.6 L77.3,175.5 L78.1,175.4 L78.8,175.3 L79.6,175.2 L80.3,175.1 L81.1,175.0 L81.8,174.9 L82.6,174.7 L83.3,174.6 L84.1,174.5 L84.8,174.4 L85.5,174.2 L86.3,174.1 L87.0,174.0 L87.8,173.8 L88.5,173.7 L89.3,173.5 L90.0,173.4 L90.8,173.2 L91.5,173.1 L92.3,172.9 L93.0,172.8 L93.8,172.6 L94.5,172.4 L95.3,172.3 L96.0,172.1 L96.8,171.9 L97.5,171.7 L98.3,171.6 L99.0,171.4 L99.7,171.2 L100.5,171.0 L101.2,170.8 L102.0,170.6 L102.7,170.4 L103.5,170.2 L104.2,170.0 L105.0,169.7 L105.7,169.5 L106.5,169.3 L107.2,169.0 L108.0,168.8 L108.7,168.6 L109.5,168.3 L110.2,168.1 L111.0,167.8 L111.7,167.5 L112.5,167.3 L113.2,167.0 L113.9,166.7 L114.7,166.4 L115.4,166.1 L116.2,165.8 L116.9,165.5 L117.7,165.2 L118.4,164.9 L119.2,164.6 L119.9,164.3 L120.7,163.9 L121.4,163.6 L122.2,163.2 L122.9,162.9 L123.7,162.5 L124.4,162.2 L125.2,161.8 L125.9,161.4 L126.7,161.0 L127.4,160.6 L128.1,160.2 L128.9,159.8 L129.6,159.3 L130.4,158.9 L131.1,158.5 L131.9,158.0 L132.6,157.6 L133.4,157.1 L134.1,156.6 L134.9,156.1 L135.6,155.6 L136.4,155.1 L137.1,154.6 L137.9,154.1 L138.6,153.5 L139.4,153.0 L140.1,152.4 L140.9,151.8 L141.6,151.2 L142.3,150.6 L143.1,150.0 L143.8,149.4 L144.6,148.8 L145.3,148.1 L146.1,147.5 L146.8,146.8 L147.6,146.1 L148.3,145.4 L149.1,144.7 L149.8,144.0 L150.6,143.2 L151.3,142.5 L152.1,141.7 L152.8,140.9 L153.6,140.1 L154.3,139.3 L155.1,138.4 L155.8,137.6 L156.5,136.7 L157.3,135.8 L158.0,134.9 L158.8,134.0 L159.5,133.0 L160.3,132.0 L161.0,131.1 L161.8,130.0 L162.5,129.0 L163.3,128.0 L164.0,126.9 L164.8,125.8 L165.5,124.7 L166.3,123.6 L167.0,122.4 L167.8,121.2 L168.5,120.0 L169.3,118.8 L170.0,117.5 L170.7,116.3 L171.5,115.0 L172.2,113.6 L173.0,112.3 L173.7,110.9 L174.5,109.5 L175.2,108.0 L176.0,106.6 L176.7,105.1 L177.5,103.5 L178.2,102.0 L179.0,100.4 L179.7,98.8 L180.5,97.1 L181.2,95.4 L182.0,93.7 L182.7,91.9 L183.5,90.1 L184.2,88.3 L184.9,86.4 L185.7,84.5 L186.4,82.6 L187.2,80.6 L187.9,78.6 L188.7,76.5 L189.4,74.4 L190.2,72.2 L190.9,70.0 L191.7,67.8 L192.4,65.5 L193.2,63.2 L193.9,60.8 L194.7,58.4 L195.4,55.9 L196.2,53.4 L196.9,50.8 L197.7,48.2 L198.4,45.5 L199.1,42.8 L199.9,40.0 L200.6,37.1 L201.4,34.2 L202.1,31.3 L202.9,28.2 L203.6,25.2 L204.4,22.0 L205.1,18.8 L205.9,15.5 L206.6,12.2' fill='none' stroke='#1f4e9e' stroke-width='2.4' /><path d='M88.5,12.2 L89.3,15.5 L90.0,18.8 L90.8,22.0 L91.5,25.2 L92.3,28.2 L93.0,31.3 L93.8,34.2 L94.5,37.1 L95.3,40.0 L96.0,42.8 L96.8,45.5 L97.5,48.2 L98.3,50.8 L99.0,53.4 L99.7,55.9 L100.5,58.4 L101.2,60.8 L102.0,63.2 L102.7,65.5 L103.5,67.8 L104.2,70.0 L105.0,72.2 L105.7,74.4 L106.5,76.5 L107.2,78.6 L108.0,80.6 L108.7,82.6 L109.5,84.5 L110.2,86.4 L111.0,88.3 L111.7,90.1 L112.5,91.9 L113.2,93.7 L113.9,95.4 L114.7,97.1 L115.4,98.8 L116.2,100.4 L116.9,102.0 L117.7,103.5 L118.4,105.1 L119.2,106.6 L119.9,108.0 L120.7,109.5 L121.4,110.9 L122.2,112.3 L122.9,113.6 L123.7,115.0 L124.4,116.3 L125.2,117.5 L125.9,118.8 L126.7,120.0 L127.4,121.2 L128.1,122.4 L128.9,123.6 L129.6,124.7 L130.4,125.8 L131.1,126.9 L131.9,128.0 L132.6,129.0 L133.4,130.0 L134.1,131.1 L134.9,132.0 L135.6,133.0 L136.4,134.0 L137.1,134.9 L137.9,135.8 L138.6,136.7 L139.4,137.6 L140.1,138.4 L140.9,139.3 L141.6,140.1 L142.3,140.9 L143.1,141.7 L143.8,142.5 L144.6,143.2 L145.3,144.0 L146.1,144.7 L146.8,145.4 L147.6,146.1 L148.3,146.8 L149.1,147.5 L149.8,148.1 L150.6,148.8 L151.3,149.4 L152.1,150.0 L152.8,150.6 L153.6,151.2 L154.3,151.8 L155.1,152.4 L155.8,153.0 L156.5,153.5 L157.3,154.1 L158.0,154.6 L158.8,155.1 L159.5,155.6 L160.3,156.1 L161.0,156.6 L161.8,157.1 L162.5,157.6 L163.3,158.0 L164.0,158.5 L164.8,158.9 L165.5,159.3 L166.3,159.8 L167.0,160.2 L167.8,160.6 L168.5,161.0 L169.3,161.4 L170.0,161.8 L170.7,162.2 L171.5,162.5 L172.2,162.9 L173.0,163.2 L173.7,163.6 L174.5,163.9 L175.2,164.3 L176.0,164.6 L176.7,164.9 L177.5,165.2 L178.2,165.5 L179.0,165.8 L179.7,166.1 L180.5,166.4 L181.2,166.7 L182.0,167.0 L182.7,167.3 L183.5,167.5 L184.2,167.8 L184.9,168.1 L185.7,168.3 L186.4,168.6 L187.2,168.8 L187.9,169.0 L188.7,169.3 L189.4,169.5 L190.2,169.7 L190.9,170.0 L191.7,170.2 L192.4,170.4 L193.2,170.6 L193.9,170.8 L194.7,171.0 L195.4,171.2 L196.2,171.4 L196.9,171.6 L197.7,171.7 L198.4,171.9 L199.1,172.1 L199.9,172.3 L200.6,172.4 L201.4,172.6 L202.1,172.8 L202.9,172.9 L203.6,173.1 L204.4,173.2 L205.1,173.4 L205.9,173.5 L206.6,173.7 L207.4,173.8 L208.1,174.0 L208.9,174.1 L209.6,174.2 L210.4,174.4 L211.1,174.5 L211.9,174.6 L212.6,174.7 L213.3,174.9 L214.1,175.0 L214.8,175.1 L215.6,175.2 L216.3,175.3 L217.1,175.4 L217.8,175.5 L218.6,175.6 L219.3,175.7 L220.1,175.9 L220.8,175.9 L221.6,176.0 L222.3,176.1 L223.1,176.2 L223.8,176.3 L224.6,176.4 L225.3,176.5 L226.1,176.6 L226.8,176.7 L227.5,176.8 L228.3,176.8 L229.0,176.9 L229.8,177.0 L230.5,177.1 L231.3,177.1 L232.0,177.2 L232.8,177.3 L233.5,177.4 L234.3,177.4 L235.0,177.5 L235.8,177.6 L236.5,177.6 L237.3,177.7 L238.0,177.8 L238.8,177.8 L239.5,177.9 L240.3,177.9 L241.0,178.0 L241.7,178.0 L242.5,178.1 L243.2,178.2 L244.0,178.2 L244.7,178.3 L245.5,178.3 L246.2,178.4 L247.0,178.4 L247.7,178.5 L248.5,178.5 L249.2,178.6 L250.0,178.6 L250.7,178.6 L251.5,178.7 L252.2,178.7 L253.0,178.8 L253.7,178.8 L254.5,178.9 L255.2,178.9 L255.9,178.9 L256.7,179.0 L257.4,179.0 L258.2,179.0 L258.9,179.1 L259.7,179.1 L260.4,179.1 L261.2,179.2 L261.9,179.2 L262.7,179.2 L263.4,179.3 L264.2,179.3 L264.9,179.3 L265.7,179.4 L266.4,179.4 L267.2,179.4' fill='none' stroke='#b4551f' stroke-width='2.4' stroke-dasharray='7 4'/><path d='M148.7,59.0 L149.4,75.5 L150.1,86.6 L150.7,95.1 L151.4,101.8 L152.1,107.5 L152.8,112.4 L153.5,116.6 L154.1,120.4 L154.8,123.9 L155.5,127.0 L156.2,129.8 L156.9,132.5 L157.5,134.9 L158.2,137.2 L158.9,139.4 L159.6,141.4 L160.3,143.3 L160.9,145.1 L161.6,146.9 L162.3,148.5 L163.0,150.1 L163.7,151.6 L164.3,153.0 L165.0,154.4 L165.7,155.7 L166.4,157.0 L167.1,158.2 L167.8,159.4 L168.4,160.6 L169.1,161.7 L169.8,162.8 L170.5,163.8 L171.2,164.8 L171.8,165.8 L172.5,166.8 L173.2,167.7 L173.9,168.6 L174.6,169.5 L175.2,170.4 L175.9,171.2 L176.6,172.1 L177.3,172.9 L178.0,173.6 L178.6,174.4 L179.3,175.2 L180.0,175.9 L180.7,176.6 L181.4,177.3 L182.0,178.0 L182.7,178.7 L183.4,179.4 L184.1,180.0 L184.8,180.7 L185.4,181.3 L186.1,181.9 L186.8,182.5 L187.5,183.1 L188.2,183.7 L188.8,184.3 L189.5,184.9 L190.2,185.4 L190.9,186.0 L191.6,186.5 L192.2,187.0 L192.9,187.6 L193.6,188.1 L194.3,188.6 L195.0,189.1 L195.6,189.6 L196.3,190.1 L197.0,190.6 L197.7,191.0 L198.4,191.5 L199.1,192.0 L199.7,192.4 L200.4,192.9 L201.1,193.3 L201.8,193.8 L202.5,194.2 L203.1,194.6 L203.8,195.0 L204.5,195.5 L205.2,195.9 L205.9,196.3 L206.5,196.7 L207.2,197.1 L207.9,197.5 L208.6,197.9 L209.3,198.2 L209.9,198.6 L210.6,199.0 L211.3,199.4 L212.0,199.7 L212.7,200.1 L213.3,200.5 L214.0,200.8 L214.7,201.2 L215.4,201.5 L216.1,201.9 L216.7,202.2 L217.4,202.6 L218.1,202.9 L218.8,203.2 L219.5,203.6 L220.1,203.9 L220.8,204.2 L221.5,204.5 L222.2,204.9 L222.9,205.2 L223.5,205.5 L224.2,205.8 L224.9,206.1 L225.6,206.4 L226.3,206.7 L226.9,207.0 L227.6,207.3 L228.3,207.6 L229.0,207.9 L229.7,208.2 L230.3,208.5 L231.0,208.8 L231.7,209.0 L232.4,209.3 L233.1,209.6 L233.8,209.9 L234.4,210.1 L235.1,210.4 L235.8,210.7 L236.5,210.9 L237.2,211.2 L237.8,211.5 L238.5,211.7 L239.2,212.0 L239.9,212.3 L240.6,212.5 L241.2,212.8 L241.9,213.0 L242.6,213.3 L243.3,213.5 L244.0,213.8 L244.6,214.0 L245.3,214.2 L246.0,214.5 L246.7,214.7 L247.4,215.0 L248.0,215.2 L248.7,215.4 L249.4,215.7 L250.1,215.9 L250.8,216.1 L251.4,216.4 L252.1,216.6 L252.8,216.8 L253.5,217.0 L254.2,217.3 L254.8,217.5 L255.5,217.7 L256.2,217.9 L256.9,218.1 L257.6,218.3 L258.2,218.6 L258.9,218.8 L259.6,219.0 L260.3,219.2 L261.0,219.4 L261.6,219.6 L262.3,219.8 L263.0,220.0 L263.7,220.2 L264.4,220.4 L265.1,220.6 L265.7,220.8 L266.4,221.0 L267.1,221.2 L267.8,221.4 L268.5,221.6 L269.1,221.8 L269.8,222.0 L270.5,222.2 L271.2,222.4 L271.9,222.6 L272.5,222.8 L273.2,223.0 L273.9,223.2 L274.6,223.3 L275.3,223.5 L275.9,223.7 L276.6,223.9 L277.3,224.1 L278.0,224.3 L278.7,224.4 L279.3,224.6 L280.0,224.8 L280.7,225.0 L281.4,225.2 L282.1,225.3 L282.7,225.5 L283.4,225.7 L284.1,225.8 L284.8,226.0 L285.5,226.2 L286.1,226.4 L286.8,226.5 L287.5,226.7 L288.2,226.9 L288.9,227.0 L289.5,227.2 L290.2,227.4 L290.9,227.5 L291.6,227.7 L292.3,227.9 L292.9,228.0 L293.6,228.2 L294.3,228.4 L295.0,228.5 L295.7,228.7 L296.4,228.8 L297.0,229.0 L297.7,229.2 L298.4,229.3 L299.1,229.5 L299.8,229.6 L300.4,229.8 L301.1,229.9 L301.8,230.1 L302.5,230.2 L303.2,230.4 L303.8,230.5 L304.5,230.7 L305.2,230.8 L305.9,231.0 L306.6,231.1 L307.2,231.3 L307.9,231.4 L308.6,231.6 L309.3,231.7 L310.0,231.9 L310.6,232.0 L311.3,232.2 L312.0,232.3' fill='none' stroke='#1e8a5a' stroke-width='2.4' stroke-dasharray='2 3'/><path d='M148.7,302.6 L149.4,286.2 L150.1,275.0 L150.7,266.6 L151.4,259.9 L152.1,254.2 L152.8,249.3 L153.5,245.1 L154.1,241.3 L154.8,237.8 L155.5,234.7 L156.2,231.8 L156.9,229.2 L157.5,226.8 L158.2,224.5 L158.9,222.3 L159.6,220.3 L160.3,218.4 L160.9,216.5 L161.6,214.8 L162.3,213.2 L163.0,211.6 L163.7,210.1 L164.3,208.7 L165.0,207.3 L165.7,206.0 L166.4,204.7 L167.1,203.4 L167.8,202.3 L168.4,201.1 L169.1,200.0 L169.8,198.9 L170.5,197.9 L171.2,196.8 L171.8,195.9 L172.5,194.9 L173.2,194.0 L173.9,193.0 L174.6,192.2 L175.2,191.3 L175.9,190.5 L176.6,189.6 L177.3,188.8 L178.0,188.0 L178.6,187.3 L179.3,186.5 L180.0,185.8 L180.7,185.1 L181.4,184.3 L182.0,183.7 L182.7,183.0 L183.4,182.3 L184.1,181.7 L184.8,181.0 L185.4,180.4 L186.1,179.8 L186.8,179.2 L187.5,178.6 L188.2,178.0 L188.8,177.4 L189.5,176.8 L190.2,176.3 L190.9,175.7 L191.6,175.2 L192.2,174.6 L192.9,174.1 L193.6,173.6 L194.3,173.1 L195.0,172.6 L195.6,172.1 L196.3,171.6 L197.0,171.1 L197.7,170.6 L198.4,170.2 L199.1,169.7 L199.7,169.3 L200.4,168.8 L201.1,168.4 L201.8,167.9 L202.5,167.5 L203.1,167.1 L203.8,166.6 L204.5,166.2 L205.2,165.8 L205.9,165.4 L206.5,165.0 L207.2,164.6 L207.9,164.2 L208.6,163.8 L209.3,163.4 L209.9,163.1 L210.6,162.7 L211.3,162.3 L212.0,161.9 L212.7,161.6 L213.3,161.2 L214.0,160.9 L214.7,160.5 L215.4,160.1 L216.1,159.8 L216.7,159.5 L217.4,159.1 L218.1,158.8 L218.8,158.4 L219.5,158.1 L220.1,157.8 L220.8,157.5 L221.5,157.1 L222.2,156.8 L222.9,156.5 L223.5,156.2 L224.2,155.9 L224.9,155.6 L225.6,155.3 L226.3,155.0 L226.9,154.7 L227.6,154.4 L228.3,154.1 L229.0,153.8 L229.7,153.5 L230.3,153.2 L231.0,152.9 L231.7,152.7 L232.4,152.4 L233.1,152.1 L233.8,151.8 L234.4,151.5 L235.1,151.3 L235.8,151.0 L236.5,150.7 L237.2,150.5 L237.8,150.2 L238.5,149.9 L239.2,149.7 L239.9,149.4 L240.6,149.2 L241.2,148.9 L241.9,148.7 L242.6,148.4 L243.3,148.2 L244.0,147.9 L244.6,147.7 L245.3,147.4 L246.0,147.2 L246.7,147.0 L247.4,146.7 L248.0,146.5 L248.7,146.3 L249.4,146.0 L250.1,145.8 L250.8,145.6 L251.4,145.3 L252.1,145.1 L252.8,144.9 L253.5,144.7 L254.2,144.4 L254.8,144.2 L255.5,144.0 L256.2,143.8 L256.9,143.6 L257.6,143.3 L258.2,143.1 L258.9,142.9 L259.6,142.7 L260.3,142.5 L261.0,142.3 L261.6,142.1 L262.3,141.9 L263.0,141.7 L263.7,141.5 L264.4,141.3 L265.1,141.1 L265.7,140.9 L266.4,140.7 L267.1,140.5 L267.8,140.3 L268.5,140.1 L269.1,139.9 L269.8,139.7 L270.5,139.5 L271.2,139.3 L271.9,139.1 L272.5,138.9 L273.2,138.7 L273.9,138.5 L274.6,138.3 L275.3,138.2 L275.9,138.0 L276.6,137.8 L277.3,137.6 L278.0,137.4 L278.7,137.2 L279.3,137.1 L280.0,136.9 L280.7,136.7 L281.4,136.5 L282.1,136.4 L282.7,136.2 L283.4,136.0 L284.1,135.8 L284.8,135.7 L285.5,135.5 L286.1,135.3 L286.8,135.1 L287.5,135.0 L288.2,134.8 L288.9,134.6 L289.5,134.5 L290.2,134.3 L290.9,134.1 L291.6,134.0 L292.3,133.8 L292.9,133.7 L293.6,133.5 L294.3,133.3 L295.0,133.2 L295.7,133.0 L296.4,132.9 L297.0,132.7 L297.7,132.5 L298.4,132.4 L299.1,132.2 L299.8,132.1 L300.4,131.9 L301.1,131.8 L301.8,131.6 L302.5,131.4 L303.2,131.3 L303.8,131.1 L304.5,131.0 L305.2,130.8 L305.9,130.7 L306.6,130.5 L307.2,130.4 L307.9,130.2 L308.6,130.1 L309.3,130.0 L310.0,129.8 L310.6,129.7 L311.3,129.5 L312.0,129.4' fill='none' stroke='#7a3fc9' stroke-width='2.4' stroke-dasharray='10 3 2 3'/><text x='202.3' y='63.6' fill='#1f4e9e' font-size='13' text-anchor='start' font-weight='bold'>C₁</text><text x='92.9' y='63.6' fill='#b4551f' font-size='13' text-anchor='end' font-weight='bold'>C₂</text><text x='286.1' y='243.3' fill='#1e8a5a' font-size='13' text-anchor='start' font-weight='bold'>C₃</text><text x='286.1' y='128.3' fill='#7a3fc9' font-size='13' text-anchor='start' font-weight='bold'>C₄</text></svg>",
+   "alt": "Quatre courbes. C₁ : croissante, passe par (0 ; 1). C₂ : décroissante, passe par (0 ; 1). C₃ : définie pour x > 0, décroissante, passe par (1 ; 0). C₄ : définie pour x > 0, croissante, passe par (1 ; 0)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La courbe C₁",
+   "La courbe C₂",
+   "La courbe C₃",
+   "La courbe C₄"
+  ],
+  "bonne": 3,
+  "correction": [
+   "ln x n'existe que pour x > 0 et ln 1 = 0 : la courbe passe par (1 ; 0) (C₃ ou C₄).",
+   "ln est croissante : C₄."
+  ],
+  "pourquoi": {
+   "0": "C₁ passe par (0 ; 1) et existe pour x < 0 : c'est eˣ.",
+   "1": "C₂ passe par (0 ; 1) : c'est e⁻ˣ.",
+   "2": "C₃ passe bien par (1 ; 0) mais elle décroît : c'est −ln x."
+  },
+  "methode_flash": "ln : x > 0, passe par (1 ; 0), croissante, très lente. exp : passe par (0 ; 1), toujours positive.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0049",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "propriétés de exp et ln",
+   "signe"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Voici trois affirmations.<br>I. e<sup>x</sup> > 0 pour tout réel x.<br>II. ln x > 0 pour tout réel x > 0.<br>III. ln(e<sup>x</sup>) = x pour tout réel x.<br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I, II et III",
+   "II et III seulement",
+   "I seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai, eˣ > 0 pour tout x.",
+   "II : faux, ln x < 0 sur ]0 ; 1[.",
+   "III : vrai, ln(eˣ) = x."
+  ],
+  "pourquoi": {
+   "1": "II est fausse : ln x < 0 pour 0 < x < 1 (par exemple ln(1/2) < 0).",
+   "2": "I est vraie : une exponentielle de base e est toujours strictement positive.",
+   "3": "III est vraie : ln et exp sont réciproques, ln(eˣ) = x pour tout x."
+  },
+  "methode_flash": "eˣ est toujours positive ; ln x change de signe en x = 1.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0050",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "équation exponentielle",
+   "logarithme"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle est la solution de 2<sup>x+1</sup> = 5 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = 3/2",
+   "x = ln 5 / ln 2 + 1",
+   "x = ln 5 / ln 2 − 1",
+   "x = ln 5 − ln 2 − 1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On prend le ln : (x + 1)·ln 2 = ln 5.",
+   "x + 1 = ln 5 / ln 2, donc x = ln 5 / ln 2 − 1."
+  ],
+  "pourquoi": {
+   "0": "On ne peut pas « diviser 5 par la base 2 » : il faut un logarithme.",
+   "1": "x + 1 = ln 5 / ln 2, donc on retranche 1.",
+   "3": "ln(2^(x + 1)) = (x + 1)·ln 2 : il faut diviser par ln 2, pas soustraire."
+  },
+  "methode_flash": "aᵘ = b ⇔ u = ln b / ln a.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0051",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "logarithme décimal",
+   "échelle semi-logarithmique",
+   "croissance exponentielle"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphe donne log N, le logarithme décimal du nombre N de bactéries d'une culture, en fonction du temps t (en heures). Combien de bactéries la culture compte-t-elle à t = 4 h ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='340' height='280' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='57.1' y1='252.0' x2='57.1' y2='28.0'/><line x1='93.5' y1='252.0' x2='93.5' y2='28.0'/><line x1='129.9' y1='252.0' x2='129.9' y2='28.0'/><line x1='166.4' y1='252.0' x2='166.4' y2='28.0'/><line x1='202.8' y1='252.0' x2='202.8' y2='28.0'/><line x1='239.2' y1='252.0' x2='239.2' y2='28.0'/><line x1='275.6' y1='252.0' x2='275.6' y2='28.0'/><line x1='312.0' y1='252.0' x2='312.0' y2='28.0'/><line x1='28.0' y1='231.6' x2='312.0' y2='231.6'/><line x1='28.0' y1='197.7' x2='312.0' y2='197.7'/><line x1='28.0' y1='163.8' x2='312.0' y2='163.8'/><line x1='28.0' y1='129.8' x2='312.0' y2='129.8'/><line x1='28.0' y1='95.9' x2='312.0' y2='95.9'/><line x1='28.0' y1='61.9' x2='312.0' y2='61.9'/><line x1='28.0' y1='28.0' x2='312.0' y2='28.0'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='231.6' x2='320.0' y2='231.6'/><path d='M320.0,231.6 l-7,-4 l0,8 z' fill='#333'/><text x='320.0' y='222.6' font-size='13' fill='#333' stroke='none' text-anchor='end'>t (h)</text><line x1='57.1' y1='252.0' x2='57.1' y2='20.0'/><path d='M57.1,20.0 l-4,7 l8,0 z' fill='#333'/><text x='64.1' y='26.0' font-size='13' fill='#333' stroke='none'>log N</text></g><g font-size='13' fill='#333'><line x1='93.5' y1='228.6' x2='93.5' y2='234.6' stroke='#333'/><text x='93.5' y='247.6' text-anchor='middle'>1</text><line x1='129.9' y1='228.6' x2='129.9' y2='234.6' stroke='#333'/><text x='129.9' y='247.6' text-anchor='middle'>2</text><line x1='166.4' y1='228.6' x2='166.4' y2='234.6' stroke='#333'/><text x='166.4' y='247.6' text-anchor='middle'>3</text><line x1='202.8' y1='228.6' x2='202.8' y2='234.6' stroke='#333'/><text x='202.8' y='247.6' text-anchor='middle'>4</text><line x1='239.2' y1='228.6' x2='239.2' y2='234.6' stroke='#333'/><text x='239.2' y='247.6' text-anchor='middle'>5</text><line x1='275.6' y1='228.6' x2='275.6' y2='234.6' stroke='#333'/><text x='275.6' y='247.6' text-anchor='middle'>6</text><line x1='54.1' y1='197.7' x2='60.1' y2='197.7' stroke='#333'/><text x='51.1' y='201.7' text-anchor='end'>1</text><line x1='54.1' y1='163.8' x2='60.1' y2='163.8' stroke='#333'/><text x='51.1' y='167.8' text-anchor='end'>2</text><line x1='54.1' y1='129.8' x2='60.1' y2='129.8' stroke='#333'/><text x='51.1' y='133.8' text-anchor='end'>3</text><line x1='54.1' y1='95.9' x2='60.1' y2='95.9' stroke='#333'/><text x='51.1' y='99.9' text-anchor='end'>4</text><line x1='54.1' y1='61.9' x2='60.1' y2='61.9' stroke='#333'/><text x='51.1' y='65.9' text-anchor='end'>5</text></g><path d='M57.1,163.8 L275.6,61.9' fill='none' stroke='#1f4e9e' stroke-width='2.4' stroke-linejoin='round'/><circle cx='57.1' cy='163.8' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><circle cx='275.6' cy='61.9' r='4' fill='#111' stroke='#111' stroke-width='1.5'/></svg>",
+   "alt": "Droite donnant log N (logarithme décimal du nombre de bactéries) en fonction du temps t en heures : elle passe par (0 ; 2) et (6 ; 5)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "1 000",
+   "10 000",
+   "100 000"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La droite monte de 3 en 6 h : log N = 2 + t/2.",
+   "À t = 4 h : log N = 4, donc N = 10⁴ = 10 000.",
+   "(La population est multipliée par 10 toutes les 2 h.)"
+  ],
+  "pourquoi": {
+   "0": "4 est la valeur de log N lue sur l'axe ; N = 10⁴.",
+   "1": "1 000 = 10³ correspond à t = 2 h.",
+   "3": "10⁵ correspond à t = 6 h."
+  },
+  "methode_flash": "Si log N est une droite en fonction de t, N est une exponentielle : chaque unité de log N gagnée = ×10.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0052",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "encadrement d'un logarithme",
+   "puissances de 2"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Entre quels entiers consécutifs se trouve log₂ 10 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Entre 0 et 1",
+   "Entre 2 et 3",
+   "Entre 3 et 4",
+   "Entre 4 et 5"
+  ],
+  "bonne": 2,
+  "correction": [
+   "2³ = 8 < 10 < 16 = 2⁴.",
+   "log₂ est croissante : 3 < log₂ 10 < 4."
+  ],
+  "pourquoi": {
+   "0": "C'est log₁₀ 2 ≈ 0,3 qui est entre 0 et 1, pas log₂ 10.",
+   "1": "2³ = 8 < 10 : log₂ 10 est déjà plus grand que 3.",
+   "3": "2⁴ = 16 > 10 : log₂ 10 est plus petit que 4."
+  },
+  "methode_flash": "Encadre l'argument entre deux puissances consécutives de la base.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0053",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "équation logarithmique",
+   "ln 1 = 0"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle est la solution de ln(2x − 1) = 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = (e + 1)/2",
+   "x = 1/2",
+   "x = 0",
+   "x = 1"
+  ],
+  "bonne": 3,
+  "correction": [
+   "ln u = 0 ⇔ u = 1.",
+   "2x − 1 = 1 ⇔ x = 1."
+  ],
+  "pourquoi": {
+   "0": "ln u = 1 donnerait u = e ; ici ln u = 0 ⇔ u = e⁰ = 1.",
+   "1": "Pour x = 1/2, l'argument vaut 0 et ln 0 n'existe pas ; il faut 2x − 1 = 1.",
+   "2": "Pour x = 0, l'argument vaut −1 : ln(−1) n'existe pas. Il faut 2x − 1 = 1."
+  },
+  "methode_flash": "ln u = 0 ⇔ u = 1 ; ln u = 1 ⇔ u = e.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-0054",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "demi-vie",
+   "encadrement",
+   "logarithme"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un médicament a une demi-vie de 5 heures dans le sang. Au bout de combien de temps la quantité présente passe-t-elle sous 10 % de la dose initiale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Moins de 10 h",
+   "Entre 10 h et 15 h",
+   "Entre 15 h et 20 h",
+   "Entre 20 h et 25 h"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Après n demi-vies, il reste 1/2ⁿ.",
+   "1/8 = 12,5 % > 10 % > 1/16 ≈ 6,3 % : le seuil est franchi entre 3 et 4 demi-vies.",
+   "Entre 15 h et 20 h (calcul exact : 5·log₂ 10 ≈ 16,6 h)."
+  ],
+  "pourquoi": {
+   "0": "Après 10 h (2 demi-vies), il reste encore 25 % : la baisse n'est pas linéaire.",
+   "1": "Après 15 h (3 demi-vies), il reste 1/8 = 12,5 %, encore plus de 10 %.",
+   "3": "Après 20 h (4 demi-vies), il ne reste que 1/16 ≈ 6 % : le seuil est franchi avant."
+  },
+  "methode_flash": "Encadre la fraction visée entre deux puissances de 1/2 consécutives.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

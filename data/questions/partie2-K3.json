@@ -1,0 +1,1133 @@
+[
+ {
+  "id": "p2-k3-0001",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "empathie",
+   "sympathie",
+   "pitié"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une patiente dit : « Entre mon travail et mon mari malade, je n'en peux plus. » Quelle réponse illustre le mieux l'<b>empathie</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "« Oh, ma pauvre, c'est terrible ce qui vous arrive. »",
+   "« Je sais ce que c'est, j'ai vécu exactement la même chose. »",
+   "« Il faut penser un peu à vous, prenez des vacances. »",
+   "« Vous avez l'air épuisée de porter tout cela. »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'empathie consiste à comprendre ce que vit l'autre et à le lui montrer, en restant à sa propre place.",
+   "La pitié dramatise, la sympathie ramène à soi, le conseil saute l'étape de la compréhension.",
+   "Conclusion : « Vous avez l'air épuisée de porter tout cela » est la réponse empathique."
+  ],
+  "pourquoi": {
+   "0": "C'est de la pitié : le soignant se place au-dessus de la patiente et dramatise.",
+   "1": "C'est de la sympathie (identification) : le soignant ramène l'échange vers lui.",
+   "2": "C'est un conseil non demandé : il ne montre pas que tu as compris ce qu'elle vit."
+  },
+  "methode_flash": "Empathie : comprendre et le dire, sans se mettre à la place ni au-dessus.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0002",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "validation de l'émotion",
+   "culpabilité d'un parent"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Les parents de Noah, 8 mois, sont aux urgences pédiatriques pour une bronchiolite. La mère, qui n'a pas dormi depuis deux nuits, te dit d'une voix brisée : « Je me sens nulle, je n'ai pas vu plus tôt qu'il respirait mal. » Le bébé va mieux sous oxygène et son état n'est pas grave. Le père, à côté, lui tient la main sans rien dire.",
+  "propositions": [
+   "« Effectivement, il aurait fallu venir un peu plus tôt ; vous le saurez pour la prochaine fois. »",
+   "« Vous semblez vous en vouloir. Vous l'avez amené ici : c'était la bonne décision. »",
+   "« Ne dites pas de bêtises, ce n'est rien du tout. »",
+   "« Allez vous reposer, on s'occupe de tout ici, ne vous inquiétez surtout pas. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La mère exprime de la culpabilité : on la nomme pour lui montrer qu'elle est entendue.",
+   "On peut ensuite valoriser ce qu'elle a fait (venir aux urgences), ce qui est exact et apaisant, sans mentir.",
+   "Conclusion : nommer sa culpabilité et reconnaître qu'elle a pris la bonne décision."
+  ],
+  "pourquoi": {
+   "0": "Tu renforces sa culpabilité au moment où elle est épuisée, sans bénéfice pour l'enfant.",
+   "2": "Banalisation : son émotion est niée, et la bronchiolite n'est pas « rien ».",
+   "3": "Tu l'écartes et tu évites son émotion au lieu de l'accueillir."
+  },
+  "methode_flash": "Nomme l'émotion, puis valorise ce que la personne a bien fait.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0003",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "équité",
+   "égalité"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quelle situation illustre l'<b>équité</b> dans les soins, et pas seulement l'égalité ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Donner exactement le même temps de consultation à chaque patient, quels que soient ses besoins.",
+   "Recevoir en priorité les patients qui acceptent de payer un supplément pour passer plus vite.",
+   "Prévoir une consultation plus longue avec interprète pour un patient qui ne parle pas la langue.",
+   "Remettre la même brochure en français à chaque patient, sans exception."
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'égalité donne la même chose à tous ; l'équité donne à chacun ce dont il a besoin pour avoir les mêmes chances.",
+   "Adapter le temps et prévoir un interprète compense un obstacle (la langue) pour un accès réel aux soins.",
+   "Conclusion : la consultation plus longue avec interprète illustre l'équité."
+  ],
+  "pourquoi": {
+   "0": "C'est l'égalité stricte : le même traitement pour tous, même quand les besoins sont différents.",
+   "1": "C'est une inégalité d'accès fondée sur l'argent, contraire à l'équité.",
+   "3": "Égalité formelle : un patient qui ne lit pas le français n'en tire rien."
+  },
+  "methode_flash": "Égalité : la même chose pour tous ; équité : à chacun selon ses besoins.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0004",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "personne sans domicile",
+   "respect et non-jugement"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Aux urgences, M. Rémy, 55 ans, sans domicile, arrive pour une plaie infectée au pied. Il sent fort et ses vêtements sont sales. Une collègue soupire en passant : « Encore lui… » Il te dit, sur la défensive : « Je sais, je pue, vous allez me renvoyer comme les autres fois. » Il garde sa chaussure au pied, prêt à repartir. Il est déjà venu deux fois cette année.",
+  "propositions": [
+   "« Il faudrait d'abord prendre une douche, avant qu'on puisse vous examiner correctement. »",
+   "« Ne vous inquiétez pas, on a l'habitude des gens comme vous. »",
+   "« Je suis là pour soigner votre pied. Vous me montrez ce qui vous fait mal ? »",
+   "« Si vous buviez moins, vous n'en seriez sans doute pas là. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chaque patient a droit au même respect et à la même qualité de soins, quelle que soit sa situation sociale.",
+   "M. Rémy s'attend à être rejeté : on répond à cette crainte en se centrant sur le soin et en lui demandant son accord.",
+   "Conclusion : « Je suis là pour soigner votre pied. Vous me montrez ce qui vous fait mal ? »."
+  ],
+  "pourquoi": {
+   "0": "Tu conditionnes le soin à son hygiène : il risque de partir sans être soigné.",
+   "1": "« Les gens comme vous » le range dans une catégorie : c'est stigmatisant, même si l'intention est bonne.",
+   "3": "Jugement fondé sur un préjugé : rien n'indique qu'il boit, et cela ne soigne pas son pied."
+  },
+  "methode_flash": "Même respect et même qualité de soins pour tous, quelle que soit la situation sociale.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0005",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "biais de jugement",
+   "obésité",
+   "attribution au poids"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Que traduit l'attitude de ce médecin ?",
+  "figure": null,
+  "texte_long": "Mme Lebrun, 40 ans, atteinte d'obésité, consulte pour un essoufflement apparu brutalement il y a deux jours, avec une douleur dans le mollet gauche. Le médecin que tu accompagnes lui dit, avant même de l'examiner : « Avec votre poids, c'est normal d'être essoufflée, il faut maigrir. » Elle répond qu'elle n'était pas du tout essoufflée la semaine dernière. Elle semble gênée. Elle n'a jamais été hospitalisée.",
+  "propositions": [
+   "Une franchise utile : parler du poids sans détour motive la patiente à changer ses habitudes.",
+   "Une démarche correcte : la cause la plus fréquente d'un essoufflement est la plus probable.",
+   "Un respect de l'autonomie : il laisse la patiente décider de maigrir.",
+   "Un biais : il attribue le symptôme au poids sans chercher d'autre cause, ici peut-être grave."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le médecin explique tout de suite le symptôme par le poids, sans l'examiner : c'est un biais qui fait passer à côté d'autres causes.",
+   "Ici, un essoufflement brutal et une douleur du mollet doivent faire chercher un caillot (embolie pulmonaire) : l'erreur peut être grave.",
+   "Conclusion : l'attitude traduit un biais lié au poids."
+  ],
+  "pourquoi": {
+   "0": "Il ne s'agit pas de franchise : le symptôme est nouveau et brutal, il mérite d'être exploré avant tout conseil.",
+   "1": "Un essoufflement brutal avec une douleur au mollet évoque d'abord une cause grave (un caillot), pas le poids.",
+   "2": "Hors sujet : le problème est l'absence d'examen, pas la liberté de la patiente."
+  },
+  "methode_flash": "Un symptôme nouveau s'explore toujours, quel que soit le poids du patient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-k3-0006",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "douleur",
+   "patient sous traitement de substitution",
+   "préjugés"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Dumont, 38 ans, suit un traitement de substitution à la méthadone depuis deux ans. Il a été opéré hier d'une fracture de la jambe et dit avoir très mal. Une infirmière te glisse : « Méfie-toi, ces patients-là exagèrent toujours pour avoir des produits. » La douleur qu'il décrit correspond à ce qu'on attend après ce type d'opération. Il est calme et poli.",
+  "propositions": [
+   "Lui donner moins d'antidouleur que pour un autre opéré, puisqu'il risque d'en abuser.",
+   "Évaluer et traiter sa douleur comme pour tout opéré, en tenant compte de sa méthadone.",
+   "Lui demander de prouver qu'il a vraiment mal avant de lui donner quoi que ce soit.",
+   "Attendre l'avis du psychiatre qui le suit avant de traiter sa douleur postopératoire."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La douleur d'un patient dépendant aux opiacés est aussi réelle que celle d'un autre patient : la sous-traiter est une injustice fréquente.",
+   "On l'évalue avec les mêmes outils et on la traite, en adaptant les doses à son traitement de substitution (qu'on ne doit pas arrêter).",
+   "Conclusion : évaluer et traiter sa douleur comme pour tout patient opéré."
+  ],
+  "pourquoi": {
+   "0": "Préjugé qui mène à sous-traiter la douleur ; ces patients ont souvent besoin de plus d'antidouleur, pas de moins.",
+   "2": "Méfiance a priori : la douleur se mesure d'abord par ce que dit le patient.",
+   "3": "Retard injustifié : la douleur postopératoire se traite maintenant, l'avis spécialisé peut venir en parallèle."
+  },
+  "methode_flash": "Antécédent de dépendance : la douleur se croit, s'évalue et se traite comme celle des autres.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0007",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "personne transgenre",
+   "respect de l'identité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Alex, 22 ans, se présente à l'accueil de la consultation. Sa carte d'identité porte encore le prénom Alexandra, mais Alex est un homme transgenre et se présente comme tel. Il semble tendu : « La dernière fois, on m'a appelé « madame » devant toute la salle d'attente. » Tu dois l'appeler dans la salle d'attente et commencer la consultation. Il vient pour une angine, sans gravité apparente, et la salle d'attente est pleine.",
+  "propositions": [
+   "L'appeler par le prénom inscrit sur sa carte d'identité, qui reste le seul document officiel.",
+   "Lui demander d'abord s'il a été opéré, pour savoir comment tu dois l'appeler.",
+   "Lui expliquer que l'équipe ne voulait sûrement pas le blesser la dernière fois.",
+   "L'appeler par le prénom qu'il utilise et lui demander comment l'inscrire dans son dossier."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Respecter l'identité d'une personne, c'est utiliser le prénom et le genre qu'elle utilise.",
+   "Lui demander comment il souhaite être désigné dans le dossier montre du respect et évite une nouvelle humiliation.",
+   "Conclusion : l'appeler Alex et lui demander ses préférences pour le dossier."
+  ],
+  "pourquoi": {
+   "0": "Tu reproduis l'humiliation qu'il vient de décrire : le prénom d'usage peut être utilisé pour l'appeler.",
+   "1": "Question intrusive et sans lien : la façon de s'adresser à lui ne dépend pas de son corps.",
+   "2": "Réponse défensive qui minimise ce qu'il a vécu, sans rien changer pour aujourd'hui."
+  },
+  "methode_flash": "Utilise le prénom et le genre que la personne utilise ; en cas de doute, demande-lui.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0008",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "personne sans titre de séjour",
+   "accès aux soins",
+   "secret professionnel"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Tesfaye, 27 ans, vit en Belgique sans titre de séjour. Il consulte dans une maison médicale pour une toux qui dure depuis six semaines, avec de la fièvre le soir et un amaigrissement. Avant de parler de ses symptômes, il demande, inquiet : « Est-ce que vous allez prévenir la police ? Je n'ai pas de papiers. » Il parle un peu le français.",
+  "propositions": [
+   "« Non, le secret médical vous protège. Je suis là pour vous soigner, et une aide existe. »",
+   "« Je dois d'abord vérifier votre situation administrative, avant de pouvoir vous examiner. »",
+   "« Malheureusement, je ne peux vous soigner que s'il s'agit d'une urgence vitale. »",
+   "« Régularisez d'abord votre situation, puis revenez me voir. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le soignant n'a pas à dénoncer un patient sans papiers : le secret médical s'applique à tous.",
+   "L'accès aux soins dépend des besoins médicaux, pas du statut administratif ; en Belgique, une aide médicale existe pour ces personnes.",
+   "Conclusion : le rassurer sur le secret et lui proposer les soins et l'aide disponibles."
+  ],
+  "pourquoi": {
+   "1": "Tu conditionnes le soin à ses papiers : c'est injuste et dangereux, ses symptômes doivent être évalués.",
+   "2": "Faux et restrictif : une aide médicale existe pour les personnes sans titre de séjour, au-delà de l'urgence vitale.",
+   "3": "Tu le renvoies sans soins alors que ses symptômes (toux longue, fièvre, amaigrissement) doivent être explorés vite."
+  },
+  "methode_flash": "Le statut administratif ne change ni le secret médical ni le droit d'être soigné.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0009",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "moquerie envers un patient",
+   "assertivité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réaction est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Pendant la pause, un interne de ton service imite en riant l'accent d'une patiente âgée d'origine marocaine qu'il vient de voir. D'autres stagiaires rient. Toi, cela te met mal à l'aise : tu as vu cette patiente, inquiète et très polie. Tu veux réagir sans humilier ton collègue, mais sans te taire non plus. L'interne est apprécié de tous et c'est lui qui t'encadre cette semaine.",
+  "propositions": [
+   "« Ça me met mal à l'aise qu'on se moque d'elle, elle était inquiète. On peut arrêter ? »",
+   "Rire avec les autres, pour ne pas te faire mal voir par l'interne et par l'équipe.",
+   "« Tu es raciste, et je vais te signaler tout de suite au chef de service. »",
+   "Ne rien dire sur le moment, mais en parler plus tard avec les autres stagiaires, entre vous."
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'assertivité consiste à dire clairement ce qu'on pense et ressent, en respectant l'autre : ni passivité, ni agressivité.",
+   "On parle de son propre ressenti (« ça me met mal à l'aise »), du fait concret et on fait une demande claire.",
+   "Conclusion : exprimer son malaise et demander d'arrêter, sans attaquer la personne."
+  ],
+  "pourquoi": {
+   "1": "Attitude passive : tu participes à un manque de respect que tu désapprouves.",
+   "2": "Attitude agressive : l'étiquette et la menace humilient le collègue et bloquent toute discussion.",
+   "3": "Évitement et commérage : le comportement continue, et le collègue n'en sait rien."
+  },
+  "methode_flash": "Assertivité : je dis ce que je ressens et ce que je demande, sans attaquer la personne.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0010",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "communication non violente",
+   "conflit d'équipe"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle formulation respecte le mieux ces principes ?",
+  "figure": null,
+  "texte_long": "Pour la troisième fois cette semaine, Nadia, infirmière du service, te fait remarquer devant un patient que tu as oublié de signer une prescription. Elle a raison sur le fond, mais cela te met très mal à l'aise devant le patient. Tu décides de lui en parler calmement, à l'écart, en suivant les principes de la communication non violente. Vous travaillez ensemble tous les jours.",
+  "propositions": [
+   "« Quand tu le dis devant le patient, je suis mal à l'aise : j'ai besoin de sa confiance. Tu peux me le dire à part ? »",
+   "« Tu passes ton temps à me rabaisser devant les patients, et franchement, ça ne peut plus durer entre nous. »",
+   "« Tu as raison, c'est entièrement ma faute, je te promets que je ne recommencerai plus. »",
+   "« Tu n'as pas à me corriger devant qui que ce soit, ce n'est pas du tout ton rôle. »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La communication non violente suit quatre temps : un fait observé, un sentiment, un besoin, une demande concrète.",
+   "Ici : le fait (la remarque devant le patient), le sentiment (le malaise), le besoin (garder la confiance du patient) et une demande réalisable (le dire à part).",
+   "Conclusion : « Quand tu le dis devant le patient, je suis mal à l'aise : j'ai besoin de sa confiance… » respecte ces principes."
+  ],
+  "pourquoi": {
+   "1": "Jugement et généralisation (« ton temps ») : Nadia se sentira attaquée et se défendra.",
+   "2": "Attitude passive : tu te dévalorises et tu n'exprimes ni ton besoin ni ta demande.",
+   "3": "Agressif et faux : signaler une prescription non signée fait partie de la sécurité des soins."
+  },
+  "methode_flash": "Communication non violente : observation, sentiment, besoin, demande.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0011",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "communication non violente"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans la communication non violente, dans quel ordre exprime-t-on un message ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Observation, sentiment, besoin, demande.",
+   "Sentiment, jugement, besoin, exigence.",
+   "Demande, observation, sentiment, besoin.",
+   "Besoin, observation, demande, sentiment."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La communication non violente part d'un fait observable sans jugement, puis exprime le sentiment qu'il provoque.",
+   "On nomme ensuite le besoin qui se cache derrière ce sentiment, et on termine par une demande concrète et négociable.",
+   "Conclusion : observation, sentiment, besoin, demande."
+  ],
+  "pourquoi": {
+   "1": "La communication non violente évite justement les jugements et les exigences.",
+   "2": "La demande vient à la fin, une fois le fait, le sentiment et le besoin exprimés.",
+   "3": "On part d'un fait observable, pas du besoin ; le sentiment précède le besoin."
+  },
+  "methode_flash": "Communication non violente : observation, sentiment, besoin, demande.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0012",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "écoute d'un collègue",
+   "souffrance des soignants"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Ta collègue de stage, Léa, d'habitude souriante, arrive en retard depuis une semaine, mange seule et s'est mise à pleurer dans le vestiaire. Quand tu lui demandes si ça va, elle répond : « Je suis juste fatiguée. Je n'arrête pas de penser au patient qui est mort lundi pendant ma garde. » Elle évite ton regard. Il n'y a personne d'autre dans le vestiaire.",
+  "propositions": [
+   "« Tu t'habitueras, tu sais, ça fait partie du métier. »",
+   "« Ce décès a l'air de beaucoup te peser. Tu veux m'en parler ? »",
+   "« Ce n'était pas ta faute, arrête d'y penser. »",
+   "« Tu devrais prendre un congé maladie dès demain, ce serait plus sage. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les soignants aussi vivent des chocs émotionnels ; un collègue qui écoute est une aide précieuse.",
+   "On nomme ce qu'elle semble vivre et on lui propose d'en parler, sans conseiller ni banaliser ; on pourra ensuite l'orienter vers une aide si besoin.",
+   "Conclusion : « Ce décès a l'air de beaucoup te peser. Tu veux m'en parler ? »."
+  ],
+  "pourquoi": {
+   "0": "Banalisation : sa souffrance n'est pas accueillie, et s'« habituer » n'est pas une solution.",
+   "2": "Rassurance et injonction : tu ne sais pas ce qu'elle ressent, et on ne cesse pas de penser sur commande.",
+   "3": "Conseil non demandé, donné avant même de l'avoir écoutée."
+  },
+  "methode_flash": "Un collègue en souffrance a d'abord besoin d'écoute, pas de conseils.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0013",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "aidant proche",
+   "épuisement de l'aidant"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Delvaux, 78 ans, s'occupe seul de sa femme atteinte de la maladie de Parkinson. Il l'accompagne à la consultation et, pendant qu'elle se rhabille, il te dit : « Je ne dors plus, je dois la lever trois fois par nuit. Mais je ne vais pas me plaindre, c'est ma femme. » Il a les traits tirés et a perdu du poids.",
+  "propositions": [
+   "« C'est vraiment beau de s'occuper de sa femme comme ça ; surtout, continuez comme vous le faites. »",
+   "« Vous faites énormément pour elle. Et vous, comment tenez-vous ? De quoi auriez-vous besoin ? »",
+   "« Il faut la placer en maison de repos, sinon vous ne tiendrez pas longtemps comme ça. »",
+   "« Parlons plutôt de votre femme, c'est elle la patiente aujourd'hui. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'aidant d'un malade chronique s'épuise souvent en silence et n'ose pas se plaindre.",
+   "On reconnaît ce qu'il fait, puis on s'intéresse à lui et à ses besoins, avant de proposer des aides (soins à domicile, répit) avec lui.",
+   "Conclusion : valoriser son rôle et lui demander comment il tient et de quoi il aurait besoin."
+  ],
+  "pourquoi": {
+   "0": "Tu valorises son dévouement mais tu ignores son épuisement, et tu l'encourages à continuer seul.",
+   "2": "Solution imposée, sans connaître ses souhaits ni ceux de sa femme.",
+   "3": "Évitement : l'épuisement de l'aidant est aussi un problème de santé à prendre en compte."
+  },
+  "methode_flash": "L'aidant est aussi une personne à soigner : demande-lui comment il tient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0014",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "deuil",
+   "présence auprès d'une famille",
+   "phrases toutes faites"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Achour vient de perdre son mari aux soins intensifs, après dix jours de coma. Tu es dans la pièce avec elle et sa fille. Elle te regarde et dit : « Trente-cinq ans ensemble… Je ne sais pas comment je vais vivre sans lui. » La fille pleure en silence. Tu ne sais pas quoi dire et tu as peur de faire une maladresse.",
+  "propositions": [
+   "Lui dire qu'il ne souffre plus, maintenant, et qu'il est sûrement mieux là où il est.",
+   "Lui assurer que le temps finit par tout guérir et qu'un jour elle refera sa vie.",
+   "Quitter vite la pièce, sans rien dire, pour leur laisser toute l'intimité dont elles ont besoin.",
+   "Rester auprès d'elles, dire simplement que tu partages leur peine, et laisser un silence."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Face au deuil, il n'y a pas de phrase magique : une présence simple et sincère aide plus que les formules toutes faites.",
+   "On exprime sa compassion en peu de mots, on accepte le silence et les larmes, et on reste disponible pour leurs questions.",
+   "Conclusion : rester, dire simplement qu'on partage leur peine, et laisser un silence."
+  ],
+  "pourquoi": {
+   "0": "Phrase toute faite qui suppose des croyances qu'elle n'a peut-être pas, et qui ne répond pas à sa détresse.",
+   "1": "Minimisation de sa perte : elle vient de dire qu'elle ne sait pas comment vivre sans lui.",
+   "2": "Fuite : ton malaise te fait partir au moment où une présence peut les aider."
+  },
+  "methode_flash": "Deuil : une présence sincère et quelques mots valent mieux que les phrases toutes faites.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0015",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "écoute active"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Parmi ces comportements, lesquels font partie de l'écoute active ?<br>I. Reformuler le message du patient avec ses propres mots.<br>II. Préparer sa réponse pendant que le patient parle.<br>III. Montrer son attention par le regard et de courtes relances.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "II et III seulement",
+   "I et III seulement",
+   "I seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'écoute active, c'est être pleinement attentif à l'autre et le lui montrer.",
+   "La reformulation (I) et les signes d'attention (III) en font partie ; préparer sa réponse pendant que l'autre parle (II) détourne l'attention.",
+   "Conclusion : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "II n'en fait pas partie : préparer sa réponse empêche d'écouter vraiment.",
+   "1": "II n'en fait pas partie, et I en fait partie : la reformulation est au cœur de l'écoute active.",
+   "3": "III en fait partie aussi : le regard et les relances (« hm », « oui ») montrent l'attention."
+  },
+  "methode_flash": "Écoute active : attention réelle, signes d'écoute, reformulation ; pas de réponse préparée à l'avance.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0016",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "handicap moteur",
+   "s'adresser à la personne"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Lambert, 34 ans, se déplace en fauteuil roulant depuis un accident de la moelle épinière. Elle vient avec son compagnon pour une infection urinaire. La secrétaire, puis l'infirmière, se sont adressées au compagnon : « Elle a de la fièvre ? » Mme Lambert, agacée, te dit en soupirant : « Vous voyez, c'est toujours comme ça. » Son compagnon semble gêné. Elle a de la fièvre depuis hier soir.",
+  "propositions": [
+   "Continuer avec son compagnon, puisque c'est lui qui l'aide au quotidien.",
+   "Lui poser tes questions à elle, directement, si possible à hauteur de ses yeux.",
+   "Parler plus lentement et plus simplement, au cas où elle comprendrait mal tes questions.",
+   "Demander à son compagnon s'il est d'accord pour qu'elle réponde elle-même."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Une personne en situation de handicap est la première interlocutrice pour sa santé, comme tout patient adulte.",
+   "On s'adresse à elle directement, à hauteur des yeux si possible, sans parler plus lentement ni passer par l'accompagnant.",
+   "Conclusion : lui poser les questions directement, à sa hauteur."
+  ],
+  "pourquoi": {
+   "0": "Tu reproduis ce qui l'agace : un handicap moteur ne l'empêche pas de répondre elle-même.",
+   "2": "Tu confonds handicap moteur et difficulté de compréhension : c'est infantilisant.",
+   "3": "Tu demandes à un tiers une permission qui n'appartient qu'à elle : c'est infantilisant."
+  },
+  "methode_flash": "Handicap : parle à la personne, pas à son accompagnant.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0017",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "tri aux urgences",
+   "équité",
+   "priorité selon la gravité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Selon quel principe organises-tu l'ordre de prise en charge ?",
+  "figure": null,
+  "texte_long": "Tu aides à l'accueil des urgences un samedi soir. Trois personnes arrivent presque en même temps : un homme d'affaires pressé qui s'est tordu le poignet et propose de « payer ce qu'il faut pour passer vite » ; une dame âgée confuse, avec de la fièvre et une respiration rapide ; un jeune homme ivre avec une petite coupure au front qui ne saigne plus.",
+  "propositions": [
+   "Selon la gravité et l'urgence médicale de chacun : la dame âgée passe en premier.",
+   "Selon l'ordre d'arrivée, pour traiter tout le monde de la même façon.",
+   "Selon ce que chacun accepte de payer, pour désengorger le service.",
+   "En faisant passer le jeune homme ivre en dernier, quoi qu'il arrive, car il l'a cherché."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Aux urgences, l'équité veut qu'on soigne d'abord ceux dont l'état est le plus grave, sans tenir compte de l'argent ni de jugements moraux.",
+   "Une personne âgée confuse, fiévreuse et qui respire vite est la plus menacée ; les deux autres seront vus selon leur état, réévalué régulièrement.",
+   "Conclusion : on organise selon la gravité, la dame âgée en premier."
+  ],
+  "pourquoi": {
+   "1": "C'est l'égalité stricte : elle ignore que la dame âgée est la plus en danger.",
+   "2": "L'argent ne donne aucune priorité : c'est une inégalité d'accès aux soins.",
+   "3": "Jugement moral : la priorité dépend de l'état médical, pas de la « faute » du patient, et elle doit être réévaluée s'il s'aggrave."
+  },
+  "methode_flash": "Tri : la gravité décide, ni l'argent, ni l'ordre d'arrivée, ni la morale.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0018",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "stéréotype lié à l'origine",
+   "évaluation de la douleur"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Que traduit la remarque de ce soignant ?",
+  "figure": null,
+  "texte_long": "Aux urgences, Mme Bouzid, 46 ans, d'origine algérienne, se plaint d'une douleur intense au ventre en criant et en pleurant. Un soignant dit à voix basse : « Classique, dans ces cultures-là, ils exagèrent toujours. » On ne lui propose qu'un antidouleur léger, sans autre examen. Trois heures plus tard, l'échographie montre une appendicite compliquée. Son mari, à côté d'elle, est très inquiet.",
+  "propositions": [
+   "Un stéréotype lié à l'origine, qui fait sous-estimer la douleur et retarde le diagnostic.",
+   "Une observation utile : chacun sait que l'expression de la douleur dépend de la culture.",
+   "Une prudence justifiée, pour éviter de donner trop d'antidouleurs à une patiente.",
+   "Une simple maladresse de langage, sans conséquence sur la qualité des soins."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Attribuer une manière d'exprimer la douleur à toute une origine est un stéréotype.",
+   "Il conduit à sous-estimer la douleur et à retarder les examens : ici, une appendicite compliquée a été découverte trois heures plus tard.",
+   "Conclusion : la remarque traduit un stéréotype lié à l'origine, avec un retard de diagnostic."
+  ],
+  "pourquoi": {
+   "1": "La façon d'exprimer la douleur varie, mais elle ne dit rien de son intensité ni de sa cause : l'évaluation doit être la même.",
+   "2": "Aucune prudence ici : un préjugé a conduit à sous-traiter et à ne pas examiner.",
+   "3": "La conséquence est réelle : trois heures de retard pour une appendicite compliquée."
+  },
+  "methode_flash": "La douleur s'évalue de la même façon pour tous : un stéréotype peut coûter un diagnostic.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0019",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "reflet de sentiment"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un patient dit : « Ça fait trois fois que je reviens et personne ne trouve ce que j'ai ! » Quelle réponse est un <b>reflet de sentiment</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "« Vous semblez découragé, et même un peu en colère. »",
+   "« Les examens prennent du temps, c'est tout à fait normal. »",
+   "« On va trouver, je vous le promets. »",
+   "« Quels examens avez-vous déjà passés ? »"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le reflet de sentiment consiste à nommer l'émotion que la personne exprime, avec ses mots ou son ton.",
+   "Ici, le patient exprime du découragement et de la colère : les nommer lui montre qu'il est entendu.",
+   "Conclusion : « Vous semblez découragé, et même un peu en colère »."
+  ],
+  "pourquoi": {
+   "1": "C'est une explication (voire une justification), pas un reflet de ce qu'il ressent.",
+   "2": "C'est une promesse, impossible à garantir, qui ne nomme pas son émotion.",
+   "3": "C'est une question d'information, utile ensuite, mais pas un reflet."
+  },
+  "methode_flash": "Reflet de sentiment : nommer l'émotion que la personne exprime.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0020",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "plainte contre un confrère",
+   "écoute sans dénigrer"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "En stage chez un médecin généraliste, tu reçois Mme Collin, 61 ans, qui te dit : « Le cardiologue que j'ai vu à l'hôpital ne m'a pas regardée une seule fois, il tapait sur son ordinateur. Je suis sortie sans rien comprendre à ce qu'il m'a dit. » Elle attend visiblement que tu sois d'accord avec elle. Elle a le compte rendu du cardiologue dans son sac.",
+  "propositions": [
+   "« Ah oui, il est connu pour ça dans l'hôpital, franchement ça ne m'étonne pas. »",
+   "« Il est pourtant très compétent, vous avez sans doute mal compris ce qu'il disait. »",
+   "« Vous devriez porter plainte auprès du service de médiation de l'hôpital. »",
+   "« Vous ne vous êtes pas sentie écoutée, et il vous reste des questions. Lesquelles ? »"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On peut reconnaître le vécu de la patiente sans juger ni défendre le confrère.",
+   "Son vrai besoin est de comprendre : on lui propose de reprendre ses questions (le compte rendu peut aider).",
+   "Conclusion : reformuler son vécu et lui demander quelles questions elle se pose."
+  ],
+  "pourquoi": {
+   "0": "Tu dénigres un confrère : c'est contraire à la déontologie, et cela n'aide pas la patiente.",
+   "1": "Tu défends le confrère et tu invalides son vécu : elle se sent, une fois de plus, non écoutée.",
+   "2": "Conseil non demandé : elle cherche d'abord à être comprise et à obtenir des réponses."
+  },
+  "methode_flash": "Reconnais le vécu du patient sans dénigrer ni défendre le confrère.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0021",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "antécédent psychiatrique",
+   "plainte physique prise au sérieux"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Pirard, 44 ans, suivi pour un trouble anxieux, consulte pour la quatrième fois ce mois-ci. Cette fois, il décrit une douleur dans la poitrine qui irradie dans le bras gauche, apparue à l'effort en montant chez lui. La secrétaire te prévient en souriant : « C'est encore son angoisse, il vient tout le temps. » Il paraît inquiet et essoufflé. Il est en sueur.",
+  "propositions": [
+   "Lui expliquer d'emblée que c'est sans doute son anxiété, pour éviter des examens inutiles et coûteux.",
+   "Lui conseiller de voir son psychiatre, qui connaît mieux son cas.",
+   "Prendre sa plainte au sérieux et l'examiner comme tout patient qui présente ces symptômes.",
+   "Lui demander de revenir seulement si la douleur dure plus d'une semaine."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un antécédent psychiatrique fait souvent attribuer à tort de nouveaux symptômes au trouble connu : c'est un biais fréquent.",
+   "Une douleur thoracique à l'effort qui irradie dans le bras doit être explorée comme chez n'importe quel patient.",
+   "Conclusion : prendre la plainte au sérieux et l'examiner."
+  ],
+  "pourquoi": {
+   "0": "Biais : son trouble anxieux ne protège pas d'un problème cardiaque, et ces symptômes doivent être évalués.",
+   "1": "Tu le renvoies vers la psychiatrie pour un symptôme physique qui peut être grave.",
+   "3": "Retard dangereux pour une douleur thoracique à l'effort."
+  },
+  "methode_flash": "Un antécédent psychiatrique n'explique pas tout : un nouveau symptôme s'examine.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0022",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "difficultés financières",
+   "adapter le traitement",
+   "non-jugement"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Mme Gomez, 50 ans, revient avec une tension mal contrôlée. Après un moment, elle avoue qu'elle n'a pas acheté ses médicaments : « Ce mois-ci, j'ai dû choisir entre le loyer et la pharmacie. » Elle a honte et s'excuse plusieurs fois. Elle élève seule deux adolescents et travaille à temps partiel comme aide-ménagère. Elle n'a jamais manqué un seul rendez-vous chez toi.",
+  "propositions": [
+   "« Votre santé doit passer avant tout le reste, même avant le loyer de votre logement. »",
+   "« Dans ce cas, je crains de ne pas pouvoir faire grand-chose de plus pour vous. »",
+   "« Merci de me le dire. Cherchons ensemble : il existe des médicaments moins chers et des aides. »",
+   "« Je vous prescris un médicament plus récent, plus efficace, qui se prend une seule fois par jour. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les difficultés financières sont une cause fréquente d'arrêt de traitement ; la patiente a eu le courage d'en parler.",
+   "On la remercie, sans jugement, et on cherche des solutions avec elle : médicaments génériques moins chers, aides sociales.",
+   "Conclusion : la remercier et chercher ensemble une solution adaptée à ses moyens."
+  ],
+  "pourquoi": {
+   "0": "Jugement irréaliste : il ignore ses contraintes et renforce sa honte.",
+   "1": "Abandon : des solutions existent (génériques, aides sociales).",
+   "3": "Tu ignores le problème de coût : un médicament récent est souvent plus cher."
+  },
+  "methode_flash": "Un traitement qu'on ne peut pas payer ne soigne pas : adapte-le avec le patient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0023",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "pratique religieuse",
+   "jeûne",
+   "respect de l'autonomie"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "M. Belkacem, 58 ans, diabétique, traité par deux comprimés par jour, t'annonce qu'il fera le ramadan le mois prochain, comme chaque année. Il ajoute, un peu sur la défensive : « Je sais que les médecins n'aiment pas ça, mais c'est très important pour moi. » Son diabète est plutôt bien équilibré et il n'a jamais fait d'hypoglycémie grave. Il vient seul à la consultation.",
+  "propositions": [
+   "« Avec votre diabète, il est tout simplement hors de question que vous fassiez le jeûne. »",
+   "« Faites comme vous voulez, mais je ne serai pas responsable des complications éventuelles. »",
+   "« Je comprends que c'est important. Voyons comment adapter votre traitement pendant le jeûne. »",
+   "« La religion, ce n'est pas vraiment mon domaine : voyez plutôt ça avec votre imam. »"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le patient a le droit de vivre selon ses convictions ; le rôle du médecin est de l'informer des risques et de l'aider à les réduire.",
+   "On reconnaît l'importance du jeûne pour lui, on explique les risques (comme l'hypoglycémie) et on adapte avec lui les horaires et les doses.",
+   "Conclusion : reconnaître que le jeûne compte pour lui et adapter avec lui le traitement."
+  ],
+  "pourquoi": {
+   "0": "Paternalisme : tu imposes ta décision sans discuter des risques ni de ses valeurs.",
+   "1": "Désengagement : tu le laisses seul face aux risques au lieu de l'aider à les réduire.",
+   "3": "Évitement : l'adaptation du traitement est bien ton rôle de médecin."
+  },
+  "methode_flash": "Convictions du patient : informe des risques et adapte avec lui, sans imposer ni abandonner.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0024",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "équité",
+   "biais implicites",
+   "non-discrimination"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Parmi ces affirmations sur l'équité dans les soins, lesquelles sont exactes ?<br>I. Des biais inconscients peuvent influencer les décisions d'un soignant pourtant de bonne foi.<br>II. Un patient a le droit d'être soigné sans discrimination liée à son origine ou à sa religion.<br>III. Adapter la communication à la langue ou au handicap d'un patient fait partie de l'équité.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "II et III seulement",
+   "I et II seulement",
+   "II seulement",
+   "I, II et III"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : les biais implicites (âge, poids, origine…) agissent sans que l'on s'en rende compte, d'où l'importance d'en être conscient.",
+   "II : la non-discrimination est un droit du patient ; III : l'équité consiste à adapter les soins aux besoins de chacun.",
+   "Conclusion : les trois affirmations sont exactes."
+  ],
+  "pourquoi": {
+   "0": "I est vrai aussi : les biais implicites existent même chez des soignants bien intentionnés.",
+   "1": "III est vrai aussi : adapter la communication compense un obstacle, c'est le cœur de l'équité.",
+   "2": "I et III sont vrais aussi."
+  },
+  "methode_flash": "Équité : connaître ses biais, ne pas discriminer, adapter aux besoins.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0025",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "fausse empathie",
+   "identification"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une étudiante veut montrer de l'empathie à un patient qui vient de perdre son emploi. Laquelle de ces phrases, pourtant bien intentionnée, risque le plus de l'empêcher de se sentir compris ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "« Ça doit être un vrai choc pour vous. »",
+   "« Je sais exactement ce que vous ressentez. »",
+   "« Comment vivez-vous cette situation, aujourd'hui ? »",
+   "« Je vous écoute, prenez votre temps. »"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Personne ne peut savoir « exactement » ce que ressent un autre : la phrase affirme une compréhension qui n'a pas été vérifiée.",
+   "Elle peut sembler fausse ou ramener l'échange à l'étudiante ; l'empathie suppose d'explorer et de vérifier ce que vit le patient.",
+   "Conclusion : « Je sais exactement ce que vous ressentez » est la phrase à éviter."
+  ],
+  "pourquoi": {
+   "0": "Phrase empathique : elle nomme une émotion probable sans prétendre la connaître.",
+   "2": "Question ouverte : elle laisse le patient dire lui-même ce qu'il ressent.",
+   "3": "Invitation à parler : elle montre la disponibilité de l'étudiante."
+  },
+  "methode_flash": "On ne sait jamais « exactement » ce que ressent l'autre : demande-le et vérifie.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

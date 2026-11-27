@@ -1,0 +1,1400 @@
+[
+ {
+  "id": "p2-r3-0001",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "diagramme en barres",
+   "évolution"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le graphique donne le nombre de consultations par mois dans un cabinet médical. Entre quels deux mois <b>consécutifs</b> la baisse a-t-elle été la plus forte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52' y1='216' x2='350' y2='216' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='216' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='216' x2='52' y2='216' stroke='#222222' stroke-width='1.5'/><text x='45' y='220' font-size='12' text-anchor='end' fill='#222222'>0</text><line x1='48' y1='170.5' x2='52' y2='170.5' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='170.5' x2='350' y2='170.5' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='174.5' font-size='12' text-anchor='end' fill='#222222'>40</text><line x1='48' y1='125' x2='52' y2='125' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='125' x2='350' y2='125' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='129' font-size='12' text-anchor='end' fill='#222222'>80</text><line x1='48' y1='79.5' x2='52' y2='79.5' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='79.5' x2='350' y2='79.5' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='83.5' font-size='12' text-anchor='end' fill='#222222'>120</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='350' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>160</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Consultations</text><rect x='60.94' y='79.5' width='31.7867' height='136.5' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='76.8333' y='233' font-size='13' text-anchor='middle' fill='#222222'>janv.</text><text x='76.8333' y='74.5' font-size='12' text-anchor='middle' fill='#222222'>120</text><rect x='110.607' y='45.375' width='31.7867' height='170.625' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='126.5' y='233' font-size='13' text-anchor='middle' fill='#222222'>févr.</text><text x='126.5' y='40.375' font-size='12' text-anchor='middle' fill='#222222'>150</text><rect x='160.273' y='113.625' width='31.7867' height='102.375' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='176.167' y='233' font-size='13' text-anchor='middle' fill='#222222'>mars</text><text x='176.167' y='108.625' font-size='12' text-anchor='middle' fill='#222222'>90</text><rect x='209.94' y='90.875' width='31.7867' height='125.125' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='225.833' y='233' font-size='13' text-anchor='middle' fill='#222222'>avr.</text><text x='225.833' y='85.875' font-size='12' text-anchor='middle' fill='#222222'>110</text><rect x='259.607' y='125' width='31.7867' height='91' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='275.5' y='233' font-size='13' text-anchor='middle' fill='#222222'>mai</text><text x='275.5' y='120' font-size='12' text-anchor='middle' fill='#222222'>80</text><rect x='309.273' y='147.75' width='31.7867' height='68.25' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='325.167' y='233' font-size='13' text-anchor='middle' fill='#222222'>juin</text><text x='325.167' y='142.75' font-size='12' text-anchor='middle' fill='#222222'>60</text><line x1='52' y1='216' x2='350' y2='216' stroke='#222222' stroke-width='1.5'/></svg>",
+   "alt": "Diagramme en barres des consultations : janvier 120, février 150, mars 90, avril 110, mai 80, juin 60."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Entre janvier et février",
+   "Entre février et mars",
+   "Entre avril et mai",
+   "Entre mai et juin"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Calcule chaque variation : +30, −60, +20, −30, −20.",
+   "La plus forte baisse est −60.",
+   "Elle a lieu entre février et mars."
+  ],
+  "pourquoi": {
+   "0": "De janvier à février, les consultations augmentent (120 → 150).",
+   "2": "D'avril à mai, la baisse est de 30 (110 → 80), deux fois moins qu'entre février et mars.",
+   "3": "Juin est le mois le plus bas, mais la baisse depuis mai n'est que de 20 (80 → 60)."
+  },
+  "methode_flash": "« Plus forte baisse » : compare les écarts, pas les valeurs les plus basses.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0002",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "pourcentage d'une quantité"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Dans un centre de prélèvement, 15 % des 240 personnes reçues un matin viennent pour un test de grossesse. Combien de personnes cela représente-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "16",
+   "24",
+   "36",
+   "360"
+  ],
+  "bonne": 2,
+  "correction": [
+   "10 % de 240 = 24 ; 5 % = 12.",
+   "15 % = 24 + 12 = 36.",
+   "Réponse : 36 personnes."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 240 par 15 au lieu de prendre 15 centièmes de 240.",
+   "1": "24 correspond à 10 % de 240, pas à 15 %.",
+   "3": "Tu as calculé 15 × 24 : il manque une division par 10."
+  },
+  "methode_flash": "15 % = 10 % + la moitié de 10 %.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0003",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "pourcentages successifs"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le prix d'un tensiomètre augmente de 20 %, puis baisse de 20 % quelques mois plus tard. Au total, par rapport au prix de départ, le prix a :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "baissé de 20 %",
+   "baissé de 4 %",
+   "retrouvé sa valeur de départ",
+   "augmenté de 4 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Coefficients : × 1,2 puis × 0,8.",
+   "1,2 × 0,8 = 0,96.",
+   "Le prix final vaut 96 % du prix de départ : baisse de 4 %."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as gardé que la dernière variation.",
+   "2": "+20 % puis −20 % ne s'annulent pas : la baisse porte sur un prix déjà augmenté.",
+   "3": "Tu as inversé le signe : le résultat final (0,96) est inférieur à 1."
+  },
+  "methode_flash": "Des pourcentages successifs se multiplient (coefficients), ils ne s'additionnent pas.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0004",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "risque relatif"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Dans une étude (données fictives), 30 ouvriers sur 1 000 exposés à une poussière développent une maladie respiratoire, contre 10 sur 1 000 non exposés. Que vaut le <b>risque relatif</b> (risque des exposés ÷ risque des non-exposés) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,33",
+   "2",
+   "3",
+   "20"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Risque des exposés : 30 / 1 000 = 3 %.",
+   "Risque des non-exposés : 10 / 1 000 = 1 %.",
+   "Risque relatif : 3 % ÷ 1 % = 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé dans le mauvais sens : non-exposés ÷ exposés.",
+   "1": "Tu as calculé (30 − 10) ÷ 10 = 2 : c'est l'augmentation relative (+200 %), pas le rapport des risques.",
+   "3": "20 pour 1 000 est la différence des risques (risque absolu en plus), pas leur rapport."
+  },
+  "methode_flash": "Risque relatif = rapport ; risque absolu = différence.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r3-0005",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "réduction absolue du risque",
+   "réduction relative du risque"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un essai, le risque d'infarctus en 5 ans est de 4 % sous placebo et de 3 % sous traitement. Quelle paire de valeurs est juste ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Réduction absolue : 1 point ; réduction relative : 33 %",
+   "Réduction absolue : 1 point ; réduction relative : 75 %",
+   "Réduction absolue : 25 % ; réduction relative : 1 point",
+   "Réduction absolue : 1 point ; réduction relative : 25 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Réduction absolue : 4 % − 3 % = 1 point de pourcentage.",
+   "Réduction relative : 1 / 4 = 25 % du risque de départ.",
+   "Paire juste : 1 point et 25 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 1 par 3 (risque traité) au lieu de 4 (risque de départ).",
+   "1": "75 % est le rapport 3 / 4 : c'est le risque restant, pas la réduction.",
+   "2": "Tu as inversé les deux notions."
+  },
+  "methode_flash": "Réduction relative = réduction absolue ÷ risque de départ.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0006",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "nombre de patients à traiter",
+   "risque absolu"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un traitement fait passer le risque d'AVC en 5 ans de 5 % à 3 %. En moyenne, combien de personnes faut-il traiter pendant 5 ans pour éviter <b>un</b> AVC ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "20",
+   "40",
+   "50"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Réduction absolue : 5 % − 3 % = 2 %, soit 2 AVC évités pour 100 personnes traitées.",
+   "Pour éviter 1 AVC : 100 / 2 = 50 personnes.",
+   "Réponse : 50 personnes (c'est 1 ÷ 0,02)."
+  ],
+  "pourquoi": {
+   "0": "2 est la réduction absolue en points de pourcentage, pas un nombre de personnes.",
+   "1": "Tu as fait 1 / 5 % : c'est l'inverse du risque de départ, pas de la réduction.",
+   "2": "40 % est la réduction relative (2 / 5) : ce n'est pas un nombre de personnes."
+  },
+  "methode_flash": "Nombre à traiter = 1 ÷ réduction absolue (en fraction).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0007",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "axe tronqué",
+   "lecture de graphique"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le graphique compare le taux de réussite de deux écoles. La barre de B est trois fois plus haute que celle de A. Quelle lecture est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52' y1='216' x2='350' y2='216' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='216' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='216' x2='52' y2='216' stroke='#222222' stroke-width='1.5'/><text x='45' y='220' font-size='12' text-anchor='end' fill='#222222'>80 %</text><line x1='48' y1='190' x2='52' y2='190' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='190' x2='350' y2='190' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='194' font-size='12' text-anchor='end' fill='#222222'>81 %</text><line x1='48' y1='164' x2='52' y2='164' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='164' x2='350' y2='164' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='168' font-size='12' text-anchor='end' fill='#222222'>82 %</text><line x1='48' y1='138' x2='52' y2='138' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='138' x2='350' y2='138' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='142' font-size='12' text-anchor='end' fill='#222222'>83 %</text><line x1='48' y1='112' x2='52' y2='112' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='112' x2='350' y2='112' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='116' font-size='12' text-anchor='end' fill='#222222'>84 %</text><line x1='48' y1='86' x2='52' y2='86' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='86' x2='350' y2='86' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='90' font-size='12' text-anchor='end' fill='#222222'>85 %</text><line x1='48' y1='60' x2='52' y2='60' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='60' x2='350' y2='60' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='64' font-size='12' text-anchor='end' fill='#222222'>86 %</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='350' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>87 %</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Taux de réussite</text><rect x='78.82' y='164' width='95.36' height='52' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='126.5' y='233' font-size='13' text-anchor='middle' fill='#222222'>École A</text><rect x='227.82' y='60' width='95.36' height='156' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='275.5' y='233' font-size='13' text-anchor='middle' fill='#222222'>École B</text><line x1='52' y1='216' x2='350' y2='216' stroke='#222222' stroke-width='1.5'/></svg>",
+   "alt": "Diagramme en barres dont l'axe vertical va de 80 % à 87 % : école A 82 %, école B 86 % ; la barre B paraît trois fois plus haute."
+  },
+  "texte_long": null,
+  "propositions": [
+   "B dépasse A de 6 points de pourcentage.",
+   "Le taux de réussite de B est environ trois fois celui de A.",
+   "B dépasse A de 4 points, soit environ 200 % de plus.",
+   "B dépasse A de 4 points de pourcentage, soit environ 5 % de plus."
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'axe vertical commence à 80 %, pas à 0 : il grossit les différences.",
+   "A = 82 %, B = 86 % : écart de 4 points.",
+   "4 / 82 ≈ 5 % : B fait environ 5 % de mieux, loin du « triple »."
+  ],
+  "pourquoi": {
+   "0": "Tu as lu la hauteur de la barre B depuis le bas de l'axe (80 %) comme un écart.",
+   "1": "L'axe commence à 80 % : la hauteur des barres ne représente pas le taux entier.",
+   "2": "Les 4 points sont justes, mais 200 % vient des hauteurs de barres (6 graduations contre 2 au-dessus de 80 %) ; rapporté à 82 %, l'écart fait environ 5 %."
+  },
+  "methode_flash": "Regarde toujours où commence l'axe avant de comparer des hauteurs.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r3-0008",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "points de pourcentage",
+   "variation relative"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans une commune, le taux de vaccination contre la grippe des plus de 65 ans passe de 40 % à 50 %. Quelle phrase est juste ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il a augmenté de 10 points, soit une hausse relative de 20 %.",
+   "Il a augmenté de 25 points, soit une hausse relative de 10 %.",
+   "Il a augmenté de 10 points, soit une hausse relative de 10 %.",
+   "Il a augmenté de 10 points, soit une hausse relative de 25 %."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Écart absolu : 50 % − 40 % = 10 points de pourcentage.",
+   "Hausse relative : 10 / 40 = 25 %.",
+   "Les deux phrases « +10 points » et « +25 % » décrivent la même évolution."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 10 par la valeur d'arrivée (50) au lieu de la valeur de départ (40).",
+   "1": "Tu as inversé les deux grandeurs.",
+   "2": "Tu as confondu points de pourcentage et pourcentage d'augmentation."
+  },
+  "methode_flash": "Entre deux pourcentages : la différence est en points, le rapport en %.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0009",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "tableau à double entrée",
+   "risque",
+   "nombre absolu vs proportion"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le tableau donne le nombre de malades de la grippe pendant un hiver, chez des personnes vaccinées ou non (données fictives). Quelle affirmation est juste ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 358 94' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='358' height='94' fill='#ffffff'/><rect x='2' y='2' width='354' height='30' fill='#dbe7f3' stroke='none' stroke-width='0'/><text x='60' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'></text><text x='157' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Malades</text><text x='246' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Non malades</text><text x='326' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Total</text><line x1='2' y1='32' x2='356' y2='32' stroke='#999' stroke-width='1'/><text x='60' y='52' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Vaccinés</text><text x='157' y='52' font-size='13' text-anchor='middle' fill='#222222'>20</text><text x='246' y='52' font-size='13' text-anchor='middle' fill='#222222'>980</text><text x='326' y='52' font-size='13' text-anchor='middle' fill='#222222'>1 000</text><line x1='2' y1='62' x2='356' y2='62' stroke='#999' stroke-width='1'/><text x='60' y='82' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Non vaccinés</text><text x='157' y='82' font-size='13' text-anchor='middle' fill='#222222'>10</text><text x='246' y='82' font-size='13' text-anchor='middle' fill='#222222'>90</text><text x='326' y='82' font-size='13' text-anchor='middle' fill='#222222'>100</text><line x1='2' y1='92' x2='356' y2='92' stroke='#999' stroke-width='1'/><rect x='2' y='2' width='354' height='90' fill='none' stroke='#555' stroke-width='1.5'/><line x1='118' y1='2' x2='118' y2='92' stroke='#999' stroke-width='1'/><line x1='196' y1='2' x2='196' y2='92' stroke='#999' stroke-width='1'/><line x1='296' y1='2' x2='296' y2='92' stroke='#999' stroke-width='1'/></svg>",
+   "alt": "Tableau : vaccinés 20 malades, 980 non malades, total 1 000 ; non vaccinés 10 malades, 90 non malades, total 100."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le risque de tomber malade est 5 fois plus faible chez les vaccinés.",
+   "Le risque de tomber malade est 10 fois plus faible chez les vaccinés.",
+   "Le risque de tomber malade est 2 fois plus faible chez les vaccinés.",
+   "Le vaccin augmente le risque, puisqu'il y a 2 fois plus de malades vaccinés."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Vaccinés : 20 / 1 000 = 2 %.",
+   "Non vaccinés : 10 / 100 = 10 %.",
+   "10 % ÷ 2 % = 5 : le risque est 5 fois plus faible chez les vaccinés."
+  ],
+  "pourquoi": {
+   "1": "Tu as comparé les tailles des groupes (1 000 et 100), pas les risques.",
+   "2": "Tu as fait 20 / 10 en sens inverse au lieu de comparer les proportions 2 % et 10 %.",
+   "3": "Tu compares des nombres absolus : il y a 10 fois plus de vaccinés que de non-vaccinés."
+  },
+  "methode_flash": "Compare des proportions (cas ÷ effectif du groupe), jamais des nombres bruts.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0010",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "paradoxe de Simpson",
+   "tableau",
+   "stratification"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le tableau donne, pour deux hôpitaux, le nombre de décès sur le nombre de patients opérés, selon la gravité des cas. Quelle conclusion est justifiée ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 94' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='94' fill='#ffffff'/><rect x='2' y='2' width='356' height='30' fill='#dbe7f3' stroke='none' stroke-width='0'/><text x='42' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Hôpital</text><text x='128' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Cas légers</text><text x='220' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Cas graves</text><text x='312' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Total</text><line x1='2' y1='32' x2='358' y2='32' stroke='#999' stroke-width='1'/><text x='42' y='52' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>A</text><text x='128' y='52' font-size='13' text-anchor='middle' fill='#222222'>1 / 100</text><text x='220' y='52' font-size='13' text-anchor='middle' fill='#222222'>40 / 400</text><text x='312' y='52' font-size='13' text-anchor='middle' fill='#222222'>41 / 500</text><line x1='2' y1='62' x2='358' y2='62' stroke='#999' stroke-width='1'/><text x='42' y='82' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>B</text><text x='128' y='82' font-size='13' text-anchor='middle' fill='#222222'>8 / 400</text><text x='220' y='82' font-size='13' text-anchor='middle' fill='#222222'>15 / 100</text><text x='312' y='82' font-size='13' text-anchor='middle' fill='#222222'>23 / 500</text><line x1='2' y1='92' x2='358' y2='92' stroke='#999' stroke-width='1'/><rect x='2' y='2' width='356' height='90' fill='none' stroke='#555' stroke-width='1.5'/><line x1='82' y1='2' x2='82' y2='92' stroke='#999' stroke-width='1'/><line x1='174' y1='2' x2='174' y2='92' stroke='#999' stroke-width='1'/><line x1='266' y1='2' x2='266' y2='92' stroke='#999' stroke-width='1'/></svg>",
+   "alt": "Tableau décès sur patients opérés. Hôpital A : cas légers 1 sur 100, cas graves 40 sur 400, total 41 sur 500. Hôpital B : cas légers 8 sur 400, cas graves 15 sur 100, total 23 sur 500."
+  },
+  "texte_long": null,
+  "propositions": [
+   "B est meilleur, car son taux global de décès (environ 5 %) est plus faible que celui de A (environ 8 %).",
+   "A est meilleur pour les cas légers, mais B est meilleur pour les cas graves.",
+   "Les deux hôpitaux se valent, puisqu'ils ont opéré chacun 500 patients.",
+   "A a un taux plus faible dans chaque catégorie ; son taux global est plus élevé parce qu'il opère surtout des cas graves."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Cas légers : A = 1 %, B = 2 %. Cas graves : A = 10 %, B = 15 %. A fait mieux dans les deux catégories.",
+   "Globalement : A ≈ 8 %, B ≈ 5 %, car A opère 400 cas graves sur 500, B seulement 100.",
+   "La gravité fausse la comparaison globale : A est meilleur à gravité égale."
+  ],
+  "pourquoi": {
+   "0": "Les taux globaux mélangent des patients de gravités très différentes : il faut comparer catégorie par catégorie.",
+   "1": "Cas graves : A = 40 / 400 = 10 %, B = 15 / 100 = 15 % ; A est meilleur là aussi.",
+   "2": "Le même nombre de patients ne dit rien de la qualité des soins."
+  },
+  "methode_flash": "Si les groupes sont mélangés différemment, compare catégorie par catégorie.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0011",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "taux d'incidence",
+   "règle de trois"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Une maladie touche 60 personnes en un an dans une région de 300 000 habitants. Combien de cas cela fait-il pour 100 000 habitants ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "20",
+   "60",
+   "180"
+  ],
+  "bonne": 1,
+  "correction": [
+   "300 000 habitants = 3 × 100 000 habitants.",
+   "Cas pour 100 000 : 60 ÷ 3 = 20.",
+   "Taux : 20 cas pour 100 000 habitants par an."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 10 de trop : 300 000 = 3 × 100 000.",
+   "2": "60 est le nombre de cas pour 300 000 habitants, pas pour 100 000.",
+   "3": "Tu as multiplié par 3 au lieu de diviser."
+  },
+  "methode_flash": "Pour ramener à 100 000, divise par le nombre de « paquets » de 100 000.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0012",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "diagramme en barre empilée",
+   "pourcentage"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le graphique montre la répartition des motifs de venue de 400 patients aux urgences. Combien de patients sont venus pour une <b>infection</b> ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 150' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='150' fill='#ffffff'/><text x='180' y='20' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>400 patients des urgences</text><rect x='10' y='36' width='119' height='44' fill='#1f5f99' stroke='#ffffff' stroke-width='2'/><text x='69.5' y='64' font-size='14' text-anchor='middle' fill='#ffffff' font-weight='bold'>35 %</text><rect x='129' y='36' width='85' height='44' fill='#5b8fc7' stroke='#ffffff' stroke-width='2'/><text x='171.5' y='64' font-size='14' text-anchor='middle' fill='#ffffff' font-weight='bold'>25 %</text><rect x='214' y='36' width='68' height='44' fill='#c0392b' stroke='#ffffff' stroke-width='2'/><text x='248' y='64' font-size='14' text-anchor='middle' fill='#ffffff' font-weight='bold'>20 %</text><rect x='282' y='36' width='68' height='44' fill='#9a9a9a' stroke='#ffffff' stroke-width='2'/><text x='316' y='64' font-size='14' text-anchor='middle' fill='#ffffff' font-weight='bold'>20 %</text><rect x='14' y='96' width='14' height='14' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='34' y='108' font-size='13' text-anchor='start' fill='#222222'>Traumatismes</text><rect x='190' y='96' width='14' height='14' fill='#5b8fc7' stroke='none' stroke-width='0'/><text x='210' y='108' font-size='13' text-anchor='start' fill='#222222'>Douleurs</text><rect x='14' y='122' width='14' height='14' fill='#c0392b' stroke='none' stroke-width='0'/><text x='34' y='134' font-size='13' text-anchor='start' fill='#222222'>Infections</text><rect x='190' y='122' width='14' height='14' fill='#9a9a9a' stroke='none' stroke-width='0'/><text x='210' y='134' font-size='13' text-anchor='start' fill='#222222'>Autres</text></svg>",
+   "alt": "Barre horizontale découpée : traumatismes 35 %, douleurs 25 %, infections 20 %, autres 20 % ; 400 patients."
+  },
+  "texte_long": null,
+  "propositions": [
+   "20",
+   "80",
+   "100",
+   "140"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les infections représentent 20 % des patients.",
+   "20 % de 400 = 400 ÷ 5 = 80.",
+   "Réponse : 80 patients."
+  ],
+  "pourquoi": {
+   "0": "20 est le pourcentage, pas le nombre de patients.",
+   "2": "100 correspond à 25 % (les douleurs), pas à 20 %.",
+   "3": "140 correspond à 35 % (les traumatismes)."
+  },
+  "methode_flash": "20 % = un cinquième.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0013",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "moyenne et médiane",
+   "valeur extrême"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans une petite clinique, les cinq salaires mensuels nets sont : 2 200 €, 11 000 €, 2 500 €, 2 000 € et 2 300 €. Quelle valeur décrit le mieux le salaire « typique » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La médiane : 2 300 €",
+   "La médiane : 2 500 €",
+   "Le milieu de l'étendue : 6 500 €",
+   "La moyenne : 4 000 €"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Rangés : 2 000 ; 2 200 ; 2 300 ; 2 500 ; 11 000. Médiane = 2 300 €.",
+   "Moyenne = 20 000 / 5 = 4 000 €, gonflée par une seule valeur extrême.",
+   "Avec une valeur extrême, la médiane représente mieux le cas typique."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris la valeur du milieu sans ranger les salaires dans l'ordre.",
+   "2": "(2 000 + 11 000) / 2 ne dépend que des deux extrêmes : c'est encore pire que la moyenne.",
+   "3": "La moyenne est tirée vers le haut par le salaire de 11 000 € : quatre salaires sur cinq en sont loin."
+  },
+  "methode_flash": "Valeur extrême ⇒ préfère la médiane (après avoir rangé les données).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0014",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "variation en pourcentage",
+   "asymétrie hausse-baisse"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le nombre de lits d'un service passe de 80 à 100, puis, l'année suivante, revient de 100 à 80. Quelles sont les deux variations en pourcentage ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+20 % puis −20 %",
+   "+25 % puis −25 %",
+   "+20 % puis −25 %",
+   "+25 % puis −20 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Hausse : (100 − 80) / 80 = 20 / 80 = 25 %.",
+   "Baisse : (80 − 100) / 100 = −20 / 100 = −20 %.",
+   "Une même différence ne donne pas le même pourcentage selon le point de départ."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé l'écart (20) par 100 dans les deux cas ; la hausse se calcule par rapport à 80.",
+   "1": "La baisse se calcule par rapport à 100, la nouvelle valeur de départ.",
+   "2": "Tu as inversé les valeurs de départ des deux calculs."
+  },
+  "methode_flash": "Variation en % = écart ÷ valeur de DÉPART.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0015",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "résumé d'étude",
+   "conclusion justifiée",
+   "étude d'observation"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Résumé d'une étude : « 2 000 adultes ont été suivis pendant 10 ans. Ceux qui marchaient plus de 30 minutes par jour au début de l'étude ont eu 30 % d'infarctus en moins que les autres. L'âge et le tabac ont été pris en compte. » Quelle conclusion est la mieux justifiée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La marche est associée à moins d'infarctus, sans preuve qu'elle en soit la cause.",
+   "L'étude ne vaut rien, puisqu'il n'y a pas de groupe placebo.",
+   "Comme l'âge et le tabac ont été pris en compte, l'effet de la marche est prouvé.",
+   "Marcher 30 minutes par jour réduit de 30 % le risque d'infarctus de chacun."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les participants ont choisi eux-mêmes de marcher ou non : c'est une étude d'observation.",
+   "Elle montre une association, même après ajustement sur l'âge et le tabac.",
+   "Des facteurs non mesurés peuvent rester : on ne peut pas conclure à une cause."
+  ],
+  "pourquoi": {
+   "1": "Une étude d'observation apporte une information réelle : un lien, à confirmer.",
+   "2": "D'autres facteurs (alimentation, revenu, maladies déjà présentes) n'ont pas forcément été pris en compte.",
+   "3": "C'est une étude d'observation : elle ne prouve pas la cause, et 30 % est une moyenne de groupe, pas un effet individuel."
+  },
+  "methode_flash": "Étude d'observation, même bien ajustée : « associé à », pas « réduit ».",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0016",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "courbe d'évolution",
+   "doublement",
+   "ralentissement"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique donne le nombre de nouveaux cas de grippe par semaine dans une région. Quelle affirmation est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='260' fill='#ffffff'/><line x1='52' y1='226' x2='346' y2='226' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='226' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='226' x2='52' y2='226' stroke='#222222' stroke-width='1.5'/><text x='45' y='230' font-size='12' text-anchor='end' fill='#222222'>0</text><line x1='48' y1='198.571' x2='52' y2='198.571' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='198.571' x2='346' y2='198.571' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='202.571' font-size='12' text-anchor='end' fill='#222222'>100</text><line x1='48' y1='171.143' x2='52' y2='171.143' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='171.143' x2='346' y2='171.143' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='175.143' font-size='12' text-anchor='end' fill='#222222'>200</text><line x1='48' y1='143.714' x2='52' y2='143.714' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='143.714' x2='346' y2='143.714' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='147.714' font-size='12' text-anchor='end' fill='#222222'>300</text><line x1='48' y1='116.286' x2='52' y2='116.286' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='116.286' x2='346' y2='116.286' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='120.286' font-size='12' text-anchor='end' fill='#222222'>400</text><line x1='48' y1='88.8571' x2='52' y2='88.8571' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='88.8571' x2='346' y2='88.8571' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='92.8571' font-size='12' text-anchor='end' fill='#222222'>500</text><line x1='48' y1='61.4286' x2='52' y2='61.4286' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='61.4286' x2='346' y2='61.4286' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='65.4286' font-size='12' text-anchor='end' fill='#222222'>600</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='346' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>700</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Nouveaux cas par semaine</text><line x1='66' y1='226' x2='66' y2='230' stroke='#222222' stroke-width='1.5'/><text x='66' y='244' font-size='12' text-anchor='middle' fill='#222222'>S1</text><line x1='119.2' y1='226' x2='119.2' y2='230' stroke='#222222' stroke-width='1.5'/><text x='119.2' y='244' font-size='12' text-anchor='middle' fill='#222222'>S2</text><line x1='172.4' y1='226' x2='172.4' y2='230' stroke='#222222' stroke-width='1.5'/><text x='172.4' y='244' font-size='12' text-anchor='middle' fill='#222222'>S3</text><line x1='225.6' y1='226' x2='225.6' y2='230' stroke='#222222' stroke-width='1.5'/><text x='225.6' y='244' font-size='12' text-anchor='middle' fill='#222222'>S4</text><line x1='278.8' y1='226' x2='278.8' y2='230' stroke='#222222' stroke-width='1.5'/><text x='278.8' y='244' font-size='12' text-anchor='middle' fill='#222222'>S5</text><line x1='332' y1='226' x2='332' y2='230' stroke='#222222' stroke-width='1.5'/><text x='332' y='244' font-size='12' text-anchor='middle' fill='#222222'>S6</text><polyline points='66.0,212.3 119.2,198.6 172.4,171.1 225.6,116.3 278.8,75.1 332.0,47.7' fill='none' stroke='#1f5f99' stroke-width='2.5'/><circle cx='66' cy='212.286' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='119.2' cy='198.571' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='172.4' cy='171.143' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='225.6' cy='116.286' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='278.8' cy='75.1429' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='332' cy='47.7143' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/></svg>",
+   "alt": "Courbe des nouveaux cas par semaine : S1 50, S2 100, S3 200, S4 400, S5 550, S6 650."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Après la semaine 4, le nombre de nouveaux cas diminue.",
+   "Le nombre de cas double chaque semaine jusqu'à la semaine 6.",
+   "Après la semaine 4, les cas augmentent encore, mais ne doublent plus.",
+   "La hausse la plus forte a lieu entre les semaines 5 et 6."
+  ],
+  "bonne": 2,
+  "correction": [
+   "S1 → S4 : 50, 100, 200, 400 : doublement chaque semaine.",
+   "S4 → S6 : 400, 550, 650 : hausse de 150 puis de 100, sans doubler.",
+   "Les cas augmentent encore, mais plus lentement."
+  ],
+  "pourquoi": {
+   "0": "La courbe monte moins vite, mais elle monte encore : ralentir n'est pas baisser.",
+   "1": "De 400 à 550 puis de 550 à 650, il n'y a plus doublement.",
+   "3": "Entre 5 et 6, la hausse est de 100 ; entre 3 et 4, elle est de 200."
+  },
+  "methode_flash": "Une courbe qui monte moins vite monte toujours : ralentissement ≠ baisse.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0017",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "test de dépistage",
+   "faux positifs",
+   "prévalence"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une maladie touche 1 % d'une population de 10 000 personnes. Un test détecte 90 % des malades, mais il est aussi positif chez 5 % des personnes non malades. Une personne a un test positif : quelle est, environ, la probabilité qu'elle soit malade ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Environ 15 %",
+   "Environ 50 %",
+   "90 %",
+   "95 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Malades : 1 % de 10 000 = 100, dont 90 % positifs : 90 vrais positifs.",
+   "Non malades : 9 900, dont 5 % positifs : 495 faux positifs.",
+   "Probabilité d'être malade si positif : 90 / (90 + 495) = 90 / 585 ≈ 15 %."
+  ],
+  "pourquoi": {
+   "1": "Il y a environ 5 fois plus de faux positifs (495) que de vrais positifs (90).",
+   "2": "90 % est la part des malades qui ont un test positif, pas la part des positifs qui sont malades.",
+   "3": "Tu as fait 100 % − 5 % : les faux positifs sont très nombreux quand la maladie est rare."
+  },
+  "methode_flash": "Maladie rare : la plupart des tests positifs sont de faux positifs. Raisonne sur 10 000 personnes.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0018",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "tableau",
+   "conclusion justifiée"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le tableau donne le temps d'attente moyen aux urgences d'un hôpital, selon le jour de la semaine. Quelle affirmation est justifiée par ces données ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 324 228' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='324' height='228' fill='#ffffff'/><rect x='2' y='2' width='320' height='28' fill='#dbe7f3' stroke='none' stroke-width='0'/><text x='72' y='21' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Jour</text><text x='232' y='21' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Attente moyenne</text><line x1='2' y1='30' x2='322' y2='30' stroke='#999' stroke-width='1'/><text x='72' y='49' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Lundi</text><text x='232' y='49' font-size='13' text-anchor='middle' fill='#222222'>45 min</text><line x1='2' y1='58' x2='322' y2='58' stroke='#999' stroke-width='1'/><text x='72' y='77' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Mardi</text><text x='232' y='77' font-size='13' text-anchor='middle' fill='#222222'>30 min</text><line x1='2' y1='86' x2='322' y2='86' stroke='#999' stroke-width='1'/><text x='72' y='105' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Mercredi</text><text x='232' y='105' font-size='13' text-anchor='middle' fill='#222222'>35 min</text><line x1='2' y1='114' x2='322' y2='114' stroke='#999' stroke-width='1'/><text x='72' y='133' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Jeudi</text><text x='232' y='133' font-size='13' text-anchor='middle' fill='#222222'>30 min</text><line x1='2' y1='142' x2='322' y2='142' stroke='#999' stroke-width='1'/><text x='72' y='161' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Vendredi</text><text x='232' y='161' font-size='13' text-anchor='middle' fill='#222222'>50 min</text><line x1='2' y1='170' x2='322' y2='170' stroke='#999' stroke-width='1'/><text x='72' y='189' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Samedi</text><text x='232' y='189' font-size='13' text-anchor='middle' fill='#222222'>70 min</text><line x1='2' y1='198' x2='322' y2='198' stroke='#999' stroke-width='1'/><text x='72' y='217' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Dimanche</text><text x='232' y='217' font-size='13' text-anchor='middle' fill='#222222'>65 min</text><line x1='2' y1='226' x2='322' y2='226' stroke='#999' stroke-width='1'/><rect x='2' y='2' width='320' height='224' fill='none' stroke='#555' stroke-width='1.5'/><line x1='142' y1='2' x2='142' y2='226' stroke='#999' stroke-width='1'/></svg>",
+   "alt": "Tableau des temps d'attente : lundi 45 min, mardi 30, mercredi 35, jeudi 30, vendredi 50, samedi 70, dimanche 65."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le vendredi est le jour où l'on attend le plus longtemps.",
+   "Le temps d'attente augmente chaque jour du lundi au dimanche.",
+   "Le mardi et le jeudi, on attend plus longtemps que le lundi.",
+   "On attend en moyenne plus longtemps le week-end qu'en semaine."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Week-end : 70 et 65 min, soit environ 68 min en moyenne.",
+   "Semaine : de 30 à 50 min, soit 38 min en moyenne.",
+   "Seule l'affirmation sur le week-end est justifiée."
+  ],
+  "pourquoi": {
+   "0": "Le samedi (70 min) et le dimanche (65 min) dépassent le vendredi (50 min).",
+   "1": "Il baisse du lundi au mardi et du samedi au dimanche.",
+   "2": "Mardi et jeudi (30 min) sont les jours les plus courts, plus courts que le lundi (45 min)."
+  },
+  "methode_flash": "Vérifie chaque affirmation sur le tableau : un seul contre-exemple suffit à la rejeter.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0019",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "indice base 100",
+   "variation en pourcentage"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "L'indice du prix d'un médicament vaut 100 en 2020, 125 en 2022 et 150 en 2024. De combien de pourcents le prix a-t-il augmenté entre 2022 et 2024 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 %",
+   "25 %",
+   "50 %",
+   "150 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Écart d'indice entre 2022 et 2024 : 150 − 125 = 25.",
+   "Rapporté à la valeur de 2022 : 25 / 125 = 1 / 5.",
+   "Hausse : 20 %."
+  ],
+  "pourquoi": {
+   "1": "Tu as calculé 25 points d'indice comme si on partait de 100 ; on part de 125.",
+   "2": "50 % est la hausse depuis 2020 (base 100), pas depuis 2022.",
+   "3": "150 est la valeur de l'indice en 2024, pas une hausse."
+  },
+  "methode_flash": "Un indice ne se lit directement en % qu'à partir de l'année de base (100).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0020",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "histogramme",
+   "pourcentage"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le graphique répartit les 200 patients d'un cabinet par classe d'âge. Quel pourcentage des patients a <b>60 ans ou plus</b> ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52' y1='202' x2='350' y2='202' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='202' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='202' x2='52' y2='202' stroke='#222222' stroke-width='1.5'/><text x='45' y='206' font-size='12' text-anchor='end' fill='#222222'>0</text><line x1='48' y1='178' x2='52' y2='178' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='178' x2='350' y2='178' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='182' font-size='12' text-anchor='end' fill='#222222'>10</text><line x1='48' y1='154' x2='52' y2='154' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='154' x2='350' y2='154' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='158' font-size='12' text-anchor='end' fill='#222222'>20</text><line x1='48' y1='130' x2='52' y2='130' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='130' x2='350' y2='130' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='134' font-size='12' text-anchor='end' fill='#222222'>30</text><line x1='48' y1='106' x2='52' y2='106' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='106' x2='350' y2='106' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='110' font-size='12' text-anchor='end' fill='#222222'>40</text><line x1='48' y1='82' x2='52' y2='82' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='82' x2='350' y2='82' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='86' font-size='12' text-anchor='end' fill='#222222'>50</text><line x1='48' y1='58' x2='52' y2='58' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='58' x2='350' y2='58' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='62' font-size='12' text-anchor='end' fill='#222222'>60</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='350' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>70</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Nombre de patients</text><rect x='62.728' y='130' width='38.144' height='72' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='81.8' y='219' font-size='13' text-anchor='middle' fill='#222222'>0-19</text><text x='81.8' y='125' font-size='12' text-anchor='middle' fill='#222222'>30</text><rect x='122.328' y='82' width='38.144' height='120' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='141.4' y='219' font-size='13' text-anchor='middle' fill='#222222'>20-39</text><text x='141.4' y='77' font-size='12' text-anchor='middle' fill='#222222'>50</text><rect x='181.928' y='58' width='38.144' height='144' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='201' y='219' font-size='13' text-anchor='middle' fill='#222222'>40-59</text><text x='201' y='53' font-size='12' text-anchor='middle' fill='#222222'>60</text><rect x='241.528' y='106' width='38.144' height='96' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='260.6' y='219' font-size='13' text-anchor='middle' fill='#222222'>60-79</text><text x='260.6' y='101' font-size='12' text-anchor='middle' fill='#222222'>40</text><rect x='301.128' y='154' width='38.144' height='48' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='320.2' y='219' font-size='13' text-anchor='middle' fill='#222222'>80 +</text><text x='320.2' y='149' font-size='12' text-anchor='middle' fill='#222222'>20</text><line x1='52' y1='202' x2='350' y2='202' stroke='#222222' stroke-width='1.5'/><text x='201' y='242' font-size='12' text-anchor='middle' fill='#222222'>Âge (années)</text></svg>",
+   "alt": "Histogramme : 0-19 ans 30 patients, 20-39 ans 50, 40-59 ans 60, 60-79 ans 40, 80 ans et plus 20 ; total 200."
+  },
+  "texte_long": null,
+  "propositions": [
+   "10 %",
+   "20 %",
+   "30 %",
+   "60 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "60 ans ou plus : classes 60-79 (40) et 80 + (20), soit 60 patients.",
+   "60 / 200 = 30 / 100.",
+   "Réponse : 30 %."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as pris que la classe des 80 ans et plus (20 patients).",
+   "1": "Tu n'as pris que la classe 60-79 ans (40 patients).",
+   "3": "60 est le nombre de patients, pas le pourcentage : il faut diviser par 200."
+  },
+  "methode_flash": "« Ou plus » : additionne toutes les classes concernées, puis divise par le total.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0021",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "tendance préexistante",
+   "conclusion justifiée",
+   "avant-après"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique montre le nombre mensuel d'hospitalisations pour asthme dans une ville. Une zone sans voitures est créée au début du mois 7. Quelle conclusion est justifiée par ce graphique ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='260' fill='#ffffff'/><line x1='52' y1='202' x2='346' y2='202' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='202' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='202' x2='52' y2='202' stroke='#222222' stroke-width='1.5'/><text x='45' y='206' font-size='12' text-anchor='end' fill='#222222'>40</text><line x1='48' y1='178' x2='52' y2='178' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='178' x2='346' y2='178' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='182' font-size='12' text-anchor='end' fill='#222222'>50</text><line x1='48' y1='154' x2='52' y2='154' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='154' x2='346' y2='154' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='158' font-size='12' text-anchor='end' fill='#222222'>60</text><line x1='48' y1='130' x2='52' y2='130' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='130' x2='346' y2='130' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='134' font-size='12' text-anchor='end' fill='#222222'>70</text><line x1='48' y1='106' x2='52' y2='106' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='106' x2='346' y2='106' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='110' font-size='12' text-anchor='end' fill='#222222'>80</text><line x1='48' y1='82' x2='52' y2='82' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='82' x2='346' y2='82' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='86' font-size='12' text-anchor='end' fill='#222222'>90</text><line x1='48' y1='58' x2='52' y2='58' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='58' x2='346' y2='58' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='62' font-size='12' text-anchor='end' fill='#222222'>100</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='346' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>110</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Hospitalisations par mois</text><line x1='66' y1='202' x2='66' y2='206' stroke='#222222' stroke-width='1.5'/><text x='66' y='220' font-size='12' text-anchor='middle' fill='#222222'>1</text><line x1='95.5556' y1='202' x2='95.5556' y2='206' stroke='#222222' stroke-width='1.5'/><text x='95.5556' y='220' font-size='12' text-anchor='middle' fill='#222222'>2</text><line x1='125.111' y1='202' x2='125.111' y2='206' stroke='#222222' stroke-width='1.5'/><text x='125.111' y='220' font-size='12' text-anchor='middle' fill='#222222'>3</text><line x1='154.667' y1='202' x2='154.667' y2='206' stroke='#222222' stroke-width='1.5'/><text x='154.667' y='220' font-size='12' text-anchor='middle' fill='#222222'>4</text><line x1='184.222' y1='202' x2='184.222' y2='206' stroke='#222222' stroke-width='1.5'/><text x='184.222' y='220' font-size='12' text-anchor='middle' fill='#222222'>5</text><line x1='213.778' y1='202' x2='213.778' y2='206' stroke='#222222' stroke-width='1.5'/><text x='213.778' y='220' font-size='12' text-anchor='middle' fill='#222222'>6</text><line x1='243.333' y1='202' x2='243.333' y2='206' stroke='#222222' stroke-width='1.5'/><text x='243.333' y='220' font-size='12' text-anchor='middle' fill='#222222'>7</text><line x1='272.889' y1='202' x2='272.889' y2='206' stroke='#222222' stroke-width='1.5'/><text x='272.889' y='220' font-size='12' text-anchor='middle' fill='#222222'>8</text><line x1='302.444' y1='202' x2='302.444' y2='206' stroke='#222222' stroke-width='1.5'/><text x='302.444' y='220' font-size='12' text-anchor='middle' fill='#222222'>9</text><line x1='332' y1='202' x2='332' y2='206' stroke='#222222' stroke-width='1.5'/><text x='332' y='220' font-size='12' text-anchor='middle' fill='#222222'>10</text><line x1='228.556' y1='202' x2='228.556' y2='30' stroke='#c0392b' stroke-width='1.5' stroke-dasharray='5 4'/><text x='232.556' y='42' font-size='12' text-anchor='start' fill='#c0392b'>Mesure</text><polyline points='66.0,58.0 95.6,70.0 125.1,82.0 154.7,94.0 184.2,106.0 213.8,118.0 243.3,130.0 272.9,142.0 302.4,154.0 332.0,166.0' fill='none' stroke='#1f5f99' stroke-width='2.5'/><circle cx='66' cy='58' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='95.5556' cy='70' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='125.111' cy='82' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='154.667' cy='94' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='184.222' cy='106' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='213.778' cy='118' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='243.333' cy='130' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='272.889' cy='142' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='302.444' cy='154' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='332' cy='166' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><text x='199' y='244' font-size='12' text-anchor='middle' fill='#222222'>Mois</text></svg>",
+   "alt": "Courbe des hospitalisations qui baisse régulièrement de 5 par mois, de 100 au mois 1 à 55 au mois 10 ; une ligne verticale entre les mois 6 et 7 marque la mesure."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La mesure est inefficace : c'est prouvé, puisque la baisse avait commencé avant.",
+   "Les hospitalisations ont augmenté juste après la mesure.",
+   "La baisse continue au même rythme qu'avant : aucun effet visible de la mesure.",
+   "La mesure a fait baisser les hospitalisations, puisqu'elles diminuent depuis."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Avant la mesure : baisse de 5 par mois (100 → 75).",
+   "Après la mesure : toujours 5 par mois (70 → 55), même pente.",
+   "Le graphique ne permet ni de dire que la mesure a agi, ni qu'elle est inefficace."
+  ],
+  "pourquoi": {
+   "0": "L'absence d'effet visible n'est pas une preuve d'inefficacité : d'autres facteurs ont pu jouer en sens inverse.",
+   "1": "Du mois 6 au mois 7, on passe de 75 à 70 : c'est une baisse.",
+   "3": "Elles diminuaient déjà de 5 par mois avant la mesure : rien ne change après."
+  },
+  "methode_flash": "Avant-après : compare la pente avant et après, pas seulement les valeurs.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0022",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "pourcentage d'un pourcentage"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une étude, 60 % des patients sont des femmes, et 25 % de ces femmes ont plus de 70 ans. Quel pourcentage de <b>l'ensemble</b> des patients sont des femmes de plus de 70 ans ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15 %",
+   "25 %",
+   "35 %",
+   "85 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On prend 25 % des 60 %.",
+   "0,25 × 60 % = 15 %.",
+   "15 % de l'ensemble des patients sont des femmes de plus de 70 ans."
+  ],
+  "pourquoi": {
+   "1": "25 % est la part parmi les femmes seulement, pas parmi tous les patients.",
+   "2": "Tu as soustrait 60 − 25 : un pourcentage d'un pourcentage se multiplie.",
+   "3": "Tu as additionné 60 + 25 : un pourcentage d'un pourcentage se multiplie."
+  },
+  "methode_flash": "« x % de y % » = x/100 × y %.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0023",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "pourcentage faible",
+   "ordre de grandeur"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un effet indésirable touche 0,2 % des patients traités. Sur 5 000 patients traités, combien de cas peut-on attendre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "10",
+   "100",
+   "1 000"
+  ],
+  "bonne": 1,
+  "correction": [
+   "1 % de 5 000 = 50.",
+   "0,2 % = 1 % ÷ 5, donc 50 ÷ 5 = 10.",
+   "On attend environ 10 cas."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé 0,02 % : il y a un zéro de trop après la virgule.",
+   "2": "Tu as calculé 2 % au lieu de 0,2 %.",
+   "3": "Tu as calculé 20 % au lieu de 0,2 %."
+  },
+  "methode_flash": "Passe par 1 % puis ajuste : 0,2 % = un cinquième de 1 %.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0024",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "échelle logarithmique",
+   "croissance exponentielle"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique montre le nombre de bactéries dans une culture, sur une échelle où chaque graduation multiplie la valeur par 10. Par combien le nombre de bactéries a-t-il été multiplié entre 0 h et 3 h ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 270' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='270' fill='#ffffff'/><line x1='62' y1='222' x2='344' y2='222' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='222' x2='62' y2='20' stroke='#222222' stroke-width='1.5'/><line x1='58' y1='222' x2='62' y2='222' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='222' x2='344' y2='222' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='227' font-size='14' text-anchor='end' fill='#222222'>10</text><text x='46' y='220' font-size='12' text-anchor='start' fill='#222222'>1</text><line x1='58' y1='189' x2='62' y2='189' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='189' x2='344' y2='189' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='194' font-size='14' text-anchor='end' fill='#222222'>10</text><text x='46' y='187' font-size='12' text-anchor='start' fill='#222222'>2</text><line x1='58' y1='156' x2='62' y2='156' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='156' x2='344' y2='156' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='161' font-size='14' text-anchor='end' fill='#222222'>10</text><text x='46' y='154' font-size='12' text-anchor='start' fill='#222222'>3</text><line x1='58' y1='123' x2='62' y2='123' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='123' x2='344' y2='123' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='128' font-size='14' text-anchor='end' fill='#222222'>10</text><text x='46' y='121' font-size='12' text-anchor='start' fill='#222222'>4</text><line x1='58' y1='90' x2='62' y2='90' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='90' x2='344' y2='90' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='95' font-size='14' text-anchor='end' fill='#222222'>10</text><text x='46' y='88' font-size='12' text-anchor='start' fill='#222222'>5</text><line x1='58' y1='57' x2='62' y2='57' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='57' x2='344' y2='57' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='62' font-size='14' text-anchor='end' fill='#222222'>10</text><text x='46' y='55' font-size='12' text-anchor='start' fill='#222222'>6</text><line x1='58' y1='24' x2='62' y2='24' stroke='#222222' stroke-width='1.5'/><line x1='62' y1='24' x2='344' y2='24' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='29' font-size='14' text-anchor='end' fill='#222222'>10</text><text x='46' y='22' font-size='12' text-anchor='start' fill='#222222'>7</text><text x='58' y='14' font-size='12' text-anchor='start' fill='#222222'>Nombre de bactéries</text><line x1='82' y1='222' x2='82' y2='226' stroke='#222222' stroke-width='1.5'/><text x='82' y='240' font-size='12' text-anchor='middle' fill='#222222'>0 h</text><line x1='142.5' y1='222' x2='142.5' y2='226' stroke='#222222' stroke-width='1.5'/><text x='142.5' y='240' font-size='12' text-anchor='middle' fill='#222222'>1 h</text><line x1='203' y1='222' x2='203' y2='226' stroke='#222222' stroke-width='1.5'/><text x='203' y='240' font-size='12' text-anchor='middle' fill='#222222'>2 h</text><line x1='263.5' y1='222' x2='263.5' y2='226' stroke='#222222' stroke-width='1.5'/><text x='263.5' y='240' font-size='12' text-anchor='middle' fill='#222222'>3 h</text><line x1='324' y1='222' x2='324' y2='226' stroke='#222222' stroke-width='1.5'/><text x='324' y='240' font-size='12' text-anchor='middle' fill='#222222'>4 h</text><text x='203' y='262' font-size='12' text-anchor='middle' fill='#222222'>Temps</text><polyline points='82.0,189.0 142.5,156.0 203.0,123.0 263.5,90.0 324.0,57.0' fill='none' stroke='#1f5f99' stroke-width='2.5'/><circle cx='82' cy='189' r='4' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='142.5' cy='156' r='4' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='203' cy='123' r='4' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='263.5' cy='90' r='4' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='324' cy='57' r='4' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/></svg>",
+   "alt": "Graphique à échelle logarithmique (graduations de 10 à 10 puissance 7) : 10² bactéries à 0 h, 10³ à 1 h, 10⁴ à 2 h, 10⁵ à 3 h, 10⁶ à 4 h ; les points sont alignés."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Par 3",
+   "Par 100",
+   "Par 1 000",
+   "Par 100 000"
+  ],
+  "bonne": 2,
+  "correction": [
+   "À 0 h : 10² = 100 bactéries ; à 3 h : 10⁵ = 100 000 bactéries.",
+   "Facteur : 10⁵ / 10² = 10³.",
+   "Le nombre a été multiplié par 1 000."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté les graduations franchies (3) comme un facteur : chaque graduation vaut × 10.",
+   "1": "Tu as compté une graduation de moins : de 10² à 10⁵, il y en a trois.",
+   "3": "10⁵ est la valeur atteinte à 3 h, pas le facteur depuis 0 h (10²)."
+  },
+  "methode_flash": "Sur une échelle logarithmique, une droite = multiplication par un même facteur à chaque pas de temps.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0025",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "taux vs nombre absolu",
+   "comparaison de taux"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "L'hôpital A compte 18 infections après 1 200 opérations, l'hôpital B 10 infections après 400 opérations. Quel hôpital a le taux d'infection le plus élevé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "B : 2,5 % contre 1,5 % pour A",
+   "Aucun : environ 2 % dans les deux hôpitaux",
+   "A : 18 infections contre 10 pour B",
+   "B : 25 % contre 15 % pour A"
+  ],
+  "bonne": 0,
+  "correction": [
+   "A : 18 / 1 200 = 1,5 / 100 = 1,5 %.",
+   "B : 10 / 400 = 2,5 / 100 = 2,5 %.",
+   "Le taux le plus élevé est celui de B, malgré moins d'infections."
+  ],
+  "pourquoi": {
+   "1": "Les taux (1,5 % et 2,5 %) sont nettement différents.",
+   "2": "Tu compares des nombres absolus alors que A opère 3 fois plus.",
+   "3": "Tu as fait une erreur d'un facteur 10 : 10 / 400 = 0,025 = 2,5 %."
+  },
+  "methode_flash": "Taux = événements ÷ nombre d'occasions (ici d'opérations).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0026",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "moyenne pondérée"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une classe de 20 élèves a une moyenne de 12/20 à un test, une autre classe de 10 élèves a une moyenne de 15/20. Quelle est la moyenne de l'ensemble des 30 élèves ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12/20",
+   "13/20",
+   "13,5/20",
+   "14/20"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Total des points : 20 × 12 + 10 × 15 = 240 + 150 = 390.",
+   "Moyenne : 390 / 30 = 13.",
+   "La moyenne générale vaut 13/20, plus proche de 12 car cette classe est plus nombreuse."
+  ],
+  "pourquoi": {
+   "0": "Tu as gardé la moyenne de la classe la plus nombreuse sans tenir compte de l'autre.",
+   "2": "Tu as fait la moyenne simple des deux moyennes, comme si les classes avaient le même effectif.",
+   "3": "Tu as inversé les poids : 20 élèves à 15 et 10 élèves à 12."
+  },
+  "methode_flash": "Moyenne de groupes inégaux = moyenne pondérée par les effectifs.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0027",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "diagramme en barres groupées",
+   "effet placebo"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique donne la douleur moyenne (de 0 à 10) dans un essai, au début, après 4 semaines et après 8 semaines. Après 8 semaines, de combien de points le traitement fait-il baisser la douleur <b>en plus</b> de ce qu'on observe sous placebo ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='260' fill='#ffffff'/><line x1='48' y1='202' x2='350' y2='202' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='202' x2='48' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='44' y1='202' x2='48' y2='202' stroke='#222222' stroke-width='1.5'/><text x='41' y='206' font-size='12' text-anchor='end' fill='#222222'>0</text><line x1='44' y1='168.4' x2='48' y2='168.4' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='168.4' x2='350' y2='168.4' stroke='#e3e3e3' stroke-width='1'/><text x='41' y='172.4' font-size='12' text-anchor='end' fill='#222222'>2</text><line x1='44' y1='134.8' x2='48' y2='134.8' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='134.8' x2='350' y2='134.8' stroke='#e3e3e3' stroke-width='1'/><text x='41' y='138.8' font-size='12' text-anchor='end' fill='#222222'>4</text><line x1='44' y1='101.2' x2='48' y2='101.2' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='101.2' x2='350' y2='101.2' stroke='#e3e3e3' stroke-width='1'/><text x='41' y='105.2' font-size='12' text-anchor='end' fill='#222222'>6</text><line x1='44' y1='67.6' x2='48' y2='67.6' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='67.6' x2='350' y2='67.6' stroke='#e3e3e3' stroke-width='1'/><text x='41' y='71.6' font-size='12' text-anchor='end' fill='#222222'>8</text><line x1='44' y1='34' x2='48' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='34' x2='350' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='41' y='38' font-size='12' text-anchor='end' fill='#222222'>10</text><text x='46' y='22' font-size='12' text-anchor='start' fill='#222222'>Douleur moyenne (0 à 10)</text><rect x='63.1' y='84.4' width='33.2333' height='117.6' fill='#9a9a9a' stroke='none' stroke-width='0'/><text x='79.7167' y='79.4' font-size='12' text-anchor='middle' fill='#222222'>7</text><rect x='98.3333' y='84.4' width='33.2333' height='117.6' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='114.95' y='79.4' font-size='12' text-anchor='middle' fill='#222222'>7</text><text x='98.3333' y='219' font-size='13' text-anchor='middle' fill='#222222'>Début</text><rect x='163.767' y='118' width='33.2333' height='84' fill='#9a9a9a' stroke='none' stroke-width='0'/><text x='180.383' y='113' font-size='12' text-anchor='middle' fill='#222222'>5</text><rect x='199' y='134.8' width='33.2333' height='67.2' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='215.617' y='129.8' font-size='12' text-anchor='middle' fill='#222222'>4</text><text x='199' y='219' font-size='13' text-anchor='middle' fill='#222222'>4 sem.</text><rect x='264.433' y='118' width='33.2333' height='84' fill='#9a9a9a' stroke='none' stroke-width='0'/><text x='281.05' y='113' font-size='12' text-anchor='middle' fill='#222222'>5</text><rect x='299.667' y='151.6' width='33.2333' height='50.4' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='316.283' y='146.6' font-size='12' text-anchor='middle' fill='#222222'>3</text><text x='299.667' y='219' font-size='13' text-anchor='middle' fill='#222222'>8 sem.</text><line x1='48' y1='202' x2='350' y2='202' stroke='#222222' stroke-width='1.5'/><rect x='48' y='234' width='14' height='14' fill='#9a9a9a' stroke='none' stroke-width='0'/><text x='68' y='246' font-size='13' text-anchor='start' fill='#222222'>Placebo</text><rect x='155' y='234' width='14' height='14' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='175' y='246' font-size='13' text-anchor='start' fill='#222222'>Traitement</text></svg>",
+   "alt": "Barres groupées. Placebo : 7 au début, 5 à 4 semaines, 5 à 8 semaines. Traitement : 7, 4, 3."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1 point",
+   "2 points",
+   "3 points",
+   "4 points"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Baisse sous placebo : 7 → 5, soit 2 points.",
+   "Baisse sous traitement : 7 → 3, soit 4 points.",
+   "Effet propre du traitement : 4 − 2 = 2 points (ou 5 − 3 à 8 semaines)."
+  ],
+  "pourquoi": {
+   "0": "Tu as comparé le groupe traité entre 4 et 8 semaines (4 → 3).",
+   "2": "3 est la douleur du groupe traité à 8 semaines, pas une différence.",
+   "3": "4 est la baisse totale sous traitement (7 → 3) : il faut retirer la baisse sous placebo (2)."
+  },
+  "methode_flash": "Effet propre = baisse sous traitement − baisse sous placebo.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0028",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "risque relatif et absolu",
+   "lecture critique d'un article"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Résumé d'étude : « Chez 4 000 patients suivis 5 ans, le traitement a réduit les AVC de 50 % (de 2 % à 1 %). » Un journal titre : « Grâce à ce traitement, la moitié des patients évitent un AVC. » Que penser de ce titre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est faux : seuls 2 % des patients de l'étude ont reçu le traitement.",
+   "Il est faux : en réalité, 1 patient traité sur 50 évite un AVC.",
+   "Il est juste : 50 % des patients traités évitent un AVC.",
+   "Il est faux : seul 1 patient traité sur 100 évite un AVC en 5 ans."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Sans traitement, 2 patients sur 100 font un AVC en 5 ans ; avec, 1 sur 100.",
+   "Le risque est divisé par 2 (réduction relative de 50 %).",
+   "Mais la réduction absolue est de 1 point : 1 patient sur 100 évite un AVC, pas 1 sur 2."
+  ],
+  "pourquoi": {
+   "0": "Les 2 % sont le risque d'AVC sans traitement, pas la part des patients traités.",
+   "1": "1 sur 50 correspond au risque de départ (2 %), pas à la différence (1 %).",
+   "2": "Les 50 % portent sur le risque (2 % → 1 %), pas sur la proportion de patients."
+  },
+  "methode_flash": "« −50 % » d'un petit risque reste une petite différence absolue.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0029",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "fraction et pourcentage"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Dans un petit essai, 3 patients sur 12 ont eu des nausées. Quel pourcentage cela représente-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 %",
+   "4 %",
+   "25 %",
+   "36 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "3 / 12 = 1 / 4.",
+   "1 / 4 = 0,25.",
+   "Réponse : 25 %."
+  ],
+  "pourquoi": {
+   "0": "3 est le nombre de patients, pas un pourcentage.",
+   "1": "Tu as calculé 12 / 3 au lieu de 3 / 12.",
+   "3": "Tu as multiplié 3 × 12 au lieu de diviser."
+  },
+  "methode_flash": "Simplifie d'abord la fraction : 3/12 = 1/4 = 25 %.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-0030",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "courbe cumulée",
+   "nouveaux cas"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique donne le nombre <b>total cumulé</b> de cas d'une épidémie à la fin de chaque semaine. Pendant quelle semaine y a-t-il eu le plus de <b>nouveaux</b> cas ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='260' fill='#ffffff'/><line x1='52' y1='202' x2='346' y2='202' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='202' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='202' x2='52' y2='202' stroke='#222222' stroke-width='1.5'/><text x='45' y='206' font-size='12' text-anchor='end' fill='#222222'>0</text><line x1='48' y1='168.4' x2='52' y2='168.4' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='168.4' x2='346' y2='168.4' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='172.4' font-size='12' text-anchor='end' fill='#222222'>50</text><line x1='48' y1='134.8' x2='52' y2='134.8' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='134.8' x2='346' y2='134.8' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='138.8' font-size='12' text-anchor='end' fill='#222222'>100</text><line x1='48' y1='101.2' x2='52' y2='101.2' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='101.2' x2='346' y2='101.2' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='105.2' font-size='12' text-anchor='end' fill='#222222'>150</text><line x1='48' y1='67.6' x2='52' y2='67.6' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='67.6' x2='346' y2='67.6' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='71.6' font-size='12' text-anchor='end' fill='#222222'>200</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='346' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>250</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Total cumulé de cas</text><line x1='66' y1='202' x2='66' y2='206' stroke='#222222' stroke-width='1.5'/><text x='66' y='220' font-size='12' text-anchor='middle' fill='#222222'>0</text><line x1='110.333' y1='202' x2='110.333' y2='206' stroke='#222222' stroke-width='1.5'/><text x='110.333' y='220' font-size='12' text-anchor='middle' fill='#222222'>1</text><line x1='154.667' y1='202' x2='154.667' y2='206' stroke='#222222' stroke-width='1.5'/><text x='154.667' y='220' font-size='12' text-anchor='middle' fill='#222222'>2</text><line x1='199' y1='202' x2='199' y2='206' stroke='#222222' stroke-width='1.5'/><text x='199' y='220' font-size='12' text-anchor='middle' fill='#222222'>3</text><line x1='243.333' y1='202' x2='243.333' y2='206' stroke='#222222' stroke-width='1.5'/><text x='243.333' y='220' font-size='12' text-anchor='middle' fill='#222222'>4</text><line x1='287.667' y1='202' x2='287.667' y2='206' stroke='#222222' stroke-width='1.5'/><text x='287.667' y='220' font-size='12' text-anchor='middle' fill='#222222'>5</text><line x1='332' y1='202' x2='332' y2='206' stroke='#222222' stroke-width='1.5'/><text x='332' y='220' font-size='12' text-anchor='middle' fill='#222222'>6</text><polyline points='66.0,202.0 110.3,188.6 154.7,161.7 199.0,121.4 243.3,87.8 287.7,67.6 332.0,60.9' fill='none' stroke='#c0392b' stroke-width='2.5'/><circle cx='66' cy='202' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='110.333' cy='188.56' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='154.667' cy='161.68' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='199' cy='121.36' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='243.333' cy='87.76' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='287.667' cy='67.6' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='332' cy='60.88' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><text x='199' y='244' font-size='12' text-anchor='middle' fill='#222222'>Fin de la semaine</text><text x='104.3' y='182.6' font-size='12' text-anchor='end' fill='#222222'>20</text><text x='148.7' y='155.7' font-size='12' text-anchor='end' fill='#222222'>60</text><text x='193.0' y='115.4' font-size='12' text-anchor='end' fill='#222222'>120</text><text x='237.3' y='81.8' font-size='12' text-anchor='end' fill='#222222'>170</text><text x='281.7' y='61.6' font-size='12' text-anchor='end' fill='#222222'>200</text><text x='326.0' y='54.9' font-size='12' text-anchor='end' fill='#222222'>210</text></svg>",
+   "alt": "Courbe cumulée des cas : 0 au départ, puis 20, 60, 120, 170, 200 et 210 à la fin des semaines 1 à 6."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La semaine 1",
+   "La semaine 3",
+   "La semaine 4",
+   "La semaine 6"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Nouveaux cas d'une semaine = cumul de fin − cumul du début.",
+   "Semaines 1 à 6 : 20, 40, 60, 50, 30, 10.",
+   "Le maximum (60) est atteint pendant la semaine 3, là où la courbe est la plus raide."
+  ],
+  "pourquoi": {
+   "0": "La semaine 1 compte 20 nouveaux cas, c'est l'une des plus faibles.",
+   "2": "La semaine 4 compte 50 nouveaux cas (120 → 170), moins que la semaine 3 (60).",
+   "3": "La semaine 6 a le total cumulé le plus élevé, mais seulement 10 nouveaux cas."
+  },
+  "methode_flash": "Sur une courbe cumulée, les nouveaux cas se lisent dans la pente, pas dans la hauteur.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ }
+]

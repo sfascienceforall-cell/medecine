@@ -1,0 +1,4034 @@
+[
+ {
+  "id": "bi-b6-0001",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "classification",
+   "embranchements",
+   "Mollusques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "L'escargot de Bourgogne, la seiche et la moule sont rangés ensemble dans un même embranchement d'animaux. Lequel ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les Mollusques",
+   "Les Annélides",
+   "Les Cnidaires",
+   "Les Arthropodes"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ces trois animaux ont un corps mou non segmenté, un pied musculeux et un manteau (qui fabrique souvent une coquille).",
+   "La coquille de la seiche est interne (l'os de seiche), mais elle reste un mollusque.",
+   "Réponse : les Mollusques."
+  ],
+  "pourquoi": {
+   "1": "Tu t'es fié au corps mou, mais les annélides sont des vers segmentés sans coquille ni pied musculeux.",
+   "2": "Tu as pensé aux animaux marins ; les cnidaires (méduses, coraux) ont des cellules urticantes et pas de coquille.",
+   "3": "Tu as confondu la coquille calcaire avec l'exosquelette articulé des arthropodes."
+  },
+  "methode_flash": "Corps mou + manteau + pied musculeux = Mollusque, même si la coquille est interne ou absente.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-58ba414249"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0002",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "classification",
+   "rangs taxonomiques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel ordre va du rang de classification le plus large au plus restreint ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "règne, classe, embranchement, ordre, famille, genre, espèce",
+   "règne, embranchement, ordre, classe, famille, genre, espèce",
+   "règne, embranchement, classe, ordre, famille, genre, espèce",
+   "règne, embranchement, classe, ordre, genre, famille, espèce"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chaque rang regroupe plusieurs rangs du niveau inférieur.",
+   "Exemple : Animaux > Chordés > Mammifères > Carnivores > Félidés > Felis > Felis catus.",
+   "Réponse : règne, embranchement, classe, ordre, famille, genre, espèce."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé embranchement et classe : l'embranchement contient plusieurs classes.",
+   "1": "Tu as inversé classe et ordre : une classe (ex. Mammifères) contient plusieurs ordres.",
+   "3": "Tu as inversé famille et genre : une famille regroupe plusieurs genres."
+  },
+  "methode_flash": "Du plus large au plus précis : règne, embranchement, classe, ordre, famille, genre, espèce ; chaque rang contient plusieurs rangs du suivant.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-58ba414249"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0003",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "Chordés",
+   "Vertébrés",
+   "caractères dérivés"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quel caractère, présent au moins chez l'embryon, permet de ranger un animal parmi les Chordés ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une paire de mâchoires articulées",
+   "Une symétrie bilatérale du corps",
+   "Un squelette entièrement osseux",
+   "Une corde dorsale (chorde)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les Chordés partagent une corde dorsale, un tube nerveux dorsal et des fentes pharyngiennes, au moins chez l'embryon.",
+   "Chez les vertébrés, la corde est remplacée plus tard par la colonne vertébrale.",
+   "Réponse : la corde dorsale."
+  ],
+  "pourquoi": {
+   "0": "Les mâchoires définissent les gnathostomes, un sous-groupe de vertébrés ; la lamproie, chordé sans mâchoires, serait exclue.",
+   "1": "La symétrie bilatérale est partagée par de nombreux embranchements (insectes, vers, mollusques).",
+   "2": "Le squelette osseux ne concerne qu'une partie des vertébrés (le requin a un squelette cartilagineux) et pas l'amphioxus, qui est un chordé."
+  },
+  "methode_flash": "Chordé = corde dorsale (au moins chez l'embryon) ; vertébré = chordé avec vertèbres.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-58ba414249"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0004",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "résistance",
+   "pression de sélection"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "En Australie, un virus mortel pour les lapins a été introduit pour limiter leur nombre. La population s'est effondrée, puis elle s'est reconstituée : quelques décennies plus tard, la plupart des lapins survivaient à l'infection. Comment expliquer ce changement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les rares lapins déjà résistants ont survécu et se sont reproduits",
+   "Une nouvelle espèce de lapin, résistante au virus, est apparue",
+   "Le virus a provoqué chez les lapins des mutations de résistance",
+   "Le hasard des naissances a fait varier les fréquences des allèles"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Avant l'arrivée du virus, la population contenait déjà quelques lapins génétiquement plus résistants.",
+   "Le virus tue surtout les sensibles ; les résistants survivent et se reproduisent davantage.",
+   "Génération après génération, la fréquence des résistants augmente : sélection naturelle."
+  ],
+  "pourquoi": {
+   "1": "Les lapins résistants restent interféconds avec les autres : c'est toujours la même espèce.",
+   "2": "Le virus ne crée pas les mutations utiles : il trie des variants qui existaient déjà avant son arrivée.",
+   "3": "Ici le changement suit la pression du virus, il n'est pas aléatoire ; c'est donc une sélection, pas une dérive."
+  },
+  "methode_flash": "Un milieu qui tue les uns et épargne les autres trie les variants qui existaient déjà : c'est la sélection naturelle.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-25b26c9141"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b6-0005",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "phalène du bouleau",
+   "Darwin"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans les régions industrielles anglaises du XIX<sup>e</sup> siècle, la suie a noirci les troncs d'arbres et la forme sombre de la phalène du bouleau (un papillon) est devenue majoritaire. Quelle explication est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La pollution a provoqué chez les phalènes des mutations dirigées vers la couleur sombre, utile dans ce milieu.",
+   "Sur les troncs noircis, les oiseaux mangeaient surtout les claires ; les sombres se reproduisaient plus.",
+   "La suie a teint les ailes des phalènes, et cette couleur a été transmise à leurs chenilles puis aux adultes suivants.",
+   "Chaque phalène a foncé progressivement pour se camoufler, comme un caméléon."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les deux formes, claire et sombre, existaient déjà (variation héréditaire).",
+   "Sur des troncs noircis, les claires sont plus visibles et davantage mangées par les oiseaux.",
+   "Les sombres laissent plus de descendants : leur fréquence augmente. C'est la sélection naturelle."
+  ],
+  "pourquoi": {
+   "0": "Les mutations surviennent au hasard ; le milieu ne « choisit » pas la mutation à produire, il trie celles qui existent.",
+   "2": "Une couleur acquise au cours de la vie ne se transmet pas : c'est un raisonnement lamarckien.",
+   "3": "La phalène ne change pas de couleur au cours de sa vie : c'est la proportion des formes dans la population qui change."
+  },
+  "methode_flash": "Variation préexistante + prédation différentielle = sélection naturelle.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-25b26c9141"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0006",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "coût de la résistance",
+   "pression de sélection"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique suit, dans des champs, le pourcentage de plantes d'une mauvaise herbe résistantes à un herbicide. L'herbicide est utilisé chaque année jusqu'à l'année 10, puis abandonné. Quelle conclusion est la mieux soutenue ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='210.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='52.0' y1='169.2' x2='346.0' y2='169.2' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='173.2' font-size='12' text-anchor='end' fill='#333'>20</text><line x1='52.0' y1='132.4' x2='346.0' y2='132.4' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='136.4' font-size='12' text-anchor='end' fill='#333'>40</text><line x1='52.0' y1='95.6' x2='346.0' y2='95.6' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='99.6' font-size='12' text-anchor='end' fill='#333'>60</text><line x1='52.0' y1='58.8' x2='346.0' y2='58.8' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='62.8' font-size='12' text-anchor='end' fill='#333'>80</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>100</text><text x='52.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>0</text><text x='110.8' y='223.0' font-size='12' text-anchor='middle' fill='#333'>4</text><text x='169.6' y='223.0' font-size='12' text-anchor='middle' fill='#333'>8</text><text x='228.4' y='223.0' font-size='12' text-anchor='middle' fill='#333'>12</text><text x='287.2' y='223.0' font-size='12' text-anchor='middle' fill='#333'>16</text><text x='346.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>20</text><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='244.0' font-size='12' text-anchor='middle' fill='#333'>Années</text><text x='14' y='114.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 114.0)'>Plantes résistantes (%)</text><polyline points='52.0,204.2 81.4,198.6 110.8,178.4 140.2,117.7 169.6,55.1 199.0,31.2' fill='none' stroke='#c0392b' stroke-width='2.6' stroke-linejoin='round'/><polyline points='199.0,31.2 228.4,47.8 257.8,66.2 287.2,84.6 316.6,99.3 346.0,114.0' fill='none' stroke='#2c6fbb' stroke-width='2.6' stroke-dasharray='6 4' stroke-linejoin='round'/><text x='66.7' y='77.2' font-size='12' text-anchor='start' fill='#c0392b' font-weight='bold'>avec herbicide</text><text x='221.0' y='25.7' font-size='12' text-anchor='start' fill='#2c6fbb' font-weight='bold'>arrêt</text></svg>",
+   "alt": "Courbe du pourcentage de plantes résistantes : de 1 % à l'année 0 à 95 % à l'année 10 sous herbicide, puis baisse jusqu'à 50 % à l'année 20 après l'arrêt."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La résistance est favorisée en présence d'herbicide, mais désavantagée quand il n'y en a plus.",
+   "L'herbicide a fait apparaître les mutations de résistance chez les plantes traitées.",
+   "Après l'arrêt, chaque plante résistante perd peu à peu son allèle de résistance.",
+   "La proportion de résistantes varie au hasard, sans lien avec le traitement."
+  ],
+  "bonne": 0,
+  "correction": [
+   "De 0 à 10 ans : de 1 % à 95 % de résistantes, l'herbicide élimine les sensibles.",
+   "De 10 à 20 ans : de 95 % à 50 %, sans herbicide les sensibles se reproduisent mieux (la résistance a un coût).",
+   "Le sens de la sélection dépend du milieu : réponse correcte, la résistance n'est avantageuse qu'avec l'herbicide."
+  ],
+  "pourquoi": {
+   "1": "Il y avait déjà 1 % de plantes résistantes au départ : l'herbicide n'a pas créé la résistance, il l'a sélectionnée.",
+   "2": "Un individu ne perd pas un allèle ; c'est la proportion de plantes résistantes dans la population qui diminue.",
+   "3": "Les deux phases suivent exactement la présence puis l'absence d'herbicide : ce n'est pas du hasard."
+  },
+  "methode_flash": "Un caractère n'est avantageux que dans un milieu donné : si la pression disparaît, la sélection peut s'inverser.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-25b26c9141"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0007",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "adaptation",
+   "sélection naturelle",
+   "caractère héréditaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Sur des îles à végétation basse, les lézards d'une même espèce ont des pattes plus courtes que sur les îles boisées. Pour qu'un biologiste parle d'<b>adaptation</b> au sens évolutif, quelle condition doit être remplie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Chaque lézard doit raccourcir ses pattes après sa naissance, en grimpant moins",
+   "Le caractère doit être présent chez toutes les espèces de lézards",
+   "Le caractère doit être héréditaire et augmenter le succès reproducteur dans ce milieu",
+   "Le caractère doit être apparu en une seule génération"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une adaptation est un caractère retenu par la sélection naturelle dans un milieu donné.",
+   "Pour cela, il doit se transmettre aux descendants et faire laisser plus de descendants dans ce milieu.",
+   "Réponse : un caractère héréditaire qui augmente le succès reproducteur dans ce milieu."
+  ],
+  "pourquoi": {
+   "0": "Une modification acquise pendant la vie ne se transmet pas : ce n'est pas une adaptation au sens évolutif.",
+   "1": "Une adaptation est liée à un milieu précis ; elle n'a pas à exister chez toutes les espèces.",
+   "3": "Une adaptation se met en place sur de nombreuses générations, par sélection."
+  },
+  "methode_flash": "Adaptation = caractère héréditaire favorisé par la sélection dans un milieu, à l'échelle de la population.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7ae2c6c99c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0008",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "adaptation",
+   "acclimatation",
+   "caractère héréditaire"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Laquelle de ces observations est une adaptation au sens évolutif ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les muscles très développés d'un haltérophile entraîné",
+   "Le bronzage d'une personne qui passe l'été au soleil",
+   "L'augmentation du nombre de globules rouges d'un alpiniste après trois semaines en altitude",
+   "L'épaisse couche de graisse, héréditaire, des phoques des mers polaires"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une adaptation évolutive est héréditaire et partagée par la population.",
+   "Bronzage, globules rouges en altitude et muscles d'entraînement sont acquis au cours de la vie.",
+   "Réponse : la graisse héréditaire des phoques polaires."
+  ],
+  "pourquoi": {
+   "0": "Un caractère acquis par l'entraînement n'est pas héréditaire.",
+   "1": "Le bronzage est une réponse individuelle et réversible, non transmise : c'est une acclimatation.",
+   "2": "C'est une acclimatation physiologique individuelle ; elle disparaît au retour en plaine et ne se transmet pas."
+  },
+  "methode_flash": "Acquis pendant la vie et non transmis = acclimatation ; héréditaire et sélectionné = adaptation.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7ae2c6c99c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0009",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "adaptation",
+   "sélection naturelle",
+   "milieu"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Une population s'adapte à son milieu au fil des générations.<br>II. Un individu peut modifier ses gènes au cours de sa vie pour s'adapter au milieu.<br>III. Un caractère avantageux dans un milieu peut devenir désavantageux si le milieu change.<br>Lesquelles sont correctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "II et III seulement",
+   "I et II seulement",
+   "I, II et III"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai, la sélection modifie la population sur plusieurs générations.",
+   "II : faux, les mutations sont aléatoires et ne sont pas dirigées par le besoin.",
+   "III : vrai, la valeur d'un caractère dépend du milieu. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "1": "II est faux et I est vrai : l'adaptation se fait à l'échelle de la population.",
+   "2": "II est faux : un individu ne modifie pas ses gènes pour s'adapter (vision lamarckienne).",
+   "3": "II est faux : les gènes d'un individu ne changent pas en réponse au milieu."
+  },
+  "methode_flash": "L'évolution change les populations, pas les gènes d'un individu au cours de sa vie.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7ae2c6c99c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0010",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "caractère dérivé",
+   "cladistique",
+   "oiseaux"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Parmi les animaux actuels, les plumes ne se trouvent que chez les oiseaux, et tous les oiseaux en possèdent. Pour ce groupe, les plumes sont :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un caractère ancestral, hérité de très loin",
+   "un caractère sans intérêt pour la classification",
+   "un caractère dérivé partagé, propre au groupe",
+   "un caractère analogue, apparu par convergence"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les plumes existent chez tous les oiseaux et chez aucun autre animal actuel.",
+   "Un état nouveau, propre à un groupe et partagé par tous ses membres, est un caractère dérivé partagé.",
+   "Réponse : caractère dérivé partagé, qui définit le clade des oiseaux."
+  ],
+  "pourquoi": {
+   "0": "Un caractère ancestral se retrouve aussi hors du groupe ; ce n'est pas le cas des plumes chez les animaux actuels.",
+   "1": "Au contraire, un caractère propre à tout un groupe est celui qui permet de le définir.",
+   "3": "Les plumes de tous les oiseaux ont une seule origine : elles sont homologues, pas analogues."
+  },
+  "methode_flash": "Propre au groupe = dérivé ; présent aussi à l'extérieur = ancestral.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-dd2203c4ed"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0011",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "caractère ancestral",
+   "tétrapodes",
+   "mammifères"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "La grenouille, le lézard et le chat ont tous quatre membres à doigts. Pour définir le groupe des <b>mammifères</b>, la présence de quatre membres à doigts est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un caractère qui prouve que la grenouille est un mammifère",
+   "un caractère dérivé propre aux mammifères",
+   "un caractère analogue, apparu plusieurs fois",
+   "un caractère ancestral, présent aussi hors du groupe"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les quatre membres à doigts sont apparus chez l'ancêtre de tous les tétrapodes.",
+   "Pour le groupe plus restreint des mammifères, ce caractère est donc hérité de plus loin : il est ancestral.",
+   "Seuls les caractères dérivés (poils, mamelles) définissent les mammifères."
+  ],
+  "pourquoi": {
+   "0": "Partager un caractère ancestral ne prouve aucune parenté particulière.",
+   "1": "Un caractère propre aux mammifères serait absent hors du groupe ; or la grenouille et le lézard ont aussi quatre membres.",
+   "2": "Les membres des tétrapodes sont homologues : même plan osseux hérité d'un ancêtre commun."
+  },
+  "methode_flash": "Un caractère est dérivé ou ancestral selon le groupe considéré : regarde s'il existe hors du groupe.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dd2203c4ed"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0012",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "convergence",
+   "homoplasie",
+   "clade"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "La chauve-souris et le pigeon volent tous deux grâce à des ailes. Pourquoi ce caractère ne permet-il pas de les réunir dans un même clade ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que les ailes sont un caractère ancestral chez les vertébrés",
+   "Parce que le vol est apparu indépendamment dans les deux lignées",
+   "Parce que les ailes de la chauve-souris n'ont pas d'os",
+   "Parce qu'un clade ne peut pas regrouper des animaux qui volent"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'ancêtre commun de la chauve-souris et du pigeon était un tétrapode sans ailes.",
+   "Le vol est donc apparu deux fois, par convergence : ce n'est pas un caractère dérivé hérité en commun.",
+   "Un clade se définit par des caractères dérivés hérités d'un même ancêtre."
+  ],
+  "pourquoi": {
+   "0": "L'ancêtre commun des vertébrés n'avait pas d'ailes : le vol n'est pas ancestral chez eux.",
+   "2": "Les ailes de la chauve-souris ont bien des os (ceux de la main, très allongés).",
+   "3": "Rien n'interdit un clade d'animaux volants ; les oiseaux en forment d'ailleurs un."
+  },
+  "methode_flash": "Ressemblance due à la convergence = piège : elle ne définit aucun clade.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dd2203c4ed"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0013",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "arguments de l'évolution",
+   "embryologie comparée"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Tu cherches une observation tirée du <b>développement embryonnaire</b> qui soutient l'idée d'une origine commune des vertébrés. Laquelle choisis-tu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les plus anciens fossiles de vertébrés connus sont des poissons sans mâchoires.",
+   "Les embryons de poulet, souris et tortue ont des fentes pharyngiennes.",
+   "Les adultes du poulet et de la chauve-souris volent tous deux grâce à des ailes.",
+   "Le poulet et la souris utilisent tous deux le même code génétique universel."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un argument embryologique compare les embryons de différentes espèces.",
+   "Des embryons de vertébrés très différents à l'âge adulte se ressemblent au début de leur développement (fentes pharyngiennes, queue).",
+   "Cette ressemblance s'explique par un ancêtre commun. Réponse : les fentes pharyngiennes des jeunes embryons."
+  ],
+  "pourquoi": {
+   "0": "C'est un argument paléontologique, pas embryologique.",
+   "2": "Ce n'est pas embryologique, et ces ailes sont apparues par convergence.",
+   "3": "C'est un argument moléculaire, pas embryologique."
+  },
+  "methode_flash": "Embryons semblables chez des adultes différents = argument embryologique d'une origine commune.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-436fb61307"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0014",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "arguments de l'évolution",
+   "types d'arguments"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Associe chaque observation au type d'argument en faveur de l'évolution.<br>I. Un fossile de poisson à nageoires charnues contenant des os semblables à ceux d'un membre.<br>II. Le coccyx humain, vestige d'une queue.<br>III. Des gènes du développement presque identiques chez la mouche et la souris.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I : paléontologique ; II : embryologique ; III : anatomique",
+   "I : moléculaire ; II : anatomique ; III : paléontologique",
+   "I : anatomique ; II : paléontologique ; III : moléculaire",
+   "I : paléontologique ; II : anatomique ; III : moléculaire"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Fossile (formes du passé) : paléontologique.",
+   "Organe vestigial chez un être actuel : anatomique.",
+   "Comparaison de séquences de gènes : moléculaire."
+  ],
+  "pourquoi": {
+   "0": "Le coccyx est observé chez l'adulte (anatomie) ; la comparaison de gènes est moléculaire.",
+   "1": "Un fossile ne fournit pas de gènes ici : il apporte un argument paléontologique.",
+   "2": "Le fossile relève de la paléontologie ; le coccyx est un organe actuel, donc un argument anatomique."
+  },
+  "methode_flash": "Fossile → paléontologie ; organe → anatomie ; embryon → embryologie ; ADN/protéine → moléculaire.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-436fb61307"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0015",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "organe vestigial",
+   "arguments de l'évolution"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces organes est un organe vestigial (réduit et ayant perdu sa fonction d'origine), témoin de l'histoire évolutive de l'espèce ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le bassin minuscule des baleines",
+   "Les ailes de la chauve-souris",
+   "Les nageoires pectorales du dauphin",
+   "Les bois ramifiés du cerf élaphe"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les baleines descendent de mammifères terrestres à quatre pattes.",
+   "Leur bassin, devenu minuscule, ne porte plus de pattes postérieures (il sert seulement d'ancrage à quelques muscles) : c'est un reste de cet héritage.",
+   "Réponse : le bassin des baleines."
+  ],
+  "pourquoi": {
+   "1": "Elles sont pleinement fonctionnelles pour le vol.",
+   "2": "Elles sont fonctionnelles : elles servent à se diriger dans l'eau.",
+   "3": "Ils sont fonctionnels (combats, parade) ; ce ne sont pas des restes d'un organe ancestral."
+  },
+  "methode_flash": "Organe vestigial = reste réduit d'un organe ancestral : il raconte d'où vient l'espèce.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-436fb61307"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0016",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "spéciation allopatrique",
+   "isolement reproducteur",
+   "espèce"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une population de lézards vivait sur une presqu'île. La montée de la mer l'a coupée en deux îles, et les deux groupes ont évolué séparément pendant des dizaines de milliers d'années. Quelle observation permettrait d'affirmer qu'ils forment désormais deux espèces distinctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les lézards des deux îles n'ont plus la même couleur.",
+   "Les lézards des deux îles ne mangent plus les mêmes insectes.",
+   "Réunis, ils ne donnent plus de descendants fertiles.",
+   "Ils vivent sur deux îles séparées par la mer."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une espèce = des individus qui se reproduisent entre eux et ont des descendants fertiles.",
+   "La séparation a permis aux deux populations de diverger génétiquement.",
+   "Seule l'absence de descendants fertiles prouve l'isolement reproducteur : deux espèces (spéciation allopatrique)."
+  ],
+  "pourquoi": {
+   "0": "Une différence d'aspect peut exister au sein d'une même espèce (comme entre races de chiens).",
+   "1": "Un régime différent change la niche écologique, pas l'appartenance à une espèce.",
+   "3": "La séparation géographique est le point de départ ; elle ne prouve pas l'isolement reproducteur."
+  },
+  "methode_flash": "Barrière géographique → divergence → plus d'interfécondité : c'est l'interfécondité qui tranche.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1ffc2f2203"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0017",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "spéciation allopatrique",
+   "étapes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans quel ordre se déroulent les étapes d'une spéciation par isolement géographique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "divergence génétique → séparation géographique → isolement reproducteur",
+   "séparation géographique → divergence génétique → isolement reproducteur",
+   "séparation géographique → isolement reproducteur → divergence génétique",
+   "isolement reproducteur → séparation géographique → divergence génétique"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La barrière géographique coupe les flux de gènes.",
+   "Chaque population évolue de son côté (mutations, sélection, dérive).",
+   "Les différences finissent par empêcher la reproduction : isolement reproducteur."
+  ],
+  "pourquoi": {
+   "0": "Tant que les populations échangent des gènes, elles ne peuvent pas diverger durablement : la séparation vient d'abord.",
+   "2": "L'isolement reproducteur résulte de la divergence : il ne peut pas la précéder.",
+   "3": "L'isolement reproducteur est l'aboutissement, pas le point de départ."
+  },
+  "methode_flash": "Séparer, diverger, ne plus pouvoir se croiser.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1ffc2f2203"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0018",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "spéciation sans barrière géographique",
+   "polyploïdie",
+   "espèce"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez une plante 2n, une erreur de méiose produit des individus 4n. Croisés avec les plantes 2n voisines, ils donnent des descendants 3n stériles, mais les 4n sont fertiles entre eux. Toutes ces plantes poussent dans le même pré. Quelle affirmation est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une nouvelle espèce peut apparaître sans aucune séparation géographique.",
+   "Une spéciation exige toujours une barrière géographique.",
+   "Les descendants 3n forment une troisième espèce.",
+   "Les plantes 4n appartiennent à la même espèce que les 2n puisqu'elles vivent au même endroit."
+  ],
+  "bonne": 0,
+  "correction": [
+   "4n × 2n donne des 3n stériles : il n'y a pas de descendance fertile entre les deux formes.",
+   "Les 4n sont fertiles entre eux : ils forment une population isolée reproductivement.",
+   "Ils constituent une nouvelle espèce, apparue au même endroit (spéciation sans barrière géographique)."
+  ],
+  "pourquoi": {
+   "1": "Cet exemple montre le contraire : l'isolement reproducteur est apparu d'un coup, sur place.",
+   "2": "Les 3n sont stériles : ils ne forment pas une population capable de se reproduire, donc pas une espèce.",
+   "3": "Vivre au même endroit ne suffit pas : l'espèce se définit par une descendance fertile, absente ici entre 4n et 2n."
+  },
+  "methode_flash": "L'espèce se juge à la descendance fertile, pas au lieu de vie.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1ffc2f2203"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0019",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "microévolution",
+   "fréquences alléliques",
+   "mécanismes évolutifs"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Lequel de ces phénomènes ne modifie <b>pas</b> les fréquences des allèles d'une population d'une génération à la suivante ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les mutations qui apparaissent dans l'ADN",
+   "La dérive génétique dans une petite population",
+   "Les migrations d'individus entre populations",
+   "L'acclimatation d'un individu à la chaleur"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Mutations, migrations (flux de gènes), dérive et sélection modifient les fréquences alléliques.",
+   "L'acclimatation est une réponse physiologique d'un individu, sans changement de ses allèles ni de ceux de ses descendants.",
+   "Réponse : l'acclimatation."
+  ],
+  "pourquoi": {
+   "0": "Les mutations créent de nouveaux allèles : elles modifient les fréquences, même lentement.",
+   "1": "Le hasard de la reproduction fait varier les fréquences, surtout dans une petite population.",
+   "2": "Des individus qui arrivent ou partent apportent ou emportent des allèles."
+  },
+  "methode_flash": "Les 4 moteurs de la microévolution : mutation, sélection, dérive, migration.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-314645c5cb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0020",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "dérive génétique",
+   "goulot d'étranglement"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Une petite population de 60 coléoptères vit sur une dune. Une tempête en tue 50 au hasard, quelle que soit leur couleur. Chez les 10 survivants, la fréquence de l'allèle « brun » a fortement changé. Quel mécanisme est en cause ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un flux de gènes",
+   "La sélection naturelle",
+   "La dérive génétique",
+   "Une mutation"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La mortalité est indépendante de la couleur : pas de sélection.",
+   "Le petit nombre de survivants est un échantillon au hasard : leurs fréquences alléliques diffèrent par chance.",
+   "Variation aléatoire des fréquences = dérive génétique (effet goulot d'étranglement)."
+  ],
+  "pourquoi": {
+   "0": "Aucun individu n'est arrivé d'une autre population.",
+   "1": "La tempête a tué au hasard, sans lien avec la couleur : aucun allèle n'était avantagé.",
+   "3": "Aucun nouvel allèle n'est apparu : seules les proportions ont changé."
+  },
+  "methode_flash": "Hasard + petit effectif = dérive ; tri selon un avantage = sélection.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-314645c5cb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0021",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "flux de gènes",
+   "migration",
+   "populations"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel mécanisme tend à rendre deux populations voisines d'une même espèce génétiquement plus semblables ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les échanges de gènes par migration entre elles",
+   "Des mutations indépendantes dans chaque population",
+   "La sélection naturelle dans deux milieux différents",
+   "La dérive génétique dans chaque population"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les migrants apportent leurs allèles dans l'autre population.",
+   "Ce flux de gènes homogénéise les fréquences alléliques.",
+   "Réponse : la migration (flux de gènes)."
+  ],
+  "pourquoi": {
+   "1": "Des mutations différentes de part et d'autre augmentent les différences.",
+   "2": "Des milieux différents favorisent des allèles différents : les populations divergent.",
+   "3": "La dérive agit au hasard séparément dans chaque population : elle les fait diverger."
+  },
+  "methode_flash": "Flux de gènes = rapproche les populations ; dérive et sélection locale = les éloignent.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-314645c5cb"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0022",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "adaptation"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Pour que la sélection naturelle modifie un caractère dans une population, plusieurs conditions sont nécessaires. Laquelle de ces conditions n'est <b>pas</b> nécessaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les individus diffèrent pour ce caractère.",
+   "Ce caractère se transmet, au moins en partie, aux descendants.",
+   "Ce caractère influence le nombre de descendants laissés.",
+   "Le milieu provoque les mutations qui touchent ce caractère."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La sélection demande trois choses : de la variation, de l'hérédité, et un succès reproducteur qui dépend du caractère.",
+   "Les mutations apparaissent au hasard ; le milieu ne les provoque pas, il les trie.",
+   "Réponse : « le milieu provoque les mutations » n'est pas nécessaire (et c'est faux)."
+  ],
+  "pourquoi": {
+   "0": "Sans différences entre individus, il n'y a rien à trier : cette condition est nécessaire.",
+   "1": "Un caractère qui ne se transmet pas ne passe pas à la génération suivante : l'hérédité est nécessaire.",
+   "2": "Si le caractère ne change pas le nombre de descendants, aucun tri n'a lieu : c'est nécessaire."
+  },
+  "methode_flash": "Variation + hérédité + reproduction inégale = sélection ; le milieu trie, il ne crée pas.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3cc577955b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0023",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "changement climatique",
+   "camouflage"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Le lièvre variable devient blanc en hiver. Dans certaines régions, la neige tient désormais moins longtemps, et les lièvres encore blancs sur un sol brun sont plus vite repérés par les prédateurs. Si cette situation dure, que prévoit la théorie de la sélection naturelle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Rien ne changera, car un caractère adapté le reste pour toujours.",
+   "Les lièvres produiront des mutations « pelage brun » parce qu'ils en ont besoin.",
+   "Les lièvres qui blanchissent plus tard ou moins deviendront plus fréquents.",
+   "Chaque lièvre apprendra à garder son pelage brun et transmettra cette habitude."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Il existe une variation héréditaire de la date et de l'intensité du blanchiment.",
+   "Sans neige, les plus blancs sont davantage mangés : ils laissent moins de descendants.",
+   "Les variants qui restent bruns plus longtemps deviennent plus fréquents."
+  ],
+  "pourquoi": {
+   "0": "La valeur d'un caractère dépend du milieu : si le milieu change, la sélection change.",
+   "1": "Les mutations ne surviennent pas en réponse à un besoin.",
+   "3": "Un comportement ou un caractère acquis n'est pas transmis génétiquement."
+  },
+  "methode_flash": "Milieu qui change → la sélection change de sens → la population évolue.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3cc577955b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0024",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "phénotype",
+   "génotype"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Sur quoi la sélection naturelle agit-elle <b>directement</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Sur les allèles récessifs cachés chez les hétérozygotes",
+   "Sur les phénotypes, ce qui modifie ensuite la fréquence des allèles",
+   "Sur chaque individu, en transformant ses caractères au cours de sa vie",
+   "Sur les mutations, au moment où elles se produisent dans l'ADN"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les prédateurs, le climat ou les maladies « voient » des caractères visibles ou mesurables : le phénotype.",
+   "Les individus aux phénotypes favorables se reproduisent plus ; leurs allèles deviennent plus fréquents.",
+   "Réponse : sur le phénotype, d'où un effet indirect sur les allèles."
+  ],
+  "pourquoi": {
+   "0": "Un allèle récessif masqué n'a pas d'effet visible : il échappe justement à la sélection.",
+   "2": "La sélection ne transforme pas un individu ; elle favorise la survie et la reproduction de certains.",
+   "3": "Les mutations surviennent indépendamment de la sélection ; celle-ci n'agit qu'ensuite, via leurs effets."
+  },
+  "methode_flash": "La sélection voit le phénotype ; l'évolution se lit dans les fréquences des allèles.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3cc577955b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0025",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "analogie",
+   "homologie"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Laquelle de ces paires associe deux organes <b>analogues</b> (même fonction, origine différente) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le bras de l'humain et l'aile du pigeon",
+   "L'œil du poulpe et l'œil du chat",
+   "La nageoire pectorale du dauphin et la patte avant de la taupe",
+   "La patte arrière du chien et la jambe de l'humain"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Organes homologues : même plan d'organisation hérité d'un ancêtre commun, quelle que soit la fonction.",
+   "L'œil du poulpe (mollusque) et celui du chat (vertébré) forment tous deux une image, mais ils se sont construits indépendamment : leur dernier ancêtre commun n'avait pas un tel œil, et leurs rétines sont organisées différemment (pas de tache aveugle chez le poulpe).",
+   "Quelques gènes qui lancent la formation de l'œil (comme <i>Pax6</i>) sont pourtant communs : c'est l'organe complexe qui est analogue, pas toute sa « boîte à outils » génétique.",
+   "Réponse : l'œil du poulpe et l'œil du chat, organes analogues."
+  ],
+  "pourquoi": {
+   "0": "Deux membres antérieurs de vertébrés, avec les mêmes os : homologues malgré des fonctions différentes.",
+   "2": "Mêmes os (humérus, radius, cubitus, doigts) : homologues malgré des usages différents.",
+   "3": "Deux membres postérieurs de mammifères construits sur le même plan : homologues."
+  },
+  "methode_flash": "Même fonction ≠ même origine : compare la construction et la lignée, pas l'usage.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-510d028550"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b6-0026",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "homologie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "On dit que deux organes de deux espèces différentes sont homologues lorsqu'ils…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "remplissent la même fonction dans l'organisme",
+   "se rencontrent chez des espèces qui vivent dans le même milieu",
+   "ont la même forme et la même taille",
+   "ont la même origine, héritée d'un ancêtre commun"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'homologie se reconnaît à la position et à la construction (mêmes os, mêmes connexions).",
+   "Elle s'explique par l'héritage d'un ancêtre commun, même si la fonction a changé.",
+   "Réponse : même origine et même plan d'organisation."
+  ],
+  "pourquoi": {
+   "0": "Une même fonction peut venir d'origines différentes : c'est la définition de l'analogie.",
+   "1": "Le milieu ne dit rien de l'origine d'un organe.",
+   "2": "La forme peut converger (nageoire du dauphin et du requin) sans origine commune."
+  },
+  "methode_flash": "Homologue = même origine ; analogue = même fonction.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-510d028550"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0027",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "homologie",
+   "fonction différente",
+   "végétaux"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Les épines d'un cactus et les vrilles du pois (qui s'enroulent autour d'un support) proviennent toutes deux de feuilles modifiées. Que peut-on dire de ces structures ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elles sont homologues, bien que leurs fonctions soient différentes.",
+   "Elles ne peuvent pas être comparées, car l'une protège et l'autre soutient.",
+   "Elles sont analogues, puisque leurs fonctions sont différentes.",
+   "Elles sont vestigiales, car elles ne servent plus à la photosynthèse."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Épines et vrilles dérivent toutes deux de la feuille : même origine.",
+   "Leur fonction a changé (défense, accrochage) au cours de l'évolution.",
+   "Même origine, fonctions différentes : structures homologues."
+  ],
+  "pourquoi": {
+   "1": "On compare justement l'origine, indépendamment de la fonction.",
+   "2": "L'analogie suppose une même fonction et une origine différente : c'est l'inverse ici.",
+   "3": "Elles ont une fonction nouvelle et utile : ce ne sont pas des restes inutiles."
+  },
+  "methode_flash": "Une homologie se reconnaît à l'origine, même quand la fonction a complètement changé.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-510d028550"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0028",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "cladogramme",
+   "caractères dérivés",
+   "groupes emboîtés"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Pour cinq vertébrés, on a noté quels caractères ils possèdent (+) ou non (–). Quel est le plus petit groupe, défini par un caractère dérivé du tableau, qui contient à la fois la grenouille et le chat ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><g transform='translate(0,0.0)'><rect x='4' y='4' width='334.0' height='26' fill='#eef5f1'/><text x='10.0' y='21.0' font-size='12' text-anchor='start' fill='#44525e'>Caractère →</text><text x='140.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>a</text><text x='184.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>b</text><text x='228.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>c</text><text x='272.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>d</text><text x='316.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>e</text><text x='10.0' y='46.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Requin</text><text x='140.0' y='47.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='228.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='272.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='316.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><rect x='4' y='54' width='334.0' height='24' fill='#f6f8f9'/><text x='10.0' y='70.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Thon</text><text x='140.0' y='71.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='71.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='272.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='316.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='10.0' y='94.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Grenouille</text><text x='140.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='95.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='316.0' y='95.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><rect x='4' y='102' width='334.0' height='24' fill='#f6f8f9'/><text x='10.0' y='118.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Tortue</text><text x='140.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='316.0' y='119.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='10.0' y='142.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Chat</text><text x='140.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='316.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><rect x='4' y='4' width='334.0' height='146' fill='none' stroke='#8a96a0'/><text x='10.0' y='172.0' font-size='12' text-anchor='start' fill='#1f2a33'>a : mâchoires</text><text x='10.0' y='189.0' font-size='12' text-anchor='start' fill='#1f2a33'>b : squelette osseux</text><text x='10.0' y='206.0' font-size='12' text-anchor='start' fill='#1f2a33'>c : membres à doigts</text><text x='10.0' y='223.0' font-size='12' text-anchor='start' fill='#1f2a33'>d : œuf amniotique</text><text x='10.0' y='240.0' font-size='12' text-anchor='start' fill='#1f2a33'>e : poils</text></g></svg>",
+   "alt": "Tableau de cinq caractères (a mâchoires, b squelette osseux, c membres à doigts, d œuf amniotique, e poils) chez requin, thon, grenouille, tortue et chat."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Thon, grenouille, tortue et chat (caractère b)",
+   "Tortue et chat (caractère d)",
+   "Grenouille, tortue et chat (caractère c)",
+   "Les cinq vertébrés (caractère a)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Grenouille et chat partagent a, b et c ; le chat a en plus d et e.",
+   "Chaque caractère dérivé définit un groupe : b (thon, grenouille, tortue, chat), c (grenouille, tortue, chat), d (tortue, chat).",
+   "Le plus petit groupe qui contient les deux est celui de c : grenouille, tortue et chat."
+  ],
+  "pourquoi": {
+   "0": "Ce groupe contient bien les deux, mais ce n'est pas le plus petit : c, plus récent, les réunit déjà.",
+   "1": "La grenouille n'a pas d'œuf amniotique : ce groupe ne la contient pas.",
+   "3": "a est présent chez tous : ici il est ancestral et ne définit pas un groupe plus restreint."
+  },
+  "methode_flash": "Le plus petit groupe commun = le caractère dérivé le plus récent que les deux espèces partagent.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d249fdd23f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0029",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "cladogramme",
+   "innovation évolutive",
+   "amnios"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Sur ce cladogramme, les barres numérotées marquent l'apparition d'une innovation. Quels animaux possèdent un amnios ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 330' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='330' fill='#ffffff'/><line x1='180.0' y1='220.0' x2='180.0' y2='242.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='180.0' y1='220.0' x2='37.2' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='180.0' y1='220.0' x2='215.7' y2='178.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='215.7' y1='178.0' x2='108.6' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='215.7' y1='178.0' x2='251.4' y2='136.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='251.4' y1='136.0' x2='180.0' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='251.4' y1='136.0' x2='287.1' y2='94.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='287.1' y1='94.0' x2='251.4' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='287.1' y1='94.0' x2='322.8' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='192.5' y1='194.5' x2='203.2' y2='203.5' stroke='#c0392b' stroke-width='3'/><circle cx='212.9' cy='199.0' r='9' fill='#1E8A5A'/><text x='212.9' y='203.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>1</text><line x1='228.2' y1='152.5' x2='238.9' y2='161.5' stroke='#c0392b' stroke-width='3'/><circle cx='248.6' cy='157.0' r='9' fill='#1E8A5A'/><text x='248.6' y='161.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>2</text><line x1='210.4' y1='98.5' x2='221.0' y2='89.5' stroke='#c0392b' stroke-width='3'/><circle cx='200.7' cy='94.0' r='9' fill='#1E8A5A'/><text x='200.7' y='98.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>3</text><line x1='299.6' y1='68.5' x2='310.3' y2='77.5' stroke='#c0392b' stroke-width='3'/><circle cx='320.0' cy='73.0' r='9' fill='#1E8A5A'/><text x='320.0' y='77.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>4</text><text x='37.2' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Perche</text><text x='108.6' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Triton</text><text x='180.0' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Kangourou</text><text x='251.4' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Vipère</text><text x='322.8' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Autruche</text><text x='12.0' y='260.0' font-size='12' text-anchor='start' fill='#1f2a33'>1 : membres à doigts</text><text x='12.0' y='277.0' font-size='12' text-anchor='start' fill='#1f2a33'>2 : amnios</text><text x='12.0' y='294.0' font-size='12' text-anchor='start' fill='#1f2a33'>3 : poils</text><text x='12.0' y='311.0' font-size='12' text-anchor='start' fill='#1f2a33'>4 : plumes</text></svg>",
+   "alt": "Cladogramme de cinq vertébrés : perche, triton, kangourou, vipère, autruche. Barre 1 (membres à doigts) sous le groupe triton-kangourou-vipère-autruche, barre 2 (amnios) sous le groupe kangourou-vipère-autruche, barre 3 (poils) sur la branche du kangourou, barre 4 (plumes) sur la branche de l'autruche."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La vipère et l'autruche seulement",
+   "Le kangourou seulement",
+   "Le kangourou, la vipère et l'autruche",
+   "Le triton, le kangourou, la vipère et l'autruche"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une innovation placée sur une branche est héritée par tous les descendants situés au-dessus.",
+   "La barre 2 (amnios) est sous le nœud qui réunit kangourou, vipère et autruche.",
+   "Réponse : kangourou, vipère et autruche."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié que la barre 2 est placée avant la séparation du kangourou : il hérite aussi de l'amnios.",
+   "1": "Le kangourou n'est pas le seul descendant du nœud qui suit la barre 2.",
+   "3": "Le triton se sépare avant la barre 2 : il n'a pas d'amnios (ses œufs se développent dans l'eau)."
+  },
+  "methode_flash": "Innovation sur une branche → présente chez toutes les feuilles au-dessus de cette branche.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d249fdd23f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0030",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "parenté",
+   "tableau de caractères",
+   "mammifères"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "D'après le tableau, de quel animal le dauphin est-il le plus proche parent ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 232' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='232' fill='#ffffff'/><rect x='4' y='4' width='290.0' height='26' fill='#eef5f1'/><text x='10.0' y='21.0' font-size='12' text-anchor='start' fill='#44525e'>Caractère →</text><text x='140.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>a</text><text x='184.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>b</text><text x='228.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>c</text><text x='272.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>d</text><text x='10.0' y='46.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Truite</text><text x='140.0' y='47.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='228.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='272.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><rect x='4' y='54' width='290.0' height='24' fill='#f6f8f9'/><text x='10.0' y='70.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Ornithorynque</text><text x='140.0' y='71.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='71.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='272.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='10.0' y='94.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Kangourou</text><text x='140.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='95.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><rect x='4' y='102' width='290.0' height='24' fill='#f6f8f9'/><text x='10.0' y='118.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Lapin</text><text x='140.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='10.0' y='142.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Dauphin</text><text x='140.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><rect x='4' y='4' width='290.0' height='146' fill='none' stroke='#8a96a0'/><text x='10.0' y='172.0' font-size='12' text-anchor='start' fill='#1f2a33'>a : mâchoires</text><text x='10.0' y='189.0' font-size='12' text-anchor='start' fill='#1f2a33'>b : glandes mammaires</text><text x='10.0' y='206.0' font-size='12' text-anchor='start' fill='#1f2a33'>c : tétines</text><text x='10.0' y='223.0' font-size='12' text-anchor='start' fill='#1f2a33'>d : placenta durable</text></svg>",
+   "alt": "Tableau de quatre caractères (a mâchoires, b glandes mammaires, c tétines, d placenta durable) chez truite, ornithorynque, kangourou, lapin et dauphin. Le lapin et le dauphin possèdent les quatre caractères."
+  },
+  "texte_long": null,
+  "propositions": [
+   "De la truite",
+   "Du kangourou",
+   "De l'ornithorynque",
+   "Du lapin"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On compte les caractères dérivés partagés (on ignore a, présent partout).",
+   "Dauphin et lapin partagent b, c et d ; avec le kangourou : b et c ; avec l'ornithorynque : b seulement.",
+   "Le plus proche parent est celui qui partage le plus de caractères dérivés : le lapin."
+  ],
+  "pourquoi": {
+   "0": "La truite ressemble au dauphin par la forme et le milieu, mais elle ne partage avec lui que les mâchoires, caractère présent chez tous.",
+   "1": "Le kangourou partage les tétines, mais pas le placenta durable, que seul le lapin partage avec le dauphin.",
+   "2": "L'ornithorynque vit aussi dans l'eau, mais il ne partage avec le dauphin que les glandes mammaires (et les mâchoires)."
+  },
+  "methode_flash": "Parenté = caractères dérivés partagés, pas ressemblance de forme ou de milieu de vie.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d249fdd23f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0031",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "procaryote",
+   "eucaryote",
+   "classification du vivant"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces êtres vivants est un procaryote ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La paramécie (Paramecium)",
+   "Le colibacille (Escherichia coli)",
+   "La levure (Saccharomyces cerevisiae)",
+   "Le champignon de Paris (Agaricus)"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Procaryote = cellule sans noyau délimité par une enveloppe.",
+   "Seules les bactéries et les archées sont procaryotes.",
+   "Réponse : Escherichia coli."
+  ],
+  "pourquoi": {
+   "0": "La paramécie est un unicellulaire eucaryote (elle a même deux noyaux).",
+   "2": "La levure est unicellulaire mais possède un noyau : c'est un champignon eucaryote.",
+   "3": "C'est un champignon pluricellulaire, donc eucaryote."
+  },
+  "methode_flash": "Unicellulaire ne veut pas dire procaryote : vérifie la présence d'un noyau.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-dd0ccc449b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0032",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "métazoaires",
+   "vocabulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Que désigne le terme « métazoaire » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un végétal pluricellulaire",
+   "Un être unicellulaire possédant un noyau",
+   "Un animal pluricellulaire",
+   "Un organisme dépourvu de noyau"
+  ],
+  "bonne": 2,
+  "correction": [
+   "« -zoaire » renvoie aux animaux, « méta- » à l'organisation pluricellulaire.",
+   "Réponse : un animal pluricellulaire (éponge, ver, insecte, mammifère…)."
+  ],
+  "pourquoi": {
+   "0": "Les végétaux pluricellulaires sont parfois appelés métaphytes, pas métazoaires.",
+   "1": "Ce sont des protistes ; les métazoaires sont pluricellulaires.",
+   "3": "Ce sont les procaryotes (bactéries, archées)."
+  },
+  "methode_flash": "Métazoaire = animal pluricellulaire.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dd0ccc449b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0033",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "domaines du vivant",
+   "classification du vivant"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quels sont les trois grands domaines du vivant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Bactéries, Archées, Eucaryotes",
+   "Procaryotes, Eucaryotes, Virus",
+   "Animaux, Végétaux, Champignons",
+   "Bactéries, Protistes, Eucaryotes"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les procaryotes se répartissent en deux domaines très différents : Bactéries et Archées.",
+   "Tous les êtres à noyau forment le domaine des Eucaryotes (animaux, plantes, champignons, protistes).",
+   "Réponse : Bactéries, Archées, Eucaryotes."
+  ],
+  "pourquoi": {
+   "1": "Les virus ne sont pas classés dans l'arbre du vivant cellulaire, et les procaryotes forment deux domaines distincts.",
+   "2": "Ce sont trois règnes, tous inclus dans le seul domaine des Eucaryotes.",
+   "3": "Les protistes sont des eucaryotes ; ce sont les archées qui forment le troisième domaine."
+  },
+  "methode_flash": "Trois domaines : deux sans noyau (Bactéries, Archées), un avec noyau (Eucaryotes).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dd0ccc449b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0034",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "cladogramme",
+   "innovation évolutive",
+   "végétaux"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Le cladogramme d'une algue verte et de quelques plantes porte quatre repères numérotés ; le tableau donne la présence (+) des caractères.<br>I. Le repère 2 marque l'apparition des vaisseaux conducteurs de sève.<br>II. La mousse et la fougère forment à elles deux un groupe monophylétique.<br>III. La fougère possède un embryon protégé par la plante mère, mais pas de graines.<br>Lesquelles de ces affirmations sont correctes ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 489' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='489' fill='#ffffff'/><g transform='translate(0,0.0)'><line x1='180.0' y1='215.0' x2='180.0' y2='237.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='180.0' y1='215.0' x2='30.0' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='180.0' y1='215.0' x2='217.5' y2='174.2' stroke='#1f2a33' stroke-width='2.2'/><line x1='217.5' y1='174.2' x2='105.0' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='217.5' y1='174.2' x2='255.0' y2='133.5' stroke='#1f2a33' stroke-width='2.2'/><line x1='255.0' y1='133.5' x2='180.0' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='255.0' y1='133.5' x2='292.5' y2='92.8' stroke='#1f2a33' stroke-width='2.2'/><line x1='292.5' y1='92.8' x2='255.0' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='292.5' y1='92.8' x2='330.0' y2='52.0' stroke='#1f2a33' stroke-width='2.2'/><line x1='193.6' y1='189.9' x2='203.9' y2='199.4' stroke='#c0392b' stroke-width='3'/><circle cx='213.8' cy='194.6' r='9' fill='#1E8A5A'/><text x='213.8' y='199.1' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>1</text><line x1='231.1' y1='149.1' x2='241.4' y2='158.6' stroke='#c0392b' stroke-width='3'/><circle cx='251.2' cy='153.9' r='9' fill='#1E8A5A'/><text x='251.2' y='158.4' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>2</text><line x1='268.6' y1='108.4' x2='278.9' y2='117.9' stroke='#c0392b' stroke-width='3'/><circle cx='288.8' cy='113.1' r='9' fill='#1E8A5A'/><text x='288.8' y='117.6' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>3</text><line x1='306.1' y1='67.6' x2='316.4' y2='77.1' stroke='#c0392b' stroke-width='3'/><circle cx='326.2' cy='72.4' r='9' fill='#1E8A5A'/><text x='326.2' y='76.9' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>4</text><text x='30.0' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Algue</text><text x='105.0' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Mousse</text><text x='180.0' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Fougère</text><text x='255.0' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Pin</text><text x='330.0' y='42.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Tulipe</text></g><g transform='translate(0,240.0)'><rect x='4' y='4' width='334.0' height='26' fill='#eef5f1'/><text x='10.0' y='21.0' font-size='12' text-anchor='start' fill='#44525e'>Caractère →</text><text x='140.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>a</text><text x='184.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>b</text><text x='228.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>c</text><text x='272.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>d</text><text x='316.0' y='22.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>e</text><text x='10.0' y='46.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Algue</text><text x='140.0' y='47.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='228.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='272.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='316.0' y='47.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><rect x='4' y='54' width='334.0' height='24' fill='#f6f8f9'/><text x='10.0' y='70.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Mousse</text><text x='140.0' y='71.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='71.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='272.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='316.0' y='71.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='10.0' y='94.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Fougère</text><text x='140.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='95.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='95.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='316.0' y='95.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><rect x='4' y='102' width='334.0' height='24' fill='#f6f8f9'/><text x='10.0' y='118.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Pin</text><text x='140.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='119.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='316.0' y='119.0' font-size='13' text-anchor='middle' fill='#8a96a0'>–</text><text x='10.0' y='142.0' font-size='12' text-anchor='start' fill='#1f2a33' font-weight='bold'>Tulipe</text><text x='140.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='184.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='228.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='272.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><text x='316.0' y='143.0' font-size='15' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>+</text><rect x='4' y='4' width='334.0' height='146' fill='none' stroke='#8a96a0'/><text x='10.0' y='172.0' font-size='12' text-anchor='start' fill='#1f2a33'>a : chlorophylle</text><text x='10.0' y='189.0' font-size='12' text-anchor='start' fill='#1f2a33'>b : embryon protégé par la plante mère</text><text x='10.0' y='206.0' font-size='12' text-anchor='start' fill='#1f2a33'>c : vaisseaux conducteurs de sève</text><text x='10.0' y='223.0' font-size='12' text-anchor='start' fill='#1f2a33'>d : graines</text><text x='10.0' y='240.0' font-size='12' text-anchor='start' fill='#1f2a33'>e : fleurs et fruits</text></g></svg>",
+   "alt": "Cladogramme : algue, mousse, fougère, pin, tulipe, avec repères 1 à 4 sur les branches. Dessous, tableau de cinq caractères (a chlorophylle, b embryon protégé, c vaisseaux conducteurs, d graines, e fleurs et fruits)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le repère 2 est sous le groupe fougère-pin-tulipe, le seul à partager c (vaisseaux) : I est vraie.",
+   "La fougère partage un ancêtre plus récent avec le pin et la tulipe qu'avec la mousse : « mousse + fougère » n'est pas monophylétique, II est fausse.",
+   "Le tableau donne b (+) et d (–) pour la fougère : III est vraie. Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "III est vraie aussi : la fougère a b (+) mais pas d (–).",
+   "1": "I est vraie et II est fausse : la fougère est plus proche du pin et de la tulipe que de la mousse.",
+   "3": "II est fausse : mousse et fougère sans le pin ni la tulipe forment un groupe paraphylétique."
+  },
+  "methode_flash": "Un repère = le caractère partagé exactement par les espèces au-dessus ; un groupe monophylétique contient un ancêtre et tous ses descendants.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ba1809aa5d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0035",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "caractère ancestral",
+   "groupe extérieur",
+   "cladistique"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un tableau de caractères, un caractère est présent chez toutes les espèces étudiées, y compris chez le groupe extérieur. À quoi sert-il pour construire le cladogramme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À rien pour regrouper ces espèces : il est ancestral pour ce groupe.",
+   "Il montre que toutes ces espèces sont des espèces sœurs.",
+   "Il prouve que le groupe extérieur est l'ancêtre des autres espèces.",
+   "Il définit le clade le plus restreint de l'arbre."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Seuls les caractères dérivés partagés par une partie des espèces permettent de faire des groupes.",
+   "Un caractère présent partout, même dans le groupe extérieur, est hérité d'un ancêtre plus ancien.",
+   "Il est ancestral et ne sert pas à regrouper."
+  ],
+  "pourquoi": {
+   "1": "Un caractère partagé par tous ne distingue aucun regroupement particulier.",
+   "2": "Le groupe extérieur est une espèce actuelle, pas un ancêtre.",
+   "3": "Un clade restreint est défini par un caractère présent chez peu d'espèces, pas chez toutes."
+  },
+  "methode_flash": "Présent partout = ancestral = inutile pour faire des groupes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ba1809aa5d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0036",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "lecture de cladogramme",
+   "nœud",
+   "parenté"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Sur un cladogramme, deux espèces sont d'autant plus proches parentes que…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "leurs noms sont écrits l'un à côté de l'autre sur la ligne des feuilles",
+   "leur ancêtre commun exclusif est plus récent (nœud plus proche des feuilles)",
+   "elles se ressemblent davantage par leur forme et leur taille",
+   "elles partagent un grand nombre de caractères ancestraux"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La parenté se lit aux nœuds : on cherche l'ancêtre commun exclusif le plus récent.",
+   "Faire pivoter des branches ne change pas les relations de parenté.",
+   "Réponse : nœud commun le plus récent."
+  ],
+  "pourquoi": {
+   "0": "On peut faire pivoter les branches autour d'un nœud sans changer l'arbre : l'ordre des noms ne compte pas.",
+   "2": "La ressemblance peut venir d'une convergence ; seule la position des nœuds compte.",
+   "3": "Les caractères ancestraux sont partagés largement et n'indiquent pas une parenté étroite."
+  },
+  "methode_flash": "Lis les nœuds, pas l'ordre des noms en haut de l'arbre.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ba1809aa5d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0037",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "nœud",
+   "ancêtre commun hypothétique",
+   "cladistique"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Sur un arbre phylogénétique, que représente un nœud ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un fossile précis et daté dont descendent les espèces situées au-dessus",
+   "Le moment où une espèce actuelle s'est transformée en une autre espèce actuelle",
+   "Un ensemble d'espèces qui ont le même mode de vie",
+   "Le dernier ancêtre commun, hypothétique, des espèces qui en descendent"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaque nœud correspond à un ancêtre commun exclusif des espèces qui en descendent.",
+   "On ne le connaît pas forcément : on le caractérise par les caractères dérivés qu'il a transmis.",
+   "Réponse : un ancêtre commun hypothétique et ses innovations."
+  ],
+  "pourquoi": {
+   "0": "Un nœud n'est pas un fossile identifié : c'est un ancêtre hypothétique, reconstruit.",
+   "1": "Aucune espèce actuelle ne descend d'une autre espèce actuelle : elles ont un ancêtre commun.",
+   "2": "Le mode de vie n'entre pas en compte ; un nœud se définit par des caractères dérivés hérités."
+  },
+  "methode_flash": "Nœud = ancêtre commun hypothétique ; feuilles = espèces actuelles ou fossiles.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b892de38b4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0038",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "lecture de cladogramme",
+   "cétacés",
+   "parenté"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "D'après ce cladogramme, quel animal est le plus proche parent de la baleine ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 190' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='190' fill='#ffffff'/><line x1='45.2' y1='80.2' x2='57.2' y2='80.2' stroke='#1f2a33' stroke-width='2'/><line x1='57.2' y1='35.8' x2='57.2' y2='124.6' stroke='#1f2a33' stroke-width='2'/><line x1='57.2' y1='35.8' x2='189.9' y2='35.8' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='16.0' x2='189.9' y2='55.5' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='16.0' x2='256.2' y2='16.0' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='55.5' x2='256.2' y2='55.5' stroke='#1f2a33' stroke-width='2'/><line x1='57.2' y1='124.6' x2='123.5' y2='124.6' stroke='#1f2a33' stroke-width='2'/><line x1='123.5' y1='95.0' x2='123.5' y2='154.2' stroke='#1f2a33' stroke-width='2'/><line x1='123.5' y1='95.0' x2='256.2' y2='95.0' stroke='#1f2a33' stroke-width='2'/><line x1='123.5' y1='154.2' x2='189.9' y2='154.2' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='134.5' x2='189.9' y2='174.0' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='134.5' x2='256.2' y2='134.5' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='174.0' x2='256.2' y2='174.0' stroke='#1f2a33' stroke-width='2'/><text x='261.2' y='20.7' font-size='13' text-anchor='start' fill='#1f2a33'>Cheval</text><text x='261.2' y='60.2' font-size='13' text-anchor='start' fill='#1f2a33'>Rhinocéros</text><text x='261.2' y='99.7' font-size='13' text-anchor='start' fill='#1f2a33'>Vache</text><text x='261.2' y='139.2' font-size='13' text-anchor='start' fill='#1f2a33'>Hippopotame</text><text x='261.2' y='178.7' font-size='13' text-anchor='start' fill='#1f2a33'>Baleine</text></svg>",
+   "alt": "Cladogramme en équerre : un premier groupe cheval et rhinocéros ; un second groupe où la vache se sépare d'abord, puis l'hippopotame et la baleine sont réunis par le nœud le plus récent."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La vache",
+   "L'hippopotame",
+   "Le cheval",
+   "Le rhinocéros"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Cherche le nœud le plus récent qui contient la baleine.",
+   "Ce nœud réunit la baleine et l'hippopotame seulement.",
+   "Réponse : l'hippopotame."
+  ],
+  "pourquoi": {
+   "0": "La vache se sépare avant le nœud qui réunit l'hippopotame et la baleine.",
+   "2": "Le cheval est sur l'autre grande branche : son ancêtre commun avec la baleine est le plus ancien de l'arbre.",
+   "3": "Le rhinocéros est sur l'autre grande branche de l'arbre, avec le cheval."
+  },
+  "methode_flash": "Plus proche parent = l'espèce reliée par le nœud le plus récent.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b892de38b4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0039",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "ancêtre commun",
+   "évolution humaine"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Que signifie l'expression « l'Homme et le chimpanzé ont un ancêtre commun » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un fossile précis, bien identifié, est l'ancêtre direct des deux espèces.",
+   "L'Homme descend du chimpanzé actuel.",
+   "Une espèce disparue est à l'origine des deux lignées.",
+   "Le chimpanzé descend d'une forme ancienne de l'Homme."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Deux espèces actuelles sont toujours en position de « cousines » sur un arbre.",
+   "Leur ancêtre commun est une espèce disparue, différente des deux.",
+   "Réponse : une espèce disparue à l'origine des deux lignées."
+  ],
+  "pourquoi": {
+   "0": "L'ancêtre commun est une espèce hypothétique ; aucun fossile ne peut être désigné avec certitude comme cet ancêtre.",
+   "1": "Le chimpanzé actuel est notre « cousin » : il a évolué autant de temps que nous depuis la séparation.",
+   "3": "Aucune des deux espèces actuelles ne descend de l'autre."
+  },
+  "methode_flash": "Espèces actuelles = cousines, jamais ancêtres l'une de l'autre.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b892de38b4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0040",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "cladogramme",
+   "innovation évolutive",
+   "arthropodes"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le cladogramme ci-dessous porte quatre innovations numérotées. Combien de ces quatre innovations le homard possède-t-il ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='36.9' y1='54.9375' x2='48.9' y2='54.9375' stroke='#1f2a33' stroke-width='2'/><line x1='48.9' y1='16.0' x2='48.9' y2='93.875' stroke='#1f2a33' stroke-width='2'/><line x1='48.9' y1='16.0' x2='248.4' y2='16.0' stroke='#1f2a33' stroke-width='2'/><line x1='48.9' y1='93.875' x2='98.8' y2='93.875' stroke='#1f2a33' stroke-width='2'/><line x1='98.8' y1='60.5' x2='98.8' y2='127.25' stroke='#1f2a33' stroke-width='2'/><line x1='98.8' y1='60.5' x2='248.4' y2='60.5' stroke='#1f2a33' stroke-width='2'/><line x1='98.8' y1='127.25' x2='148.7' y2='127.25' stroke='#1f2a33' stroke-width='2'/><line x1='148.7' y1='105.0' x2='148.7' y2='149.5' stroke='#1f2a33' stroke-width='2'/><line x1='148.7' y1='105.0' x2='248.4' y2='105.0' stroke='#1f2a33' stroke-width='2'/><line x1='148.7' y1='149.5' x2='248.4' y2='149.5' stroke='#1f2a33' stroke-width='2'/><line x1='73.9' y1='87.9' x2='73.9' y2='99.9' stroke='#c0392b' stroke-width='3'/><circle cx='73.9' cy='78.9' r='8' fill='#1E8A5A'/><text x='73.9' y='83.4' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>1</text><line x1='173.6' y1='54.5' x2='173.6' y2='66.5' stroke='#c0392b' stroke-width='3'/><circle cx='173.6' cy='45.5' r='8' fill='#1E8A5A'/><text x='173.6' y='50.0' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>2</text><line x1='123.7' y1='121.2' x2='123.7' y2='133.2' stroke='#c0392b' stroke-width='3'/><circle cx='123.7' cy='112.2' r='8' fill='#1E8A5A'/><text x='123.7' y='116.7' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>3</text><line x1='198.5' y1='143.5' x2='198.5' y2='155.5' stroke='#c0392b' stroke-width='3'/><circle cx='198.5' cy='134.5' r='8' fill='#1E8A5A'/><text x='198.5' y='139.0' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>4</text><text x='253.4' y='20.7' font-size='13' text-anchor='start' fill='#1f2a33'>Ver de terre</text><text x='253.4' y='65.2' font-size='13' text-anchor='start' fill='#1f2a33'>Araignée</text><text x='253.4' y='109.7' font-size='13' text-anchor='start' fill='#1f2a33'>Homard</text><text x='253.4' y='154.2' font-size='13' text-anchor='start' fill='#1f2a33'>Abeille</text><text x='14.0' y='180' font-size='12' text-anchor='start' fill='#1f2a33'>1 : exosquelette articulé</text><text x='14.0' y='197' font-size='12' text-anchor='start' fill='#1f2a33'>2 : chélicères et 8 pattes</text><text x='14.0' y='214' font-size='12' text-anchor='start' fill='#1f2a33'>3 : mandibules et antennes</text><text x='14.0' y='231' font-size='12' text-anchor='start' fill='#1f2a33'>4 : 6 pattes et ailes</text></svg>",
+   "alt": "Cladogramme : ver de terre, araignée, homard, abeille. Barre 1 (exosquelette articulé) sous le groupe des trois arthropodes, barre 2 (chélicères, 8 pattes) sur la branche de l'araignée, barre 3 (mandibules, antennes) sous le groupe homard-abeille, barre 4 (6 pattes, ailes) sur la branche de l'abeille."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Une espèce possède les innovations placées sur le chemin qui va de la racine à l'extrémité de sa branche.",
+   "Pour le homard : 1 (exosquelette articulé) et 3 (mandibules et antennes) ; 2 est sur la seule branche de l'araignée, 4 sur celle de l'abeille.",
+   "Réponse : 2 innovations."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté que l'innovation 3, la plus proche du homard ; il hérite aussi de 1, placée plus bas sur son chemin.",
+   "2": "L'innovation 2 est sur la seule branche de l'araignée : le homard n'en hérite pas.",
+   "3": "Les innovations 2 et 4 sont propres à l'araignée et à l'abeille."
+  },
+  "methode_flash": "Une espèce hérite de toutes les innovations placées entre la racine et l'extrémité de sa branche, et seulement de celles-là.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-10dc69b61d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b6-0041",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "groupe paraphylétique",
+   "poissons",
+   "tétrapodes"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Le requin, le thon et le cœlacanthe sont appelés « poissons ». Pourquoi ce groupe n'est-il pas monophylétique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce qu'un groupe monophylétique ne peut contenir que des espèces disparues",
+   "Parce qu'ils n'ont pas tous des écailles identiques",
+   "Parce que ces animaux ne vivent pas tous dans la même mer",
+   "Parce que le cœlacanthe est plus proche parent des tétrapodes que du requin"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Groupe monophylétique = un ancêtre commun et tous ses descendants.",
+   "L'ancêtre commun des « poissons » a aussi donné les tétrapodes, qui sont exclus du groupe.",
+   "Le groupe « poissons » est donc paraphylétique."
+  ],
+  "pourquoi": {
+   "0": "Un groupe monophylétique contient un ancêtre et tous ses descendants, actuels ou fossiles.",
+   "1": "Une différence de caractère ne suffit pas : c'est l'exclusion de descendants qui compte.",
+   "2": "Le milieu de vie n'intervient pas dans la définition d'un groupe monophylétique."
+  },
+  "methode_flash": "Si un groupe exclut certains descendants de son ancêtre commun, il est paraphylétique.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-10dc69b61d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0042",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "groupe paraphylétique",
+   "groupe monophylétique"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Comment qualifie-t-on un groupe qui contient un ancêtre commun mais seulement une partie de ses descendants ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Paraphylétique",
+   "Homologue",
+   "Monophylétique",
+   "Polyphylétique"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Monophylétique : ancêtre + tous ses descendants (un clade).",
+   "Paraphylétique : ancêtre + une partie seulement de ses descendants.",
+   "Réponse : paraphylétique."
+  ],
+  "pourquoi": {
+   "1": "« Homologue » qualifie des organes de même origine, pas un groupe d'espèces.",
+   "2": "Un groupe monophylétique contient l'ancêtre et TOUS ses descendants.",
+   "3": "Un groupe polyphylétique réunit des espèces issues d'ancêtres différents, sans leur ancêtre commun."
+  },
+  "methode_flash": "Mono = tous les descendants ; para = une partie ; poly = ancêtres différents.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-10dc69b61d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0043",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "cladogramme",
+   "cétacés",
+   "fossile",
+   "ancêtre commun"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Ce cladogramme situe un fossile, Pakicetus, mammifère à quatre pattes, parmi des mammifères actuels. Quelle affirmation est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='200' fill='#ffffff'/><line x1='36.1' y1='51.9' x2='48.1' y2='51.9' stroke='#1f2a33' stroke-width='2'/><line x1='48.1' y1='16.0' x2='48.1' y2='87.7' stroke='#1f2a33' stroke-width='2'/><line x1='48.1' y1='16.0' x2='240.6' y2='16.0' stroke='#1f2a33' stroke-width='2'/><line x1='48.1' y1='87.7' x2='96.2' y2='87.7' stroke='#1f2a33' stroke-width='2'/><line x1='96.2' y1='54.2' x2='96.2' y2='121.2' stroke='#1f2a33' stroke-width='2'/><line x1='96.2' y1='54.2' x2='240.6' y2='54.2' stroke='#1f2a33' stroke-width='2'/><line x1='96.2' y1='121.2' x2='144.3' y2='121.2' stroke='#1f2a33' stroke-width='2'/><line x1='144.3' y1='92.5' x2='144.3' y2='149.9' stroke='#1f2a33' stroke-width='2'/><line x1='144.3' y1='92.5' x2='240.6' y2='92.5' stroke='#1f2a33' stroke-width='2'/><line x1='144.3' y1='149.9' x2='192.5' y2='149.9' stroke='#1f2a33' stroke-width='2'/><line x1='192.5' y1='130.8' x2='192.5' y2='169.0' stroke='#1f2a33' stroke-width='2'/><line x1='192.5' y1='130.8' x2='240.6' y2='130.8' stroke='#1f2a33' stroke-width='2'/><line x1='192.5' y1='169.0' x2='240.6' y2='169.0' stroke='#1f2a33' stroke-width='2'/><text x='245.6' y='20.7' font-size='13' text-anchor='start' fill='#1f2a33'>Vache</text><text x='245.6' y='58.9' font-size='13' text-anchor='start' fill='#1f2a33'>Hippopotame</text><text x='245.6' y='97.2' font-size='13' text-anchor='start' fill='#1f2a33'>Pakicetus †</text><text x='245.6' y='135.4' font-size='13' text-anchor='start' fill='#1f2a33'>Dauphin</text><text x='245.6' y='173.7' font-size='13' text-anchor='start' fill='#1f2a33'>Baleine bleue</text><text x='180.0' y='194.0' font-size='12' text-anchor='middle' fill='#44525e'>† : espèce fossile (éteinte)</text></svg>",
+   "alt": "Cladogramme en équerre : la vache se sépare en premier, puis l'hippopotame, puis Pakicetus (fossile) ; le dauphin et la baleine bleue sont réunis par le nœud le plus récent."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Pakicetus est plus proche parent de l'hippopotame que du dauphin.",
+   "Les cétacés actuels n'ont aucun ancêtre commun avec la vache.",
+   "Pakicetus, qui avait quatre pattes, ne peut pas appartenir à la lignée des cétacés.",
+   "Pakicetus partage avec les cétacés actuels un ancêtre commun que l'hippopotame ne partage pas."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le nœud qui réunit Pakicetus, le dauphin et la baleine bleue est plus récent que celui qui les relie à l'hippopotame.",
+   "Pakicetus appartient donc à la lignée des cétacés, même s'il avait quatre pattes : les nageoires sont apparues plus tard dans cette lignée.",
+   "Réponse : Pakicetus et les cétacés actuels ont un ancêtre commun exclusif, que l'hippopotame ne partage pas."
+  ],
+  "pourquoi": {
+   "0": "L'hippopotame se sépare avant Pakicetus : Pakicetus est plus proche du dauphin.",
+   "1": "Toutes les espèces de l'arbre ont un ancêtre commun, à la racine ; la vache en est seulement plus éloignée.",
+   "2": "Avoir des pattes (caractère ancestral) ne l'exclut pas du groupe : c'est sa position dans l'arbre qui compte."
+  },
+  "methode_flash": "Plus le nœud qui réunit deux espèces est récent, plus elles sont proches ; un fossile se lit dans l'arbre comme une espèce actuelle.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-59c1162975"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0044",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "évolution humaine",
+   "hominidés",
+   "cladogramme"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "D'après ce cladogramme des grands singes, quelle affirmation est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 160' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='160' fill='#ffffff'/><line x1='45.2' y1='53.3' x2='57.2' y2='53.3' stroke='#1f2a33' stroke-width='2'/><line x1='57.2' y1='16.0' x2='57.2' y2='90.7' stroke='#1f2a33' stroke-width='2'/><line x1='57.2' y1='16.0' x2='256.2' y2='16.0' stroke='#1f2a33' stroke-width='2'/><line x1='57.2' y1='90.7' x2='123.5' y2='90.7' stroke='#1f2a33' stroke-width='2'/><line x1='123.5' y1='58.7' x2='123.5' y2='122.7' stroke='#1f2a33' stroke-width='2'/><line x1='123.5' y1='58.7' x2='256.2' y2='58.7' stroke='#1f2a33' stroke-width='2'/><line x1='123.5' y1='122.7' x2='189.9' y2='122.7' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='101.3' x2='189.9' y2='144.0' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='101.3' x2='256.2' y2='101.3' stroke='#1f2a33' stroke-width='2'/><line x1='189.9' y1='144.0' x2='256.2' y2='144.0' stroke='#1f2a33' stroke-width='2'/><text x='261.2' y='20.7' font-size='13' text-anchor='start' fill='#1f2a33'>Orang-outan</text><text x='261.2' y='63.3' font-size='13' text-anchor='start' fill='#1f2a33'>Gorille</text><text x='261.2' y='106.0' font-size='13' text-anchor='start' fill='#1f2a33'>Chimpanzé</text><text x='261.2' y='148.7' font-size='13' text-anchor='start' fill='#1f2a33'>Homme</text></svg>",
+   "alt": "Cladogramme en équerre : l'orang-outan se sépare en premier, puis le gorille ; le chimpanzé et l'Homme sont réunis par le nœud le plus récent."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le gorille est plus proche parent du chimpanzé que de l'Homme.",
+   "L'Homme est plus proche parent du chimpanzé que du gorille.",
+   "L'orang-outan est l'ancêtre des trois autres espèces.",
+   "L'Homme descend du chimpanzé."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le nœud le plus récent réunit l'Homme et le chimpanzé.",
+   "Le gorille rejoint ce groupe par un nœud plus ancien, commun aux deux.",
+   "Réponse : l'Homme et le chimpanzé ont l'ancêtre commun le plus récent."
+  ],
+  "pourquoi": {
+   "0": "Le gorille est relié au chimpanzé et à l'Homme par le même nœud : il est également apparenté aux deux.",
+   "2": "L'orang-outan est une espèce actuelle placée en groupe frère, pas un ancêtre.",
+   "3": "Homme et chimpanzé sont deux branches sœurs : aucun ne descend de l'autre."
+  },
+  "methode_flash": "Une espèce qui rejoint un groupe par un nœud unique est également apparentée à tous ses membres.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-59c1162975"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0045",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "forme de transition",
+   "fossile",
+   "tétrapodes"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Tiktaalik est un fossile de poisson qui possède des nageoires contenant des os semblables à ceux d'un membre, un cou mobile et des poumons. Comment le décrire le plus correctement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un poisson qui s'est transformé en amphibien au cours de sa vie",
+   "L'ancêtre direct, démontré, de tous les tétrapodes",
+   "Une forme de transition entre poissons et tétrapodes",
+   "La preuve que les poissons actuels deviendront des tétrapodes"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Tiktaalik présente une mosaïque de caractères : branchies et écailles, mais aussi cou et os de membre.",
+   "Il illustre une étape de la sortie de l'eau des vertébrés.",
+   "Réponse : une forme de transition (forme intermédiaire)."
+  ],
+  "pourquoi": {
+   "0": "Aucun individu ne change de groupe au cours de sa vie : l'évolution se fait sur des générations.",
+   "1": "On ne peut jamais prouver qu'un fossile précis est l'ancêtre direct : on le situe comme proche parent.",
+   "3": "Les poissons actuels ne sont pas en train de « devenir » autre chose : l'évolution n'a pas de but."
+  },
+  "methode_flash": "Forme de transition = mosaïque de caractères de deux groupes, pas un ancêtre prouvé.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-59c1162975"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0046",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "Lamarck",
+   "hérédité des caractères acquis"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Comment un partisan de Lamarck expliquerait-il les pattes palmées des canards ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En écartant sans cesse les doigts pour nager, ils ont étiré leur peau, puis l'ont transmis.",
+   "Les canards ont été créés avec des pattes palmées, adaptées dès l'origine à l'eau.",
+   "Parmi des canards aux pattes variées, ceux qui nageaient le mieux ont laissé plus de descendants.",
+   "Une mutation apparue au hasard a donné des palmures, ensuite conservées par la sélection."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Lamarck : le besoin et l'usage modifient les organes au cours de la vie.",
+   "Ces modifications (caractères acquis) seraient transmises aux descendants.",
+   "Réponse : l'étirement de la peau par l'usage, puis transmis."
+  ],
+  "pourquoi": {
+   "1": "C'est une vision fixiste : les espèces ne changeraient pas.",
+   "2": "C'est l'explication de Darwin (sélection naturelle de variations existantes).",
+   "3": "C'est l'explication néodarwinienne, qui fait intervenir les gènes, inconnus de Lamarck."
+  },
+  "methode_flash": "Lamarck = usage + transmission des caractères acquis ; Darwin = variations + tri.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-14a606b7f5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0047",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "Lamarck",
+   "expérience de Weismann",
+   "lignée germinale"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle observation contredit directement l'hérédité des caractères acquis ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les girafes actuelles ont un long cou qui leur permet d'atteindre les hautes branches.",
+   "Un sportif qui s'entraîne longtemps développe fortement ses muscles.",
+   "Les pinsons des Galápagos ont des becs adaptés à des nourritures différentes.",
+   "Des souris à queue coupée depuis des générations ont toujours des petits à queue normale."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Si les caractères acquis se transmettaient, la queue raccourcirait au fil des générations.",
+   "Ce n'est jamais observé : une modification du corps ne touche pas les cellules reproductrices.",
+   "Réponse : l'expérience des queues coupées."
+  ],
+  "pourquoi": {
+   "0": "Cette observation est compatible avec les deux théories : elle ne permet pas de trancher.",
+   "1": "Cela montre qu'un caractère peut être acquis, pas qu'il ne se transmet pas.",
+   "2": "Cela montre une adaptation, sans dire si elle vient d'un caractère acquis ou d'une sélection."
+  },
+  "methode_flash": "Les modifications du corps (soma) ne passent pas dans les gamètes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-14a606b7f5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0048",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "Lamarck",
+   "Darwin",
+   "transformisme",
+   "fixisme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle idée Lamarck et Darwin partageaient-ils ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La sélection naturelle trie les variations entre individus.",
+   "Les espèces se transforment au cours du temps.",
+   "Les espèces sont fixes depuis leur création.",
+   "Les mutations de l'ADN sont la source des variations."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Lamarck (1809) puis Darwin (1859) sont tous deux transformistes : les espèces changent.",
+   "Ils diffèrent sur le mécanisme : usage et caractères acquis pour l'un, sélection naturelle pour l'autre.",
+   "Réponse : la transformation des espèces."
+  ],
+  "pourquoi": {
+   "0": "C'est l'apport propre de Darwin ; Lamarck invoquait l'usage et le besoin.",
+   "2": "C'est le fixisme, que tous deux rejetaient.",
+   "3": "Ni Lamarck ni Darwin ne connaissaient l'ADN ni les mutations."
+  },
+  "methode_flash": "Point commun : le transformisme ; différence : le mécanisme.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-14a606b7f5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0049",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "Darwin",
+   "sélection naturelle",
+   "variation"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lesquelles de ces idées font partie de la théorie de Darwin ?<br>I. Les individus d'une même espèce présentent des différences héréditaires.<br>II. Il naît plus d'individus que le milieu ne peut en nourrir, d'où une « lutte pour l'existence ».<br>III. Les variations apparaissent parce que l'organisme en a besoin.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I et III seulement",
+   "I et II seulement",
+   "II et III seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : variation héréditaire entre individus, vrai.",
+   "II : surproduction et lutte pour l'existence, vrai.",
+   "III : variation dirigée par le besoin, faux (idée de Lamarck). Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "III est faux pour Darwin : la variation précède la sélection, elle ne répond pas à un besoin.",
+   "1": "III est une idée lamarckienne : pour Darwin, les variations ne sont pas provoquées par le besoin.",
+   "3": "I est au cœur de la théorie : sans variations héréditaires, pas de sélection."
+  },
+  "methode_flash": "Darwin : variation + surproduction + survie différentielle = sélection naturelle.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d468867a16"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0050",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "Darwin",
+   "sélection naturelle",
+   "pinsons des Galápagos"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Sur une île, après une longue sécheresse, il ne reste presque que des graines très dures. La génération suivante de pinsons a, en moyenne, un bec plus épais. Quelle est l'explication darwinienne ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La sécheresse a provoqué des mutations « bec épais » chez les pinsons.",
+   "Les pinsons qui avaient déjà un bec épais ont mieux survécu et eu plus de petits.",
+   "Le bec de chaque oiseau a grossi pour s'adapter à la nourriture disponible.",
+   "Chaque pinson a épaissi son bec en cassant des graines dures, puis l'a transmis."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Avant la sécheresse, la taille du bec variait déjà entre individus, et c'est héréditaire.",
+   "Les becs épais ouvrent les graines dures : leurs porteurs survivent et se reproduisent davantage.",
+   "Leurs descendants, plus nombreux, ont un bec épais : la moyenne augmente."
+  ],
+  "pourquoi": {
+   "0": "Le milieu ne provoque pas des mutations ciblées : il trie celles qui existent.",
+   "2": "La taille du bec d'un adulte ne change pas selon la nourriture ; c'est la population qui change.",
+   "3": "C'est l'hérédité des caractères acquis, idée de Lamarck."
+  },
+  "methode_flash": "Variation préexistante + milieu qui trie = moyenne qui se déplace à la génération suivante.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d468867a16"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0051",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "Darwin",
+   "histoire des sciences",
+   "génétique"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle notion Darwin ne pouvait-il pas connaître lorsqu'il publia sa théorie en 1859 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'existence de fossiles d'espèces disparues",
+   "La sélection artificielle pratiquée par les éleveurs",
+   "Les différences entre individus d'une même espèce",
+   "L'origine génétique des variations (gènes, mutations)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Darwin observait les variations mais ignorait leur origine.",
+   "Les lois de l'hérédité et la notion de gène ne se diffusent qu'après 1900 ; la structure de l'ADN n'est établie qu'en 1953.",
+   "Réponse : l'origine génétique des variations."
+  ],
+  "pourquoi": {
+   "0": "Les fossiles étaient bien connus et Darwin en a récolté lui-même.",
+   "1": "Darwin s'en est servi comme modèle : il étudiait les pigeons domestiques.",
+   "2": "C'est le point de départ de sa théorie : il les observait partout."
+  },
+  "methode_flash": "Darwin : la sélection ; le XX<sup>e</sup> siècle : la génétique des variations.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d468867a16"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0052",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "homologie",
+   "osselets",
+   "origine commune"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez l'embryon de mammifère, deux petits os de l'oreille moyenne (le marteau et l'enclume) se forment à partir des mêmes ébauches que des os de la mâchoire chez les reptiles. Que peut-on en conclure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ces osselets et ces os de mâchoire sont homologues.",
+   "Les osselets sont apparus parce que les mammifères avaient besoin de mieux entendre.",
+   "Les reptiles actuels sont les ancêtres directs des mammifères.",
+   "Ces os sont analogues, puisqu'ils n'ont pas la même fonction."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Même origine embryonnaire = même origine évolutive.",
+   "La fonction a changé (mastication → audition) : c'est typique de l'homologie.",
+   "Réponse : structures homologues."
+  ],
+  "pourquoi": {
+   "1": "Une structure n'apparaît pas parce qu'on en a besoin : la sélection trie des variations apparues au hasard.",
+   "2": "Reptiles actuels et mammifères ont un ancêtre commun ; aucune espèce actuelle n'est l'ancêtre d'une autre.",
+   "3": "L'analogie concerne des organes de même fonction mais d'origine différente : c'est l'inverse ici."
+  },
+  "methode_flash": "Même ébauche embryonnaire = homologie, même si la fonction adulte diffère.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-db538e682a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0053",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "embryologie comparée",
+   "baleines à fanons",
+   "ancêtre commun"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Les embryons de baleines à fanons possèdent des ébauches de dents qui disparaissent avant la naissance ; les adultes n'ont pas de dents. Que suggère cette observation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les ébauches de dents apparaissent parce que l'embryon en a besoin.",
+   "Les fanons sont des dents transformées.",
+   "Leurs ancêtres possédaient des dents.",
+   "Les baleineaux utilisent leurs dents pour se nourrir avant la naissance."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le développement embryonnaire conserve des traces de l'histoire de la lignée.",
+   "Des ébauches de dents inutiles s'expliquent par des ancêtres à dents.",
+   "Réponse : leurs ancêtres avaient des dents."
+  ],
+  "pourquoi": {
+   "0": "Elles n'ont aucune fonction : leur présence s'explique par l'héritage, pas par un besoin.",
+   "1": "Les fanons sont des lames de kératine formées par le palais, sans lien avec les dents.",
+   "3": "Les ébauches disparaissent avant la naissance sans jamais servir."
+  },
+  "methode_flash": "Une structure embryonnaire sans fonction témoigne souvent d'un ancêtre qui l'utilisait.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-db538e682a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0054",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "homologie",
+   "analogie"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Deux organes homologues ont forcément la même fonction.<br>II. Deux organes homologues dérivent d'une même structure ancestrale.<br>III. Deux organes analogues ont la même fonction mais une origine différente.<br>Lesquelles sont correctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "II et III seulement",
+   "I, II et III",
+   "I et III seulement",
+   "I et II seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : faux, les fonctions peuvent diverger.",
+   "II : vrai, c'est la définition de l'homologie.",
+   "III : vrai, c'est la définition de l'analogie. Réponse : II et III."
+  ],
+  "pourquoi": {
+   "1": "I est faux : la fonction peut changer au cours de l'évolution.",
+   "2": "I est faux et II est vrai : l'homologie repose sur l'origine commune.",
+   "3": "I est faux : le bras humain et l'aile de chauve-souris sont homologues mais n'ont pas la même fonction."
+  },
+  "methode_flash": "Homologie = origine ; analogie = fonction.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-db538e682a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0055",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "dérive génétique",
+   "taille de population"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quelle affirmation décrit correctement la dérive génétique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle n'a d'effet notable que dans les très grandes populations.",
+   "Elle change les fréquences alléliques au hasard, surtout en petite population.",
+   "Elle résulte de mutations provoquées par le milieu de vie.",
+   "Elle n'agit que sur les allèles récessifs, cachés chez les hétérozygotes."
+  ],
+  "bonne": 1,
+  "correction": [
+   "À chaque génération, seuls certains gamètes donnent des descendants : c'est un tirage au hasard.",
+   "Ce tirage fait fluctuer les fréquences, fortement si l'effectif est faible.",
+   "Réponse : variation aléatoire, plus forte dans les petites populations."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : ses effets sont les plus forts dans les petites populations.",
+   "2": "La dérive ne crée pas d'allèle ; elle change les proportions par hasard.",
+   "3": "La dérive touche tous les allèles, dominants ou récessifs : c'est un tirage au hasard parmi les gamètes."
+  },
+  "methode_flash": "Dérive = hasard d'échantillonnage ; petite population = grands écarts.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-11eaeb8766"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0056",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "dérive génétique",
+   "fixation d'un allèle",
+   "taille de population"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique montre l'évolution, sur 40 générations, de la fréquence d'un allèle neutre dans six populations qui partent toutes de 0,5. Trois populations comptent 10 individus (traits pleins rouges), trois en comptent 1 000 (tirets bleus). Que montre ce graphique ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='260' fill='#ffffff'/><line x1='52.0' y1='216.0' x2='346.0' y2='216.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='220.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='52.0' y1='167.5' x2='346.0' y2='167.5' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='171.5' font-size='12' text-anchor='end' fill='#333'>0,25</text><line x1='52.0' y1='119.0' x2='346.0' y2='119.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='123.0' font-size='12' text-anchor='end' fill='#333'>0,5</text><line x1='52.0' y1='70.5' x2='346.0' y2='70.5' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='74.5' font-size='12' text-anchor='end' fill='#333'>0,75</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>1</text><text x='52.0' y='233.0' font-size='12' text-anchor='middle' fill='#333'>0</text><text x='125.5' y='233.0' font-size='12' text-anchor='middle' fill='#333'>10</text><text x='199.0' y='233.0' font-size='12' text-anchor='middle' fill='#333'>20</text><text x='272.5' y='233.0' font-size='12' text-anchor='middle' fill='#333'>30</text><text x='346.0' y='233.0' font-size='12' text-anchor='middle' fill='#333'>40</text><line x1='52.0' y1='216.0' x2='346.0' y2='216.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='216.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='254.0' font-size='12' text-anchor='middle' fill='#333'>Générations</text><text x='14' y='119.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 119.0)'>Fréquence de l'allèle</text><polyline points='52.0,119.0 59.4,89.9 66.7,60.8 74.0,41.4 81.4,41.4 88.8,31.7 96.1,31.7 103.4,22.0 110.8,22.0 118.2,22.0 125.5,22.0 132.9,22.0 140.2,22.0 147.6,22.0 154.9,22.0 162.2,22.0 169.6,22.0 176.9,22.0 184.3,22.0 191.7,22.0 199.0,22.0 206.3,22.0 213.7,22.0 221.0,22.0 228.4,22.0 235.8,22.0 243.1,22.0 250.5,22.0 257.8,22.0 265.1,22.0 272.5,22.0 279.9,22.0 287.2,22.0 294.5,22.0 301.9,22.0 309.2,22.0 316.6,22.0 323.9,22.0 331.3,22.0 338.6,22.0 346.0,22.0' fill='none' stroke='#c0392b' stroke-width='2.6' stroke-linejoin='round'/><polyline points='52.0,119.0 59.4,148.1 66.7,148.1 74.0,138.4 81.4,99.6 88.8,99.6 96.1,109.3 103.4,109.3 110.8,119.0 118.2,167.5 125.5,177.2 132.9,186.9 140.2,206.3 147.6,167.5 154.9,177.2 162.2,196.6 169.6,186.9 176.9,186.9 184.3,206.3 191.7,206.3 199.0,216.0 206.3,216.0 213.7,216.0 221.0,216.0 228.4,216.0 235.8,216.0 243.1,216.0 250.5,216.0 257.8,216.0 265.1,216.0 272.5,216.0 279.9,216.0 287.2,216.0 294.5,216.0 301.9,216.0 309.2,216.0 316.6,216.0 323.9,216.0 331.3,216.0 338.6,216.0 346.0,216.0' fill='none' stroke='#c0392b' stroke-width='2.6' stroke-linejoin='round'/><polyline points='52.0,119.0 59.4,119.0 66.7,99.6 74.0,89.9 81.4,51.1 88.8,80.2 96.1,80.2 103.4,89.9 110.8,119.0 118.2,109.3 125.5,80.2 132.9,70.5 140.2,80.2 147.6,99.6 154.9,80.2 162.2,80.2 169.6,80.2 176.9,89.9 184.3,80.2 191.7,41.4 199.0,41.4 206.3,41.4 213.7,41.4 221.0,70.5 228.4,80.2 235.8,89.9 243.1,119.0 250.5,109.3 257.8,128.7 265.1,167.5 272.5,157.8 279.9,148.1 287.2,109.3 294.5,89.9 301.9,128.7 309.2,138.4 316.6,80.2 323.9,99.6 331.3,70.5 338.6,99.6 346.0,89.9' fill='none' stroke='#c0392b' stroke-width='2.6' stroke-linejoin='round'/><polyline points='52.0,119.0 59.4,120.2 66.7,120.2 74.0,124.6 81.4,125.4 88.8,127.8 96.1,129.3 103.4,129.3 110.8,130.9 118.2,130.9 125.5,130.7 132.9,133.2 140.2,132.1 147.6,129.8 154.9,128.1 162.2,130.7 169.6,130.3 176.9,133.0 184.3,131.2 191.7,130.4 199.0,131.5 206.3,133.2 213.7,132.8 221.0,134.8 228.4,137.3 235.8,137.0 243.1,134.6 250.5,134.5 257.8,136.1 265.1,133.1 272.5,128.9 279.9,131.0 287.2,135.2 294.5,131.1 301.9,129.9 309.2,133.2 316.6,134.2 323.9,135.8 331.3,137.5 338.6,137.8 346.0,137.2' fill='none' stroke='#2c6fbb' stroke-width='2.6' stroke-dasharray='6 4' stroke-linejoin='round'/><polyline points='52.0,119.0 59.4,120.8 66.7,119.3 74.0,114.9 81.4,114.4 88.8,112.2 96.1,114.5 103.4,116.1 110.8,119.0 118.2,119.0 125.5,117.5 132.9,115.0 140.2,113.9 147.6,115.9 154.9,112.5 162.2,112.7 169.6,112.9 176.9,113.8 184.3,115.4 191.7,113.1 199.0,107.5 206.3,106.7 213.7,106.9 221.0,107.0 228.4,104.4 235.8,104.0 243.1,105.3 250.5,105.5 257.8,106.1 265.1,105.3 272.5,107.4 279.9,105.4 287.2,105.0 294.5,103.6 301.9,106.1 309.2,107.7 316.6,108.2 323.9,109.1 331.3,108.4 338.6,109.4 346.0,105.3' fill='none' stroke='#2c6fbb' stroke-width='2.6' stroke-dasharray='6 4' stroke-linejoin='round'/><polyline points='52.0,119.0 59.4,121.4 66.7,123.3 74.0,125.0 81.4,125.5 88.8,122.9 96.1,120.3 103.4,120.8 110.8,120.8 118.2,118.3 125.5,116.9 132.9,116.7 140.2,120.0 147.6,123.3 154.9,122.5 162.2,119.2 169.6,118.2 176.9,118.2 184.3,122.3 191.7,123.1 199.0,121.1 206.3,116.7 213.7,117.5 221.0,119.8 228.4,122.1 235.8,123.2 243.1,120.9 250.5,121.7 257.8,122.5 265.1,116.7 272.5,115.7 279.9,116.6 287.2,116.0 294.5,112.6 301.9,113.5 309.2,111.9 316.6,105.8 323.9,110.9 331.3,112.2 338.6,113.8 346.0,113.2' fill='none' stroke='#2c6fbb' stroke-width='2.6' stroke-dasharray='6 4' stroke-linejoin='round'/></svg>",
+   "alt": "Graphique de la fréquence d'un allèle de 0 à 1 en fonction des générations (0 à 40). Trois courbes rouges pleines fluctuent fortement : l'une monte jusqu'à 1, une autre tombe à 0, la troisième reste entre les deux. Trois courbes bleues en tirets restent proches de 0,5."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La fréquence évolue de la même façon dans toutes les petites populations.",
+   "L'allèle est avantageux, puisqu'il se fixe dans une population.",
+   "Les grandes populations évoluent plus vite que les petites.",
+   "Dans une petite population, le hasard peut fixer ou éliminer un allèle."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Courbes rouges (10 individus) : fortes fluctuations, une atteint 1 (fixation), une atteint 0 (perte).",
+   "Courbes bleues (1 000 individus) : la fréquence reste près de 0,5.",
+   "Le hasard a un effet fort quand l'effectif est petit : c'est la dérive génétique."
+  ],
+  "pourquoi": {
+   "0": "Les trois courbes rouges suivent des trajets très différents (fixation, perte, fluctuation).",
+   "1": "Dans une autre petite population il disparaît : un allèle avantageux ne serait pas éliminé ainsi ; l'allèle est neutre.",
+   "2": "Les courbes des grandes populations restent proches de 0,5 : elles changent peu."
+  },
+  "methode_flash": "Petite population = la dérive peut fixer ou perdre un allèle, au hasard.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-11eaeb8766"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0057",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "effet fondateur",
+   "dérive génétique",
+   "maladie génétique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une communauté isolée descend d'une trentaine de familles fondatrices arrivées il y a trois siècles. Une maladie génétique très rare ailleurs y est fréquente. Quelle est l'explication la plus probable ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La maladie apporte un avantage dans ce mode de vie.",
+   "Le mode de vie de la communauté provoque la mutation.",
+   "Un effet fondateur : l'allèle était présent chez quelques fondateurs.",
+   "De nombreux échanges avec d'autres populations ont apporté l'allèle."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une population fondée par peu d'individus n'a qu'un petit échantillon des allèles de la population d'origine.",
+   "Un allèle rare peut y être, par hasard, beaucoup plus fréquent.",
+   "C'est l'effet fondateur, une forme de dérive génétique."
+  ],
+  "pourquoi": {
+   "0": "Une maladie grave n'est pas un avantage ; sa fréquence s'explique ici par le hasard du départ.",
+   "1": "La mutation n'est pas causée par le mode de vie : l'allèle était déjà là chez les fondateurs.",
+   "3": "La communauté est isolée : peu d'échanges, ce qui maintient au contraire l'allèle fréquent."
+  },
+  "methode_flash": "Peu de fondateurs + isolement = effet fondateur (dérive).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-11eaeb8766"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0058",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "convergence évolutive",
+   "analogie",
+   "parenté"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Les cactus d'Amérique et certaines euphorbes d'Afrique ont tous deux des tiges charnues gorgées d'eau et des épines. Quelle observation montrerait que cette ressemblance est une <b>convergence</b> et non le signe d'une parenté proche ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ils ont tous deux des épines très piquantes.",
+   "Leurs fleurs et leur ADN diffèrent fortement.",
+   "Ils vivent tous deux dans des régions très sèches.",
+   "Leurs tiges stockent l'eau de la même manière."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Convergence = caractères semblables apparus indépendamment dans des lignées éloignées, sous l'effet de milieux semblables.",
+   "Pour l'établir, il faut des caractères qui ne dépendent pas du milieu sec : structure des fleurs, séquences d'ADN.",
+   "Réponse : des fleurs et un ADN très différents, qui placent ces plantes dans des lignées éloignées."
+  ],
+  "pourquoi": {
+   "0": "Les épines font partie de la ressemblance à expliquer ; elles ne disent rien de la parenté.",
+   "2": "Un même milieu explique pourquoi la sélection a retenu ces caractères, mais ne prouve pas l'absence de parenté.",
+   "3": "C'est encore la même ressemblance liée au milieu ; il faut des caractères indépendants du milieu."
+  },
+  "methode_flash": "Pour distinguer convergence et parenté, compare des caractères qui ne dépendent pas du milieu (ADN, fleurs).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-15950c70ea"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b6-0059",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "convergence évolutive",
+   "vocabulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment appelle-t-on l'apparition de caractères semblables chez des lignées éloignées soumises à des milieux semblables ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une convergence évolutive",
+   "Une homologie de structure",
+   "Une coévolution entre espèces",
+   "Une radiation adaptative"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Des lignées différentes, dans un même type de milieu, subissent des pressions de sélection semblables.",
+   "Elles finissent par se ressembler sans être proches parentes.",
+   "Réponse : convergence évolutive."
+  ],
+  "pourquoi": {
+   "1": "L'homologie suppose une origine commune ; ici les lignées sont éloignées.",
+   "2": "La coévolution concerne deux espèces qui évoluent l'une en fonction de l'autre.",
+   "3": "La radiation adaptative est l'inverse : une lignée se diversifie en formes différentes."
+  },
+  "methode_flash": "Convergence = se ressembler sans être parents.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-15950c70ea"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0060",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "radiation adaptative",
+   "marsupiaux",
+   "divergence"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "En Australie, de nombreux marsupiaux issus d'un ancêtre commun ont colonisé des milieux très variés : certains planent, d'autres creusent, d'autres broutent. Comment s'appelle cette diversification ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une convergence évolutive",
+   "Une dérive génétique",
+   "Une radiation adaptative",
+   "Une hybridation"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un ancêtre commun a donné de nombreuses espèces adaptées à des niches différentes.",
+   "Cette diversification rapide à partir d'une lignée est une radiation adaptative.",
+   "(La ressemblance de certains marsupiaux avec des placentaires d'autres continents est, elle, une convergence.)"
+  ],
+  "pourquoi": {
+   "0": "La convergence rapproche des lignées éloignées ; ici, une seule lignée se diversifie.",
+   "1": "La dérive est aléatoire et ne produit pas une adaptation à des milieux variés.",
+   "3": "Rien n'indique de croisement entre espèces différentes."
+  },
+  "methode_flash": "Une lignée → beaucoup de formes = radiation ; plusieurs lignées → une forme = convergence.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-15950c70ea"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0061",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "résistance aux médicaments",
+   "paludisme"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Dans certaines régions, un médicament antipaludéen utilisé pendant des décennies est devenu inefficace : la plupart des parasites du paludisme y résistent. Quel mécanisme explique cette évolution ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La dérive génétique, puisque les parasites sont très nombreux.",
+   "Les parasites ont appris à résister au cours de leur vie.",
+   "Le médicament a provoqué chez les parasites les mutations de résistance.",
+   "La sélection, par le médicament, de mutants résistants préexistants"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Parmi des milliards de parasites, quelques-uns portent par hasard une mutation de résistance.",
+   "Le médicament élimine les sensibles : les résistants se multiplient.",
+   "Répété pendant des années, ce tri rend la population résistante : sélection naturelle."
+  ],
+  "pourquoi": {
+   "0": "La dérive est faible dans les grandes populations ; ici le changement suit la pression du médicament.",
+   "1": "Un parasite n'« apprend » pas : la résistance est génétique.",
+   "2": "Les mutations de résistance apparaissent au hasard, avant ou sans le médicament ; celui-ci les révèle en tuant les autres."
+  },
+  "methode_flash": "Médicament = pression de sélection : il ne crée pas la résistance, il la trie.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a4c9047838"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0062",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "résistance aux antibiotiques",
+   "croissance bactérienne",
+   "sélection"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une culture contient 10<sup>9</sup> bactéries, dont une sur 10<sup>7</sup> porte une mutation de résistance à un antibiotique. On ajoute l'antibiotique, qui tue toutes les bactéries sensibles. Les survivantes se divisent ensuite toutes les 30 minutes. Combien de bactéries y a-t-il 2 heures plus tard ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100",
+   "400",
+   "800",
+   "1 600"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Résistantes au départ : 10<sup>9</sup> / 10<sup>7</sup> = 10<sup>2</sup> = 100.",
+   "En 2 h : 120 / 30 = 4 divisions, donc × 2<sup>4</sup> = × 16.",
+   "100 × 16 = 1 600 bactéries, toutes résistantes."
+  ],
+  "pourquoi": {
+   "0": "C'est le nombre de survivantes au départ : tu as oublié les 4 divisions en 2 heures.",
+   "1": "Tu as multiplié par 4 (nombre de divisions) au lieu de doubler 4 fois : 2<sup>4</sup> = 16.",
+   "2": "Tu as compté 3 divisions au lieu de 4 (2 h = 120 min = 4 × 30 min)."
+  },
+  "methode_flash": "n divisions = × 2<sup>n</sup>, pas × n.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a4c9047838"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0063",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "antibiotiques",
+   "virus",
+   "résistance"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pourquoi est-il déconseillé de prendre des antibiotiques contre une grippe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ils sont sans effet sur les virus et sélectionnent des bactéries résistantes.",
+   "Ils rendent le virus de la grippe résistant aux antibiotiques.",
+   "Ils provoquent des mutations de résistance chez les bactéries.",
+   "Ils renforcent trop fortement le système immunitaire contre le virus."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La grippe est due à un virus : les antibiotiques visent des structures bactériennes.",
+   "Les prendre inutilement élimine les bactéries sensibles de notre flore et favorise les résistantes.",
+   "Réponse : inefficaces sur les virus et sources de résistances."
+  ],
+  "pourquoi": {
+   "1": "Les antibiotiques n'ont pas de cible chez les virus ; la résistance concerne les bactéries.",
+   "2": "Ils ne provoquent pas les mutations ; ils sélectionnent celles qui existent.",
+   "3": "Les antibiotiques ne stimulent pas l'immunité."
+  },
+  "methode_flash": "Antibiotique = antibactérien ; usage inutile = sélection de résistances.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a4c9047838"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0064",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "espèce",
+   "interfécondité",
+   "hybride stérile"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Le mulet, né du croisement d'un âne et d'une jument, est stérile. Que peut-on en conclure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le mulet constitue une nouvelle espèce.",
+   "L'âne et le cheval sont de la même espèce, puisqu'ils peuvent se croiser.",
+   "L'âne et le cheval sont de la même espèce, car ils se ressemblent.",
+   "L'âne et le cheval appartiennent à deux espèces différentes."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Espèce biologique : individus capables de se reproduire et de donner une descendance fertile.",
+   "Le mulet est stérile : âne et cheval ne remplissent pas ce critère.",
+   "Ce sont donc deux espèces différentes."
+  ],
+  "pourquoi": {
+   "0": "Un individu stérile ne peut pas fonder une population qui se reproduit : ce n'est pas une espèce.",
+   "1": "Pouvoir se croiser ne suffit pas : la descendance doit être fertile.",
+   "2": "La ressemblance ne définit pas l'espèce biologique."
+  },
+  "methode_flash": "Même espèce = descendance viable ET fertile.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a5c6d455d4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0065",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "espèce",
+   "variabilité",
+   "races"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un chihuahua et un dogue allemand sont très différents d'aspect. Pourquoi les classe-t-on dans la même espèce ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que leurs différences d'aspect ne sont pas héréditaires",
+   "Parce qu'ils peuvent avoir ensemble une descendance fertile",
+   "Parce qu'ils appartiennent à la même race de chiens",
+   "Parce qu'ils aboient tous les deux"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'espèce se définit par l'interfécondité, pas par l'apparence.",
+   "Les races de chiens sont interfécondes (directement ou par des races intermédiaires).",
+   "Réponse : descendance fertile possible."
+  ],
+  "pourquoi": {
+   "0": "Ces différences sont héréditaires (elles distinguent les races) ; ce n'est pas ce qui définit l'espèce.",
+   "2": "Ce sont deux races différentes ; une même espèce regroupe de nombreuses races.",
+   "3": "Un comportement commun ne prouve pas l'appartenance à une même espèce : le renard et même le chevreuil « aboient » aussi."
+  },
+  "methode_flash": "Apparence très différente n'empêche pas d'être de la même espèce.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a5c6d455d4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b6-0066",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "espèce",
+   "isolement comportemental",
+   "espèces jumelles"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Deux populations de rainettes vivent dans les mêmes mares et se ressemblent beaucoup. Leurs chants nuptiaux diffèrent et chaque femelle ne s'approche que des mâles qui chantent comme ceux de sa population. Aucun hybride n'est observé. Que peut-on en déduire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C'est une seule espèce, puisqu'elles vivent dans les mêmes mares.",
+   "Ce sont deux espèces, car leurs habitats sont différents.",
+   "Ce sont deux espèces, isolées par leur comportement reproducteur.",
+   "C'est une seule espèce, puisque les individus se ressemblent."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les deux populations ne se croisent pas dans la nature : il n'y a pas d'échange de gènes.",
+   "Cet isolement est comportemental (signal nuptial).",
+   "Réponse : deux espèces distinctes (espèces jumelles)."
+  ],
+  "pourquoi": {
+   "0": "Partager un milieu ne signifie pas se reproduire ensemble.",
+   "1": "Elles partagent le même habitat : l'isolement vient du chant, pas du lieu.",
+   "3": "La ressemblance ne suffit pas ; il n'y a pas de reproduction entre les deux populations."
+  },
+  "methode_flash": "Pas de reproduction entre populations = espèces différentes, même si elles se ressemblent.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a5c6d455d4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0067",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection naturelle",
+   "variation aléatoire",
+   "succès reproducteur"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quelle affirmation décrit correctement l'origine et le tri des variations héréditaires ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le milieu fait apparaître les variations dont l'espèce a besoin.",
+   "La sélection favorise ceux qui vivent le plus longtemps, même s'ils se reproduisent peu.",
+   "Les variations apparaissent après le changement du milieu, pour y répondre.",
+   "Les variations naissent au hasard ; le milieu trie celles qui donnent plus de descendants."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Mutations et brassage génétique produisent des variations au hasard.",
+   "Le milieu favorise la reproduction de certains variants.",
+   "Réponse : hasard des variations, puis tri par le milieu."
+  ],
+  "pourquoi": {
+   "0": "Les variations ne sont pas provoquées par le besoin : elles précèdent la sélection.",
+   "1": "Ce qui compte est le nombre de descendants fertiles, pas la durée de vie.",
+   "2": "Les variations existent avant le changement ; le milieu ne fait que les trier."
+  },
+  "methode_flash": "Le hasard propose, le milieu dispose.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-94b23aa2a0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0068",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "valeur sélective",
+   "succès reproducteur"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "En évolution, l'individu qui a la plus grande valeur sélective (le plus « apte ») est celui qui…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "est le plus fort et le plus rapide",
+   "laisse le plus de descendants fertiles",
+   "porte le plus grand nombre de mutations",
+   "vit le plus longtemps dans son milieu"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La sélection naturelle se mesure à la contribution d'un individu à la génération suivante.",
+   "Réponse : le plus grand nombre de descendants fertiles."
+  ],
+  "pourquoi": {
+   "0": "La force n'est utile que si elle augmente la reproduction ; l'aptitude se mesure en descendants.",
+   "2": "Le nombre de mutations ne dit rien de la reproduction ; beaucoup sont neutres ou nuisibles.",
+   "3": "Vivre longtemps sans se reproduire ne transmet aucun allèle."
+  },
+  "methode_flash": "Aptitude = descendants fertiles, pas force ni longévité.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-94b23aa2a0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0069",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "valeur sélective",
+   "succès reproducteur"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On suit quatre femelles d'une même espèce de souris. Laquelle a la plus grande valeur sélective ?<br>A : vit 3 ans, 12 petits, dont 4 fertiles.<br>B : vit 1 an, 10 petits, dont 7 fertiles.<br>C : vit 4 ans, 5 petits, tous fertiles.<br>D : vit 2 ans, 16 petits, dont 3 fertiles.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La femelle A",
+   "La femelle B",
+   "La femelle C",
+   "La femelle D"
+  ],
+  "bonne": 1,
+  "correction": [
+   "On compare les descendants fertiles : A = 4, B = 7, C = 5, D = 3.",
+   "La longévité et le nombre total de petits ne comptent pas en eux-mêmes.",
+   "Réponse : la femelle B (7 descendants fertiles)."
+  ],
+  "pourquoi": {
+   "0": "Tu as peut-être combiné durée de vie et nombre de petits ; seuls comptent les descendants fertiles : 4.",
+   "2": "C vit le plus longtemps, mais elle n'a que 5 descendants fertiles.",
+   "3": "D a le plus de petits, mais seulement 3 sont fertiles."
+  },
+  "methode_flash": "Compte uniquement les descendants fertiles.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-94b23aa2a0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0070",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "classification",
+   "mammifères",
+   "monotrèmes"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un animal d'Australie pond des œufs, a un bec aplati comme celui d'un canard, vit en eau douce, a le corps couvert de poils et nourrit ses petits avec du lait. Quel caractère permet de le ranger parmi les mammifères, malgré la ponte d'œufs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le bec aplati, sans dents",
+   "La ponte d'œufs à coquille",
+   "Les poils et le lait",
+   "La vie dans l'eau douce"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Poils et glandes mammaires (lait) sont propres aux mammifères.",
+   "La ponte d'œufs est un caractère ancestral, conservé par quelques mammifères (ornithorynque).",
+   "Réponse : les poils et la production de lait."
+  ],
+  "pourquoi": {
+   "0": "Un bec sans dents existe aussi chez les oiseaux et les tortues : il n'est pas propre aux mammifères.",
+   "1": "La ponte est un caractère ancestral, partagé avec reptiles et oiseaux : elle ne définit pas les mammifères.",
+   "3": "Le milieu de vie ne définit pas une classe : poissons, amphibiens et mammifères vivent en eau douce."
+  },
+  "methode_flash": "Classe selon les caractères dérivés propres (poils, lait), pas selon les caractères ancestraux (ponte).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5cfca032b5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b6-0071",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "classification",
+   "oiseaux",
+   "caractère propre"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Parmi les vertébrés actuels, quel caractère est propre aux oiseaux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les plumes",
+   "Une température du corps constante",
+   "La ponte d'œufs à coquille",
+   "Le bec"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Bec, œufs à coquille et température constante se retrouvent dans d'autres groupes.",
+   "Seules les plumes sont exclusives aux oiseaux actuels.",
+   "Réponse : les plumes."
+  ],
+  "pourquoi": {
+   "1": "Les mammifères aussi ont une température constante.",
+   "2": "Les reptiles et les monotrèmes pondent aussi des œufs à coquille.",
+   "3": "Les tortues et l'ornithorynque ont aussi un bec."
+  },
+  "methode_flash": "Un caractère « propre » ne doit exister dans aucun autre groupe actuel.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5cfca032b5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0072",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "classification",
+   "reptiles",
+   "amphibiens"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une salamandre et un lézard ont tous deux quatre pattes et une longue queue. Quel caractère montre que le lézard est un reptile et non un amphibien ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Sa température corporelle, qui varie avec celle du milieu",
+   "Sa peau sèche à écailles et ses œufs à coquille",
+   "Ses quatre pattes, qui lui permettent de marcher à terre",
+   "Sa respiration pulmonaire, une fois devenu adulte"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Il faut un caractère présent chez le lézard et absent chez la salamandre.",
+   "Les amphibiens ont une peau nue et humide et pondent dans l'eau des œufs sans coquille.",
+   "Peau sèche à écailles + œuf amniotique à coquille pondu à terre : caractères des reptiles."
+  ],
+  "pourquoi": {
+   "0": "Amphibiens et reptiles ont tous deux une température variable : ce caractère ne les sépare pas.",
+   "2": "La salamandre aussi a quatre pattes et marche à terre : ce caractère, commun à tous les tétrapodes, ne sépare pas les deux classes.",
+   "3": "La plupart des amphibiens adultes respirent aussi par des poumons (et par la peau)."
+  },
+  "methode_flash": "Pour séparer deux classes, cherche un caractère que l'une a et l'autre pas, jamais un caractère partagé.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5cfca032b5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b6-0073",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "atmosphère primitive",
+   "photosynthèse",
+   "cyanobactéries"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique montre l'évolution probable de la teneur en dioxygène de l'atmosphère. Quel phénomène explique la première montée, signalée par la flèche ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='210.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='52.0' y1='169.2' x2='346.0' y2='169.2' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='173.2' font-size='12' text-anchor='end' fill='#333'>20</text><line x1='52.0' y1='132.4' x2='346.0' y2='132.4' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='136.4' font-size='12' text-anchor='end' fill='#333'>40</text><line x1='52.0' y1='95.6' x2='346.0' y2='95.6' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='99.6' font-size='12' text-anchor='end' fill='#333'>60</text><line x1='52.0' y1='58.8' x2='346.0' y2='58.8' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='62.8' font-size='12' text-anchor='end' fill='#333'>80</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>100</text><text x='52.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>-4,5</text><text x='150.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>-3</text><text x='248.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>-1,5</text><text x='346.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>0</text><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='244.0' font-size='12' text-anchor='middle' fill='#333'>Temps (milliards d'années avant aujourd'hui)</text><text x='14' y='114.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 114.0)'>O₂ (% de la teneur actuelle)</text><polyline points='52.0,206.0 182.7,206.0 192.5,200.5 208.8,195.0 280.7,195.0 293.7,189.4 306.8,150.8 316.6,86.4 329.7,36.7 346.0,22.0' fill='none' stroke='#1E8A5A' stroke-width='2.6' stroke-linejoin='round'/><text x='192.5' y='172.9' font-size='12' text-anchor='start' fill='#c0392b' font-weight='bold'>↓ ici</text></svg>",
+   "alt": "Courbe de la teneur en dioxygène, en pourcentage de la teneur actuelle, de −4,5 milliards d'années à aujourd'hui : nulle jusqu'à −2,5, première montée vers −2,4 (flèche) jusqu'à environ 6 %, plateau, puis forte hausse à partir de −0,8 jusqu'à 100 %."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La photosynthèse des cyanobactéries",
+   "La respiration des premiers animaux",
+   "La formation de la couche d'ozone",
+   "Des éruptions volcaniques riches en dioxygène"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Avant −2,4 milliards d'années, le dioxygène est quasi absent.",
+   "Les cyanobactéries produisent de l'O₂ par photosynthèse ; il finit par s'accumuler dans l'air.",
+   "Réponse : la photosynthèse des cyanobactéries."
+  ],
+  "pourquoi": {
+   "1": "La respiration consomme du dioxygène au lieu d'en produire.",
+   "2": "L'ozone se forme à partir du dioxygène : c'est une conséquence, pas une cause.",
+   "3": "Les gaz volcaniques contiennent de la vapeur d'eau, du CO₂ et du soufre, mais pas de dioxygène."
+  },
+  "methode_flash": "Pas de photosynthèse, pas d'O₂ dans l'air.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f01d5c8076"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0074",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "histoire de la vie",
+   "chronologie"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans quel ordre ces événements se sont-ils produits ?<br>1. Accumulation de dioxygène dans l'atmosphère.<br>2. Apparition des premières cellules.<br>3. Conquête des terres émergées par les plantes.<br>4. Formation d'une couche d'ozone protectrice.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 → 2 → 4 → 3",
+   "2 → 1 → 4 → 3",
+   "2 → 4 → 1 → 3",
+   "2 → 1 → 3 → 4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Premières cellules (plus de 3,5 milliards d'années), dont certaines photosynthétiques.",
+   "Le dioxygène s'accumule, puis forme l'ozone dans la haute atmosphère.",
+   "Protégées des UV, les plantes colonisent les terres. Ordre : 2, 1, 4, 3."
+  ],
+  "pourquoi": {
+   "0": "Le dioxygène de l'air est produit par des cellules (photosynthèse) : les cellules viennent d'abord.",
+   "2": "L'ozone (O₃) se forme à partir du dioxygène : il ne peut pas le précéder.",
+   "3": "Sans ozone, les UV rendaient la vie hors de l'eau très difficile : l'ozone précède la sortie des eaux."
+  },
+  "methode_flash": "Cellules → O₂ → O₃ → vie terrestre.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f01d5c8076"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0075",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "couche d'ozone",
+   "UV",
+   "sortie des eaux"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi la vie hors de l'eau n'a-t-elle été possible qu'après l'accumulation de dioxygène dans l'atmosphère ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le dioxygène a refroidi la Terre en dessous de 100 °C.",
+   "L'ozone de la haute atmosphère fournit le dioxygène respiré par les animaux.",
+   "Le dioxygène est indispensable à la photosynthèse des plantes terrestres.",
+   "L'O₂ a permis la formation de la couche d'ozone, qui filtre les UV."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les UV abîment l'ADN ; l'eau les absorbait et protégeait la vie aquatique.",
+   "L'O₂ accumulé a formé de l'ozone (O₃) qui filtre les UV.",
+   "La surface des terres est alors devenue habitable."
+  ],
+  "pourquoi": {
+   "0": "L'eau liquide existait bien avant : la température n'est pas en cause.",
+   "1": "L'ozone ne sert pas à la respiration ; c'est un filtre à UV.",
+   "2": "La photosynthèse produit du dioxygène, elle n'en a pas besoin."
+  },
+  "methode_flash": "O₂ → ozone → filtre UV → vie terrestre possible.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f01d5c8076"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0076",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "évolution humaine",
+   "bipédie",
+   "trou occipital"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel caractère du squelette indique le mieux qu'un hominidé fossile marchait debout de façon permanente ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un volume crânien supérieur à 1 000 cm³",
+   "L'absence de queue à l'âge adulte",
+   "Un trou occipital centré sous le crâne",
+   "Un pouce opposable aux autres doigts"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le trou occipital laisse passer la moelle épinière vers la colonne.",
+   "Placé sous le crâne, il indique une tête posée au-dessus d'une colonne verticale.",
+   "Réponse : trou occipital central (avec aussi un bassin large et court)."
+  ],
+  "pourquoi": {
+   "0": "Le volume du cerveau a augmenté bien après l'apparition de la bipédie (les australopithèques étaient bipèdes avec un petit cerveau).",
+   "1": "Aucun grand singe (gorille, chimpanzé) n'a de queue, et pourtant aucun n'est bipède permanent.",
+   "3": "Le pouce opposable existe chez tous les primates, bipèdes ou non."
+  },
+  "methode_flash": "Bipédie : trou occipital central, bassin court et large, colonne en S.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0077",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "évolution humaine",
+   "volume crânien",
+   "genre Homo"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique donne le volume crânien moyen de quelques homininés (valeurs arrondies). Quelle affirmation est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='65.0' y1='204.0' x2='350.0' y2='204.0' stroke='#e3e7ea' stroke-width='1'/><text x='59.0' y='208.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='65.0' y1='157.0' x2='350.0' y2='157.0' stroke='#e3e7ea' stroke-width='1'/><text x='59.0' y='161.0' font-size='12' text-anchor='end' fill='#333'>400</text><line x1='65.0' y1='110.0' x2='350.0' y2='110.0' stroke='#e3e7ea' stroke-width='1'/><text x='59.0' y='114.0' font-size='12' text-anchor='end' fill='#333'>800</text><line x1='65.0' y1='63.0' x2='350.0' y2='63.0' stroke='#e3e7ea' stroke-width='1'/><text x='59.0' y='67.0' font-size='12' text-anchor='end' fill='#333'>1 200</text><line x1='65.0' y1='16.0' x2='350.0' y2='16.0' stroke='#e3e7ea' stroke-width='1'/><text x='59.0' y='20.0' font-size='12' text-anchor='end' fill='#333'>1 600</text><rect x='75.3' y='151.1' width='36.5' height='52.9' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='93.5' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Australo-</text><text x='93.5' y='234.0' font-size='12' text-anchor='middle' fill='#1f2a33'>pithèque</text><text x='93.5' y='146.1' font-size='12' text-anchor='middle' fill='#1f2a33'>450</text><rect x='132.3' y='133.5' width='36.5' height='70.5' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='150.5' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Homo</text><text x='150.5' y='234.0' font-size='12' text-anchor='middle' fill='#1f2a33'>habilis</text><text x='150.5' y='128.5' font-size='12' text-anchor='middle' fill='#1f2a33'>600</text><rect x='189.3' y='92.4' width='36.5' height='111.6' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='207.5' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Homo</text><text x='207.5' y='234.0' font-size='12' text-anchor='middle' fill='#1f2a33'>erectus</text><text x='207.5' y='87.4' font-size='12' text-anchor='middle' fill='#1f2a33'>950</text><rect x='246.3' y='33.6' width='36.5' height='170.4' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='264.5' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Néander-</text><text x='264.5' y='234.0' font-size='12' text-anchor='middle' fill='#1f2a33'>tal</text><text x='264.5' y='28.6' font-size='12' text-anchor='middle' fill='#1f2a33'>1 450</text><rect x='303.3' y='45.4' width='36.5' height='158.6' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='321.5' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Homo</text><text x='321.5' y='234.0' font-size='12' text-anchor='middle' fill='#1f2a33'>sapiens</text><text x='321.5' y='40.4' font-size='12' text-anchor='middle' fill='#1f2a33'>1 350</text><line x1='65.0' y1='204.0' x2='350.0' y2='204.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='65.0' y1='16.0' x2='65.0' y2='204.0' stroke='#1f2a33' stroke-width='1.5'/><text x='14' y='110.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 110.0)'>Volume crânien moyen (cm³)</text></svg>",
+   "alt": "Diagramme en bâtons du volume crânien moyen : australopithèque 450 cm³, Homo habilis 600, Homo erectus 950, Néandertal 1 450, Homo sapiens 1 350."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le volume crânien de Néandertal était au moins aussi grand que celui d'Homo sapiens.",
+   "Le volume crânien a augmenté régulièrement jusqu'à Homo sapiens, qui a le plus grand.",
+   "Le volume crânien a doublé entre Homo habilis et Homo erectus.",
+   "Les australopithèques avaient un volume crânien proche de celui d'Homo sapiens."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Lecture : Néandertal ≈ 1 450 cm³, Homo sapiens ≈ 1 350 cm³.",
+   "Habilis → erectus : 950 / 600 ≈ 1,6 ; australopithèque ≈ 1/3 de sapiens.",
+   "Réponse : Néandertal au moins aussi grand que sapiens."
+  ],
+  "pourquoi": {
+   "1": "Néandertal (1 450 cm³) dépasse Homo sapiens (1 350 cm³).",
+   "2": "De 600 à 950 cm³, il est multiplié par environ 1,6, pas par 2.",
+   "3": "450 cm³ contre 1 350 cm³ : trois fois moins."
+  },
+  "methode_flash": "Lis les valeurs et calcule les rapports avant de juger une « augmentation régulière ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0078",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "évolution humaine",
+   "Néandertal",
+   "métissage"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quelle affirmation sur Homo sapiens et Homo neanderthalensis est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Homo sapiens est apparu en Europe, où vivait Néandertal.",
+   "Ils ont coexisté en Eurasie et se sont parfois croisés.",
+   "Ils n'ont jamais vécu à la même époque.",
+   "Néandertal est l'ancêtre direct d'Homo sapiens."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les deux formes humaines ont coexisté en Eurasie pendant des milliers d'années (en Europe, il y a environ 45 000 à 40 000 ans).",
+   "Les humains actuels non africains portent environ 2 % d'ADN néandertalien : il y a eu des croisements, avec des descendants fertiles.",
+   "D'après la définition biologique de l'espèce, l'isolement reproducteur entre les deux lignées était donc incomplet : certains auteurs font de Néandertal une sous-espèce d'<i>Homo sapiens</i>, d'autres une espèce distincte. La limite entre espèces n'est pas toujours nette.",
+   "Réponse : ils ont coexisté en Eurasie et se sont parfois croisés."
+  ],
+  "pourquoi": {
+   "0": "Homo sapiens est apparu en Afrique avant de se répandre en Eurasie.",
+   "2": "Ils ont coexisté en Europe et au Proche-Orient pendant des milliers d'années.",
+   "3": "Les deux lignées ont un ancêtre commun plus ancien ; Néandertal n'est pas notre ancêtre direct."
+  },
+  "methode_flash": "Deux lignées voisines qui se croisent encore parfois : isolement reproducteur incomplet, la limite entre espèces peut être floue.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b6-0079",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "évolution humaine",
+   "origine africaine",
+   "Homo sapiens"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "D'après les connaissances actuelles, où et quand Homo sapiens est-il apparu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En Europe, il y a environ 40 000 ans",
+   "En Asie, il y a environ 2 millions d'années",
+   "En Afrique, il y a environ 300 000 ans",
+   "En Afrique, il y a environ 7 millions d'années"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les plus anciens fossiles d'Homo sapiens, trouvés en Afrique, ont environ 300 000 ans.",
+   "Notre espèce a ensuite colonisé les autres continents.",
+   "Réponse : en Afrique, il y a environ 300 000 ans."
+  ],
+  "pourquoi": {
+   "0": "C'est l'époque où Homo sapiens arrive en Europe, pas celle de son apparition.",
+   "1": "Vers 2 millions d'années vivaient d'autres espèces du genre Homo, comme Homo erectus.",
+   "3": "C'est l'ordre de grandeur de la séparation des lignées humaine et chimpanzé."
+  },
+  "methode_flash": "Repères : lignée humaine ≈ 7 Ma ; genre Homo ≈ 2,5 Ma ; Homo sapiens ≈ 0,3 Ma, en Afrique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0080",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "évolution humaine",
+   "buissonnement",
+   "homininés"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "On dit souvent que l'évolution humaine est « buissonnante ». Qu'est-ce que cela signifie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Chaque espèce d'homininé s'est transformée en la suivante, en une seule ligne.",
+   "Les premiers homininés vivaient dans les buissons de la savane.",
+   "Homo sapiens descend de plusieurs espèces actuelles de grands singes.",
+   "Plusieurs espèces d'homininés ont coexisté ; la plupart n'ont pas de descendants."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les fossiles montrent de nombreuses espèces (australopithèques, Homo habilis, erectus, Néandertal…).",
+   "Plusieurs ont vécu en même temps ; une seule lignée subsiste aujourd'hui.",
+   "Réponse : arbre ramifié, nombreuses branches éteintes."
+  ],
+  "pourquoi": {
+   "0": "C'est l'image d'une « échelle » linéaire, que les fossiles contredisent.",
+   "1": "Le mot décrit la forme de l'arbre des espèces, pas un milieu de vie.",
+   "2": "Aucune espèce actuelle n'est l'ancêtre d'une autre espèce actuelle."
+  },
+  "methode_flash": "Évolution humaine = buisson, pas échelle.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0081",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "nomenclature binomiale",
+   "genre",
+   "espèce"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans le nom scientifique de l'ours brun, <i>Ursus arctos</i>, que désigne le mot <i>Ursus</i> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'espèce",
+   "La famille",
+   "Le genre",
+   "L'ordre"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le nom binomial associe un nom de genre (majuscule) et une épithète spécifique (minuscule).",
+   "L'ensemble des deux mots désigne l'espèce.",
+   "Réponse : <i>Ursus</i> est le genre."
+  ],
+  "pourquoi": {
+   "0": "L'espèce est désignée par les deux mots ensemble (<i>Ursus arctos</i>).",
+   "1": "La famille des ours s'appelle les Ursidés ; elle n'apparaît pas dans le nom binomial.",
+   "3": "L'ordre (Carnivores) n'apparaît pas dans le nom binomial."
+  },
+  "methode_flash": "Genre + épithète = nom d'espèce ; le genre prend la majuscule.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0082",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "nomenclature binomiale",
+   "genre"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Lesquels de ces félins appartiennent au même genre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "<i>Acinonyx jubatus</i> (guépard) et <i>Panthera onca</i> (jaguar)",
+   "<i>Felis catus</i> (chat) et <i>Lynx lynx</i> (lynx)",
+   "<i>Panthera leo</i> (lion) et <i>Lynx lynx</i> (lynx)",
+   "<i>Panthera leo</i> (lion) et <i>Panthera onca</i> (jaguar)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le genre est le premier mot du nom scientifique.",
+   "Seuls le lion et le jaguar partagent le premier mot <i>Panthera</i>.",
+   "Réponse : lion et jaguar."
+  ],
+  "pourquoi": {
+   "0": "Le guépard appartient au genre <i>Acinonyx</i>, pas <i>Panthera</i>.",
+   "1": "<i>Felis</i> et <i>Lynx</i> sont deux genres différents.",
+   "2": "Le premier mot diffère (<i>Panthera</i>, <i>Lynx</i>) : genres différents."
+  },
+  "methode_flash": "Même premier mot = même genre.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0083",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "fossiles",
+   "superposition",
+   "datation relative"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans une série de couches sédimentaires restées horizontales, un fossile trouvé dans une couche plus profonde est, en général :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "plus ancien que les fossiles des couches situées au-dessus",
+   "impossible à situer dans le temps sans le dater au carbone 14",
+   "plus récent que ceux des couches supérieures",
+   "du même âge que tous les autres fossiles de la falaise"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Principe de superposition : une couche est plus ancienne que celle qui la recouvre.",
+   "Un fossile a l'âge de la couche qui le contient.",
+   "Réponse : plus ancien."
+  ],
+  "pourquoi": {
+   "1": "L'ordre des couches donne déjà une datation relative ; le carbone 14 ne sert que pour des âges récents.",
+   "2": "Les couches se déposent les unes sur les autres : les plus profondes se sont déposées les premières.",
+   "3": "Chaque couche correspond à une période de dépôt différente."
+  },
+  "methode_flash": "Plus profond = plus ancien (si les couches n'ont pas été retournées).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0084",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "argument moléculaire",
+   "cytochrome c",
+   "parenté"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique donne le nombre d'acides aminés de la protéine cytochrome c qui diffèrent de ceux de l'humain, chez cinq espèces. Quelle conclusion est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='44.0' y1='204.0' x2='350.0' y2='204.0' stroke='#e3e7ea' stroke-width='1'/><text x='38.0' y='208.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='44.0' y1='172.7' x2='350.0' y2='172.7' stroke='#e3e7ea' stroke-width='1'/><text x='38.0' y='176.7' font-size='12' text-anchor='end' fill='#333'>4</text><line x1='44.0' y1='141.3' x2='350.0' y2='141.3' stroke='#e3e7ea' stroke-width='1'/><text x='38.0' y='145.3' font-size='12' text-anchor='end' fill='#333'>8</text><line x1='44.0' y1='110.0' x2='350.0' y2='110.0' stroke='#e3e7ea' stroke-width='1'/><text x='38.0' y='114.0' font-size='12' text-anchor='end' fill='#333'>12</text><line x1='44.0' y1='78.7' x2='350.0' y2='78.7' stroke='#e3e7ea' stroke-width='1'/><text x='38.0' y='82.7' font-size='12' text-anchor='end' fill='#333'>16</text><line x1='44.0' y1='47.3' x2='350.0' y2='47.3' stroke='#e3e7ea' stroke-width='1'/><text x='38.0' y='51.3' font-size='12' text-anchor='end' fill='#333'>20</text><line x1='44.0' y1='16.0' x2='350.0' y2='16.0' stroke='#e3e7ea' stroke-width='1'/><text x='38.0' y='20.0' font-size='12' text-anchor='end' fill='#333'>24</text><rect x='55.0' y='204.0' width='39.2' height='0.0' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='74.6' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Chimpanzé</text><text x='74.6' y='199.0' font-size='12' text-anchor='middle' fill='#1f2a33'>0</text><rect x='116.2' y='196.2' width='39.2' height='7.8' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='135.8' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Macaque</text><text x='135.8' y='191.2' font-size='12' text-anchor='middle' fill='#1f2a33'>1</text><rect x='177.4' y='110.0' width='39.2' height='94.0' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='197.0' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Cheval</text><text x='197.0' y='105.0' font-size='12' text-anchor='middle' fill='#1f2a33'>12</text><rect x='238.6' y='102.2' width='39.2' height='101.8' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='258.2' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Poulet</text><text x='258.2' y='97.2' font-size='12' text-anchor='middle' fill='#1f2a33'>13</text><rect x='299.8' y='39.5' width='39.2' height='164.5' fill='#7fc19c' stroke='#1E8A5A' stroke-width='1.2'/><text x='319.4' y='220.0' font-size='12' text-anchor='middle' fill='#1f2a33'>Thon</text><text x='319.4' y='34.5' font-size='12' text-anchor='middle' fill='#1f2a33'>21</text><line x1='44.0' y1='204.0' x2='350.0' y2='204.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='44.0' y1='16.0' x2='44.0' y2='204.0' stroke='#1f2a33' stroke-width='1.5'/><text x='14' y='110.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 110.0)'>Acides aminés différents</text></svg>",
+   "alt": "Diagramme en bâtons du nombre d'acides aminés du cytochrome c différents de ceux de l'humain : chimpanzé 0, macaque 1, cheval 12, poulet 13, thon 21."
+  },
+  "texte_long": null,
+  "propositions": [
+   "L'humain descend du macaque, qui ne diffère que d'un acide aminé.",
+   "L'ancêtre commun de l'humain et du thon est plus ancien que celui de l'humain et du cheval.",
+   "Le poulet est plus proche de l'humain que le cheval.",
+   "L'humain et le chimpanzé sont une seule espèce, puisque leurs cytochromes c sont identiques."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les différences s'accumulent depuis la séparation des lignées.",
+   "Thon : 21 différences ; cheval : 12. La séparation humain-thon est donc plus ancienne.",
+   "Réponse : ancêtre commun humain-thon plus ancien."
+  ],
+  "pourquoi": {
+   "0": "Une faible différence indique un ancêtre commun récent, pas une descendance.",
+   "2": "Le poulet a 13 différences et le cheval 12 : le cheval est (un peu) plus proche.",
+   "3": "Une protéine identique ne suffit pas à définir une espèce : l'humain et le chimpanzé ne sont pas interféconds."
+  },
+  "methode_flash": "Plus de différences moléculaires = ancêtre commun plus ancien.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0085",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "mutation",
+   "source de variation",
+   "brassage génétique"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle est la source première de <b>nouveaux allèles</b> dans une population ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La dérive génétique",
+   "La sélection naturelle",
+   "Les mutations",
+   "La reproduction sexuée"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un nouvel allèle naît d'une modification de la séquence d'ADN : une mutation.",
+   "Le brassage combine les allèles ; sélection et dérive changent leurs fréquences.",
+   "Réponse : les mutations."
+  ],
+  "pourquoi": {
+   "0": "La dérive change les fréquences d'allèles existants ; elle ne crée rien.",
+   "1": "La sélection trie les allèles existants ; elle n'en crée aucun.",
+   "3": "La méiose et la fécondation créent de nouvelles combinaisons d'allèles existants, pas de nouveaux allèles."
+  },
+  "methode_flash": "Nouveaux allèles = mutations ; nouvelles combinaisons = brassage.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0086",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection sexuelle",
+   "paon"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "La longue queue colorée du paon mâle le rend plus visible des prédateurs et gêne sa fuite. Pourquoi ce caractère s'est-il pourtant répandu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que la queue protège les mâles du froid",
+   "Parce que les femelles préfèrent les mâles à grande queue",
+   "Parce qu'elle augmente la durée de vie des mâles",
+   "Parce que les mâles l'ont allongée à force de la déployer"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un caractère coûteux peut se répandre s'il augmente le nombre d'accouplements.",
+   "Les mâles choisis par les femelles laissent plus de descendants.",
+   "C'est la sélection sexuelle."
+  ],
+  "pourquoi": {
+   "0": "Elle n'a pas de rôle thermique et le désavantage face aux prédateurs reste entier.",
+   "2": "Au contraire, elle augmente le risque de prédation.",
+   "3": "C'est un raisonnement lamarckien : l'usage ne modifie pas un caractère héréditaire."
+  },
+  "methode_flash": "Sélection sexuelle : survivre moins mais se reproduire plus peut être gagnant.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b6-0087",
+  "matiere": "biologie",
+  "chapitre": "B6",
+  "notions": [
+   "sélection artificielle",
+   "domestication"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le chou-fleur, le brocoli et le chou de Bruxelles proviennent tous d'une même espèce de chou sauvage. Quel processus a produit ces variétés ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La sélection naturelle",
+   "Une spéciation rapide",
+   "La dérive génétique",
+   "La sélection artificielle"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les cultivateurs ont choisi, génération après génération, les plantes aux caractères recherchés.",
+   "Ils ont ainsi orienté l'évolution de la plante vers différentes formes.",
+   "Réponse : sélection artificielle."
+  ],
+  "pourquoi": {
+   "0": "Ce n'est pas le milieu mais les cultivateurs qui ont choisi les plantes à reproduire.",
+   "1": "Ces variétés restent interfécondes : elles appartiennent toujours à la même espèce.",
+   "2": "Le choix des cultivateurs n'est pas aléatoire."
+  },
+  "methode_flash": "Le tri fait par l'être humain = sélection artificielle (modèle utilisé par Darwin).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

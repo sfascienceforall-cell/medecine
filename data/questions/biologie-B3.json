@@ -1,0 +1,4676 @@
+[
+ {
+  "id": "bi-b3-0001",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "méiose",
+   "globules polaires"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez la femme, un ovocyte I qui va jusqu'au bout de ses deux divisions méiotiques (la seconde n'est achevée qu'après la fécondation) fournit :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "deux ovocytes II diploïdes de même taille",
+   "un ovule diploïde et un globule polaire haploïde",
+   "quatre ovules haploïdes de même taille, tous fécondables",
+   "un seul gamète haploïde et des globules polaires"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Méiose I : l'ovocyte I donne un ovocyte II (gros) et un 1er globule polaire (petit).",
+   "Méiose II (après la fécondation) : l'ovocyte II donne l'ovule et un 2e globule polaire.",
+   "Un seul gamète haploïde fonctionnel par ovocyte I ; les globules polaires dégénèrent."
+  ],
+  "pourquoi": {
+   "0": "La méiose réduit le nombre de chromosomes : rien n'est diploïde après la méiose I, et les deux cellules sont très inégales.",
+   "1": "Le gamète femelle est haploïde comme le globule polaire : la méiose ne laisse aucune cellule diploïde.",
+   "2": "Tu appliques le bilan de la spermatogenèse : chez la femme, les divisions sont inégales et une seule cellule garde le cytoplasme."
+  },
+  "methode_flash": "Spermatocyte I → 4 spermatozoïdes ; ovocyte I → 1 seul ovule (+ globules polaires).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5c4c3b277c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0002",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "méiose",
+   "haploïdie"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un testicule humain, 50 spermatocytes I achèvent leur méiose et toutes les cellules produites se différencient. Combien de spermatozoïdes obtient-on, et avec combien de chromosomes chacun ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "200 spermatozoïdes à 23 chromosomes",
+   "100 spermatozoïdes à 23 chromosomes",
+   "200 spermatozoïdes à 46 chromosomes",
+   "50 spermatozoïdes à 23 chromosomes"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un spermatocyte I fait deux divisions : 4 spermatides haploïdes.",
+   "50 × 4 = 200 spermatides, qui deviennent 200 spermatozoïdes.",
+   "Chacun est haploïde : 23 chromosomes. Réponse : 200 spermatozoïdes à 23 chromosomes."
+  ],
+  "pourquoi": {
+   "1": "Tu as compté 2 cellules par méiose : il y a deux divisions successives, donc 4 cellules.",
+   "2": "Les spermatozoïdes sont haploïdes : n = 23, pas 46.",
+   "3": "Tu as compté un spermatozoïde par spermatocyte I ; chacun en donne 4."
+  },
+  "methode_flash": "Méiose masculine : × 4 cellules, et n = 23 chez l'humain.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5c4c3b277c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0003",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "spermiogenèse",
+   "mitose",
+   "méiose"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle étape de la formation des spermatozoïdes se déroule <b>sans aucune division</b> cellulaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le passage des spermatocytes II aux spermatides",
+   "Le passage des spermatocytes I aux spermatocytes II",
+   "La multiplication des spermatogonies",
+   "La transformation des spermatides en spermatozoïdes"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Multiplication : mitoses des spermatogonies.",
+   "Méiose : spermatocyte I → spermatocytes II (division I) → spermatides (division II).",
+   "Spermiogenèse : la spermatide se différencie (flagelle, acrosome, perte de cytoplasme) sans se diviser."
+  ],
+  "pourquoi": {
+   "0": "C'est la deuxième division de la méiose.",
+   "1": "C'est la première division de la méiose.",
+   "2": "Les spermatogonies se multiplient par mitoses : il y a bien des divisions."
+  },
+  "methode_flash": "Spermatogonie (mitose) → spermatocytes (méiose) → spermatide → spermatozoïde (différenciation seule).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5c4c3b277c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0004",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "globule polaire",
+   "division inégale du cytoplasme"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Chez l'humain, le second globule polaire reçoit un lot complet de 23 chromosomes, comme l'ovule. Pourquoi ne participe-t-il pas au développement de l'embryon ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ses chromosomes ont encore deux chromatides, comme dans un ovocyte II",
+   "Il ne contient aucun lot de chromosomes, seulement du cytoplasme",
+   "Il est diploïde : il garde les 46 chromosomes de l'ovocyte",
+   "Il ne reçoit presque pas de cytoplasme et finit par dégénérer"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La division II de l'ovocyte est très inégale : presque tout le cytoplasme reste dans l'ovule.",
+   "Le second globule polaire reçoit 23 chromosomes à une chromatide, mais très peu de cytoplasme, de réserves et d'organites.",
+   "Il ne peut pas soutenir un développement et dégénère. Réponse : il ne reçoit presque pas de cytoplasme."
+  ],
+  "pourquoi": {
+   "0": "Après la division II, les chromatides sœurs sont séparées : le globule polaire a des chromosomes à une chromatide.",
+   "1": "Il reçoit bien un lot de 23 chromosomes : c'est le cytoplasme qui lui manque.",
+   "2": "La méiose est réductionnelle : le globule polaire est haploïde, comme l'ovule."
+  },
+  "methode_flash": "Globule polaire : bons chromosomes, presque pas de cytoplasme.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-12799073cc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0005",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "globules polaires",
+   "quantité d'ADN"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On note q la quantité d'ADN nucléaire d'un spermatozoïde humain. Quelle quantité d'ADN nucléaire contient le premier globule polaire juste après sa formation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "q/2",
+   "q",
+   "2q",
+   "4q"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Spermatozoïde : 23 chromosomes à 1 chromatide → q.",
+   "Premier globule polaire : 23 chromosomes à 2 chromatides → 2 × q.",
+   "Réponse : 2q."
+  ],
+  "pourquoi": {
+   "0": "Aucune cellule nucléée normale de l'humain n'a moins d'ADN qu'un gamète.",
+   "1": "Tu confonds avec le second globule polaire : le premier a encore des chromosomes à deux chromatides.",
+   "3": "4q, c'est une cellule diploïde après la phase S (ovocyte I), pas une cellule issue de la division I."
+  },
+  "methode_flash": "Compte les chromatides : chaque chromatide = une molécule d'ADN.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-12799073cc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0006",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "haploïdie",
+   "chromatides",
+   "globules polaires"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le premier globule polaire possède des chromosomes à deux chromatides. Pourquoi le dit-on quand même haploïde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce qu'il n'a qu'un homologue de chaque paire",
+   "Parce que ses deux chromatides sont identiques",
+   "Parce que sa quantité d'ADN est celle d'un gamète",
+   "Parce qu'il ne pourra jamais être fécondé par un spermatozoïde"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La ploïdie compte les jeux de chromosomes (exemplaires de chaque type), pas les chromatides.",
+   "Après la division I, chaque cellule n'a plus qu'un homologue de chaque paire.",
+   "Un seul jeu : la cellule est haploïde, même avec des chromosomes à 2 chromatides."
+  ],
+  "pourquoi": {
+   "1": "La ploïdie ne dépend pas des chromatides ; d'ailleurs, après crossing-over, elles ne sont plus identiques.",
+   "2": "Faux : il a deux fois plus d'ADN qu'un gamète (chromosomes à 2 chromatides).",
+   "3": "Ne pas être fécondable ne dit rien du nombre de jeux de chromosomes."
+  },
+  "methode_flash": "n ou 2n : on compte les chromosomes de chaque type, jamais les chromatides.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-12799073cc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0007",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "quantité d'ADN",
+   "chromatides",
+   "ploïdie"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On note x la quantité d'ADN nucléaire d'un spermatozoïde. Laquelle de ces cellules de la lignée germinale masculine contient exactement 2x d'ADN nucléaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un spermatocyte II",
+   "Un spermatocyte I en prophase I",
+   "Une spermatide",
+   "Une spermatogonie en phase G2"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un gamète, comme une spermatide : n chromosomes à 1 chromatide, soit x.",
+   "Spermatocyte II : n chromosomes à 2 chromatides, soit 2x.",
+   "Spermatocyte I et spermatogonie en G2 : 2n chromosomes à 2 chromatides, soit 4x. Réponse : le spermatocyte II."
+  ],
+  "pourquoi": {
+   "1": "Le spermatocyte I a répliqué son ADN et il est encore diploïde : il contient 4x.",
+   "2": "La spermatide est déjà haploïde à une chromatide : elle contient x, comme le spermatozoïde.",
+   "3": "En G2, la spermatogonie diploïde a répliqué son ADN : 4x. C'est en G1 qu'elle a 2x."
+  },
+  "methode_flash": "Compte n ou 2n, puis multiplie par 1 ou 2 chromatides.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8693d32c5d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0008",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "anaphase II",
+   "chromatides"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez une espèce où 2n = 20, combien de chromosomes et de chromatides contient une cellule en anaphase II, juste avant la cytodiérèse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 chromosomes à deux chromatides",
+   "20 chromosomes à deux chromatides",
+   "10 chromosomes à une chromatide",
+   "20 chromosomes à une chromatide"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Après la division I : n = 10 chromosomes à 2 chromatides.",
+   "En anaphase II, chaque centromère se divise : 10 × 2 = 20 chromatides devenues chromosomes.",
+   "La cellule contient donc 20 chromosomes à une chromatide (10 par pôle)."
+  ],
+  "pourquoi": {
+   "0": "C'est l'état en métaphase II ; en anaphase II, les chromatides sœurs sont déjà séparées.",
+   "1": "Le nombre de chromatides ne double pas : 10 chromosomes à 2 chromatides donnent 20 chromatides, donc 20 chromosomes simples.",
+   "2": "C'est ce que reçoit chaque cellule fille à la fin ; avant la cytodiérèse, la cellule contient les deux lots."
+  },
+  "methode_flash": "En anaphase (mitose ou II), chaque chromatide qui part devient un chromosome.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8693d32c5d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0009",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "quantité d'ADN",
+   "cycle cellulaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans une cellule de la lignée germinale, le noyau contient 6 pg d'ADN en phase G1. Combien en contient le noyau d'une cellule en prophase II ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 pg",
+   "6 pg",
+   "12 pg",
+   "24 pg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "G1 : 6 pg ; après la phase S : 12 pg.",
+   "La division I partage l'ADN en deux : 6 pg par cellule.",
+   "Il n'y a pas de réplication entre les deux divisions : en prophase II, 6 pg."
+  ],
+  "pourquoi": {
+   "0": "3 pg, c'est la quantité d'un gamète, atteinte seulement après la division II.",
+   "2": "12 pg, c'est avant la division I (après la phase S) ; en prophase II, la division I a déjà partagé l'ADN.",
+   "3": "Il n'y a qu'une seule phase S avant la méiose : la quantité ne dépasse jamais le double de G1."
+  },
+  "methode_flash": "Pas de phase S entre la division I et la division II.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8693d32c5d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0010",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "quantité d'ADN",
+   "mitose",
+   "phase S"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphe suit l'ADN d'une cellule, puis celui d'une de ses descendantes ; toutes les cellules se divisent au même rythme. Combien de réplications de l'ADN montre-t-il, et combien de cellules la cellule de départ a-t-elle produites à la fin du graphe ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='380' height='230' fill='#ffffff'/><line x1='58' y1='114.1' x2='366' y2='114.1' stroke='#dddddd' stroke-width='1'/><text x='52.0' y='118.1' text-anchor='end' font-size='12' fill='#222222'>2q</text><line x1='58' y1='40.2' x2='366' y2='40.2' stroke='#dddddd' stroke-width='1'/><text x='52.0' y='44.2' text-anchor='end' font-size='12' fill='#222222'>4q</text><line x1='58' y1='188' x2='366' y2='188' stroke='#222222' stroke-width='1.5'/><line x1='58' y1='18' x2='58' y2='188' stroke='#222222' stroke-width='1.5'/><line x1='105.4' y1='188' x2='105.4' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='105.4' y1='18' x2='105.4' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='105.4' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>a</text><line x1='152.8' y1='188' x2='152.8' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='152.8' y1='18' x2='152.8' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='152.8' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>b</text><line x1='200.2' y1='188' x2='200.2' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='200.2' y1='18' x2='200.2' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='200.2' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>c</text><line x1='294.9' y1='188' x2='294.9' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='294.9' y1='18' x2='294.9' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='294.9' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>d</text><line x1='342.3' y1='188' x2='342.3' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='342.3' y1='18' x2='342.3' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='342.3' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>e</text><polyline points='58.0,114.1 105.4,114.1 152.8,40.2 200.2,40.2 200.2,114.1 247.5,114.1 294.9,40.2 342.3,40.2 342.3,114.1 366.0,114.1' fill='none' stroke='#1E8A5A' stroke-width='2.6' stroke-linejoin='round'/><text x='212.0' y='224.0' text-anchor='middle' font-size='13' fill='#222222'>temps</text><text x='14' y='103.0' text-anchor='middle' font-size='12' fill='#222222' transform='rotate(-90 14 103.0)'>quantité d'ADN par cellule</text></svg>",
+   "alt": "Graphe de la quantité d'ADN par cellule en fonction du temps : palier à 2q jusqu'au repère a, montée régulière jusqu'à 4q au repère b, palier à 4q jusqu'à c, chute brutale à 2q en c, palier, nouvelle montée jusqu'à 4q en d, palier, chute brutale à 2q en e."
+  },
+  "texte_long": null,
+  "propositions": [
+   "2 réplications ; 4 cellules",
+   "2 réplications ; 2 cellules",
+   "4 réplications ; 4 cellules",
+   "1 réplication ; 4 cellules"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chaque montée régulière (de a à b, puis jusqu'à d) est une phase S : il y a 2 réplications.",
+   "Chaque chute brutale (en c et en e) ramène l'ADN de 4q à 2q : c'est une mitose suivie d'une cytodiérèse.",
+   "Deux mitoses successives : 1 → 2 → 4 cellules. Réponse : 2 réplications ; 4 cellules."
+  ],
+  "pourquoi": {
+   "1": "Après la première mitose il y a 2 cellules ; chacune se divise encore : 4 à la fin.",
+   "2": "Les chutes ne sont pas des réplications : ce sont des divisions, qui partagent l'ADN.",
+   "3": "Tu y vois une méiose (une réplication, quatre cellules) : une méiose ferait descendre l'ADN jusqu'à q, et il n'y aurait qu'une montée ; ici il y a deux montées et l'ADN revient chaque fois à 2q."
+  },
+  "methode_flash": "Montée = phase S ; chute = division ; chaque mitose double le nombre de cellules.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1d1bd8be7d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b3-0011",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "quantité d'ADN",
+   "chromatides",
+   "ploïdie"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Les graphes donnent, pour quatre cellules du testicule d'une espèce où 2n = 8, le nombre de chromosomes et la quantité d'ADN du noyau (q = ADN d'un spermatozoïde). Quelle cellule est haploïde avec des chromosomes à deux chromatides ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 400 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='400' height='250' fill='#ffffff'/><text x='113.0' y='22' text-anchor='middle' font-size='13' fill='#222222' font-weight='bold'>nombre de chromosomes</text><line x1='38' y1='162.5' x2='188' y2='162.5' stroke='#dddddd' stroke-width='1'/><text x='32' y='166.5' text-anchor='end' font-size='12' fill='#222222'>2</text><line x1='38' y1='125.0' x2='188' y2='125.0' stroke='#dddddd' stroke-width='1'/><text x='32' y='129.0' text-anchor='end' font-size='12' fill='#222222'>4</text><line x1='38' y1='87.5' x2='188' y2='87.5' stroke='#dddddd' stroke-width='1'/><text x='32' y='91.5' text-anchor='end' font-size='12' fill='#222222'>6</text><line x1='38' y1='50.0' x2='188' y2='50.0' stroke='#dddddd' stroke-width='1'/><text x='32' y='54.0' text-anchor='end' font-size='12' fill='#222222'>8</text><line x1='38' y1='200' x2='188' y2='200' stroke='#222222' stroke-width='1.5'/><line x1='38' y1='200' x2='38' y2='42' stroke='#222222' stroke-width='1.5'/><rect x='50' y='125.0' width='24' height='75.0' fill='#2e6da4'/><text x='62' y='217' text-anchor='middle' font-size='13' fill='#222222'>1</text><rect x='85' y='50.0' width='24' height='150.0' fill='#2e6da4'/><text x='97' y='217' text-anchor='middle' font-size='13' fill='#222222'>2</text><rect x='120' y='125.0' width='24' height='75.0' fill='#2e6da4'/><text x='132' y='217' text-anchor='middle' font-size='13' fill='#222222'>3</text><rect x='155' y='50.0' width='24' height='150.0' fill='#2e6da4'/><text x='167' y='217' text-anchor='middle' font-size='13' fill='#222222'>4</text><text x='113.0' y='238' text-anchor='middle' font-size='12' fill='#222222'>cellule</text><text x='313.0' y='22' text-anchor='middle' font-size='13' fill='#222222' font-weight='bold'>quantité d'ADN</text><line x1='238' y1='162.5' x2='388' y2='162.5' stroke='#dddddd' stroke-width='1'/><text x='232' y='166.5' text-anchor='end' font-size='12' fill='#222222'>q</text><line x1='238' y1='125.0' x2='388' y2='125.0' stroke='#dddddd' stroke-width='1'/><text x='232' y='129.0' text-anchor='end' font-size='12' fill='#222222'>2q</text><line x1='238' y1='87.5' x2='388' y2='87.5' stroke='#dddddd' stroke-width='1'/><text x='232' y='91.5' text-anchor='end' font-size='12' fill='#222222'>3q</text><line x1='238' y1='50.0' x2='388' y2='50.0' stroke='#dddddd' stroke-width='1'/><text x='232' y='54.0' text-anchor='end' font-size='12' fill='#222222'>4q</text><line x1='238' y1='200' x2='388' y2='200' stroke='#222222' stroke-width='1.5'/><line x1='238' y1='200' x2='238' y2='42' stroke='#222222' stroke-width='1.5'/><rect x='250' y='162.5' width='24' height='37.5' fill='#1E8A5A'/><text x='262' y='217' text-anchor='middle' font-size='13' fill='#222222'>1</text><rect x='285' y='50.0' width='24' height='150.0' fill='#1E8A5A'/><text x='297' y='217' text-anchor='middle' font-size='13' fill='#222222'>2</text><rect x='320' y='125.0' width='24' height='75.0' fill='#1E8A5A'/><text x='332' y='217' text-anchor='middle' font-size='13' fill='#222222'>3</text><rect x='355' y='125.0' width='24' height='75.0' fill='#1E8A5A'/><text x='367' y='217' text-anchor='middle' font-size='13' fill='#222222'>4</text><text x='313.0' y='238' text-anchor='middle' font-size='12' fill='#222222'>cellule</text></svg>",
+   "alt": "Deux histogrammes pour quatre cellules numérotées 1 à 4. Nombre de chromosomes : cellule 1 : 4 ; cellule 2 : 8 ; cellule 3 : 4 ; cellule 4 : 8. Quantité d'ADN du noyau : cellule 1 : q ; cellule 2 : 4q ; cellule 3 : 2q ; cellule 4 : 2q."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La cellule 1",
+   "La cellule 2",
+   "La cellule 3",
+   "La cellule 4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Haploïde : 4 chromosomes (n = 4). Ce sont les cellules 1 et 3.",
+   "Avec n chromosomes à 1 chromatide, l'ADN vaut q ; à 2 chromatides, il vaut 2q.",
+   "La cellule 3 a 4 chromosomes et 2q : c'est un spermatocyte II. Réponse : la cellule 3."
+  ],
+  "pourquoi": {
+   "0": "La cellule 1 est haploïde, mais elle n'a que q : ses chromosomes ont une seule chromatide (spermatide).",
+   "1": "La cellule 2 a bien 2 chromatides par chromosome (4q), mais 8 chromosomes : elle est diploïde (spermatocyte I).",
+   "3": "La cellule 4 a 2q, mais 8 chromosomes : elle est diploïde à une chromatide (spermatogonie en G1)."
+  },
+  "methode_flash": "Ploïdie : compte les chromosomes ; chromatides : compare l'ADN à q.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1d1bd8be7d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0012",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "fécondation",
+   "cycle cellulaire",
+   "quantité d'ADN"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Modèle simplifié : le graphe suit la quantité d'ADN <b>par cellule</b>, depuis un gamète femelle haploïde (chromosomes à une chromatide) jusqu'aux premières cellules de l'embryon. Quel événement se produit au repère J ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='380' height='230' fill='#ffffff'/><line x1='58' y1='151.0' x2='366' y2='151.0' stroke='#dddddd' stroke-width='1'/><text x='52.0' y='155.0' text-anchor='end' font-size='12' fill='#222222'>q</text><line x1='58' y1='114.1' x2='366' y2='114.1' stroke='#dddddd' stroke-width='1'/><text x='52.0' y='118.1' text-anchor='end' font-size='12' fill='#222222'>2q</text><line x1='58' y1='40.2' x2='366' y2='40.2' stroke='#dddddd' stroke-width='1'/><text x='52.0' y='44.2' text-anchor='end' font-size='12' fill='#222222'>4q</text><line x1='58' y1='188' x2='366' y2='188' stroke='#222222' stroke-width='1.5'/><line x1='58' y1='18' x2='58' y2='188' stroke='#222222' stroke-width='1.5'/><line x1='119.6' y1='188' x2='119.6' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='119.6' y1='18' x2='119.6' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='119.6' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>J</text><line x1='212.0' y1='188' x2='212.0' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='212.0' y1='18' x2='212.0' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='212.0' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>K</text><line x1='304.4' y1='188' x2='304.4' y2='193' stroke='#222222' stroke-width='1.5'/><line x1='304.4' y1='18' x2='304.4' y2='188' stroke='#c9c9c9' stroke-width='1' stroke-dasharray='3 3'/><text x='304.4' y='206.0' text-anchor='middle' font-size='13' fill='#222222'>L</text><polyline points='58.0,151.0 119.6,151.0 119.6,114.1 181.2,114.1 242.8,40.2 304.4,40.2 304.4,114.1 366.0,114.1' fill='none' stroke='#1E8A5A' stroke-width='2.6' stroke-linejoin='round'/><text x='212.0' y='224.0' text-anchor='middle' font-size='13' fill='#222222'>temps</text><text x='14' y='103.0' text-anchor='middle' font-size='12' fill='#222222' transform='rotate(-90 14 103.0)'>quantité d'ADN par cellule</text></svg>",
+   "alt": "Graphe de la quantité d'ADN par cellule : palier à q, saut brutal à 2q au repère J, palier à 2q puis montée régulière jusqu'à 4q (repère K au milieu de la montée), palier à 4q puis chute brutale à 2q au repère L."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La première mitose de l'embryon",
+   "La phase S",
+   "La deuxième division de la méiose",
+   "La fécondation"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Avant J : q, la quantité d'un gamète haploïde à une chromatide.",
+   "En J, la quantité par cellule double d'un coup : l'ADN du spermatozoïde (q) s'ajoute. C'est la fécondation.",
+   "Puis K = phase S (montée progressive), L = première mitose (chute). En réalité, l'ovocyte II n'achève sa division II qu'après l'entrée du spermatozoïde : le graphe simplifie. Réponse : la fécondation."
+  ],
+  "pourquoi": {
+   "0": "Une mitose fait chuter la quantité d'ADN par cellule (repère L), elle ne l'augmente pas.",
+   "1": "La phase S est une augmentation progressive (vers K), pas un saut instantané.",
+   "2": "Une division de méiose divise la quantité d'ADN par deux ; ici elle double."
+  },
+  "methode_flash": "Saut brutal vers le haut = fécondation ; montée en pente = phase S ; chute = division.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1d1bd8be7d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0013",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "disjonction des allèles",
+   "haploïdie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une cellule de la lignée germinale est hétérozygote Bb pour un gène. Que peut-on dire des cellules produites par sa méiose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elles portent toutes B, l'allèle b étant éliminé",
+   "Chacune ne porte qu'un des deux allèles, B ou b",
+   "Deux d'entre elles portent B et b, les deux autres aucun allèle",
+   "Chacune porte B et b, car la méiose copie tous les allèles"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les deux allèles B et b sont sur deux chromosomes homologues.",
+   "La division I sépare les homologues : chaque cellule reçoit l'un ou l'autre.",
+   "Chaque gamète n'a qu'un allèle par gène : B ou b."
+  ],
+  "pourquoi": {
+   "0": "Il n'y a pas d'élimination : la moitié des cellules reçoit B, l'autre moitié b.",
+   "2": "Chaque cellule reçoit un exemplaire de chaque chromosome : aucune n'est privée du gène.",
+   "3": "La méiose sépare les homologues : chaque cellule n'en reçoit qu'un, donc un seul allèle."
+  },
+  "methode_flash": "Un gamète = un seul allèle de chaque gène.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c0c0c76448"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0014",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "brassage interchromosomique",
+   "méiose",
+   "gamètes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Chez une espèce où 2n = 6, combien de combinaisons différentes de chromosomes d'origine paternelle et maternelle un individu peut-il produire dans ses gamètes, sans tenir compte des crossing-over ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "6",
+   "8",
+   "9"
+  ],
+  "bonne": 2,
+  "correction": [
+   "2n = 6 : 3 paires de chromosomes.",
+   "Pour chaque paire, le gamète reçoit soit le chromosome paternel, soit le maternel : 2 choix.",
+   "Les paires se répartissent indépendamment : 2 × 2 × 2 = 2³ = 8."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté le nombre de paires ; chaque paire offre 2 possibilités, et elles se combinent.",
+   "1": "Tu as multiplié 3 paires par 2 au lieu d'élever 2 à la puissance 3.",
+   "3": "Tu as calculé 3² ; la bonne formule est 2 puissance (nombre de paires)."
+  },
+  "methode_flash": "Nombre de combinaisons = 2ⁿ (n = nombre de paires).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c0c0c76448"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0015",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "brassage interchromosomique",
+   "disjonction des allèles"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une cellule AaBb entre en méiose ; les deux gènes sont sur deux paires de chromosomes différentes et on néglige les crossing-over. Les quatre cellules issues de <b>cette seule</b> méiose sont :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "de deux types, deux cellules de chaque",
+   "toutes identiques entre elles",
+   "de trois types, l'un en deux exemplaires",
+   "de quatre types différents : AB, Ab, aB et ab"
+  ],
+  "bonne": 0,
+  "correction": [
+   "En métaphase I, les paires s'orientent d'une seule façon pour cette cellule, par exemple A avec B d'un côté.",
+   "Division I : une cellule AABB (2 chromatides), l'autre aabb.",
+   "Division II : 2 cellules AB et 2 cellules ab (ou 2 Ab et 2 aB) : deux types."
+  ],
+  "pourquoi": {
+   "1": "Les homologues se séparent en division I : les deux cellules filles reçoivent des allèles différents.",
+   "2": "Sans crossing-over, la division II sépare deux chromatides identiques : les cellules vont par deux.",
+   "3": "Ces quatre types n'apparaissent qu'en regardant de nombreuses méioses ; une seule méiose n'en donne que deux."
+  },
+  "methode_flash": "Une méiose sans crossing-over → 2 types de gamètes ; c'est l'ensemble des méioses qui donne les 4 types.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c0c0c76448"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0016",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "phase S",
+   "chromatides"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une cellule de la moelle osseuse se prépare à se diviser. À quel moment ses chromosomes passent-ils d'une à deux chromatides ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Pendant la phase G2",
+   "Pendant l'anaphase de la mitose",
+   "Pendant la prophase de la mitose",
+   "Pendant la phase S de l'interphase"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le cycle : G1 → S → G2 → mitose.",
+   "La phase S est la réplication de l'ADN : chaque chromosome passe à deux chromatides.",
+   "Réponse : phase S."
+  ],
+  "pourquoi": {
+   "0": "G2 suit la réplication : les chromosomes ont déjà deux chromatides.",
+   "1": "En anaphase, c'est l'inverse : les deux chromatides se séparent.",
+   "2": "En prophase, les chromosomes se condensent ; ils ont déjà deux chromatides depuis la phase S."
+  },
+  "methode_flash": "S comme synthèse d'ADN.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f51e288f22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0017",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "phase G1",
+   "chromatides"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans quelle phase une cellule humaine qui se divise contient-elle 46 chromosomes à une seule chromatide ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Phase G1",
+   "Phase G2",
+   "Prophase",
+   "Métaphase"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Après une mitose, chaque cellule fille a 46 chromosomes à une chromatide.",
+   "Elle reste dans cet état pendant G1, jusqu'à la phase S.",
+   "Réponse : G1."
+  ],
+  "pourquoi": {
+   "1": "En G2, la réplication est faite : 46 chromosomes à deux chromatides.",
+   "2": "En prophase, les chromosomes sont à deux chromatides (répliqués en phase S).",
+   "3": "En métaphase, les 46 chromosomes ont deux chromatides."
+  },
+  "methode_flash": "G1 : 1 chromatide ; S : réplication ; G2 et début de mitose : 2 chromatides.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f51e288f22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0018",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "phase G0",
+   "chromatides"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un neurone adulte a quitté le cycle cellulaire (phase G0) : il ne se divise plus. Son noyau contient :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "23 chromosomes à une chromatide",
+   "46 chromosomes à une chromatide",
+   "46 chromosomes à deux chromatides",
+   "92 chromosomes à une chromatide"
+  ],
+  "bonne": 1,
+  "correction": [
+   "G0 est une sortie du cycle à partir de G1, sans réplication.",
+   "Le neurone garde le contenu d'une cellule en G1 : 2n = 46 chromosomes à 1 chromatide.",
+   "Réponse : 46 chromosomes à une chromatide."
+  ],
+  "pourquoi": {
+   "0": "Un neurone est une cellule somatique diploïde : 46 chromosomes.",
+   "2": "Sans phase S, l'ADN n'est pas répliqué : chaque chromosome garde une seule chromatide.",
+   "3": "Une cellule qui ne se divise plus ne double pas son nombre de chromosomes."
+  },
+  "methode_flash": "G0 = un G1 prolongé : 2n chromosomes à 1 chromatide.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f51e288f22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0019",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "chromosomes sexuels",
+   "spermatogenèse",
+   "ploïdie",
+   "chromatides"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour quatre cellules humaines, on ne décrit que les chromosomes 21 et les chromosomes sexuels :<br>cellule 1 : deux chromosomes 21, un X et un Y, tous à une chromatide ;<br>cellule 2 : un chromosome 21 et un Y, à deux chromatides ;<br>cellule 3 : un chromosome 21 et un X, à une chromatide ;<br>cellule 4 : un chromosome 21 et un Y, à une chromatide.<br>Laquelle vient forcément d'un homme et a déjà terminé la méiose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La cellule 1",
+   "La cellule 2",
+   "La cellule 3",
+   "La cellule 4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un Y prouve que la cellule vient d'un homme : cellules 1, 2 et 4.",
+   "Méiose terminée : un seul chromosome 21 (haploïde) et une seule chromatide par chromosome.",
+   "Cellule 4 : un 21 et un Y, à une chromatide, comme une spermatide ou un spermatozoïde. Réponse : la cellule 4."
+  ],
+  "pourquoi": {
+   "0": "La cellule 1 a deux chromosomes 21 : elle est diploïde (cellule somatique ou spermatogonie en G1).",
+   "1": "La cellule 2 est haploïde, mais à deux chromatides : c'est un spermatocyte II, la division II n'a pas eu lieu.",
+   "2": "La cellule 3 a terminé la méiose, mais avec un X elle peut venir d'un homme comme d'une femme (ovule, globule polaire)."
+  },
+  "methode_flash": "Le Y signe l'homme ; un seul exemplaire à une chromatide signe la fin de la méiose.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6433d896c9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0020",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "spermatocyte II",
+   "molécules d'ADN",
+   "chromatides"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Combien de chromosomes et de molécules d'ADN contient le noyau d'un spermatocyte II humain ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "23 chromosomes et 23 molécules d'ADN",
+   "46 chromosomes et 92 molécules d'ADN",
+   "46 chromosomes et 46 molécules d'ADN",
+   "23 chromosomes et 46 molécules d'ADN"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le spermatocyte II sort de la division I : il est haploïde, avec 23 chromosomes.",
+   "Il n'a pas encore fait la division II : chaque chromosome a deux chromatides, et chaque chromatide est une molécule d'ADN.",
+   "23 × 2 = 46 molécules. Réponse : 23 chromosomes et 46 molécules d'ADN."
+  ],
+  "pourquoi": {
+   "0": "23 molécules : c'est la spermatide, après la séparation des chromatides en division II.",
+   "1": "46 chromosomes à 2 chromatides : c'est le spermatocyte I, avant la division I.",
+   "2": "Le spermatocyte II n'est plus diploïde : la division I a séparé les homologues."
+  },
+  "methode_flash": "Une chromatide = une molécule d'ADN.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6433d896c9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0021",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "caryotype",
+   "diploïdie",
+   "phase G1"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Une cellule humaine contient 44 autosomes et deux chromosomes X, tous à une seule chromatide. Ce peut être :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "une cellule somatique de femme en phase G1",
+   "une cellule d'homme en phase G2",
+   "un ovocyte I en prophase I",
+   "un ovocyte II"
+  ],
+  "bonne": 0,
+  "correction": [
+   "44 + 2 = 46 chromosomes avec XX : cellule diploïde féminine.",
+   "Une seule chromatide : la cellule n'a pas encore répliqué son ADN (G1).",
+   "Réponse : cellule somatique féminine en G1."
+  ],
+  "pourquoi": {
+   "1": "Un homme a X et Y, et en G2 les chromosomes ont deux chromatides.",
+   "2": "En prophase I, la phase S est passée : chromosomes à deux chromatides.",
+   "3": "Un ovocyte II est haploïde (23 chromosomes à 2 chromatides)."
+  },
+  "methode_flash": "46,XX à 1 chromatide = cellule féminine avant la phase S.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6433d896c9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0022",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "métaphase I",
+   "anaphase II",
+   "chronologie de la méiose"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez une espèce où 2n = 6, voici quatre états d'une cellule en méiose, dans le désordre :<br>P : 3 chromosomes à deux chromatides alignés un par un sur l'équateur ;<br>Q : 3 paires d'homologues appariées sur l'équateur ;<br>R : 3 chromosomes à une chromatide partent vers chaque pôle ;<br>S : 3 chromosomes à deux chromatides partent vers chaque pôle.<br>Dans quel ordre se succèdent-ils ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Q, P, S, R",
+   "P, Q, R, S",
+   "Q, S, P, R",
+   "Q, R, P, S"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Q : métaphase I (homologues appariés). S : anaphase I (les homologues se séparent, chaque chromosome garde ses 2 chromatides).",
+   "P : métaphase II (3 chromosomes à 2 chromatides dans chaque cellule). R : anaphase II (les chromatides sœurs se séparent).",
+   "Réponse : Q, S, P, R."
+  ],
+  "pourquoi": {
+   "0": "P (métaphase II) ne peut pas précéder S : il faut d'abord séparer les homologues en anaphase I.",
+   "1": "La méiose commence par l'appariement des homologues (Q) : P vient après la division I.",
+   "3": "R (chromatides séparées) est la fin de la division II : elle ne peut pas précéder la métaphase II."
+  },
+  "methode_flash": "Division I : on sépare les homologues ; division II : on sépare les chromatides.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f941f5c042"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0023",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "métaphase",
+   "centromère",
+   "molécules d'ADN"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Chez une espèce où 2n = 10, combien de molécules d'ADN nucléaire et combien de centromères contient une cellule en métaphase de mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 molécules d'ADN et 10 centromères",
+   "10 molécules d'ADN et 10 centromères",
+   "20 molécules d'ADN et 20 centromères",
+   "10 molécules d'ADN et 5 centromères"
+  ],
+  "bonne": 0,
+  "correction": [
+   "En métaphase, la cellule a ses 10 chromosomes, chacun formé de 2 chromatides.",
+   "Une chromatide = une molécule d'ADN : 10 × 2 = 20 molécules.",
+   "Les chromatides sœurs restent unies par un seul centromère jusqu'à l'anaphase : 10 centromères. Réponse : 20 et 10."
+  ],
+  "pourquoi": {
+   "1": "Oublie la réplication de la phase S : chaque chromosome a deux molécules d'ADN.",
+   "2": "Les centromères ne se séparent qu'en anaphase : en métaphase, il y en a un par chromosome.",
+   "3": "Confond avec une cellule haploïde : la mitose d'une cellule 2n garde ses 10 chromosomes."
+  },
+  "methode_flash": "Un centromère par chromosome ; une molécule d'ADN par chromatide.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f941f5c042"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0024",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "méiose",
+   "métaphase I",
+   "bivalents"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Sur un schéma, quel critère permet à coup sûr de distinguer une métaphase I d'une métaphase de mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un fuseau de microtubules relie les deux pôles",
+   "Les homologues sont appariés deux à deux sur l'équateur",
+   "Les chromosomes sont formés de deux chromatides",
+   "Les chromosomes sont très condensés et bien visibles"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Mitose et métaphase I : chromosomes à 2 chromatides, fuseau, condensation maximale.",
+   "Différence : en métaphase I, les homologues forment des paires (bivalents) placées de part et d'autre de l'équateur.",
+   "Le critère sûr est l'appariement des homologues."
+  ],
+  "pourquoi": {
+   "0": "Le fuseau est présent dans toutes les divisions.",
+   "2": "Dans les deux cas, les chromosomes ont deux chromatides en métaphase.",
+   "3": "La condensation est maximale dans toutes les métaphases."
+  },
+  "methode_flash": "Cherche les paires : appariées = méiose I.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f941f5c042"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0025",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "caryotype",
+   "monosomie",
+   "syndrome de Turner",
+   "molécules d'ADN"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une patiente atteinte du syndrome de Turner a le caryotype 45,X. Combien de molécules d'ADN nucléaire contient une de ses cellules de peau en phase G1 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "44",
+   "45",
+   "46",
+   "90"
+  ],
+  "bonne": 1,
+  "correction": [
+   "45,X : 44 autosomes et un seul chromosome X, soit 45 chromosomes.",
+   "En G1, l'ADN n'est pas encore répliqué : chaque chromosome est une seule molécule d'ADN.",
+   "Réponse : 45 molécules."
+  ],
+  "pourquoi": {
+   "0": "Compte seulement les autosomes : le chromosome X est aussi une molécule d'ADN.",
+   "2": "46 est le nombre habituel : ici, il manque un chromosome sexuel.",
+   "3": "90 serait vrai après la phase S (en G2 ou en mitose), pas en G1."
+  },
+  "methode_flash": "En G1 : autant de molécules d'ADN que de chromosomes.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-52cdccef08"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0026",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "caryotype",
+   "trisomie 21",
+   "autosomes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Combien d'autosomes contient une cellule somatique d'un garçon dont le caryotype est 47,XY,+21 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "44",
+   "45",
+   "46",
+   "47"
+  ],
+  "bonne": 1,
+  "correction": [
+   "47 chromosomes au total.",
+   "Chromosomes sexuels : X et Y = 2.",
+   "Autosomes : 47 − 2 = 45 (dont trois chromosomes 21)."
+  ],
+  "pourquoi": {
+   "0": "44 est le nombre normal ; ici le chromosome 21 est en trois exemplaires.",
+   "2": "Tu as retiré un seul chromosome sexuel ; il y en a deux (X et Y).",
+   "3": "47 compte tous les chromosomes, y compris X et Y."
+  },
+  "methode_flash": "Autosomes = total − chromosomes sexuels.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-52cdccef08"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0027",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "trisomie 21",
+   "chromatides",
+   "métaphase"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans une cellule en métaphase de mitose d'un enfant 47,XX,+21, combien de chromatides appartiennent à des chromosomes 21 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "bonne": 3,
+  "correction": [
+   "+21 : trois chromosomes 21.",
+   "En métaphase, chaque chromosome a deux chromatides.",
+   "3 × 2 = 6 chromatides."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté une seule chromatide par paire ; il y a trois chromosomes 21 à deux chromatides.",
+   "1": "Tu as compté les chromosomes 21 ; en métaphase, chacun a deux chromatides.",
+   "2": "4 serait le compte d'une cellule normale (deux chromosomes 21)."
+  },
+  "methode_flash": "Trisomie : 3 exemplaires ; métaphase : × 2 chromatides.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-52cdccef08"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0028",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "fuseau mitotique",
+   "kinétochore",
+   "anaphase"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pendant une mitose, à quoi servent les microtubules du fuseau fixés aux kinétochores ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À reconstruire l'enveloppe nucléaire en télophase",
+   "À déplacer les chromatides sœurs vers les deux pôles",
+   "À répliquer l'ADN avant la division",
+   "À étrangler la cellule en deux en fin de division"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les microtubules du fuseau s'attachent aux kinétochores des centromères.",
+   "En anaphase, ils raccourcissent et tirent chaque chromatide vers un pôle.",
+   "Rôle : la répartition (ségrégation) des chromatides."
+  ],
+  "pourquoi": {
+   "0": "L'enveloppe se reforme à partir de vésicules membranaires, sans rôle direct du fuseau.",
+   "2": "La réplication a lieu en phase S, par l'ADN polymérase.",
+   "3": "Le sillon de division est formé par un anneau d'actine et de myosine, pas par le fuseau."
+  },
+  "methode_flash": "Fuseau = tri des chromosomes ; anneau d'actine = coupure de la cellule.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2f3173ceaa"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0029",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cytodiérèse",
+   "cellule animale"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez une cellule animale, l'étranglement qui sépare les deux cellules filles à la fin de la mitose est dû à :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un anneau contractile d'actine et de myosine",
+   "la construction d'une nouvelle paroi au centre",
+   "la reformation de l'enveloppe nucléaire",
+   "le raccourcissement des microtubules du fuseau"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La cytodiérèse suit la télophase.",
+   "Chez l'animal, un anneau d'actine et de myosine se contracte sous la membrane et l'étrangle.",
+   "Réponse : anneau contractile d'actine et de myosine."
+  ],
+  "pourquoi": {
+   "1": "La paroi qui se construit au centre, c'est la cytodiérèse des cellules végétales.",
+   "2": "L'enveloppe nucléaire entoure le noyau, elle ne sépare pas les cellules.",
+   "3": "Le fuseau sépare les chromatides, il ne coupe pas le cytoplasme."
+  },
+  "methode_flash": "Animal : étranglement (actine) ; végétal : paroi construite du centre vers l'extérieur.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2f3173ceaa"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0030",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "étapes de la mitose"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Voici quatre événements d'une mitose : P = séparation des chromatides sœurs ; Q = disparition de l'enveloppe nucléaire ; R = reformation des enveloppes nucléaires ; S = alignement des chromosomes à l'équateur. Dans quel ordre se produisent-ils ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Q, P, S, R",
+   "Q, S, R, P",
+   "S, Q, P, R",
+   "Q, S, P, R"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Prophase / prométaphase : l'enveloppe nucléaire disparaît (Q).",
+   "Métaphase : alignement (S) ; anaphase : séparation (P) ; télophase : nouvelles enveloppes (R).",
+   "Ordre : Q, S, P, R."
+  ],
+  "pourquoi": {
+   "0": "Les chromatides se séparent après l'alignement (anaphase après métaphase).",
+   "1": "Les enveloppes se reforment en télophase, après la séparation des chromatides.",
+   "2": "L'enveloppe doit disparaître avant que le fuseau puisse aligner les chromosomes."
+  },
+  "methode_flash": "Pro-Méta-Ana-Télo : disparaît, aligne, sépare, reforme.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2f3173ceaa"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0031",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "phase S",
+   "chromatides",
+   "G1 et G2"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Chez le pois, 2n = 14. Qu'est-ce qui distingue une cellule de racine en phase G2 de la même cellule en phase G1 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle a 28 chromosomes au lieu de 14",
+   "Ses 7 paires d'homologues se sont appariées",
+   "Chacun de ses 14 chromosomes a maintenant deux chromatides",
+   "Rien : l'ADN n'est copié qu'au début de la mitose"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Entre G1 et G2 se place la phase S : chaque molécule d'ADN est copiée.",
+   "Les deux copies restent unies par le centromère : il y a toujours 14 chromosomes, mais chacun a 2 chromatides.",
+   "Réponse : 14 chromosomes, désormais à deux chromatides."
+  ],
+  "pourquoi": {
+   "0": "Confond chromosomes et chromatides : les copies restent attachées, il y a 28 chromatides mais 14 chromosomes.",
+   "1": "L'appariement des homologues n'a lieu qu'en prophase I de méiose, jamais dans une cellule de racine.",
+   "3": "La réplication a lieu en phase S, avant G2 ; la mitose ne copie pas l'ADN."
+  },
+  "methode_flash": "Phase S : le nombre de chromatides double, pas celui des chromosomes.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-586e03ccba"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0032",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "formule chromosomique",
+   "polyploïdie"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une cellule végétale a pour formule 3n = 24. Combien de types de chromosomes contient-elle, et en combien d'exemplaires chacun ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "24 types, chacun en 1 exemplaire",
+   "8 types, chacun en 3 exemplaires",
+   "12 types, chacun en 2 exemplaires",
+   "3 types, chacun en 8 exemplaires"
+  ],
+  "bonne": 1,
+  "correction": [
+   "n = nombre de types différents ; le chiffre devant n = nombre d'exemplaires.",
+   "3n = 24 → n = 24 / 3 = 8.",
+   "8 types, chacun présent 3 fois."
+  ],
+  "pourquoi": {
+   "0": "24 est le nombre total de chromosomes, pas le nombre de types.",
+   "2": "Tu as raisonné comme pour une cellule diploïde ; ici il y a trois jeux.",
+   "3": "Tu as inversé : 3n signifie 3 exemplaires de chaque type."
+  },
+  "methode_flash": "xn = total → n = total / x.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-586e03ccba"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0033",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "formule chromosomique",
+   "chromatides",
+   "phase G2"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Chez le cheval, 2n = 64. Combien de chromatides contient une cellule de peau en phase G2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "32",
+   "64",
+   "128",
+   "256"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Cellule de peau : diploïde, 64 chromosomes.",
+   "En G2, chaque chromosome a deux chromatides.",
+   "64 × 2 = 128 chromatides."
+  ],
+  "pourquoi": {
+   "0": "32 est n, le nombre de paires.",
+   "1": "64 est le nombre de chromosomes ; en G2, chacun a deux chromatides.",
+   "3": "Tu as doublé deux fois : la réplication ne se fait qu'une fois."
+  },
+  "methode_flash": "Après la phase S : chromatides = 2 × chromosomes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-586e03ccba"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0034",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "formule chromosomique",
+   "polyploïdie",
+   "triploïdie",
+   "méiose"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une plante cultivée possède, dans chacune de ses cellules, trois exemplaires de chacun de ses 11 types de chromosomes. Elle ne forme presque pas de graines. Quelle explication est la plus juste ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En méiose, ses trios d'homologues ne peuvent pas se répartir également",
+   "Ses cellules ne peuvent pas répliquer leur ADN",
+   "Elle est haploïde : n = 33 ne peut pas être divisé par deux",
+   "Elle n'a que 11 types de chromosomes, trop peu pour former un gamète"
+  ],
+  "bonne": 0,
+  "correction": [
+   "3 exemplaires de 11 types : la formule est 3n = 33 (plante triploïde).",
+   "En méiose, chaque trio d'homologues se répartit au hasard en 2 + 1 : les gamètes reçoivent des nombres de chromosomes déséquilibrés.",
+   "Ces gamètes ne sont presque jamais viables : la plante est stérile, comme le bananier cultivé. Réponse : la répartition inégale en méiose."
+  ],
+  "pourquoi": {
+   "1": "La réplication ne dépend pas du nombre d'exemplaires : la plante pousse, ses cellules font des mitoses.",
+   "2": "33 chromosomes de 11 types en 3 exemplaires : ce n'est pas un lot haploïde, c'est 3n.",
+   "3": "Le nombre de types (n = 11) n'empêche rien : beaucoup d'espèces fertiles en ont moins."
+  },
+  "methode_flash": "Nombre impair de lots (3n) : méiose déséquilibrée, gamètes non viables.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f09d74f031"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b3-0035",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "formule chromosomique",
+   "polyploïdie",
+   "chromatides"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une cellule tétraploïde a pour formule 4n = 12. Elle vient de répliquer son ADN (phase G2). Combien possède-t-elle de types de chromosomes, et combien de chromatides au total ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4 types ; 12 chromatides",
+   "3 types ; 12 chromatides",
+   "12 types ; 24 chromatides",
+   "3 types ; 24 chromatides"
+  ],
+  "bonne": 3,
+  "correction": [
+   "4n = 12 : n = 12 ÷ 4 = 3 types de chromosomes, chacun en 4 exemplaires.",
+   "La cellule a 12 chromosomes ; après la phase S, chacun a 2 chromatides : 12 × 2 = 24.",
+   "Réponse : 3 types ; 24 chromatides."
+  ],
+  "pourquoi": {
+   "0": "Le 4 de 4n donne le nombre d'exemplaires, pas le nombre de types.",
+   "1": "Oublie la phase S : en G2, chaque chromosome a deux chromatides.",
+   "2": "12 est le nombre de chromosomes, pas de types : chaque type est présent 4 fois."
+  },
+  "methode_flash": "Formule kn = N : n types, k exemplaires ; les chromatides ne changent pas la formule.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f09d74f031"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0036",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "formule chromosomique",
+   "haploïdie",
+   "mitose"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Chez l'abeille, la reine a 2n = 32 ; les mâles se développent à partir d'ovules non fécondés. Quelle est la formule chromosomique d'une cellule musculaire d'un mâle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2n = 32",
+   "n = 16",
+   "2n = 16",
+   "n = 32"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La reine (2n = 32) produit des ovules à n = 16.",
+   "Le mâle vient d'un ovule non fécondé, puis ses cellules se multiplient par mitose (sans changer le nombre).",
+   "Toutes ses cellules sont haploïdes : n = 16."
+  ],
+  "pourquoi": {
+   "0": "Un ovule non fécondé n'a reçu qu'un jeu de chromosomes : le mâle est haploïde.",
+   "2": "2n = 16 voudrait dire 8 types en deux exemplaires ; le mâle a 16 types en un seul exemplaire.",
+   "3": "32 est le nombre total de la reine ; son ovule n'en reçoit que la moitié."
+  },
+  "methode_flash": "La mitose conserve la ploïdie, même haploïde.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f09d74f031"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0037",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "fuseau de division",
+   "microtubules",
+   "colchicine",
+   "métaphase"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une culture de cellules qui se divisent, 4 % des cellules sont en métaphase. On ajoute un poison qui empêche la formation des microtubules. Comment évolue ce pourcentage dans les heures qui suivent ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il augmente : les cellules entrent en mitose mais ne peuvent plus séparer leurs chromatides",
+   "Il tombe à 0 : sans microtubules, les chromosomes ne se condensent plus",
+   "Il reste à 4 % : le poison n'agit que sur les cellules en interphase",
+   "Il diminue : les cellules restent bloquées en phase S"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Sans microtubules, pas de fuseau : les chromatides ne peuvent pas être tirées vers les pôles.",
+   "Les cellules continuent d'entrer en mitose, mais s'arrêtent au stade de la métaphase et s'y accumulent.",
+   "Réponse : le pourcentage de cellules en métaphase augmente."
+  ],
+  "pourquoi": {
+   "1": "La condensation des chromosomes ne dépend pas des microtubules : ils se condensent, puis la cellule se bloque.",
+   "2": "Le fuseau n'existe que pendant la division : c'est là que le poison agit.",
+   "3": "La phase S n'a pas besoin de microtubules : les cellules la traversent normalement."
+  },
+  "methode_flash": "Pas de fuseau = blocage en métaphase.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-aeae345a68"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0038",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "colchicine",
+   "fuseau mitotique",
+   "anaphase"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi la colchicine, qui empêche la formation des microtubules, bloque-t-elle la mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle empêche la condensation des chromosomes",
+   "Elle empêche la réplication de l'ADN en phase S",
+   "Les chromatides sœurs ne sont plus tirées vers les pôles",
+   "Elle détruit l'enveloppe nucléaire"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les microtubules forment le fuseau.",
+   "Sans fuseau, rien ne déplace les chromatides vers les pôles.",
+   "La cellule ne peut pas passer en anaphase."
+  ],
+  "pourquoi": {
+   "0": "Les chromosomes se condensent normalement ; c'est même pour ça qu'on l'utilise pour les caryotypes.",
+   "1": "La réplication se fait en phase S sans microtubules ; les cellules bloquées ont déjà répliqué leur ADN.",
+   "3": "L'enveloppe disparaît normalement en prophase ; la colchicine ne vise que les microtubules."
+  },
+  "methode_flash": "Pas de fuseau, pas d'anaphase.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aeae345a68"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0039",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "colchicine",
+   "polyploïdie",
+   "formule chromosomique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une cellule végétale 2n = 20 est traitée par la colchicine pendant sa mitose : ses chromatides se séparent sans être réparties, puis un seul noyau se reforme et la cellule ne se coupe pas. Quelle est sa nouvelle formule ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2n = 20",
+   "2n = 40",
+   "4n = 20",
+   "4n = 40"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Avant : n = 10, 2 jeux, 20 chromosomes (répliqués en 2 chromatides).",
+   "Les 40 chromatides deviennent 40 chromosomes, tous dans le même noyau.",
+   "4 jeux de 10 : 4n = 40 (cellule tétraploïde)."
+  ],
+  "pourquoi": {
+   "0": "La cellule garde dans un seul noyau les chromatides de deux cellules : le nombre de chromosomes double.",
+   "1": "Le nombre de types (n = 10) ne change pas : 40 chromosomes, ce sont 4 jeux.",
+   "2": "4n signifie 4 jeux de n = 10 : 40 chromosomes, pas 20."
+  },
+  "methode_flash": "Chromatides séparées sans cytodiérèse → doublement du nombre de jeux.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aeae345a68"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0040",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "globule polaire",
+   "chromatides"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Chez la souris, 2n = 40. Juste avant l'ovulation, l'ovocyte II et le premier globule polaire viennent de se séparer. Combien de chromatides contiennent-ils à eux deux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "40",
+   "80",
+   "120",
+   "160"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La division I sépare les homologues : chaque cellule reçoit 20 chromosomes, chacun à 2 chromatides.",
+   "Ovocyte II : 20 × 2 = 40 chromatides ; premier globule polaire : 40 aussi.",
+   "Total : 80, autant que l'ovocyte I avant sa division (40 × 2). Réponse : 80."
+  ],
+  "pourquoi": {
+   "0": "Compte 20 chromatides par cellule : après la division I, les chromosomes ont encore 2 chromatides.",
+   "2": "Croit que l'ovocyte II garde 40 chromosomes à 2 chromatides : la division I partage les chromosomes en deux lots égaux.",
+   "3": "Donne 80 chromatides à chaque cellule : c'est le contenu de l'ovocyte I tout entier."
+  },
+  "methode_flash": "Une division partage les chromatides : la somme des filles égale la mère.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8081424223"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0041",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "globules polaires",
+   "chromatides"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Juste après la fécondation, l'ovocyte II humain achève sa méiose et expulse le second globule polaire. Ce globule polaire contient :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "46 chromosomes à deux chromatides",
+   "23 chromosomes à une chromatide",
+   "46 chromosomes à une chromatide",
+   "23 chromosomes à deux chromatides"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Ovocyte II : 23 chromosomes à deux chromatides.",
+   "Division II : les chromatides sœurs se séparent ; chaque cellule en reçoit 23.",
+   "Second globule polaire : 23 chromosomes à une chromatide."
+  ],
+  "pourquoi": {
+   "0": "C'est le contenu de l'ovocyte I avant la méiose.",
+   "2": "Le globule polaire ne reçoit que la moitié des chromatides de l'ovocyte II.",
+   "3": "C'est le contenu du premier globule polaire ; la division II sépare les chromatides."
+  },
+  "methode_flash": "Division II = séparation des chromatides, comme une mitose d'une cellule haploïde.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8081424223"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0042",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "quantité d'ADN",
+   "chromatides"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Parmi ces cellules humaines, laquelle contient le plus de molécules d'ADN nucléaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un premier globule polaire",
+   "Une ovogonie en phase G1",
+   "Un ovocyte II en métaphase II",
+   "Un ovocyte I en prophase I"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une molécule d'ADN par chromatide.",
+   "Ovocyte I en prophase I : 46 × 2 = 92 ; les trois autres : 46.",
+   "Le plus riche : l'ovocyte I."
+  ],
+  "pourquoi": {
+   "0": "23 chromosomes à 2 chromatides : 46 molécules, deux fois moins que l'ovocyte I.",
+   "1": "46 chromosomes à 1 chromatide : 46 molécules.",
+   "2": "23 chromosomes à 2 chromatides : 46 molécules."
+  },
+  "methode_flash": "Compte les chromatides, pas les chromosomes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8081424223"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0043",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "anaphase I",
+   "chromosomes homologues"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Lequel de ces événements ne se produit qu'au cours de la première division de la méiose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La condensation des chromosomes",
+   "La disparition de l'enveloppe nucléaire",
+   "La séparation des deux homologues d'une paire",
+   "La séparation des deux chromatides sœurs"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La condensation des chromosomes et la disparition de l'enveloppe ont lieu au début de toute division.",
+   "La séparation des chromatides sœurs a lieu en mitose et en division II.",
+   "Seule l'anaphase I sépare les homologues. Réponse : le départ des homologues vers des pôles opposés."
+  ],
+  "pourquoi": {
+   "0": "Les chromosomes se condensent au début de chaque division, mitose comprise.",
+   "1": "L'enveloppe nucléaire disparaît aussi en mitose (et en général en division II).",
+   "3": "Les chromatides sœurs se séparent en anaphase de mitose et en anaphase II, pas en anaphase I."
+  },
+  "methode_flash": "Homologues séparés : division I seulement.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1cfb669cdf"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b3-0044",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "anaphase I",
+   "chromatides",
+   "méiose"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une cellule en anaphase, chaque chromosome qui migre vers un pôle possède encore deux chromatides. La cellule est en :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "anaphase I de méiose",
+   "télophase II de méiose",
+   "anaphase de mitose",
+   "anaphase II de méiose"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Si chaque chromosome qui migre a 2 chromatides, les chromatides sœurs sont restées unies.",
+   "Ce sont donc les homologues qui se séparent.",
+   "C'est l'anaphase I."
+  ],
+  "pourquoi": {
+   "1": "En télophase, les chromosomes ne migrent plus ; et après la division II ils n'ont qu'une chromatide.",
+   "2": "En mitose, ce sont des chromatides isolées qui migrent.",
+   "3": "En anaphase II, les chromatides sœurs se séparent : chaque chromosome qui migre n'en a qu'une."
+  },
+  "methode_flash": "Migration de chromosomes doubles = anaphase I.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1cfb669cdf"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0045",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "anaphase I",
+   "anaphase II",
+   "mitose",
+   "chromatides"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Quelles affirmations sont exactes ?<br>I. En anaphase I, chaque chromosome migre avec ses deux chromatides.<br>II. En anaphase de mitose, les deux homologues d'une paire partent vers des pôles opposés.<br>III. En anaphase II, chaque pôle reçoit n chromosomes à une chromatide.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I, II et III",
+   "I et III seulement",
+   "I et II seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai, l'anaphase I sépare les homologues sans séparer les chromatides.",
+   "II : faux, en mitose chaque pôle reçoit 2n chromosomes, dont les deux homologues de chaque paire.",
+   "III : vrai. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "III est vraie aussi : la division II répartit n chromatides isolées vers chaque pôle.",
+   "1": "II est fausse : la mitose ne sépare pas les homologues.",
+   "3": "II est fausse : en mitose, chaque pôle reçoit un exemplaire de chaque chromatide, donc les deux homologues."
+  },
+  "methode_flash": "Mitose : chaque pôle garde 2n ; division I : n à 2 chromatides ; division II : n à 1 chromatide.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1cfb669cdf"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0046",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "anaphase",
+   "mitose",
+   "méiose",
+   "chromatides sœurs"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Chez une espèce où 2n = 12, combien de chromosomes compte-t-on dans une cellule en anaphase de mitose, puis dans une cellule en anaphase II ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "24, puis 12",
+   "12, puis 6",
+   "24, puis 24",
+   "12, puis 12"
+  ],
+  "bonne": 0,
+  "correction": [
+   "En anaphase, les chromatides sœurs se séparent : chacune devient un chromosome, et leur nombre double dans la cellule.",
+   "Mitose : 12 chromosomes à 2 chromatides donnent 24 chromosomes à 1 chromatide.",
+   "Anaphase II : la cellule n'a plus que 6 chromosomes à 2 chromatides, ce qui en donne 12. Réponse : 24, puis 12."
+  ],
+  "pourquoi": {
+   "1": "Compte les chromosomes avant la séparation des chromatides (comme en métaphase).",
+   "2": "Oublie que la division I a déjà réduit la cellule à 6 chromosomes.",
+   "3": "En mitose, ne compte pas les chromatides séparées comme des chromosomes."
+  },
+  "methode_flash": "En anaphase, chaque chromatide séparée compte comme un chromosome.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1c64215c55"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0047",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "méiose II",
+   "centromère"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel événement est commun à la mitose et à la deuxième division de la méiose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'appariement des chromosomes homologues",
+   "La division des centromères, qui libère les chromatides sœurs",
+   "Les crossing-over entre chromatides",
+   "La réduction de moitié du nombre de jeux de chromosomes"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Mitose et division II sont des divisions équationnelles.",
+   "Dans les deux, les centromères se divisent et les chromatides sœurs partent vers des pôles opposés.",
+   "Point commun : la séparation des chromatides sœurs."
+  ],
+  "pourquoi": {
+   "0": "L'appariement ne se fait qu'en prophase I.",
+   "2": "Les crossing-over ont lieu en prophase I.",
+   "3": "La réduction a lieu en division I ; la division II et la mitose conservent la ploïdie."
+  },
+  "methode_flash": "Division II = mitose d'une cellule haploïde.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c64215c55"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0048",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "anaphase",
+   "chromatides sœurs",
+   "non-disjonction"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Chez une espèce où 2n = 4, une cellule se divise par mitose. En anaphase, les deux chromatides sœurs d'un des chromosomes se séparent bien, mais partent toutes deux vers le même pôle ; le reste se passe normalement. Que contiennent les deux cellules filles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4 chromosomes chacune, comme d'habitude",
+   "2 chromosomes chacune",
+   "8 chromosomes dans l'une, aucun dans l'autre",
+   "5 chromosomes dans l'une, 3 dans l'autre"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Normalement, chaque pôle reçoit une chromatide de chacun des 4 chromosomes : 4 et 4.",
+   "Ici, un chromosome envoie ses deux chromatides du même côté : un pôle en reçoit 4 + 1 = 5, l'autre 4 − 1 = 3.",
+   "Réponse : 5 chromosomes dans une cellule, 3 dans l'autre."
+  ],
+  "pourquoi": {
+   "0": "Le pôle qui reçoit les deux chromatides gagne un chromosome, l'autre en perd un.",
+   "1": "2 chromosomes, ce serait une division réductionnelle : la mitose ne réduit pas le nombre.",
+   "2": "Un seul chromosome est en cause, pas tous."
+  },
+  "methode_flash": "Non-disjonction : un pôle gagne ce que l'autre perd.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1c64215c55"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0049",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "formule chromosomique",
+   "polyploïdie",
+   "mitose"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une cellule tétraploïde (4n) est en métaphase de mitose. Lequel de ces nombres de chromosomes peut-on compter sur sa plaque équatoriale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30",
+   "34",
+   "36",
+   "38"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une cellule 4n possède 4 exemplaires de chacun de ses n types de chromosomes.",
+   "Son nombre de chromosomes vaut 4 × n : c'est un multiple de 4.",
+   "30, 34 et 38 ne sont pas divisibles par 4 ; 36 = 4 × 9. Réponse : 36."
+  ],
+  "pourquoi": {
+   "0": "30 est pair, mais 30 ÷ 4 = 7,5 : il ne peut pas y avoir un demi-type de chromosome.",
+   "1": "34 ÷ 4 = 8,5 : impossible pour une cellule 4n.",
+   "3": "38 ÷ 4 = 9,5 : impossible pour une cellule 4n."
+  },
+  "methode_flash": "Pour une cellule kn, le nombre de chromosomes est un multiple de k.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-fb7baa0428"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0050",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "haploïdie"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une cellule haploïde peut-elle se diviser par mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Non, une cellule haploïde ne peut se diviser que par méiose",
+   "Oui, la mitose conserve le nombre de chromosomes, quelle que soit la ploïdie",
+   "Oui, mais elle donne des cellules diploïdes",
+   "Non, la mitose exige des paires de chromosomes homologues"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La mitose sépare les chromatides sœurs de chaque chromosome.",
+   "Elle fonctionne donc avec n'importe quel nombre de chromosomes.",
+   "Exemples : mâles d'abeille, nombreux champignons et algues haploïdes."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : une cellule haploïde ne peut pas faire de méiose (pas de paires à séparer).",
+   "2": "La mitose produit des cellules identiques à la cellule mère : haploïdes.",
+   "3": "La mitose sépare les chromatides sœurs, pas les homologues : elle n'a pas besoin de paires."
+  },
+  "methode_flash": "Mitose : toute ploïdie ; méiose : seulement si les homologues existent.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fb7baa0428"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0051",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "formule chromosomique",
+   "ploïdie"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Laquelle de ces formules chromosomiques ne peut pas décrire une cellule sans anomalie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4n = 28",
+   "n = 7",
+   "3n = 21",
+   "2n = 15"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Dans xn = N, il faut que n = N / x soit entier.",
+   "2n = 15 donnerait n = 7,5 : impossible.",
+   "Réponse : 2n = 15."
+  ],
+  "pourquoi": {
+   "0": "28 / 4 = 7 : n = 7, c'est possible.",
+   "1": "Un lot haploïde peut avoir un nombre impair de chromosomes.",
+   "2": "21 / 3 = 7 : n = 7, c'est possible."
+  },
+  "methode_flash": "Dans kn = N, n = N / k doit être entier : 2n est donc toujours pair.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fb7baa0428"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0052",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "division II",
+   "chromatides",
+   "quantité d'ADN"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un spermatocyte II humain et une spermatide humaine ont tous deux 23 chromosomes. Qu'est-ce qui les distingue ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le spermatocyte II a deux fois plus d'ADN (deux chromatides)",
+   "La spermatide a deux fois moins de chromosomes que lui",
+   "Le spermatocyte II est encore diploïde",
+   "Rien, à part leur forme : ils ont la même quantité d'ADN"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le spermatocyte II sort de la division I : 23 chromosomes à 2 chromatides.",
+   "La division II sépare les chromatides : la spermatide reçoit 23 chromosomes à 1 chromatide.",
+   "Même nombre de chromosomes, deux fois moins d'ADN dans la spermatide. Réponse : le spermatocyte II a deux fois plus d'ADN."
+  ],
+  "pourquoi": {
+   "1": "L'énoncé le dit : tous deux ont 23 chromosomes ; la division II ne change pas ce nombre.",
+   "2": "Après la division I, il n'y a plus de paires d'homologues : le spermatocyte II est haploïde.",
+   "3": "La division II partage l'ADN : la spermatide en a deux fois moins."
+  },
+  "methode_flash": "Division II : même nombre de chromosomes, ADN divisé par deux.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-79bc929a1b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b3-0053",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "diploïdie",
+   "chromatides"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Laquelle de ces cellules de la lignée germinale masculine est diploïde, avec des chromosomes à une seule chromatide ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une spermatogonie en phase G1",
+   "Un spermatocyte I",
+   "Un spermatocyte II",
+   "Une spermatide"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Seules les spermatogonies et les spermatocytes I sont diploïdes.",
+   "Le spermatocyte I entre en méiose après la phase S : 2 chromatides.",
+   "Diploïde à 1 chromatide : spermatogonie en G1."
+  ],
+  "pourquoi": {
+   "1": "Le spermatocyte I a répliqué son ADN : chromosomes à deux chromatides.",
+   "2": "Le spermatocyte II est haploïde.",
+   "3": "La spermatide est haploïde."
+  },
+  "methode_flash": "Avant la phase S : 1 chromatide.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-79bc929a1b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0054",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "quantité d'ADN",
+   "haploïdie"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Chez le taureau, 2n = 60. Combien de molécules d'ADN nucléaire contient une spermatide ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15",
+   "30",
+   "60",
+   "120"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La spermatide est haploïde : n = 30 chromosomes.",
+   "Chaque chromosome n'a qu'une chromatide.",
+   "30 molécules d'ADN nucléaire."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé deux fois le nombre de chromosomes ; la division II sépare les chromatides, pas les chromosomes.",
+   "2": "60 serait une cellule diploïde à 1 chromatide, ou une cellule haploïde à 2 chromatides.",
+   "3": "120 correspond au spermatocyte I (60 chromosomes à 2 chromatides)."
+  },
+  "methode_flash": "Gamète : n chromosomes = n molécules d'ADN.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-79bc929a1b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0055",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "gamètes",
+   "chromosomes sexuels",
+   "déterminisme du sexe"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Chez l'humain, lequel des deux gamètes détermine le sexe génétique de l'enfant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'ovule, car il apporte toujours un chromosome X",
+   "Le spermatozoïde, car lui seul peut apporter un X ou un Y",
+   "Les deux à égalité, car chacun peut apporter un X ou un Y",
+   "Aucun : le sexe se décide après la fécondation, par les hormones de la mère"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La femme est XX : tous ses ovules portent un X.",
+   "L'homme est XY : la moitié de ses spermatozoïdes porte un X, l'autre moitié un Y.",
+   "Ovule X + spermatozoïde X → fille XX ; + spermatozoïde Y → garçon XY. Réponse : le spermatozoïde."
+  ],
+  "pourquoi": {
+   "0": "L'ovule apporte toujours le même chromosome (X) : il ne fait pas la différence.",
+   "2": "Une femme XX ne peut pas produire d'ovule porteur d'un Y.",
+   "3": "Le sexe génétique (XX ou XY) est fixé dès la fécondation, par le chromosome du spermatozoïde."
+  },
+  "methode_flash": "Le père apporte X ou Y : c'est lui qui fixe le sexe génétique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c2d3ae12e9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0056",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "gamètes",
+   "chromosomes sexuels",
+   "méiose"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle proportion des spermatozoïdes produits par un homme porte un chromosome Y ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25 %",
+   "50 %",
+   "75 %",
+   "100 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'homme est XY : X et Y se comportent comme une paire.",
+   "En division I, X part d'un côté, Y de l'autre.",
+   "Moitié X, moitié Y : 50 %."
+  ],
+  "pourquoi": {
+   "0": "Chaque méiose donne 2 cellules avec X et 2 avec Y : la moitié, pas le quart.",
+   "2": "X et Y se séparent en division I : autant de gamètes X que de gamètes Y.",
+   "3": "Les spermatozoïdes portent soit X, soit Y."
+  },
+  "methode_flash": "XY → gamètes X et Y à parts égales.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c2d3ae12e9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0057",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "gamètes",
+   "spermatozoïde",
+   "haploïdie"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Quelles affirmations sur un spermatozoïde humain sont exactes ?<br>I. Il contient 23 molécules d'ADN dans son noyau.<br>II. Il contient des mitochondries.<br>III. Il contient une paire de chromosomes sexuels.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "II et III seulement",
+   "I seulement",
+   "I et II seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : vrai, 23 chromosomes à une chromatide.",
+   "II : vrai, les mitochondries de la pièce intermédiaire fournissent l'énergie du flagelle.",
+   "III : faux, un seul chromosome sexuel. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "III est fausse : un gamète n'a pas de paires de chromosomes.",
+   "1": "III est fausse : il a un seul chromosome sexuel, X ou Y.",
+   "2": "II est vraie : la pièce intermédiaire contient des mitochondries."
+  },
+  "methode_flash": "Gamète : 1 chromosome de chaque paire, sexuels compris.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c2d3ae12e9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0058",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "croissance exponentielle",
+   "puissances de 2"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une levure se divise toutes les 90 minutes. Partant d'une seule cellule, combien de cellules obtient-on après 6 heures, si toutes se divisent ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "8",
+   "16",
+   "32"
+  ],
+  "bonne": 2,
+  "correction": [
+   "6 h = 360 min ; 360 / 90 = 4 cycles.",
+   "Chaque cycle double le nombre de cellules.",
+   "2⁴ = 16 cellules."
+  ],
+  "pourquoi": {
+   "0": "4 est le nombre de cycles, pas le nombre de cellules.",
+   "1": "Tu as compté 3 cycles ; 6 h = 360 min = 4 × 90 min.",
+   "3": "Tu as compté 5 cycles ; il y en a 4 en 6 heures."
+  },
+  "methode_flash": "N = N₀ × 2^(nombre de cycles).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c62d81d55f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0059",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "croissance exponentielle",
+   "puissances de 2"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une culture passe de 500 à 4 000 cellules en 30 heures, toutes les cellules se divisant. Quelle est la durée d'un cycle cellulaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,75 h",
+   "7,5 h",
+   "10 h",
+   "15 h"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Facteur : 4 000 / 500 = 8 = 2³ : 3 cycles.",
+   "Durée d'un cycle : 30 h / 3 = 10 h."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 30 h par 8 ; 8 est le facteur de multiplication, il correspond à 3 doublements.",
+   "1": "Tu as compté 4 doublements ; 500 → 1 000 → 2 000 → 4 000 n'en fait que 3.",
+   "3": "Tu as compté 2 doublements ; il en faut 3 pour multiplier par 8."
+  },
+  "methode_flash": "Facteur → puissance de 2 → nombre de cycles.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c62d81d55f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0060",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "durée des phases",
+   "mitose"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans une culture où le cycle dure 20 heures, on observe 400 cellules prises au hasard : 40 sont en mitose. On admet que la part de cellules dans une phase est proportionnelle à sa durée. Combien de temps dure la mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 h",
+   "2 h",
+   "4 h",
+   "10 h"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Proportion de cellules en mitose : 40 / 400 = 0,1.",
+   "Durée de la mitose : 0,1 × 20 h = 2 h."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 20 × 40 / 800 ; la proportion est 40 / 400 = 1/10.",
+   "2": "Tu as doublé le résultat ; 1/10 de 20 h donne 2 h.",
+   "3": "Tu as pris 10 % pour 10 h ; il faut appliquer 10 % à 20 h."
+  },
+  "methode_flash": "Durée d'une phase = (part des cellules) × durée du cycle.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c62d81d55f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0061",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "chromatides sœurs",
+   "chromosomes homologues",
+   "phase G2",
+   "molécules d'ADN"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez le chien, 2n = 78. On extrait tout l'ADN du noyau d'une cellule en phase G2. Combien de molécules d'ADN obtient-on, et combien de séquences différentes (on néglige les mutations) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "78 molécules ; 78 séquences différentes",
+   "156 molécules ; 156 séquences différentes",
+   "156 molécules ; 78 séquences différentes",
+   "78 molécules ; 39 séquences différentes"
+  ],
+  "bonne": 2,
+  "correction": [
+   "En G2, chacun des 78 chromosomes a 2 chromatides : 78 × 2 = 156 molécules d'ADN.",
+   "Les deux chromatides d'un chromosome sont des copies : elles ont la même séquence.",
+   "Les deux homologues d'une paire portent des allèles différents : leurs séquences diffèrent. Réponse : 156 molécules ; 78 séquences différentes."
+  ],
+  "pourquoi": {
+   "0": "Oublie la phase S : en G2, chaque chromosome a deux molécules d'ADN.",
+   "1": "Les chromatides sœurs sont des copies : elles ont la même séquence, deux à deux.",
+   "3": "Croit que les deux homologues ont la même séquence : l'un vient du père, l'autre de la mère."
+  },
+  "methode_flash": "Chromatides sœurs identiques ; homologues seulement semblables.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-39b4448c46"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0062",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "télophase"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Que se passe-t-il pendant la télophase d'une mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une enveloppe nucléaire se reforme à chaque pôle",
+   "Les chromatides sœurs se séparent",
+   "Les chromosomes se répliquent",
+   "Les chromosomes s'alignent sur la plaque équatoriale"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Prophase : condensation ; métaphase : alignement ; anaphase : séparation.",
+   "Télophase : les chromosomes se décondensent et une enveloppe se reforme à chaque pôle.",
+   "Elle est en général suivie de la cytodiérèse."
+  ],
+  "pourquoi": {
+   "1": "C'est l'anaphase.",
+   "2": "La réplication a lieu en phase S, avant la mitose.",
+   "3": "C'est la métaphase."
+  },
+  "methode_flash": "Télophase = prophase à l'envers.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-39b4448c46"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0063",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "prophase",
+   "chromatides"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Quelles affirmations sur une cellule humaine en prophase de mitose sont exactes ?<br>I. Elle contient 46 chromosomes à deux chromatides.<br>II. Ses chromosomes homologues s'apparient.<br>III. Son ADN se condense.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai, la phase S est passée.",
+   "II : faux, pas d'appariement en mitose.",
+   "III : vrai. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "III est vraie aussi : la condensation est l'événement principal de la prophase.",
+   "1": "II est fausse : l'appariement est propre à la prophase I de méiose.",
+   "3": "II est fausse : en mitose, les homologues restent indépendants."
+  },
+  "methode_flash": "Appariement = méiose I uniquement.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-39b4448c46"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0064",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ploïdie",
+   "métaphase",
+   "mitose",
+   "méiose"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On observe une cellule en métaphase : 4 chromosomes à deux chromatides, tous de tailles différentes, alignés un par un sur l'équateur. Que peut-on affirmer avec certitude ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle est forcément en métaphase II de méiose",
+   "Elle est forcément en métaphase de mitose",
+   "L'espèce a forcément pour formule 2n = 4",
+   "Elle n'a qu'un exemplaire de chaque type de chromosome"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Tailles toutes différentes : aucun chromosome n'a son homologue dans la cellule, elle est haploïde (n = 4).",
+   "Ce peut être la métaphase II d'une espèce 2n = 8 ou la mitose d'une cellule haploïde : on ne peut pas trancher.",
+   "Seule certitude : un exemplaire de chaque type. Réponse : un seul exemplaire de chaque type de chromosome."
+  ],
+  "pourquoi": {
+   "0": "Possible, mais pas certain : une cellule haploïde peut aussi se diviser par mitose (mâle d'abeille, algues).",
+   "1": "Possible, mais pas certain : ce peut aussi être une métaphase II.",
+   "2": "Une cellule 2n = 4 aurait 2 paires de chromosomes de même taille."
+  },
+  "methode_flash": "Toutes tailles différentes = haploïde ; la phase reste à déterminer.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4ee6e44c9f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b3-0065",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose II",
+   "métaphase",
+   "ploïdie"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez une espèce où 2n = 10, une cellule en métaphase présente 5 chromosomes à deux chromatides, tous de formes différentes, alignés un par un. Cette cellule est en :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "métaphase de mitose",
+   "métaphase II",
+   "anaphase II",
+   "métaphase I"
+  ],
+  "bonne": 1,
+  "correction": [
+   "5 chromosomes tous différents : un seul exemplaire de chaque type, n = 5.",
+   "Ils ont deux chromatides et sont alignés : métaphase d'une division d'une cellule haploïde.",
+   "Dans une espèce 2n = 10, c'est la métaphase II."
+  ],
+  "pourquoi": {
+   "0": "Une mitose d'une cellule de cette espèce (2n = 10) aligne 10 chromosomes.",
+   "2": "En anaphase II, les chromatides sont séparées et migrent ; ici elles sont encore alignées et unies.",
+   "3": "En métaphase I, les 10 chromosomes sont appariés en 5 paires."
+  },
+  "methode_flash": "n chromosomes alignés seuls, à 2 chromatides → métaphase II.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4ee6e44c9f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0066",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "haploïdie",
+   "chromosomes homologues"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "En cultivant des grains de pollen, on obtient des plants de tomate haploïdes (n = 12). Ils fleurissent mais ne forment pas de graines. Quelle est la cause la plus probable ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Leurs chromosomes n'ont pas d'homologue pour s'apparier",
+   "Leurs cellules ne peuvent pas se diviser par mitose",
+   "Leurs cellules n'ont pas de phase S",
+   "Ils n'ont pas de chromosomes sexuels"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une cellule haploïde n'a qu'un exemplaire de chaque chromosome.",
+   "En prophase I, chaque chromosome doit s'apparier avec son homologue ; ici, il n'en a pas, et les chromosomes se répartissent au hasard.",
+   "Les gamètes formés sont déséquilibrés et non viables. Réponse : pas d'homologues pour s'apparier."
+  ],
+  "pourquoi": {
+   "1": "Le plant a poussé : ses cellules haploïdes se divisent bien par mitose.",
+   "2": "Toute cellule qui se divise réplique son ADN en phase S, quelle que soit sa ploïdie.",
+   "3": "La tomate n'a pas de chromosomes sexuels, et les plants diploïdes sont pourtant fertiles."
+  },
+  "methode_flash": "Méiose = homologues appariés : une cellule n ne peut pas la réussir.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4ee6e44c9f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b3-0067",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "crossing-over",
+   "brassage intrachromosomique",
+   "chromatides non sœurs"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le schéma montre une paire de chromosomes homologues au début de la prophase I : le chromosome 1 porte les allèles D1 et E1, le chromosome 2 les allèles D2 et E2. Un seul crossing-over se produit entre les locus des deux gènes. Quelles chromatides obtient-on à la fin de la prophase I ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='300' height='200' fill='#ffffff'/><line x1='90' y1='22' x2='90' y2='178' stroke='#2e6da4' stroke-width='9' stroke-linecap='round'/><rect x='84' y='54' width='12' height='6' fill='#ffffff'/><rect x='84' y='132' width='12' height='6' fill='#ffffff'/><line x1='110' y1='22' x2='110' y2='178' stroke='#2e6da4' stroke-width='9' stroke-linecap='round'/><rect x='104' y='54' width='12' height='6' fill='#ffffff'/><rect x='104' y='132' width='12' height='6' fill='#ffffff'/><line x1='190' y1='22' x2='190' y2='178' stroke='#c0504d' stroke-width='9' stroke-linecap='round'/><rect x='184' y='54' width='12' height='6' fill='#ffffff'/><rect x='184' y='132' width='12' height='6' fill='#ffffff'/><line x1='210' y1='22' x2='210' y2='178' stroke='#c0504d' stroke-width='9' stroke-linecap='round'/><rect x='204' y='54' width='12' height='6' fill='#ffffff'/><rect x='204' y='132' width='12' height='6' fill='#ffffff'/><text x='68.0' y='62.0' text-anchor='middle' font-size='14' fill='#2e6da4' font-weight='bold'>D1</text><text x='68.0' y='140.0' text-anchor='middle' font-size='14' fill='#2e6da4' font-weight='bold'>E1</text><text x='132.0' y='62.0' text-anchor='middle' font-size='14' fill='#2e6da4' font-weight='bold'>D1</text><text x='132.0' y='140.0' text-anchor='middle' font-size='14' fill='#2e6da4' font-weight='bold'>E1</text><text x='168.0' y='62.0' text-anchor='middle' font-size='14' fill='#c0504d' font-weight='bold'>D2</text><text x='168.0' y='140.0' text-anchor='middle' font-size='14' fill='#c0504d' font-weight='bold'>E2</text><text x='232.0' y='62.0' text-anchor='middle' font-size='14' fill='#c0504d' font-weight='bold'>D2</text><text x='232.0' y='140.0' text-anchor='middle' font-size='14' fill='#c0504d' font-weight='bold'>E2</text><circle cx='100' cy='96' r='6' fill='#ffffff' stroke='#222' stroke-width='1.5'/><circle cx='200' cy='96' r='6' fill='#ffffff' stroke='#222' stroke-width='1.5'/><text x='100.0' y='196.0' text-anchor='middle' font-size='12' fill='#555'>chromosome 1</text><text x='200.0' y='196.0' text-anchor='middle' font-size='12' fill='#555'>chromosome 2</text></svg>",
+   "alt": "Paire de chromosomes homologues en prophase I, chacun à deux chromatides. Le chromosome 1 (bleu) porte les allèles D1 (en haut) et E1 (en bas) sur ses deux chromatides ; le chromosome 2 (rouge) porte D2 et E2. Le centromère est entre les deux locus."
+  },
+  "texte_long": null,
+  "propositions": [
+   "D1E1, D1E1, D2E2, D2E2",
+   "D1E1, D1E2, D2E1, D2E2",
+   "D1E1, D1E2, D2E2, D2E2",
+   "D1E2, D1E2, D2E1, D2E1"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le crossing-over échange des segments entre deux chromatides non sœurs (une bleue, une rouge).",
+   "Échange du segment portant le gène E : une chromatide bleue devient D1E2, une rouge devient D2E1.",
+   "Les deux autres restent D1E1 et D2E2. Résultat : D1E1, D1E2, D2E1, D2E2."
+  ],
+  "pourquoi": {
+   "0": "C'est la situation sans crossing-over.",
+   "2": "Le crossing-over est un échange réciproque : si une chromatide bleue reçoit E2, la chromatide rouge partenaire reçoit E1.",
+   "3": "Un seul crossing-over n'implique que deux chromatides sur quatre : deux restent parentales."
+  },
+  "methode_flash": "Un crossing-over = 2 chromatides recombinées + 2 parentales.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7e7f88411c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0068",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "crossing-over",
+   "prophase I",
+   "brassage intrachromosomique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "À quel moment le crossing-over a-t-il lieu, et quelle en est la conséquence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En prophase I ; il crée des chromatides qui portent de nouvelles combinaisons d'allèles",
+   "En anaphase II ; il sépare les chromatides sœurs",
+   "En phase S ; il produit la copie de chaque chromosome",
+   "En prophase de mitose ; il rend les deux cellules filles différentes"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le crossing-over se produit en prophase I, quand les homologues sont appariés.",
+   "Deux chromatides non sœurs échangent des segments correspondants.",
+   "Les chromatides recombinées portent de nouvelles associations d'allèles. Réponse : en prophase I, nouvelles combinaisons d'allèles."
+  ],
+  "pourquoi": {
+   "1": "La séparation des chromatides sœurs est un autre événement, sans échange de segments.",
+   "2": "La copie des chromosomes est la réplication, en phase S : ce n'est pas un échange.",
+   "3": "En mitose, les homologues ne s'apparient pas : les cellules filles restent identiques."
+  },
+  "methode_flash": "Crossing-over : prophase I, chromatides non sœurs, nouvelles combinaisons d'allèles.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7e7f88411c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0069",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "translocation",
+   "anomalies chromosomiques",
+   "crossing-over"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un segment du chromosome 9 se retrouve attaché au chromosome 22, et inversement. Cet événement est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un crossing-over normal de la prophase I",
+   "une trisomie, anomalie du nombre de chromosomes",
+   "une mutation qui modifie le code génétique",
+   "une translocation, anomalie de structure des chromosomes"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les chromosomes 9 et 22 ne sont pas homologues.",
+   "Un échange de segments entre non-homologues est une translocation.",
+   "C'est une anomalie de structure (le nombre reste 46)."
+  ],
+  "pourquoi": {
+   "0": "Un crossing-over se fait entre homologues (même numéro), pas entre le 9 et le 22.",
+   "1": "Le nombre de chromosomes ne change pas : seule leur structure change.",
+   "2": "Le code génétique (correspondance codon-acide aminé) ne change jamais."
+  },
+  "methode_flash": "Échange entre homologues : crossing-over ; entre non-homologues : translocation.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7e7f88411c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0070",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "caryotype",
+   "cellules du sang",
+   "métaphase"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On veut établir le caryotype d'une personne à partir d'une prise de sang. Sur quelles cellules le réalise-t-on ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Sur les globules rouges, les plus nombreux",
+   "Sur les plaquettes, qui se renouvellent vite",
+   "Sur les globules blancs, qu'on fait se diviser en culture",
+   "Sur n'importe quelle cellule du sang, puisqu'elles ont toutes un noyau"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un caryotype exige des chromosomes visibles, donc des cellules à noyau qui entrent en division.",
+   "Les globules rouges matures et les plaquettes n'ont pas de noyau.",
+   "On cultive des globules blancs (lymphocytes), on les fait se diviser, puis on les bloque en métaphase. Réponse : les globules blancs."
+  ],
+  "pourquoi": {
+   "0": "Les globules rouges humains matures n'ont pas de noyau, donc pas de chromosomes.",
+   "1": "Les plaquettes sont des fragments de cellules, sans noyau.",
+   "3": "Ni les globules rouges matures ni les plaquettes n'ont de noyau."
+  },
+  "methode_flash": "Caryotype sanguin = globules blancs mis en division.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c00a5ed20b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0071",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "caryotype",
+   "anomalies chromosomiques",
+   "mutation"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelle anomalie un caryotype classique permet-il de détecter ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La séquence de bases d'un gène",
+   "La substitution d'un nucléotide dans un gène",
+   "Un chromosome surnuméraire",
+   "Le groupe sanguin de la personne"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le caryotype montre le nombre et la forme des chromosomes.",
+   "Il détecte les anomalies de nombre (trisomie, monosomie) et les grandes anomalies de structure.",
+   "Une mutation ponctuelle y est invisible."
+  ],
+  "pourquoi": {
+   "0": "Le caryotype montre les chromosomes entiers, pas leur séquence.",
+   "1": "Un nucléotide est bien trop petit pour être vu au microscope optique.",
+   "3": "Le groupe sanguin dépend d'allèles, invisibles sur un caryotype."
+  },
+  "methode_flash": "Caryotype : nombre et forme ; mutation ponctuelle : séquençage.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c00a5ed20b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0072",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "caryotype",
+   "autosomes",
+   "chromosomes sexuels"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans un caryotype humain classé, comment les autosomes sont-ils rangés ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Par paires, de la plus petite à la plus grande",
+   "Un par un, sans regrouper les homologues",
+   "Par origine, paternelle d'un côté et maternelle de l'autre",
+   "Par paires, de la plus grande à la plus petite"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On découpe et apparie les homologues.",
+   "On les classe par taille décroissante (et position du centromère) : paires 1 à 22.",
+   "Les chromosomes sexuels sont placés à la fin."
+  ],
+  "pourquoi": {
+   "0": "La numérotation commence par la paire la plus grande (paire 1).",
+   "1": "Le caryotype classé regroupe les homologues par paires.",
+   "2": "On ne sait pas, à l'œil, quel homologue vient du père."
+  },
+  "methode_flash": "Paire 1 = la plus grande ; XX ou XY à la fin.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c00a5ed20b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0073",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "anaphase I",
+   "chromatides"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Chez une espèce où 2n = 8, combien de chromatides migrent vers chaque pôle d'une cellule en anaphase I ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "bonne": 2,
+  "correction": [
+   "En anaphase I, les homologues se séparent : chaque pôle reçoit n = 4 chromosomes.",
+   "Les chromatides sœurs ne sont pas séparées : chaque chromosome en a encore 2.",
+   "4 × 2 = 8 chromatides par pôle. Réponse : 8."
+  ],
+  "pourquoi": {
+   "0": "Divise deux fois par deux : la division II n'a pas encore eu lieu.",
+   "1": "Compte les chromosomes (4) et non les chromatides.",
+   "3": "16 est le total des chromatides de la cellule, pas le nombre par pôle."
+  },
+  "methode_flash": "Anaphase I : n chromosomes à 2 chromatides vers chaque pôle.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a8ab004fde"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0074",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "anaphase II"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez une espèce où 2n = 16, chaque pôle d'une cellule en anaphase II reçoit :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 chromosomes à deux chromatides",
+   "8 chromosomes à une chromatide",
+   "4 chromosomes à une chromatide",
+   "16 chromosomes à une chromatide"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Après la division I : n = 8 chromosomes à 2 chromatides.",
+   "Anaphase II : les chromatides sœurs se séparent.",
+   "Chaque pôle reçoit 8 chromosomes à une chromatide."
+  ],
+  "pourquoi": {
+   "0": "C'est l'anaphase I : en anaphase II, les chromatides sœurs se séparent.",
+   "2": "La division II ne réduit pas le nombre de chromosomes : n = 8 par pôle.",
+   "3": "16 serait l'anaphase de mitose ; la cellule en division II est haploïde."
+  },
+  "methode_flash": "Anaphase II : n chromatides isolées par pôle.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a8ab004fde"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0075",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "anaphase",
+   "ploïdie"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Chez une espèce où 2n = 14, une cellule en anaphase montre 14 chromosomes à une chromatide qui migrent vers chaque pôle. Il s'agit :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "d'une télophase I",
+   "d'une anaphase de mitose",
+   "d'une anaphase I",
+   "d'une anaphase II"
+  ],
+  "bonne": 1,
+  "correction": [
+   "14 chromosomes par pôle = 2n : chaque cellule fille garde le nombre de la cellule mère.",
+   "Une chromatide par chromosome : les chromatides sœurs sont séparées.",
+   "C'est une anaphase de mitose."
+  ],
+  "pourquoi": {
+   "0": "En télophase I, il y a 7 chromosomes à deux chromatides par pôle, et la migration est finie.",
+   "2": "En anaphase I, les chromosomes qui migrent ont deux chromatides, et il y en a 7 par pôle.",
+   "3": "En anaphase II, chaque pôle ne reçoit que n = 7 chromosomes."
+  },
+  "methode_flash": "Par pôle : 2n → mitose ; n → méiose.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a8ab004fde"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0076",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "méiose",
+   "ovulation",
+   "globules polaires"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Range ces étapes de la formation d'un ovule dans l'ordre chronologique :<br>P : les ovocytes I s'arrêtent en prophase I ;<br>Q : l'ovulation libère un ovocyte II ;<br>R : le second globule polaire est expulsé ;<br>S : le premier globule polaire est expulsé.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "P, Q, S, R",
+   "S, P, Q, R",
+   "P, S, Q, R",
+   "P, S, R, Q"
+  ],
+  "bonne": 2,
+  "correction": [
+   "P : la méiose des ovocytes commence avant la naissance et s'arrête en prophase I.",
+   "S puis Q : juste avant l'ovulation, un ovocyte achève la division I et expulse le premier globule polaire ; l'ovocyte II est libéré, bloqué en métaphase II.",
+   "R : la division II ne s'achève qu'après la fécondation. Réponse : P, S, Q, R."
+  ],
+  "pourquoi": {
+   "0": "L'ovocyte libéré est déjà un ovocyte II : la division I, qui forme le premier globule polaire, précède l'ovulation.",
+   "1": "Le blocage en prophase I a lieu dès la vie fœtale, bien avant l'expulsion d'un globule polaire.",
+   "3": "Le second globule polaire n'est expulsé qu'après la fécondation, donc après l'ovulation."
+  },
+  "methode_flash": "Ovogenèse : prophase I (fœtus), division I (avant l'ovulation), division II (après la fécondation).",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c4dd4abf2b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0077",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "mitose",
+   "lignée germinale"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle cellule de la lignée germinale masculine se divise par mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La spermatogonie",
+   "Le spermatocyte I",
+   "Le spermatocyte II",
+   "La spermatide"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les spermatogonies se multiplient par mitose et renouvellent le stock.",
+   "Certaines deviennent des spermatocytes I, qui entrent en méiose.",
+   "Réponse : la spermatogonie."
+  ],
+  "pourquoi": {
+   "1": "Le spermatocyte I fait la division I de la méiose.",
+   "2": "Le spermatocyte II fait la division II de la méiose.",
+   "3": "La spermatide ne se divise plus : elle se différencie."
+  },
+  "methode_flash": "La mitose existe aussi dans la lignée germinale.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c4dd4abf2b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0078",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "spermatogenèse",
+   "ovogenèse",
+   "méiose"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Quelles affirmations sont exactes ?<br>I. Spermatogenèse et ovogenèse produisent des gamètes haploïdes.<br>II. Chez l'homme, la méiose ne débute qu'à la puberté.<br>III. Chez la femme, une méiose produit quatre gamètes.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I seulement",
+   "I, II et III",
+   "I et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai, les deux méioses donnent des cellules à n chromosomes.",
+   "II : vrai ; III : faux (1 ovule et des globules polaires).",
+   "Réponse : I et II."
+  ],
+  "pourquoi": {
+   "1": "II est vraie : les spermatocytes I n'apparaissent qu'à la puberté.",
+   "2": "III est fausse : un ovocyte I donne un seul ovule.",
+   "3": "III est fausse : une seule cellule de la méiose féminine devient un gamète."
+  },
+  "methode_flash": "Homme : 4 gamètes, dès la puberté ; femme : 1 gamète, méiose commencée avant la naissance.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c4dd4abf2b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0079",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "brassage génétique",
+   "crossing-over",
+   "méiose"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Deux spermatozoïdes d'un même homme ne portent presque jamais la même combinaison d'allèles. Quels mécanismes de la méiose l'expliquent principalement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Uniquement les crossing-over de la prophase I",
+   "Uniquement la répartition au hasard des paires d'homologues en division I",
+   "Les erreurs de copie de l'ADN pendant la phase S",
+   "Les crossing-over et la répartition au hasard des paires d'homologues"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En métaphase I, chaque paire d'homologues s'oriente au hasard : c'est le brassage interchromosomique (2<sup>23</sup> combinaisons chez l'humain).",
+   "En prophase I, les crossing-over mélangent les allèles le long des chromosomes : c'est le brassage intrachromosomique.",
+   "Les deux brassages s'ajoutent. Réponse : les crossing-over et la répartition au hasard."
+  ],
+  "pourquoi": {
+   "0": "Les crossing-over ne sont qu'un des deux brassages : sans eux, il resterait déjà 2<sup>23</sup> combinaisons.",
+   "1": "La répartition au hasard ne suffit pas : les crossing-over créent en plus de nouvelles combinaisons sur chaque chromosome.",
+   "2": "Les erreurs de copie (mutations) sont rares : elles ne peuvent pas expliquer une diversité presque totale."
+  },
+  "methode_flash": "Diversité des gamètes = brassage intra (crossing-over) + inter (orientation des paires).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f723496135"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0080",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "brassage interchromosomique",
+   "gamètes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Sans compter les crossing-over, combien de combinaisons de chromosomes différentes un être humain peut-il produire dans ses gamètes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 × 23, soit 46 combinaisons",
+   "2<sup>23</sup>, soit environ 8 millions",
+   "23, soit une combinaison par paire",
+   "23<sup>2</sup>, soit 529 combinaisons"
+  ],
+  "bonne": 1,
+  "correction": [
+   "23 paires de chromosomes.",
+   "Pour chacune, 2 possibilités (paternel ou maternel), indépendantes.",
+   "2 × 2 × … × 2 = 2²³ ≈ 8,4 millions."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné 2 choix pour chacune des 23 paires au lieu de les multiplier.",
+   "2": "23 est le nombre de paires ; chaque paire offre 2 choix qui se combinent.",
+   "3": "La formule est 2 puissance 23, pas 23 au carré."
+  },
+  "methode_flash": "Combinaisons = 2ⁿ (n paires).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f723496135"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0081",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "brassage interchromosomique",
+   "anaphase I"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Le brassage interchromosomique résulte :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "de la répartition au hasard des homologues de chaque paire en division I",
+   "de la séparation des chromatides sœurs en anaphase II",
+   "des échanges de segments entre chromatides en prophase I",
+   "de la réplication de l'ADN en phase S"
+  ],
+  "bonne": 0,
+  "correction": [
+   "En métaphase I, chaque paire s'oriente au hasard, indépendamment des autres.",
+   "En anaphase I, chaque pôle reçoit un mélange de chromosomes paternels et maternels.",
+   "C'est le brassage interchromosomique."
+  ],
+  "pourquoi": {
+   "1": "Cette séparation répartit des copies (presque) identiques ; elle n'apporte pas l'essentiel du brassage.",
+   "2": "Ça, c'est le brassage intrachromosomique (crossing-over).",
+   "3": "La réplication copie l'ADN à l'identique, elle ne brasse rien."
+  },
+  "methode_flash": "Inter = entre paires (division I) ; intra = dans une paire (crossing-over).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f723496135"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0082",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "métaphase I",
+   "bivalent",
+   "chromatides"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans une cellule animale en division, on observe 5 paires de chromosomes homologues appariées (bivalents) sur la plaque équatoriale. À la fin de cette division, que contiendra chacune des deux cellules filles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 chromosomes, 20 chromatides",
+   "5 chromosomes, 5 chromatides",
+   "10 chromosomes, 10 chromatides",
+   "5 chromosomes, 10 chromatides"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Des bivalents sur l'équateur : c'est la métaphase I d'une méiose, dans une cellule 2n = 10.",
+   "L'anaphase I sépare les homologues : chaque cellule fille reçoit 5 chromosomes.",
+   "Les chromatides sœurs restent unies : 5 × 2 = 10 chromatides. Réponse : 5 chromosomes, 10 chromatides."
+  ],
+  "pourquoi": {
+   "0": "Raisonne comme pour une mitose : la division I réduit de moitié le nombre de chromosomes.",
+   "1": "Confond avec la fin de la division II : après la division I, les chromosomes ont encore 2 chromatides.",
+   "2": "10 chromosomes à 1 chromatide, c'est une cellule fille de mitose."
+  },
+  "methode_flash": "Bivalents = division I : n chromosomes à 2 chromatides par cellule fille.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-85ebb728ee"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0083",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "gonades",
+   "gamétogenèse"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Chez un mammifère, dans quel organe peut-on observer des cellules montrant des paires de chromosomes homologues appariées ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans la moelle osseuse",
+   "Dans le foie",
+   "Dans un testicule",
+   "Dans l'épiderme"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Des homologues appariés : méiose (prophase I à métaphase I).",
+   "Chez les mammifères, la méiose a lieu dans les gonades.",
+   "Réponse : le testicule."
+  ],
+  "pourquoi": {
+   "0": "La moelle osseuse produit les cellules sanguines par mitose.",
+   "1": "Les cellules du foie se divisent par mitose.",
+   "3": "L'épiderme se renouvelle par mitose."
+  },
+  "methode_flash": "Méiose = gonades seulement.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-85ebb728ee"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0084",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "bivalents",
+   "chromatides",
+   "méiose"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Combien de chromatides compte un bivalent (une paire d'homologues appariés en prophase I) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "2",
+   "4",
+   "8"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Bivalent = 2 chromosomes homologues.",
+   "Chacun a 2 chromatides (après la phase S).",
+   "2 × 2 = 4 chromatides (on parle aussi de tétrade)."
+  ],
+  "pourquoi": {
+   "0": "Un bivalent contient deux chromosomes, chacun à deux chromatides.",
+   "1": "2 est le nombre de chromosomes du bivalent ; chacun a deux chromatides.",
+   "3": "Tu as doublé une fois de trop : 2 chromosomes × 2 chromatides = 4."
+  },
+  "methode_flash": "Bivalent = tétrade = 4 chromatides.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-85ebb728ee"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0085",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "globules polaires",
+   "quantité d'ADN"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Range ces cellules d'une femme selon leur quantité d'ADN nucléaire, de la plus faible à la plus forte :<br>P : un second globule polaire ;<br>Q : un ovocyte II en métaphase II ;<br>R : une cellule de peau en phase G1 ;<br>S : un ovocyte I en prophase I.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "P < Q < R < S",
+   "P = Q < R < S",
+   "P < R < Q < S",
+   "P < Q = R < S"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Note q l'ADN d'un lot de 23 chromosomes à une chromatide. P : 23 chromosomes à 1 chromatide = q.",
+   "Q : 23 chromosomes à 2 chromatides = 2q ; R : 46 chromosomes à 1 chromatide = 2q.",
+   "S : 46 chromosomes à 2 chromatides = 4q. Réponse : P < Q = R < S."
+  ],
+  "pourquoi": {
+   "0": "Croit qu'une cellule diploïde a forcément plus d'ADN : Q a deux fois moins de chromosomes que R, mais deux chromatides par chromosome.",
+   "1": "Le second globule polaire n'a que la moitié de l'ADN de l'ovocyte II : P = q, Q = 2q.",
+   "2": "R n'a pas encore répliqué son ADN : elle n'en a pas plus que l'ovocyte II."
+  },
+  "methode_flash": "ADN = nombre de chromosomes × nombre de chromatides par chromosome.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a7986d6c4f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0086",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "globules polaires",
+   "méiose I"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Juste après la division I, l'ovocyte II et le premier globule polaire ont en commun :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le même nombre de chromosomes",
+   "la capacité d'être fécondés",
+   "les mêmes allèles pour tous les gènes",
+   "le même volume de cytoplasme"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La division I sépare les homologues : 23 chromosomes de chaque côté.",
+   "Les deux cellules ont des chromosomes à deux chromatides, mais le cytoplasme est très inégal.",
+   "Point commun : 23 chromosomes."
+  ],
+  "pourquoi": {
+   "1": "Le globule polaire ne peut pas être fécondé ; il dégénère.",
+   "2": "Ils ont reçu des homologues différents : leurs allèles diffèrent chez un hétérozygote.",
+   "3": "La division est très inégale : l'ovocyte II garde presque tout le cytoplasme."
+  },
+  "methode_flash": "Globule polaire = même nombre de chromosomes, presque pas de cytoplasme.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a7986d6c4f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0087",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "globules polaires",
+   "quantité d'ADN"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Chez une espèce où 2n = 12, on compare le premier globule polaire (P1) au second (P2).<br>I. P1 et P2 ont chacun 6 chromosomes.<br>II. P1 contient deux fois plus d'ADN que P2.<br>III. P1 contient des paires de chromosomes homologues.<br>Quelles affirmations sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "II et III seulement",
+   "I, II et III",
+   "I et II seulement",
+   "I seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "P1 : 6 chromosomes à 2 chromatides ; P2 : 6 chromosomes à 1 chromatide.",
+   "I : vrai ; II : vrai (12 molécules contre 6) ; III : faux.",
+   "Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "III est fausse : la division I a séparé les homologues.",
+   "1": "III est fausse : P1 est haploïde.",
+   "3": "II est vraie : P1 a 6 chromosomes à 2 chromatides, P2 à 1 chromatide."
+  },
+  "methode_flash": "Même nombre de chromosomes, pas la même quantité d'ADN.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a7986d6c4f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0088",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "fécondation",
+   "pronucléus",
+   "ploïdie"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelques heures après la fécondation, l'ovocyte humain contient deux noyaux séparés : le pronucléus mâle et le pronucléus femelle. Combien de chromosomes contient chacun ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "46 chacun",
+   "23 chacun",
+   "46 pour le femelle, 23 pour le mâle",
+   "23 pour le femelle, 46 pour le mâle"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le pronucléus mâle vient du noyau du spermatozoïde : 23 chromosomes.",
+   "Le pronucléus femelle se forme après la division II, qui expulse le second globule polaire : 23 chromosomes.",
+   "Ils s'associent ensuite pour donner le zygote, à 46 chromosomes. Réponse : 23 chacun."
+  ],
+  "pourquoi": {
+   "0": "46 est le total du zygote, après la réunion des deux lots, pas le contenu de chaque pronucléus.",
+   "2": "Croit que l'ovocyte garde un lot diploïde : sa méiose s'achève au moment de la fécondation.",
+   "3": "Le spermatozoïde est haploïde : il n'apporte que 23 chromosomes."
+  },
+  "methode_flash": "Deux pronucléi haploïdes, puis un zygote diploïde.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5e23e7badd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0089",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "ovulation",
+   "métaphase II"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Au moment de l'ovulation, chez la femme, la cellule libérée par l'ovaire est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un ovocyte II bloqué en métaphase II",
+   "un ovule haploïde à chromosomes à une chromatide",
+   "un ovocyte I bloqué en prophase I",
+   "un zygote prêt à s'implanter"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Avant l'ovulation, l'ovocyte I achève la division I et expulse le premier globule polaire.",
+   "Il commence la division II et s'arrête en métaphase II.",
+   "C'est un ovocyte II qui est expulsé."
+  ],
+  "pourquoi": {
+   "1": "La division II n'est pas encore faite : elle n'aura lieu qu'après la fécondation.",
+   "2": "Juste avant l'ovulation, l'ovocyte I achève la division I.",
+   "3": "Le zygote n'existe qu'après la fécondation, dans la trompe."
+  },
+  "methode_flash": "Ovulation = ovocyte II en métaphase II.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5e23e7badd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0090",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "non-disjonction",
+   "méiose I",
+   "aneuploïdie"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Lors d'une méiose, les deux chromosomes 21 restent ensemble pendant l'anaphase I ; la division II se déroule normalement. Parmi les quatre gamètes produits :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un a 24 chromosomes, un en a 22 et deux en ont 23",
+   "deux ont 24 chromosomes et deux en ont 22",
+   "deux ont 23 chromosomes et deux en ont 24",
+   "les quatre ont 23 chromosomes"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Division I : une cellule reçoit les deux chromosomes 21 (24 chromosomes), l'autre aucun (22).",
+   "Division II normale : chaque cellule donne deux cellules identiques par le nombre.",
+   "Bilan : 2 gamètes à 24 et 2 à 22."
+  ],
+  "pourquoi": {
+   "0": "Ce bilan correspond à une non-disjonction en division II.",
+   "2": "Le chromosome 21 en trop d'un côté manque forcément de l'autre.",
+   "3": "La non-disjonction modifie forcément le nombre de chromosomes des gamètes."
+  },
+  "methode_flash": "Non-disjonction en I : 4 gamètes anormaux ; en II : 2 anormaux et 2 normaux.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0091",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "non-disjonction",
+   "méiose II",
+   "aneuploïdie"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un spermatocyte II, les deux chromatides du chromosome 18 ne se séparent pas en anaphase II. Si un spermatozoïde issu de cette cellule anormale féconde un ovule normal, le zygote peut posséder :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "45 chromosomes, avec trois chromosomes 18",
+   "46 chromosomes, avec quatre chromosomes 18",
+   "47 chromosomes, avec un seul chromosome 18",
+   "47 chromosomes, avec trois chromosomes 18"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le spermatocyte II donne un spermatozoïde à 24 chromosomes (deux 18) et un à 22 (aucun 18).",
+   "24 + 23 = 47 : trisomie 18 ; 22 + 23 = 45 : monosomie 18.",
+   "Proposition possible : 47 chromosomes avec trois chromosomes 18."
+  ],
+  "pourquoi": {
+   "0": "Un chromosome 18 en plus donne 47 chromosomes, pas 45.",
+   "1": "Le spermatozoïde anormal apporte 2 chromosomes 18, l'ovule 1 : trois en tout, et 47 chromosomes.",
+   "2": "Un seul chromosome 18 correspond à une monosomie, donc 45 chromosomes."
+  },
+  "methode_flash": "Gamète n + 1 × gamète normal = trisomie.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0092",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "trisomie 21",
+   "anomalies chromosomiques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le syndrome de Down est le plus souvent dû à :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "une mutation ponctuelle dans un gène du chromosome 21",
+   "la présence d'un chromosome X supplémentaire",
+   "la présence de trois chromosomes 21",
+   "l'absence d'un chromosome 21"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le caryotype montre 47 chromosomes.",
+   "Le chromosome supplémentaire est un chromosome 21 : trisomie 21.",
+   "Elle vient le plus souvent d'une non-disjonction lors de la méiose maternelle."
+  ],
+  "pourquoi": {
+   "0": "C'est une anomalie du nombre de chromosomes, visible sur le caryotype.",
+   "1": "XXY correspond au syndrome de Klinefelter.",
+   "3": "C'est un chromosome en trop, pas en moins."
+  },
+  "methode_flash": "Down = trisomie 21 = 47 chromosomes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0093",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "monosomie",
+   "caryotype",
+   "anomalies chromosomiques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces caryotypes présente une monosomie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "47,XY,+21",
+   "46,XY",
+   "45,X",
+   "47,XXY"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Monosomie : un chromosome d'une paire manque (2n − 1).",
+   "45,X : un seul chromosome sexuel au lieu de deux.",
+   "C'est le syndrome de Turner."
+  ],
+  "pourquoi": {
+   "0": "Un chromosome 21 en trop : trisomie 21.",
+   "1": "C'est un caryotype masculin normal.",
+   "3": "Un chromosome sexuel en trop : c'est une trisomie (Klinefelter)."
+  },
+  "methode_flash": "45 = monosomie ; 47 = trisomie.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0094",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "centromère",
+   "chromatides sœurs",
+   "structure du chromosome"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le centromère d'un chromosome est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le point d'échange entre deux chromosomes homologues",
+   "l'organite qui produit les microtubules du fuseau",
+   "l'extrémité du chromosome, qui protège l'ADN",
+   "la zone d'attache des chromatides sœurs, où se fixe le fuseau"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Après la phase S, les deux chromatides restent unies au centromère.",
+   "Le kinétochore, sur le centromère, accroche les microtubules du fuseau.",
+   "Réponse : région d'attache des chromatides et du fuseau."
+  ],
+  "pourquoi": {
+   "0": "Le point de croisement visible entre homologues est le chiasma.",
+   "1": "C'est le centrosome, à ne pas confondre avec le centromère.",
+   "2": "Les extrémités sont les télomères."
+  },
+  "methode_flash": "CentroMÈRE (chromosome) ≠ centroSOME (pôle du fuseau).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0095",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "interphase"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Dans une cellule humaine qui se divise activement, quelle partie du cycle est la plus longue ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'interphase",
+   "La métaphase",
+   "La cytodiérèse",
+   "La mitose"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Cycle = interphase (G1, S, G2) + phase M (mitose et cytodiérèse).",
+   "L'interphase occupe plus de 90 % du cycle.",
+   "Réponse : l'interphase."
+  ],
+  "pourquoi": {
+   "1": "La métaphase n'est qu'une étape de la mitose, déjà courte.",
+   "2": "La cytodiérèse ne dure que quelques minutes.",
+   "3": "La mitose ne dure qu'une heure environ sur un cycle d'une vingtaine d'heures."
+  },
+  "methode_flash": "Au microscope, la plupart des cellules sont en interphase.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0096",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "prophase",
+   "condensation",
+   "chromatine"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi l'ADN se condense-t-il en chromosomes compacts au début de la mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Pour que l'ADN puisse être répliqué en entier",
+   "Pour séparer les chromatides sans emmêler ni casser l'ADN",
+   "Pour réduire de moitié le nombre de chromosomes",
+   "Pour que ses gènes soient transcrits plus vite"
+  ],
+  "bonne": 1,
+  "correction": [
+   "En interphase, l'ADN est sous forme de chromatine étalée, utile pour la transcription.",
+   "Pour être déplacé par le fuseau, il doit être compacté.",
+   "La condensation évite les cassures et les enchevêtrements."
+  ],
+  "pourquoi": {
+   "0": "La réplication se fait en phase S, sur un ADN décondensé.",
+   "2": "La condensation ne change pas le nombre de chromosomes.",
+   "3": "Un ADN condensé est très peu transcrit."
+  },
+  "methode_flash": "Condensé pour transporter, décondensé pour lire.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0097",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cycle cellulaire",
+   "quantité d'ADN",
+   "phase S",
+   "phase G2"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "On mesure la quantité d'ADN de chaque noyau dans une culture de cellules diploïdes qui se divisent. Que contient la zone R de l'histogramme ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='380' height='230' fill='#ffffff'/><line x1='52' y1='186' x2='366' y2='186' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='16' x2='52' y2='186' stroke='#222222' stroke-width='1.5'/><polyline points='52.0,186 52.0,186.0 53.6,186.0 55.1,186.0 56.7,186.0 58.3,186.0 59.9,186.0 61.4,186.0 63.0,186.0 64.6,186.0 66.1,186.0 67.7,186.0 69.3,186.0 70.8,186.0 72.4,186.0 74.0,186.0 75.6,186.0 77.1,186.0 78.7,186.0 80.3,186.0 81.8,186.0 83.4,186.0 85.0,186.0 86.5,186.0 88.1,186.0 89.7,186.0 91.2,186.0 92.8,186.0 94.4,186.0 96.0,185.9 97.5,185.9 99.1,185.8 100.7,185.6 102.2,185.3 103.8,184.7 105.4,183.8 106.9,182.4 108.5,180.1 110.1,176.8 111.7,172.1 113.2,165.7 114.8,157.3 116.4,146.7 117.9,133.9 119.5,119.2 121.1,103.2 122.6,86.7 124.2,70.7 125.8,56.5 127.4,45.2 128.9,37.9 130.5,35.1 132.1,37.2 133.6,43.8 135.2,54.1 136.8,67.2 138.4,81.9 139.9,96.8 141.5,111.0 143.1,123.9 144.6,134.9 146.2,143.9 147.8,151.0 149.3,156.4 150.9,160.3 152.5,163.1 154.0,164.9 155.6,166.1 157.2,166.8 158.8,167.3 160.3,167.5 161.9,167.6 163.5,167.7 165.0,167.7 166.6,167.7 168.2,167.7 169.8,167.7 171.3,167.7 172.9,167.7 174.5,167.7 176.0,167.7 177.6,167.7 179.2,167.7 180.7,167.7 182.3,167.7 183.9,167.7 185.5,167.7 187.0,167.7 188.6,167.7 190.2,167.7 191.7,167.7 193.3,167.7 194.9,167.7 196.4,167.7 198.0,167.7 199.6,167.7 201.2,167.7 202.7,167.7 204.3,167.7 205.9,167.7 207.4,167.7 209.0,167.7 210.6,167.7 212.1,167.7 213.7,167.7 215.3,167.7 216.8,167.7 218.4,167.7 220.0,167.7 221.6,167.7 223.1,167.7 224.7,167.7 226.3,167.7 227.8,167.7 229.4,167.7 231.0,167.7 232.5,167.7 234.1,167.7 235.7,167.7 237.3,167.7 238.8,167.7 240.4,167.7 242.0,167.7 243.5,167.7 245.1,167.7 246.7,167.7 248.2,167.7 249.8,167.7 251.4,167.6 253.0,167.6 254.5,167.5 256.1,167.3 257.7,167.0 259.2,166.7 260.8,166.1 262.4,165.4 264.0,164.4 265.5,163.1 267.1,161.4 268.7,159.4 270.2,157.0 271.8,154.2 273.4,151.2 274.9,147.8 276.5,144.2 278.1,140.3 279.6,136.4 281.2,132.7 282.8,129.5 284.4,126.9 285.9,125.4 287.5,125.1 289.1,126.1 290.6,128.4 292.2,131.8 293.8,136.2 295.3,141.2 296.9,146.7 298.5,152.3 300.1,157.8 301.6,163.0 303.2,167.6 304.8,171.7 306.3,175.1 307.9,177.9 309.5,180.1 311.1,181.8 312.6,183.1 314.2,184.0 315.8,184.7 317.3,185.2 318.9,185.5 320.5,185.7 322.0,185.8 323.6,185.9 325.2,185.9 326.8,186.0 328.3,186.0 329.9,186.0 331.5,186.0 333.0,186.0 334.6,186.0 336.2,186.0 337.7,186.0 339.3,186.0 340.9,186.0 342.4,186.0 344.0,186.0 345.6,186.0 347.2,186.0 348.7,186.0 350.3,186.0 351.9,186.0 353.4,186.0 355.0,186.0 356.6,186.0 358.2,186.0 359.7,186.0 361.3,186.0 362.9,186.0 364.4,186.0 366.0,186.0 366.0,186' fill='#d8eee2' stroke='#1E8A5A' stroke-width='2'/><line x1='52.0' y1='186' x2='52.0' y2='191' stroke='#222222'/><text x='52.0' y='204.0' text-anchor='middle' font-size='12' fill='#222222'>c</text><line x1='130.5' y1='186' x2='130.5' y2='191' stroke='#222222'/><text x='130.5' y='204.0' text-anchor='middle' font-size='12' fill='#222222'>2c</text><line x1='209.0' y1='186' x2='209.0' y2='191' stroke='#222222'/><text x='209.0' y='204.0' text-anchor='middle' font-size='12' fill='#222222'>3c</text><line x1='287.5' y1='186' x2='287.5' y2='191' stroke='#222222'/><text x='287.5' y='204.0' text-anchor='middle' font-size='12' fill='#222222'>4c</text><line x1='366.0' y1='186' x2='366.0' y2='191' stroke='#222222'/><text x='366.0' y='204.0' text-anchor='middle' font-size='12' fill='#222222'>5c</text><text x='130.5' y='23.1' text-anchor='middle' font-size='14' fill='#222222' font-weight='bold'>P</text><text x='209.0' y='159.7' text-anchor='middle' font-size='14' fill='#222222' font-weight='bold'>Q</text><text x='287.5' y='114.6' text-anchor='middle' font-size='14' fill='#222222' font-weight='bold'>R</text><text x='209.0' y='226.0' text-anchor='middle' font-size='12' fill='#222222'>quantité d'ADN par noyau</text><text x='14' y='101.0' text-anchor='middle' font-size='12' fill='#222222' transform='rotate(-90 14 101.0)'>nombre de cellules</text></svg>",
+   "alt": "Histogramme du nombre de cellules en fonction de la quantité d'ADN par noyau, dans une culture de cellules diploïdes qui se divisent : un grand pic P à 2c, un plateau bas Q entre 2c et 4c, un pic R plus petit à 4c."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Les cellules en G1",
+   "Les cellules en phase S",
+   "Les gamètes",
+   "Les cellules en G2 et en mitose"
+  ],
+  "bonne": 3,
+  "correction": [
+   "P (2c) : cellules en G1 ; Q (entre 2c et 4c) : cellules en phase S.",
+   "R (4c) : ADN répliqué, cellules en G2 ou en mitose avant la cytodiérèse.",
+   "Réponse : G2 et mitose."
+  ],
+  "pourquoi": {
+   "0": "Les cellules en G1 ont 2c : c'est le pic P.",
+   "1": "Les cellules en cours de réplication ont une valeur entre 2c et 4c : c'est la zone Q.",
+   "2": "Des gamètes auraient c, une valeur absente ici."
+  },
+  "methode_flash": "2c = G1 ; entre deux = S ; 4c = G2 + M.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0098",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "ovogenèse",
+   "prophase I",
+   "chronologie"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Chez une femme de 30 ans, dans quel état se trouvent la plupart des ovocytes de ses ovaires qui n'ont pas encore été stimulés ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Bloqués en prophase I",
+   "Haploïdes, en attente de fécondation",
+   "En multiplication par mitose",
+   "Bloqués en métaphase II"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les ovocytes I entrent en méiose avant la naissance.",
+   "Ils restent bloqués en prophase I jusqu'à leur éventuelle ovulation, parfois des dizaines d'années plus tard.",
+   "Réponse : prophase I."
+  ],
+  "pourquoi": {
+   "1": "Ces ovocytes n'ont pas encore achevé la division I : ils sont diploïdes.",
+   "2": "Les ovogonies ne se multiplient plus après la naissance.",
+   "3": "Seul l'ovocyte qui va être ovulé atteint la métaphase II."
+  },
+  "methode_flash": "Ovocyte au repos = ovocyte I en prophase I.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-0099",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "non-disjonction",
+   "âge maternel",
+   "ovogenèse"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le risque de trisomie 21 augmente avec l'âge de la mère. Quelle explication est la plus juste ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le spermatozoïde est plus souvent anormal quand la mère est âgée",
+   "Les ovogonies d'une femme âgée se divisent plus vite et plus souvent",
+   "Ses ovocytes, en méiose depuis des décennies, séparent moins bien leurs chromosomes",
+   "Le chromosome 21 de ses ovocytes est plus souvent touché par des mutations"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un ovocyte ovulé à 40 ans est bloqué en prophase I depuis plus de 40 ans.",
+   "Avec le temps, les homologues se séparent moins bien en anaphase I (non-disjonction).",
+   "D'où plus de gamètes à 24 chromosomes."
+  ],
+  "pourquoi": {
+   "0": "La qualité du spermatozoïde ne dépend pas de l'âge de la mère.",
+   "1": "Il n'y a plus d'ovogonies chez l'adulte : le stock est fixé avant la naissance.",
+   "3": "La trisomie n'est pas une mutation ponctuelle : c'est un chromosome entier en trop."
+  },
+  "methode_flash": "Âge maternel ↗ → non-disjonctions ↗.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0100",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "cytodiérèse",
+   "cellule végétale"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Comment se fait la cytodiérèse d'une cellule végétale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un anneau d'actine étrangle la cellule de l'extérieur",
+   "Une nouvelle paroi se forme au centre et s'étend vers les bords",
+   "Il n'y a pas de cytodiérèse chez les végétaux",
+   "Le fuseau de microtubules coupe la cellule en deux par le milieu"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La paroi rigide empêche la formation d'un sillon.",
+   "Des vésicules s'alignent à l'équateur et fusionnent : une plaque se forme et devient la nouvelle paroi.",
+   "Elle progresse du centre vers la périphérie."
+  ],
+  "pourquoi": {
+   "0": "C'est la cytodiérèse des cellules animales ; la paroi rigide empêche l'étranglement.",
+   "2": "Les cellules végétales se séparent bien, par une paroi.",
+   "3": "Le fuseau répartit les chromosomes, il ne coupe pas la cellule."
+  },
+  "methode_flash": "Animal : de l'extérieur vers le centre ; végétal : du centre vers l'extérieur.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b3-0101",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "mitose",
+   "méiose",
+   "comparaison"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Quelles affirmations sont exactes ?<br>I. La mitose produit deux cellules génétiquement identiques à la cellule mère.<br>II. La méiose comporte deux divisions précédées d'une seule réplication.<br>III. La mitose ne se produit que dans les cellules diploïdes.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "II et III seulement",
+   "I et II seulement",
+   "I seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai (aux mutations près).",
+   "II : vrai, c'est pourquoi la quantité d'ADN finit à la moitié de G1.",
+   "III : faux. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "III est fausse : la mitose existe chez les organismes haploïdes.",
+   "1": "I est vraie et III est fausse : des cellules haploïdes font aussi des mitoses.",
+   "3": "II est vraie : une seule phase S, puis deux divisions."
+  },
+  "methode_flash": "Méiose = 1 réplication + 2 divisions.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

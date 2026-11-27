@@ -1,0 +1,1374 @@
+[
+ {
+  "id": "ch-c7-0001",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "Brønsted",
+   "acide"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Selon la théorie de Brønsted, un acide est une espèce chimique qui :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "cède un ion H⁺ (un proton) à une autre espèce",
+   "capte un ion H⁺ (un proton) d'une autre espèce",
+   "libère des ions OH⁻ quand on la dissout dans l'eau",
+   "capte des électrons au cours d'une réaction"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Brønsted définit les acides et les bases par l'échange d'un proton H⁺.",
+   "Acide = donneur de H⁺ ; base = accepteur de H⁺.",
+   "Réponse : un acide cède un ion H⁺."
+  ],
+  "pourquoi": {
+   "1": "C'est la définition d'une base de Brønsted : tu as inversé acide et base.",
+   "2": "C'est la définition d'une base selon Arrhenius, pas celle d'un acide de Brønsted.",
+   "3": "Capter des électrons, c'est le rôle d'un oxydant (oxydoréduction), pas d'un acide."
+  },
+  "methode_flash": "Acide → donne H⁺ ; base → prend H⁺ (A comme « Abandonne »).",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0002",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "couple acide/base",
+   "base conjuguée"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la base conjuguée de l'ion dihydrogénophosphate H₂PO₄⁻ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "H₃PO₄",
+   "HPO₄⁻",
+   "PO₄³⁻",
+   "HPO₄²⁻"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La base conjuguée = l'acide moins un H⁺ : on retire un H et on ajoute une charge −.",
+   "H₂PO₄⁻ − H⁺ → HPO₄²⁻.",
+   "Réponse : HPO₄²⁻."
+  ],
+  "pourquoi": {
+   "0": "H₃PO₄ est l'acide conjugué de H₂PO₄⁻ : tu as ajouté un H⁺ au lieu d'en retirer un.",
+   "1": "Tu as retiré un H mais oublié que partir avec un H⁺ ajoute une charge négative.",
+   "2": "Tu as retiré deux protons : une base conjuguée ne diffère de son acide que d'un seul H⁺."
+  },
+  "methode_flash": "Base conjuguée : un H en moins, une charge − en plus.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0003",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "ampholyte",
+   "amphotère"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Parmi ces espèces, laquelle est un ampholyte (elle peut se comporter comme un acide ou comme une base) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "CO₃²⁻",
+   "HCO₃⁻",
+   "NH₄⁺",
+   "Cl⁻"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un ampholyte appartient à deux couples : il est la base de l'un et l'acide de l'autre.",
+   "HCO₃⁻ est la base du couple H₂CO₃/HCO₃⁻ et l'acide du couple HCO₃⁻/CO₃²⁻.",
+   "Réponse : HCO₃⁻."
+  ],
+  "pourquoi": {
+   "0": "CO₃²⁻ peut capter un H⁺, mais n'a plus de H à céder : c'est seulement une base.",
+   "2": "NH₄⁺ peut céder un H⁺ (acide), mais ne peut pas en capter un de plus : ce n'est pas un ampholyte.",
+   "3": "Cl⁻ est la base conjuguée d'un acide fort : elle n'a aucune tendance à capter ni à céder un H⁺."
+  },
+  "methode_flash": "Ampholyte = il lui reste un H à donner ET il peut en prendre un (HCO₃⁻, HSO₄⁻, H₂O…).",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0004",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "pH",
+   "acide fort"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "On prépare une solution d'acide chlorhydrique HCl à 0,010 mol/L. Quel est son pH à 25 °C ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12",
+   "−2",
+   "2",
+   "1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "HCl est un acide fort : il est totalement dissocié, donc [H₃O⁺] = 0,010 mol/L = 10<sup>−2</sup> mol/L.",
+   "pH = −log(10<sup>−2</sup>) = 2.",
+   "Réponse : pH = 2."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé 14 − 2 : c'est le pOH qu'on obtient ainsi, pas le pH, et ici [H₃O⁺] se lit directement.",
+   "1": "Tu as oublié le signe moins de la définition : pH = −log[H₃O⁺], et log(0,010) = −2.",
+   "3": "Tu as compté un seul zéro : 0,010 = 10<sup>−2</sup>, pas 10<sup>−1</sup>."
+  },
+  "methode_flash": "Acide fort : [H₃O⁺] = C ; si C = 10<sup>−n</sup>, alors pH = n.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0005",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "pH",
+   "base forte",
+   "pOH"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quel est le pH, à 25 °C, d'une solution d'hydroxyde de sodium NaOH à 1,0·10<sup>−3</sup> mol/L ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "17",
+   "14",
+   "11"
+  ],
+  "bonne": 3,
+  "correction": [
+   "NaOH est une base forte : [OH⁻] = 10<sup>−3</sup> mol/L, donc pOH = 3.",
+   "À 25 °C, pH + pOH = 14, donc pH = 14 − 3.",
+   "Réponse : pH = 11."
+  ],
+  "pourquoi": {
+   "0": "3 est le pOH : il faut encore faire pH = 14 − pOH.",
+   "1": "Tu as additionné 14 + 3 au lieu de soustraire : pH = 14 − pOH.",
+   "2": "Une base forte ne donne pas toujours pH 14 : le pH dépend de la concentration."
+  },
+  "methode_flash": "Base forte : pOH = −log C, puis pH = 14 − pOH.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0006",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "produit ionique de l'eau",
+   "Ke"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "À 25 °C, une solution contient [H₃O⁺] = 1·10<sup>−4</sup> mol/L. Que vaut [OH⁻] ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1·10⁻⁴ mol/L",
+   "1·10⁻¹⁰ mol/L",
+   "1·10⁻¹⁸ mol/L",
+   "1·10¹⁰ mol/L"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Kₑ = [H₃O⁺]·[OH⁻] = 1·10<sup>−14</sup> à 25 °C.",
+   "[OH⁻] = 10<sup>−14</sup> / 10<sup>−4</sup> = 10<sup>−14−(−4)</sup> = 10<sup>−10</sup> mol/L.",
+   "Réponse : 1·10<sup>−10</sup> mol/L."
+  ],
+  "pourquoi": {
+   "0": "[H₃O⁺] = [OH⁻] seulement dans une solution neutre ; ici la solution est acide.",
+   "2": "Tu as multiplié 10<sup>−14</sup> par 10<sup>−4</sup> au lieu de diviser.",
+   "3": "Tu as calculé [H₃O⁺] / Kₑ au lieu de Kₑ / [H₃O⁺]."
+  },
+  "methode_flash": "Kₑ = 10<sup>−14</sup> : les exposants de [H₃O⁺] et [OH⁻] font toujours −14 ensemble.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0007",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "dilution",
+   "pH",
+   "acide fort"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On prélève 1,0 mL d'une solution d'acide nitrique HNO₃ de pH 3,0 et on complète avec de l'eau jusqu'à 1,0 L. Quel est le pH de la solution obtenue ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,0",
+   "4,0",
+   "3,0",
+   "6,0"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le volume passe de 1 mL à 1 000 mL : la concentration est divisée par 1 000 = 10<sup>3</sup>.",
+   "[H₃O⁺] passe de 10<sup>−3</sup> à 10<sup>−6</sup> mol/L (l'eau ne joue pas encore à ce niveau).",
+   "Réponse : pH = 6,0."
+  ],
+  "pourquoi": {
+   "0": "Diluer un acide le rend moins acide : le pH augmente, il ne diminue pas.",
+   "1": "Tu as ajouté une seule unité de pH ; or le volume est multiplié par 1 000, soit trois facteurs 10.",
+   "2": "Le pH n'est pas une grandeur qui se conserve à la dilution : [H₃O⁺] est divisée par 1 000."
+  },
+  "methode_flash": "Acide fort dilué 10<sup>n</sup> fois : le pH monte de n (sans jamais dépasser 7).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0008",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "dilution",
+   "pH",
+   "base forte"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une solution de potasse KOH a un pH de 12,0. On la dilue 10 fois avec de l'eau pure. Quel est le nouveau pH ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "13,0",
+   "11,0",
+   "12,0",
+   "2,0"
+  ],
+  "bonne": 1,
+  "correction": [
+   "pH 12 → pOH = 2 → [OH⁻] = 10<sup>−2</sup> mol/L.",
+   "Dilution 10 fois : [OH⁻] = 10<sup>−3</sup> mol/L → pOH = 3.",
+   "pH = 14 − 3. Réponse : pH = 11,0."
+  ],
+  "pourquoi": {
+   "0": "Tu as appliqué la règle des acides (« diluer fait monter le pH ») à une base : une base diluée devient moins basique.",
+   "2": "La dilution change [OH⁻] : elle est divisée par 10, donc le pH change.",
+   "3": "Tu as confondu le pH avec le pOH de départ (14 − 12)."
+  },
+  "methode_flash": "Toute dilution rapproche le pH de 7 : il baisse pour une base, il monte pour un acide.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0009",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "dilution extrême",
+   "autoprotolyse de l'eau"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "On dilue de l'acide chlorhydrique jusqu'à une concentration de 1,0·10<sup>−8</sup> mol/L. Que peut-on dire du pH de cette solution à 25 °C ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "il vaut 8,0",
+   "il vaut exactement 7,0",
+   "il est légèrement inférieur à 7",
+   "il est légèrement supérieur à 7"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'eau pure fournit déjà 10<sup>−7</sup> mol/L d'ions H₃O⁺, dix fois plus que l'acide ajouté.",
+   "L'acide ajoute un peu d'ions H₃O⁺ : [H₃O⁺] dépasse légèrement 10<sup>−7</sup> mol/L (environ 1,05·10<sup>−7</sup>).",
+   "Le pH est donc juste sous 7 (environ 6,98). Réponse : légèrement inférieur à 7."
+  ],
+  "pourquoi": {
+   "0": "pH = −log(10<sup>−8</sup>) oublie les ions H₃O⁺ apportés par l'eau elle-même : un acide ne peut pas rendre une solution basique.",
+   "1": "L'acide ajoute un peu d'ions H₃O⁺ à ceux de l'eau : la solution est très légèrement acide, pas parfaitement neutre.",
+   "3": "Ajouter un acide, même très peu, ne peut pas faire passer le pH au-dessus de 7."
+  },
+  "methode_flash": "Acide très dilué (C < 10<sup>−6</sup> mol/L) : l'eau domine, le pH tend vers 7 par en dessous.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0010",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "constante d'acidité",
+   "Ka"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est l'expression de la constante d'acidité Kₐ de l'acide éthanoïque CH₃COOH dans l'eau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Kₐ = [CH₃COO⁻]·[H₃O⁺] / [CH₃COOH]",
+   "Kₐ = [CH₃COOH] / ([CH₃COO⁻]·[H₃O⁺])",
+   "Kₐ = [CH₃COO⁻]·[H₃O⁺] / ([CH₃COOH]·[H₂O])",
+   "Kₐ = [CH₃COO⁻] + [H₃O⁺] − [CH₃COOH]"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Réaction : CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.",
+   "Kₐ = produits / réactifs, sans le solvant H₂O.",
+   "Réponse : Kₐ = [CH₃COO⁻]·[H₃O⁺] / [CH₃COOH]."
+  ],
+  "pourquoi": {
+   "1": "C'est l'inverse de Kₐ : les produits de la dissociation vont au numérateur.",
+   "2": "L'eau est le solvant : sa concentration ne figure pas dans la constante.",
+   "3": "Une constante d'équilibre est un rapport de produits, pas une somme."
+  },
+  "methode_flash": "Kₐ = [base]·[H₃O⁺] / [acide], jamais d'eau dedans.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0011",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "force des acides et des bases",
+   "pKa"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On donne les pKₐ à 25 °C : HF/F⁻ 3,2 ; HCOOH/HCOO⁻ 3,8 ; CH₃COOH/CH₃COO⁻ 4,8 ; NH₄⁺/NH₃ 9,2. Parmi les bases de ces couples, laquelle est la plus forte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "F⁻",
+   "HCOO⁻",
+   "CH₃COO⁻",
+   "NH₃"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Plus le pKₐ est grand, plus l'acide est faible et plus sa base conjuguée est forte.",
+   "Le plus grand pKₐ est 9,2 (NH₄⁺/NH₃).",
+   "Réponse : NH₃."
+  ],
+  "pourquoi": {
+   "0": "F⁻ est la base du couple de plus petit pKₐ : c'est l'acide HF qui est le plus fort, et sa base est la plus faible.",
+   "1": "Le couple HCOOH/HCOO⁻ a un petit pKₐ : sa base est faible.",
+   "2": "CH₃COO⁻ est plus forte que F⁻, mais NH₃ a un pKₐ bien plus élevé."
+  },
+  "methode_flash": "pKₐ grand → acide faible → base forte.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0012",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "acide faible",
+   "pH"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Calcule le pH d'une solution d'acide éthanoïque à 0,10 mol/L (pKₐ = 4,8), à 25 °C.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,0",
+   "2,9",
+   "4,8",
+   "5,8"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Acide faible peu dissocié : pH = ½(pKₐ − log C).",
+   "pH = ½(4,8 − log 0,10) = ½(4,8 + 1) = ½ × 5,8.",
+   "Réponse : pH = 2,9 (environ 1 % de l'acide est dissocié, l'approximation est valable)."
+  ],
+  "pourquoi": {
+   "0": "Tu as traité l'acide éthanoïque comme un acide fort : il n'est que très peu dissocié.",
+   "2": "pH = pKₐ seulement quand [acide] = [base] (tampon, demi-équivalence) ; ici il n'y a que l'acide.",
+   "3": "Tu as oublié le facteur ½ : pH = ½(pKₐ − log C)."
+  },
+  "methode_flash": "Acide faible : pH = ½(pKₐ − log C).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0013",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "acide faible",
+   "détermination du pKa"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une solution d'un acide faible HA à 0,010 mol/L a un pH de 4,0 à 25 °C. Quel est le pKₐ du couple HA/A⁻ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "bonne": 1,
+  "correction": [
+   "[H₃O⁺] = [A⁻] = 10<sup>−4</sup> mol/L ; [HA] ≈ 0,010 mol/L (seulement 1 % est dissocié).",
+   "Kₐ = (10<sup>−4</sup>)² / 10<sup>−2</sup> = 10<sup>−8</sup> / 10<sup>−2</sup> = 10<sup>−6</sup>.",
+   "Réponse : pKₐ = 6 (vérif. : ½(6 + 2) = 4)."
+  ],
+  "pourquoi": {
+   "0": "pH = pKₐ n'est vrai que si [HA] = [A⁻], ce qui n'est pas le cas pour un acide seul.",
+   "2": "Tu as pris Kₐ = [H₃O⁺]² en oubliant de diviser par la concentration de l'acide.",
+   "3": "Tu as multiplié [H₃O⁺]² par C au lieu de diviser."
+  },
+  "methode_flash": "Pour retrouver le pKₐ : pKₐ = 2 pH + log C.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0014",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "base faible",
+   "pH"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Quel est le pH d'une solution d'ammoniac NH₃ à 0,10 mol/L à 25 °C ? (pKₐ de NH₄⁺/NH₃ = 9,2)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "13,0",
+   "5,1",
+   "2,9",
+   "11,1"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Base faible : pH = 7 + ½(pKₐ + log C).",
+   "pH = 7 + ½(9,2 − 1) = 7 + 4,1.",
+   "Réponse : pH = 11,1."
+  ],
+  "pourquoi": {
+   "0": "Tu as traité NH₃ comme une base forte : elle ne capte des H⁺ qu'en petite partie.",
+   "1": "Tu as utilisé la formule de l'acide faible, ½(pKₐ − log C), alors que NH₃ est une base.",
+   "2": "2,9 est le pOH : il faut encore faire 14 − 2,9."
+  },
+  "methode_flash": "Base faible : pH = 7 + ½(pKₐ + log C).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0015",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "solution tampon",
+   "Henderson"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On dissout 0,10 mol de chlorure d'ammonium NH₄Cl et 0,010 mol d'ammoniac NH₃ dans 1,0 L d'eau. pKₐ(NH₄⁺/NH₃) = 9,2. Quel est le pH de la solution ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10,2",
+   "8,2",
+   "9,2",
+   "5,8"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Mélange acide faible + base conjuguée : pH = pKₐ + log([NH₃]/[NH₄⁺]).",
+   "pH = 9,2 + log(0,010/0,10) = 9,2 + log(0,1) = 9,2 − 1.",
+   "Réponse : pH = 8,2."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé le rapport : c'est log([base]/[acide]), et ici l'acide NH₄⁺ est dix fois plus abondant.",
+   "2": "pH = pKₐ seulement si les deux formes sont en même quantité ; ici elles sont dans un rapport 10.",
+   "3": "Tu as calculé 14 − 8,2 : c'est un pOH, le pH se lit directement avec la formule du tampon."
+  },
+  "methode_flash": "Tampon : pH = pKₐ + log(base/acide) ; plus d'acide → pH sous le pKₐ.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0016",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "titrage",
+   "demi-équivalence",
+   "courbe de pH"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La courbe montre le titrage de 20 mL d'un acide faible HA par de la soude à 0,10 mol/L. Quel point permet de lire le pKₐ du couple HA/A⁻, et quelle est sa valeur ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='262' fill='#ffffff'/><line x1='48' y1='222.0' x2='340' y2='222.0' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='226.0' font-size='12' text-anchor='end' fill='#444'>0</text><line x1='48' y1='192.9' x2='340' y2='192.9' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='196.9' font-size='12' text-anchor='end' fill='#444'>2</text><line x1='48' y1='163.7' x2='340' y2='163.7' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='167.7' font-size='12' text-anchor='end' fill='#444'>4</text><line x1='48' y1='134.6' x2='340' y2='134.6' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='138.6' font-size='12' text-anchor='end' fill='#444'>6</text><line x1='48' y1='105.4' x2='340' y2='105.4' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='109.4' font-size='12' text-anchor='end' fill='#444'>8</text><line x1='48' y1='76.3' x2='340' y2='76.3' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='80.3' font-size='12' text-anchor='end' fill='#444'>10</text><line x1='48' y1='47.1' x2='340' y2='47.1' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='51.1' font-size='12' text-anchor='end' fill='#444'>12</text><line x1='48' y1='18.0' x2='340' y2='18.0' stroke='#e3e6ea' stroke-width='1'/><text x='42' y='22.0' font-size='12' text-anchor='end' fill='#444'>14</text><line x1='48.0' y1='18' x2='48.0' y2='222' stroke='#e3e6ea' stroke-width='1'/><text x='48.0' y='237' font-size='12' text-anchor='middle' fill='#444'>0</text><line x1='96.7' y1='18' x2='96.7' y2='222' stroke='#e3e6ea' stroke-width='1'/><text x='96.7' y='237' font-size='12' text-anchor='middle' fill='#444'>5</text><line x1='145.3' y1='18' x2='145.3' y2='222' stroke='#e3e6ea' stroke-width='1'/><text x='145.3' y='237' font-size='12' text-anchor='middle' fill='#444'>10</text><line x1='194.0' y1='18' x2='194.0' y2='222' stroke='#e3e6ea' stroke-width='1'/><text x='194.0' y='237' font-size='12' text-anchor='middle' fill='#444'>15</text><line x1='242.7' y1='18' x2='242.7' y2='222' stroke='#e3e6ea' stroke-width='1'/><text x='242.7' y='237' font-size='12' text-anchor='middle' fill='#444'>20</text><line x1='291.3' y1='18' x2='291.3' y2='222' stroke='#e3e6ea' stroke-width='1'/><text x='291.3' y='237' font-size='12' text-anchor='middle' fill='#444'>25</text><line x1='340.0' y1='18' x2='340.0' y2='222' stroke='#e3e6ea' stroke-width='1'/><text x='340.0' y='237' font-size='12' text-anchor='middle' fill='#444'>30</text><line x1='48' y1='222' x2='340' y2='222' stroke='#333' stroke-width='1.4'/><line x1='48' y1='222' x2='48' y2='18' stroke='#333' stroke-width='1.4'/><text x='194' y='256' font-size='12' text-anchor='middle' fill='#333'>V(NaOH) ajouté (mL)</text><text x='54' y='13' font-size='12' fill='#333'>pH</text><polyline points='48.0,179.7 52.9,174.0 57.7,170.3 62.6,167.8 67.5,165.9 72.3,164.3 77.2,163.0 82.1,161.8 86.9,160.8 91.8,159.9 96.7,159.0 101.5,158.2 106.4,157.4 111.3,156.7 116.1,156.0 121.0,155.3 125.9,154.6 130.7,154.0 135.6,153.3 140.5,152.7 145.3,152.1 150.2,151.4 155.1,150.8 159.9,150.1 164.8,149.5 169.7,148.8 174.5,148.1 179.4,147.4 184.3,146.7 189.1,145.9 194.0,145.1 198.9,144.2 203.7,143.3 208.6,142.2 213.5,141.1 218.3,139.7 223.2,138.2 228.1,136.2 229.0,135.7 230.0,135.2 231.0,134.6 232.0,134.1 232.9,133.4 233.9,132.7 234.9,131.9 235.9,131.1 236.8,130.1 237.8,128.9 238.8,127.4 239.7,125.6 240.7,123.0 241.7,118.6 242.7,94.5 243.6,70.5 244.6,66.1 245.6,63.6 246.6,61.8 247.5,60.4 248.5,59.2 249.5,58.3 250.5,57.5 251.4,56.7 252.4,56.1 253.4,55.5 254.3,54.9 255.3,54.5 256.3,54.0 257.3,53.6 258.2,53.2 259.2,52.8 260.2,52.5 261.2,52.1 262.1,51.8 267.0,50.5 271.9,49.4 276.7,48.5 281.6,47.7 286.5,47.1 291.3,46.5 296.2,45.9 301.1,45.5 305.9,45.0 310.8,44.6 315.7,44.3 320.5,43.9 325.4,43.6 330.3,43.3 335.1,43.0 340.0,42.8' fill='none' stroke='#B4551F' stroke-width='2.4'/><circle cx='48.0' cy='179.7' r='4' fill='#1d3557'/><text x='56.0' y='197.7' font-size='13' font-weight='bold' text-anchor='start' fill='#1d3557'>A (pH 2,9)</text><circle cx='145.3' cy='152.1' r='4' fill='#1d3557'/><text x='151.3' y='170.1' font-size='13' font-weight='bold' text-anchor='start' fill='#1d3557'>B (pH 4,8)</text><circle cx='242.7' cy='94.5' r='4' fill='#1d3557'/><text x='250.7' y='98.5' font-size='13' font-weight='bold' text-anchor='start' fill='#1d3557'>C (pH 8,7)</text><circle cx='340.0' cy='42.8' r='4' fill='#1d3557'/><text x='332.0' y='64.8' font-size='13' font-weight='bold' text-anchor='end' fill='#1d3557'>D (pH 12,3)</text></svg>",
+   "alt": "Courbe de titrage d'un acide faible par la soude : pH en fonction du volume de NaOH ajouté (0 à 30 mL). Point A à 0 mL (pH 2,9), point B à 10 mL (pH 4,8), saut de pH autour de 20 mL avec le point C (pH 8,7), point D à 30 mL (pH 12,3)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "point A : pKₐ = 2,9",
+   "point C : pKₐ = 8,7",
+   "point B : pKₐ = 4,8",
+   "point D : pKₐ = 12,3"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le saut de pH situe l'équivalence vers 20 mL (point C).",
+   "À la demi-équivalence (10 mL, point B), la moitié de HA est devenue A⁻ : [HA] = [A⁻], donc pH = pKₐ.",
+   "Réponse : point B, pKₐ = 4,8."
+  ],
+  "pourquoi": {
+   "0": "Au point A, il n'y a que l'acide : c'est son pH initial, qui dépend aussi de sa concentration.",
+   "1": "C est le point d'équivalence : il n'y a plus que la base A⁻, le pH n'y vaut pas le pKₐ.",
+   "3": "Au point D, il y a un excès de soude : le pH dépend de cet excès, pas du couple HA/A⁻."
+  },
+  "methode_flash": "pKₐ = pH lu à la moitié du volume d'équivalence.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0017",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "titrage",
+   "diacide",
+   "équivalence"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On titre 20 mL d'acide sulfurique H₂SO₄ (diacide fort) par de la soude NaOH à 0,10 mol/L. L'équivalence est atteinte pour 16 mL de soude. Quelle est la concentration de l'acide ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,080 mol/L",
+   "0,16 mol/L",
+   "0,0625 mol/L",
+   "0,040 mol/L"
+  ],
+  "bonne": 3,
+  "correction": [
+   "n(OH⁻) versé = 0,10 × 16·10<sup>−3</sup> = 1,6·10<sup>−3</sup> mol.",
+   "H₂SO₄ + 2 OH⁻ → SO₄²⁻ + 2 H₂O : n(H₂SO₄) = 1,6·10<sup>−3</sup> / 2 = 0,80·10<sup>−3</sup> mol.",
+   "C = 0,80·10<sup>−3</sup> / 20·10<sup>−3</sup>. Réponse : 0,040 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié que chaque H₂SO₄ libère deux H⁺ : il faut deux OH⁻ par molécule d'acide.",
+   "1": "Tu as multiplié par 2 au lieu de diviser : il y a deux fois moins d'acide que de OH⁻.",
+   "2": "Tu as inversé les volumes (0,10 × 20/16) avant de diviser par 2."
+  },
+  "methode_flash": "À l'équivalence : n(H⁺ disponibles) = n(OH⁻) ; un diacide compte double.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0018",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "titrage",
+   "pH à l'équivalence"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On titre de l'acide éthanoïque (acide faible) par de la soude (base forte). Que vaut le pH au point d'équivalence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "il vaut 7, car tout l'acide a été neutralisé",
+   "il est supérieur à 7, car l'ion éthanoate formé est une base",
+   "il est inférieur à 7, car il reste de l'acide faible",
+   "il est égal au pKₐ du couple"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À l'équivalence, tout CH₃COOH est devenu CH₃COO⁻ (plus Na⁺, spectateur).",
+   "CH₃COO⁻ est une base faible : elle capte un peu de H⁺ de l'eau et libère des OH⁻.",
+   "Réponse : pH > 7."
+  ],
+  "pourquoi": {
+   "0": "pH 7 à l'équivalence, c'est seulement pour un acide fort titré par une base forte.",
+   "2": "À l'équivalence, l'acide a réagi en entier : il ne reste que sa base conjuguée.",
+   "3": "pH = pKₐ à la demi-équivalence, pas à l'équivalence."
+  },
+  "methode_flash": "pH à l'équivalence : fort/fort = 7 ; acide faible = basique ; base faible = acide.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0019",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "indicateur coloré",
+   "choix d'un indicateur",
+   "titrage"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On titre une solution d'ammoniac NH₃ (0,10 mol/L) par de l'acide chlorhydrique de même concentration. Zones de virage : hélianthine 3,1–4,4 ; rouge de méthyle 4,2–6,2 ; bleu de bromothymol 6,0–7,6 ; phénolphtaléine 8,2–10,0. On choisit l'indicateur dont la zone de virage contient le pH à l'équivalence. Lequel ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le rouge de méthyle",
+   "la phénolphtaléine",
+   "le bleu de bromothymol",
+   "l'hélianthine"
+  ],
+  "bonne": 0,
+  "correction": [
+   "À l'équivalence, la solution contient NH₄⁺ (acide faible), environ 0,05 mol/L après mélange.",
+   "pH ≈ ½(9,2 − log 0,05) ≈ 5,3 : la zone de virage doit contenir cette valeur.",
+   "Réponse : le rouge de méthyle (4,2–6,2)."
+  ],
+  "pourquoi": {
+   "1": "On titre une base, mais à l'équivalence il ne reste que NH₄⁺, un acide : le pH est inférieur à 7.",
+   "2": "Le pH d'équivalence ne vaut 7 que pour un titrage fort/fort ; ici il est acide.",
+   "3": "Sa zone (3,1–4,4) ne contient pas le pH d'équivalence, qui vaut environ 5,3."
+  },
+  "methode_flash": "On choisit l'indicateur dont la zone de virage contient le pH d'équivalence.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0020",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "indicateur coloré",
+   "forme acide/basique"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un indicateur HIn/In⁻ a un pKₐ de 5,0. La forme HIn est rouge, la forme In⁻ est jaune. On en ajoute quelques gouttes à une solution de pH 8,0. Quelle couleur observe-t-on ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "rouge",
+   "orange",
+   "jaune",
+   "incolore"
+  ],
+  "bonne": 2,
+  "correction": [
+   "pH − pKₐ = 3 : le rapport [In⁻]/[HIn] vaut 10<sup>3</sup> = 1 000.",
+   "La forme basique In⁻ domine très largement.",
+   "Réponse : jaune."
+  ],
+  "pourquoi": {
+   "0": "À un pH supérieur au pKₐ, c'est la forme basique In⁻ qui domine, pas HIn.",
+   "1": "La teinte mélangée n'apparaît que si le pH est proche du pKₐ (entre 4 et 6 environ).",
+   "3": "Les deux formes sont colorées ; l'indicateur ne devient pas incolore."
+  },
+  "methode_flash": "pH > pKₐ + 1 : couleur de la base ; pH < pKₐ − 1 : couleur de l'acide.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0021",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "autoprotolyse de l'eau",
+   "Ke",
+   "neutralité"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les trois affirmations.<br>I. Dans l'eau pure à 25 °C, [H₃O⁺] = [OH⁻] = 1·10<sup>−7</sup> mol/L.<br>II. La valeur de Kₑ dépend de la température.<br>III. Une solution de pH 7 est neutre quelle que soit la température.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I, II et III",
+   "I et II seulement",
+   "II et III seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : à 25 °C, Kₑ = 10<sup>−14</sup> et [H₃O⁺] = [OH⁻] dans l'eau pure, donc chacun vaut 10<sup>−7</sup> : vrai.",
+   "II : l'autoprotolyse est un équilibre, Kₑ varie avec la température (environ 2,4·10<sup>−14</sup> à 37 °C) : vrai.",
+   "III : neutre veut dire [H₃O⁺] = [OH⁻], soit pH = ½ pKₑ, qui n'est 7 qu'à 25 °C : faux. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "Kₑ est une constante d'équilibre : comme toute constante d'équilibre, elle varie avec la température (II est vraie).",
+   "1": "Si Kₑ change avec la température, le pH de neutralité change aussi : III est fausse.",
+   "3": "I est vraie : 10<sup>−7</sup> × 10<sup>−7</sup> = 10<sup>−14</sup> = Kₑ à 25 °C ; et III est fausse."
+  },
+  "methode_flash": "Neutre = [H₃O⁺] = [OH⁻] ; « pH 7 » n'en est que la traduction à 25 °C.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0022",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "échelle de pH",
+   "logarithme"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Une solution A a un pH de 3, une solution B un pH de 5. Comparée à B, la solution A contient :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100 fois plus d'ions H₃O⁺",
+   "2 fois plus d'ions H₃O⁺",
+   "100 fois moins d'ions H₃O⁺",
+   "5/3 fois plus d'ions H₃O⁺"
+  ],
+  "bonne": 0,
+  "correction": [
+   "[H₃O⁺] de A = 10<sup>−3</sup> mol/L ; de B = 10<sup>−5</sup> mol/L.",
+   "10<sup>−3</sup> / 10<sup>−5</sup> = 10<sup>2</sup>.",
+   "Réponse : A contient 100 fois plus d'ions H₃O⁺."
+  ],
+  "pourquoi": {
+   "1": "Tu as soustrait les pH comme des concentrations : l'échelle de pH est logarithmique.",
+   "2": "Le pH le plus bas correspond à la solution la plus acide, donc la plus riche en H₃O⁺.",
+   "3": "On ne divise pas les pH : chaque unité de pH correspond à un facteur 10."
+  },
+  "methode_flash": "1 unité de pH = facteur 10 sur [H₃O⁺].",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0023",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "neutralisation",
+   "mélange acide fort-base forte"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On mélange 55 mL d'acide chlorhydrique à 0,10 mol/L et 45 mL de soude à 0,10 mol/L. Quel est le pH du mélange ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,0",
+   "7,0",
+   "2,0",
+   "1,7"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(H₃O⁺) = 5,5 mmol ; n(OH⁻) = 4,5 mmol ; il reste 1,0 mmol de H₃O⁺.",
+   "Volume total : 55 + 45 = 100 mL, donc [H₃O⁺] = 1,0 mmol / 100 mL = 0,010 mol/L.",
+   "Réponse : pH = 2,0."
+  ],
+  "pourquoi": {
+   "0": "C'est le pH de l'acide de départ : la soude en a pourtant neutralisé la plus grande partie.",
+   "1": "La neutralisation n'est pas complète : il y a plus de H₃O⁺ (5,5 mmol) que de OH⁻ (4,5 mmol).",
+   "3": "Tu as divisé l'excès par 55 mL : après mélange, le volume total est 100 mL."
+  },
+  "methode_flash": "Mélange fort/fort : soustrais les moles, divise l'excès par le volume TOTAL.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0024",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "acide fort",
+   "acide faible"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Lequel de ces acides est un acide fort (totalement dissocié dans l'eau) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'acide nitrique HNO₃",
+   "l'acide fluorhydrique HF",
+   "l'acide éthanoïque CH₃COOH",
+   "l'ion ammonium NH₄⁺"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Acides forts usuels : HCl, HBr, HI, HNO₃, H₂SO₄ (1re acidité), HClO₄.",
+   "HF, CH₃COOH et NH₄⁺ ne sont que partiellement dissociés.",
+   "Réponse : HNO₃."
+  ],
+  "pourquoi": {
+   "1": "Piège : HF ressemble à HCl, mais c'est un acide faible (pKₐ ≈ 3,2).",
+   "2": "Les acides carboxyliques sont des acides faibles (pKₐ ≈ 4,8 ici).",
+   "3": "NH₄⁺ est un acide très faible (pKₐ ≈ 9,2)."
+  },
+  "methode_flash": "Retiens la courte liste des acides forts ; tout le reste est faible.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0025",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "échelle d'acidité",
+   "prévision de réaction"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "À l'aide de l'échelle d'acidité ci-contre, indique la réaction acide-base qui est favorisée (K > 1).",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='262' fill='#ffffff'/><defs><marker id='flc7' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><line x1='180' y1='244' x2='180' y2='28' stroke='#333' stroke-width='2' marker-end='url(#flc7)'/><text x='188' y='32' font-size='13' font-weight='bold' fill='#333'>pKₐ</text><text x='96' y='14' font-size='12' text-anchor='middle' fill='#555'>ACIDES</text><text x='272' y='14' font-size='12' text-anchor='middle' fill='#555'>BASES</text><line x1='172' y1='236.0' x2='188' y2='236.0' stroke='#333' stroke-width='2'/><text x='166' y='240.5' font-size='13' text-anchor='end' fill='#111'>H₃O⁺</text><text x='194' y='240.5' font-size='13' fill='#111'>H₂O</text><text x='318' y='240.5' font-size='12' text-anchor='end' fill='#B4551F'>0,0</text><line x1='172' y1='191.2' x2='188' y2='191.2' stroke='#333' stroke-width='2'/><text x='166' y='195.7' font-size='13' text-anchor='end' fill='#111'>HF</text><text x='194' y='195.7' font-size='13' fill='#111'>F⁻</text><text x='318' y='195.7' font-size='12' text-anchor='end' fill='#B4551F'>3,2</text><line x1='172' y1='168.8' x2='188' y2='168.8' stroke='#333' stroke-width='2'/><text x='166' y='173.3' font-size='13' text-anchor='end' fill='#111'>CH₃COOH</text><text x='194' y='173.3' font-size='13' fill='#111'>CH₃COO⁻</text><text x='318' y='173.3' font-size='12' text-anchor='end' fill='#B4551F'>4,8</text><line x1='172' y1='107.20000000000002' x2='188' y2='107.20000000000002' stroke='#333' stroke-width='2'/><text x='166' y='111.70000000000002' font-size='13' text-anchor='end' fill='#111'>NH₄⁺</text><text x='194' y='111.70000000000002' font-size='13' fill='#111'>NH₃</text><text x='318' y='111.70000000000002' font-size='12' text-anchor='end' fill='#B4551F'>9,2</text><line x1='172' y1='40.0' x2='188' y2='40.0' stroke='#333' stroke-width='2'/><text x='166' y='44.5' font-size='13' text-anchor='end' fill='#111'>H₂O</text><text x='194' y='44.5' font-size='13' fill='#111'>OH⁻</text><text x='318' y='44.5' font-size='12' text-anchor='end' fill='#B4551F'>14,0</text><line x1='22' y1='60' x2='22' y2='210' stroke='#777' stroke-width='1.5' marker-end='url(#flc7)'/><text x='16' y='135' font-size='12' fill='#555' transform='rotate(-90 16 135)' text-anchor='middle'>acide plus fort</text><line x1='352' y1='210' x2='352' y2='60' stroke='#777' stroke-width='1.5' marker-end='url(#flc7)'/><text x='346' y='135' font-size='12' fill='#555' transform='rotate(-90 346 135)' text-anchor='middle'>base plus forte</text></svg>",
+   "alt": "Échelle d'acidité à 25 °C : couples acide/base classés par pKa croissant vers le haut. H3O+/H2O 0 ; HF/F− 3,2 ; CH3COOH/CH3COO− 4,8 ; NH4+/NH3 9,2 ; H2O/OH− 14. Les acides sont à gauche (plus forts en bas), les bases à droite (plus fortes en haut)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "CH₃COOH + NH₃ → CH₃COO⁻ + NH₄⁺",
+   "NH₄⁺ + CH₃COO⁻ → NH₃ + CH₃COOH",
+   "CH₃COOH + F⁻ → CH₃COO⁻ + HF",
+   "NH₄⁺ + F⁻ → NH₃ + HF"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une réaction acide-base est favorisée si l'acide qui réagit a un pKₐ plus petit que celui de l'acide formé.",
+   "CH₃COOH (4,8) réagit avec NH₃, base du couple 9,2 : K = 10<sup>9,2 − 4,8</sup> = 10<sup>4,4</sup>.",
+   "Réponse : CH₃COOH + NH₃ → CH₃COO⁻ + NH₄⁺."
+  ],
+  "pourquoi": {
+   "1": "C'est la réaction inverse de la bonne : l'acide NH₄⁺ est plus faible que CH₃COOH, il cède mal son proton.",
+   "2": "L'acide qui réagit (pKₐ 4,8) est plus faible que l'acide formé HF (pKₐ 3,2) : K < 1.",
+   "3": "On fait réagir l'acide le plus faible avec une base faible : K = 10<sup>−6</sup>."
+  },
+  "methode_flash": "Acide du bas (pKₐ petit) + base du haut (pKₐ grand) : la réaction marche (règle du « gamma »).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0026",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "constante d'équilibre acide-base",
+   "pKa"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "En utilisant l'échelle d'acidité, calcule la constante K de la réaction HF + NH₃ ⇌ F⁻ + NH₄⁺.",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 262' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='262' fill='#ffffff'/><defs><marker id='flc7' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><line x1='180' y1='244' x2='180' y2='28' stroke='#333' stroke-width='2' marker-end='url(#flc7)'/><text x='188' y='32' font-size='13' font-weight='bold' fill='#333'>pKₐ</text><text x='96' y='14' font-size='12' text-anchor='middle' fill='#555'>ACIDES</text><text x='272' y='14' font-size='12' text-anchor='middle' fill='#555'>BASES</text><line x1='172' y1='236.0' x2='188' y2='236.0' stroke='#333' stroke-width='2'/><text x='166' y='240.5' font-size='13' text-anchor='end' fill='#111'>H₃O⁺</text><text x='194' y='240.5' font-size='13' fill='#111'>H₂O</text><text x='318' y='240.5' font-size='12' text-anchor='end' fill='#B4551F'>0,0</text><line x1='172' y1='191.2' x2='188' y2='191.2' stroke='#333' stroke-width='2'/><text x='166' y='195.7' font-size='13' text-anchor='end' fill='#111'>HF</text><text x='194' y='195.7' font-size='13' fill='#111'>F⁻</text><text x='318' y='195.7' font-size='12' text-anchor='end' fill='#B4551F'>3,2</text><line x1='172' y1='168.8' x2='188' y2='168.8' stroke='#333' stroke-width='2'/><text x='166' y='173.3' font-size='13' text-anchor='end' fill='#111'>CH₃COOH</text><text x='194' y='173.3' font-size='13' fill='#111'>CH₃COO⁻</text><text x='318' y='173.3' font-size='12' text-anchor='end' fill='#B4551F'>4,8</text><line x1='172' y1='107.20000000000002' x2='188' y2='107.20000000000002' stroke='#333' stroke-width='2'/><text x='166' y='111.70000000000002' font-size='13' text-anchor='end' fill='#111'>NH₄⁺</text><text x='194' y='111.70000000000002' font-size='13' fill='#111'>NH₃</text><text x='318' y='111.70000000000002' font-size='12' text-anchor='end' fill='#B4551F'>9,2</text><line x1='172' y1='40.0' x2='188' y2='40.0' stroke='#333' stroke-width='2'/><text x='166' y='44.5' font-size='13' text-anchor='end' fill='#111'>H₂O</text><text x='194' y='44.5' font-size='13' fill='#111'>OH⁻</text><text x='318' y='44.5' font-size='12' text-anchor='end' fill='#B4551F'>14,0</text><line x1='22' y1='60' x2='22' y2='210' stroke='#777' stroke-width='1.5' marker-end='url(#flc7)'/><text x='16' y='135' font-size='12' fill='#555' transform='rotate(-90 16 135)' text-anchor='middle'>acide plus fort</text><line x1='352' y1='210' x2='352' y2='60' stroke='#777' stroke-width='1.5' marker-end='url(#flc7)'/><text x='346' y='135' font-size='12' fill='#555' transform='rotate(-90 346 135)' text-anchor='middle'>base plus forte</text></svg>",
+   "alt": "Échelle d'acidité à 25 °C : couples acide/base classés par pKa croissant vers le haut. H3O+/H2O 0 ; HF/F− 3,2 ; CH3COOH/CH3COO− 4,8 ; NH4+/NH3 9,2 ; H2O/OH− 14. Les acides sont à gauche (plus forts en bas), les bases à droite (plus fortes en haut)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "K = 10⁶",
+   "K = 10⁻⁶",
+   "K ≈ 2,9",
+   "K = 6"
+  ],
+  "bonne": 0,
+  "correction": [
+   "K = Kₐ(HF) / Kₐ(NH₄⁺) = 10<sup>−3,2</sup> / 10<sup>−9,2</sup>.",
+   "K = 10<sup>9,2 − 3,2</sup> = 10<sup>6</sup>.",
+   "Réponse : K = 10<sup>6</sup> (réaction quasi totale)."
+  ],
+  "pourquoi": {
+   "1": "Tu as calculé pKₐ(HF) − pKₐ(NH₄⁺) : l'exposant est pKₐ(acide formé) − pKₐ(acide qui réagit).",
+   "2": "Tu as divisé les pKₐ (9,2 / 3,2) : on fait leur différence, mise en exposant de 10.",
+   "3": "6 est l'exposant : K = 10<sup>6</sup>, pas 6."
+  },
+  "methode_flash": "K = 10<sup>pKₐ(acide formé) − pKₐ(acide réactif)</sup>.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0027",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "neutralisation",
+   "acide diprotique",
+   "quantité de matière"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel volume de soude NaOH à 0,50 mol/L faut-il pour neutraliser complètement 100 mL d'acide sulfurique H<sub>2</sub>SO<sub>4</sub> à 0,10 mol/L ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 mL",
+   "40 mL",
+   "10 mL",
+   "100 mL"
+  ],
+  "bonne": 1,
+  "correction": [
+   "H₂SO₄ libère 2 H⁺ par molécule : n(H⁺) = 2 × 0,10 × 0,100 = 0,020 mol.",
+   "Il faut autant de OH⁻ : n(NaOH) = 0,020 mol.",
+   "V = 0,020 / 0,50 = 0,040 L. Réponse : 40 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté un seul H⁺ par molécule d'acide sulfurique : il en libère deux.",
+   "2": "Tu as divisé par 2 au lieu de multiplier : c'est l'acide qui apporte 2 H⁺, pas la base.",
+   "3": "Il faut le même nombre de moles de H⁺ et de OH⁻, pas le même volume."
+  },
+  "methode_flash": "Compte les H⁺ et les OH⁻ : n(H⁺) = nombre d'H acides × C × V ; à la neutralisation, n(H⁺) = n(OH⁻).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c7-0028",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "antiacide",
+   "neutralisation",
+   "suc gastrique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un comprimé antiacide contient 0,010 mol d'hydroxyde de magnésium Mg(OH)₂. Le suc gastrique d'un patient a un pH de 1,0 (on assimile son acidité à HCl). Quel volume de suc gastrique ce comprimé peut-il neutraliser ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100 mL",
+   "20 mL",
+   "2 L",
+   "200 mL"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Mg(OH)₂ + 2 H⁺ → Mg²⁺ + 2 H₂O : 0,010 mol neutralisent 0,020 mol de H⁺.",
+   "pH 1,0 → [H₃O⁺] = 0,10 mol/L.",
+   "V = 0,020 / 0,10 = 0,20 L. Réponse : 200 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié que chaque Mg(OH)₂ apporte deux ions OH⁻.",
+   "1": "Tu as lu pH 1 comme [H₃O⁺] = 1 mol/L ; en réalité [H₃O⁺] = 10<sup>−1</sup> = 0,1 mol/L.",
+   "2": "Tu as pris [H₃O⁺] = 10<sup>−2</sup> mol/L : à pH 1, c'est 10<sup>−1</sup> mol/L."
+  },
+  "methode_flash": "Compte les OH⁻ par formule (Mg(OH)₂ → 2), puis V = n / [H₃O⁺].",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0029",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "tampon du sang",
+   "Henderson",
+   "hydrogénocarbonate"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Le pH du sang est maintenu à 7,4 notamment par le couple H₂CO₃/HCO₃⁻ (pKₐ = 6,1 à 37 °C). Que vaut environ le rapport [HCO₃⁻]/[H₂CO₃] dans le sang ? (log 2 ≈ 0,3)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "environ 20",
+   "environ 0,05",
+   "environ 1,3",
+   "environ 13"
+  ],
+  "bonne": 0,
+  "correction": [
+   "pH = pKₐ + log([HCO₃⁻]/[H₂CO₃]) → log(rapport) = 7,4 − 6,1 = 1,3.",
+   "10<sup>1,3</sup> = 10<sup>1</sup> × 10<sup>0,3</sup> ≈ 10 × 2.",
+   "Réponse : environ 20."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé le rapport : pH > pKₐ, donc c'est la base HCO₃⁻ qui domine.",
+   "2": "1,3 est le logarithme du rapport : il faut encore calculer 10<sup>1,3</sup>.",
+   "3": "Tu as fait 10 × 1,3 : 10<sup>1,3</sup> = 10 × 10<sup>0,3</sup> ≈ 10 × 2."
+  },
+  "methode_flash": "log(base/acide) = pH − pKₐ ; 10<sup>0,3</sup> ≈ 2, 10<sup>0,5</sup> ≈ 3, 10<sup>0,7</sup> ≈ 5.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-0030",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "couple acide/base",
+   "réaction acide-base"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "On considère la réaction NH₃ + H₂O ⇌ NH₄⁺ + OH⁻. Quels sont les deux couples acide/base mis en jeu (notés acide/base) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "NH₃/H₂O et NH₄⁺/OH⁻",
+   "NH₄⁺/NH₃ et H₃O⁺/H₂O",
+   "NH₄⁺/NH₃ et H₂O/OH⁻",
+   "NH₃/NH₄⁺ et OH⁻/H₂O"
+  ],
+  "bonne": 2,
+  "correction": [
+   "NH₃ capte un H⁺ et devient NH₄⁺ : couple NH₄⁺/NH₃.",
+   "H₂O cède un H⁺ et devient OH⁻ : couple H₂O/OH⁻.",
+   "Réponse : NH₄⁺/NH₃ et H₂O/OH⁻."
+  ],
+  "pourquoi": {
+   "0": "Un couple relie deux espèces qui ne diffèrent que d'un H⁺ : NH₃ et H₂O ne forment pas un couple.",
+   "1": "Ici l'eau perd un H⁺ et devient OH⁻ : elle joue le rôle d'acide, pas de base.",
+   "3": "Les bons partenaires, mais écrits base/acide : la convention est acide/base."
+  },
+  "methode_flash": "Un couple = deux espèces qui diffèrent d'un seul H⁺ ; on écrit l'acide à gauche.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

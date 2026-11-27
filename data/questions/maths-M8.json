@@ -1,0 +1,2418 @@
+[
+ {
+  "id": "ma-m8-0001",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "diagramme circulaire",
+   "proportion",
+   "angle et effectif"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Un centre de transfusion a enregistré 1 200 donneurs. Leur répartition par groupe sanguin est donnée par le diagramme circulaire ci-dessous (angles des secteurs). Combien y a-t-il de donneurs du groupe O de plus que du groupe B ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><path d='M120,120 L120.0,20.0 A100,100 0 0,1 170.0,206.6 Z' fill='#6a35b3' stroke='white' stroke-width='2'/><text x='179.9' y='109.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>150°</text><path d='M120,120 L170.0,206.6 A100,100 0 0,1 23.4,94.1 Z' fill='#c77c2b' stroke='white' stroke-width='2'/><text x='82.3' y='174.2' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>135°</text><path d='M120,120 L23.4,94.1 A100,100 0 0,1 70.0,33.4 Z' fill='#3f8fb5' stroke='white' stroke-width='2'/><text x='70.8' y='87.3' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>45°</text><path d='M120,120 L70.0,33.4 A100,100 0 0,1 120.0,20.0 Z' fill='#9a9a9a' stroke='white' stroke-width='2'/><text x='104.0' y='65.1' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>30°</text><rect x='238' y='28' width='14' height='14' fill='#6a35b3'/><text x='258.0' y='40.0' font-size='13' text-anchor='start' fill='#222'>Groupe A</text><rect x='238' y='54' width='14' height='14' fill='#c77c2b'/><text x='258.0' y='66.0' font-size='13' text-anchor='start' fill='#222'>Groupe O</text><rect x='238' y='80' width='14' height='14' fill='#3f8fb5'/><text x='258.0' y='92.0' font-size='13' text-anchor='start' fill='#222'>Groupe B</text><rect x='238' y='106' width='14' height='14' fill='#9a9a9a'/><text x='258.0' y='118.0' font-size='13' text-anchor='start' fill='#222'>Groupe AB</text></svg>",
+   "alt": "Diagramme circulaire des groupes sanguins : groupe A 150°, groupe O 135°, groupe B 45°, groupe AB 30°."
+  },
+  "texte_long": null,
+  "propositions": [
+   "90",
+   "300",
+   "150",
+   "450"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Écart d'angle : 135° − 45° = 90°, soit 90/360 = 1/4 du disque.",
+   "1/4 de 1 200 = 300 donneurs."
+  ],
+  "pourquoi": {
+   "0": "90 est l'écart entre les angles, en degrés, pas un nombre de donneurs.",
+   "2": "150 est le nombre de donneurs B (45/360 × 1 200), pas la différence.",
+   "3": "450 est le nombre total de donneurs O ; il faut encore retirer les 150 donneurs B."
+  },
+  "methode_flash": "Effectif d'un secteur = (angle / 360°) × effectif total.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d3b40db121"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0002",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "diagramme circulaire",
+   "proportionnalité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un diagramme circulaire, le secteur des patients venus en ambulance a un angle de 60° et représente 90 patients. Combien de patients le diagramme représente-t-il au total ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "150",
+   "270",
+   "540",
+   "5 400"
+  ],
+  "bonne": 2,
+  "correction": [
+   "60° = 60/360 = 1/6 du disque.",
+   "Total = 6 × 90 = 540 patients."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné 90 et 60 : il faut une règle de trois.",
+   "1": "Tu as pris 60° pour le tiers du disque, alors qu'il en est le sixième.",
+   "3": "Tu as multiplié 90 par 60 : il faut multiplier 90 par 360/60 = 6."
+  },
+  "methode_flash": "Un secteur de a° représente la fraction a/360 de l'effectif.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d3b40db121"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0003",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "diagramme circulaire",
+   "construction",
+   "fréquence"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans une classe de 40 élèves, 14 choisissent l'option biologie. Quel angle faut-il donner à ce secteur dans un diagramme circulaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "14°",
+   "35°",
+   "126°",
+   "140°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "14/40 = 0,35 de la classe.",
+   "Angle = 0,35 × 360° = 126°."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté 1° par élève.",
+   "1": "35 est le pourcentage (14/40 = 35 %), pas l'angle.",
+   "3": "Tu as compté 10° par élève ; avec 40 élèves, chacun vaut 360/40 = 9°."
+  },
+  "methode_flash": "Angle = fréquence × 360°.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d3b40db121"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0004",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "écart-type",
+   "dispersion",
+   "moyenne"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quatre séries de six notes ont toutes la même moyenne, 10. Quelle série est la moins dispersée autour de 10 (écart-type minimal) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 ; 9 ; 10 ; 10 ; 11 ; 12",
+   "6 ; 10 ; 10 ; 10 ; 10 ; 14",
+   "9 ; 9 ; 9 ; 11 ; 11 ; 11",
+   "7 ; 10 ; 10 ; 10 ; 10 ; 13"
+  ],
+  "bonne": 2,
+  "correction": [
+   "À effectif égal, on compare les sommes des carrés des écarts à 10.",
+   "Série 8 ; 9 ; 10 ; 10 ; 11 ; 12 (écarts ±1, ±2) : 4 + 1 + 1 + 4 = 10. Série 6 ; … ; 14 (écarts ±4) : 32. Série 7 ; … ; 13 (écarts ±3) : 18. Série 9 ; 9 ; 9 ; 11 ; 11 ; 11 (six écarts ±1) : 6.",
+   "La série 9 ; 9 ; 9 ; 11 ; 11 ; 11 a le plus petit écart-type."
+  ],
+  "pourquoi": {
+   "0": "Ses écarts ±1 et ±2 donnent une somme de carrés de 10, plus grande que 6.",
+   "1": "Quatre valeurs égales à la moyenne ne suffisent pas : les écarts de 4, au carré, pèsent 16 chacun.",
+   "3": "Les écarts de 3, au carré, pèsent 9 chacun : somme 18, plus grande que 6."
+  },
+  "methode_flash": "L'écart-type élève les écarts au carré : un seul grand écart pèse plus que plusieurs petits.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-24a86fa89d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0005",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "écart-type",
+   "transformation affine"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une série de températures a un écart-type de 1,5. On multiplie chaque valeur par 3 puis on ajoute 2. Quel est l'écart-type de la nouvelle série ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,5",
+   "4,5",
+   "6,5",
+   "13,5"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Ajouter 2 décale toutes les valeurs : l'écart-type ne change pas.",
+   "Multiplier par 3 multiplie tous les écarts par 3 : 3 × 1,5 = 4,5."
+  ],
+  "pourquoi": {
+   "0": "Multiplier toutes les valeurs par 3 multiplie aussi les écarts à la moyenne par 3.",
+   "2": "Ajouter une même constante à toutes les valeurs ne change pas leur dispersion.",
+   "3": "13,5 = 9 × 1,5 : c'est la variance qui est multipliée par 9, pas l'écart-type."
+  },
+  "methode_flash": "y = ax + b : moyenne → a·m + b ; écart-type → |a|·σ ; variance → a²·σ².",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-24a86fa89d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0006",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "écart-type",
+   "variance",
+   "propriétés"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On considère les affirmations suivantes sur une série statistique.<br>I. Si toutes les valeurs sont égales, l'écart-type est nul.<br>II. Ajouter 10 à chaque valeur augmente l'écart-type.<br>III. La variance est le carré de l'écart-type.<br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III seulement",
+   "I, II et III",
+   "I et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : chaque écart à la moyenne est nul, donc σ = 0 : vraie.",
+   "II : moyenne et valeurs augmentent de 10, les écarts restent les mêmes : fausse.",
+   "III : σ = √(variance) : vraie. Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "III est vraie aussi : l'écart-type est défini comme la racine carrée de la variance.",
+   "1": "I est vraie (aucun écart à la moyenne) et II est fausse.",
+   "2": "II est fausse : un décalage de toutes les valeurs ne change pas leur dispersion."
+  },
+  "methode_flash": "L'écart-type mesure les écarts à la moyenne : un décalage global ne le change pas.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-24a86fa89d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0007",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne pondérée",
+   "fractions"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un service d'urgences classe ses patients en trois groupes. La moitié des patients attend en moyenne 6 min ; un tiers des patients attend en moyenne 15 min ; les autres attendent en moyenne 12 min. Quelle est l'attente moyenne de l'ensemble des patients ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "11 min",
+   "10 min",
+   "10,5 min",
+   "On ne peut pas la calculer sans connaître le nombre de patients"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le troisième groupe regroupe 1 − 1/2 − 1/3 = 1/6 des patients.",
+   "Moyenne = (1/2) × 6 + (1/3) × 15 + (1/6) × 12 = 3 + 5 + 2.",
+   "Attente moyenne = 10 min."
+  ],
+  "pourquoi": {
+   "0": "11 min est la moyenne simple des trois moyennes ((6 + 15 + 12)/3), sans tenir compte des parts.",
+   "2": "10,5 min est la moyenne des deux premiers groupes seulement.",
+   "3": "Les parts (1/2, 1/3, 1/6) suffisent : le nombre de patients n'est pas nécessaire."
+  },
+  "methode_flash": "Moyenne de groupes = Σ (part du groupe × moyenne du groupe).",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-66d667785a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0008",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "ajout d'une valeur"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La moyenne de 20 mesures vaut 15. On ajoute une 21e mesure et la moyenne passe à 16. Quelle est la valeur de la mesure ajoutée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "36",
+   "31",
+   "17",
+   "16"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Somme avant : 20 × 15 = 300. Somme après : 21 × 16 = 336.",
+   "Valeur ajoutée : 336 − 300 = 36."
+  ],
+  "pourquoi": {
+   "1": "Tu as calculé 16 + 15 au lieu de comparer les sommes : 16 × 21 − 15 × 20.",
+   "2": "Tu as cru qu'il suffisait d'ajouter 1 à 16 : la nouvelle valeur doit relever les 20 autres.",
+   "3": "Ajouter une valeur égale à la nouvelle moyenne ne pourrait pas faire monter la moyenne."
+  },
+  "methode_flash": "Raisonne sur les sommes : somme = moyenne × effectif.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-66d667785a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0009",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne pondérée",
+   "mise en équation"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un groupe de 30 étudiants a une moyenne de 12/20 ; un second groupe a une moyenne de 15/20. Réunis, les deux groupes ont une moyenne de 13,2/20. Combien d'étudiants compte le second groupe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20",
+   "45",
+   "30",
+   "12"
+  ],
+  "bonne": 0,
+  "correction": [
+   "30 × 12 + 15n = 13,2 (30 + n).",
+   "360 + 15n = 396 + 13,2n, donc 1,8n = 36.",
+   "n = 20."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé les moyennes des deux groupes dans l'équation ; avec 45 étudiants, la moyenne commune vaudrait 13,8.",
+   "2": "Avec deux groupes de même taille, la moyenne serait 13,5, pas 13,2.",
+   "3": "12 est la moyenne du premier groupe, pas un effectif."
+  },
+  "methode_flash": "La moyenne commune est plus proche de celle du groupe le plus nombreux.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-66d667785a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0010",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "variance",
+   "écart-type"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Les quatre mesures 6 − d ; 6 ; 6 ; 6 + d, avec d > 0, ont un écart-type égal à √2. Que vaut d ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2√2",
+   "√2",
+   "4",
+   "2"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La moyenne vaut 6 ; les écarts à la moyenne sont −d, 0, 0 et d.",
+   "Variance = (d² + 0 + 0 + d²)/4 = d²/2, et elle vaut (√2)² = 2.",
+   "d² = 4, donc d = 2."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté un seul écart non nul (d²/4 = 2) : il y en a deux, −d et d.",
+   "1": "Tu as divisé la somme des carrés des écarts par 2 au lieu de 4 (l'effectif).",
+   "2": "4 est d², pas d : il reste à prendre la racine carrée."
+  },
+  "methode_flash": "Écart-type donné : élève-le au carré pour obtenir la variance, puis écris variance = moyenne des carrés des écarts.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3bd015ce7a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0011",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "variance",
+   "formule de König"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour la série 2 ; 4 ; 6 ; 8, la moyenne des carrés vaut 30. Quelle est la variance de la série ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "√5",
+   "5",
+   "25",
+   "30"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La moyenne vaut 5, son carré 25.",
+   "Variance = moyenne des carrés − carré de la moyenne = 30 − 25 = 5."
+  ],
+  "pourquoi": {
+   "0": "√5 est l'écart-type ; on demande la variance.",
+   "2": "25 est le carré de la moyenne, pas la variance.",
+   "3": "30 est la moyenne des carrés ; il faut lui retirer le carré de la moyenne."
+  },
+  "methode_flash": "Variance = moyenne des carrés − (moyenne)².",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3bd015ce7a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0012",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "variance",
+   "série avec effectifs"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dix patients ont été interrogés sur leur nombre de visites chez le médecin cette année : deux répondent 1, six répondent 3 et deux répondent 5. Quelle est la variance de cette série ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "16",
+   "8/3",
+   "1,6",
+   "0,8"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Moyenne : (2 × 1 + 6 × 3 + 2 × 5)/10 = 30/10 = 3.",
+   "Carrés des écarts pondérés : 2 × 4 + 6 × 0 + 2 × 4 = 16.",
+   "Variance : 16/10 = 1,6."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié de diviser la somme des carrés des écarts par l'effectif total.",
+   "1": "Tu n'as pas tenu compte des effectifs : (4 + 0 + 4)/3 traite 1, 3 et 5 comme si chacune n'apparaissait qu'une fois.",
+   "3": "Tu n'as pas multiplié chaque carré d'écart par son effectif (2, 6 et 2)."
+  },
+  "methode_flash": "Avec des effectifs, chaque carré d'écart compte autant de fois que sa valeur apparaît.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3bd015ce7a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0013",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "tableau",
+   "valeur manquante"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le tableau donne le nombre de consultations d'un service, le matin et l'après-midi, de janvier à avril. Sur ces quatre mois, il y a eu en moyenne 520 consultations par mois (matin et après-midi réunis). Combien de consultations l'après-midi en mars (y) ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 368 100' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><rect x='5' y='5' width='110' height='30' fill='#ede6f7' stroke='#999'/><text x='60.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'></text><rect x='115' y='5' width='62' height='30' fill='#ede6f7' stroke='#999'/><text x='146.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>janv.</text><rect x='177' y='5' width='62' height='30' fill='#ede6f7' stroke='#999'/><text x='208.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>févr.</text><rect x='239' y='5' width='62' height='30' fill='#ede6f7' stroke='#999'/><text x='270.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>mars</text><rect x='301' y='5' width='62' height='30' fill='#ede6f7' stroke='#999'/><text x='332.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>avril</text><rect x='5' y='35' width='110' height='30' fill='#ede6f7' stroke='#999'/><text x='60.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Matin</text><rect x='115' y='35' width='62' height='30' fill='white' stroke='#999'/><text x='146.0' y='55.0' font-size='13' text-anchor='middle' fill='#222'>320</text><rect x='177' y='35' width='62' height='30' fill='white' stroke='#999'/><text x='208.0' y='55.0' font-size='13' text-anchor='middle' fill='#222'>300</text><rect x='239' y='35' width='62' height='30' fill='white' stroke='#999'/><text x='270.0' y='55.0' font-size='13' text-anchor='middle' fill='#222'>280</text><rect x='301' y='35' width='62' height='30' fill='white' stroke='#999'/><text x='332.0' y='55.0' font-size='13' text-anchor='middle' fill='#222'>300</text><rect x='5' y='65' width='110' height='30' fill='#ede6f7' stroke='#999'/><text x='60.0' y='85.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Après-midi</text><rect x='115' y='65' width='62' height='30' fill='white' stroke='#999'/><text x='146.0' y='85.0' font-size='13' text-anchor='middle' fill='#222'>210</text><rect x='177' y='65' width='62' height='30' fill='white' stroke='#999'/><text x='208.0' y='85.0' font-size='13' text-anchor='middle' fill='#222'>190</text><rect x='239' y='65' width='62' height='30' fill='white' stroke='#999'/><text x='270.0' y='85.0' font-size='13' text-anchor='middle' fill='#222'>y</text><rect x='301' y='65' width='62' height='30' fill='white' stroke='#999'/><text x='332.0' y='85.0' font-size='13' text-anchor='middle' fill='#222'>230</text></svg>",
+   "alt": "Tableau des consultations : matin 320 en janvier, 300 en février, 280 en mars, 300 en avril ; après-midi 210 en janvier, 190 en février, y en mars, 230 en avril."
+  },
+  "texte_long": null,
+  "propositions": [
+   "240",
+   "250",
+   "210",
+   "880"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Total sur 4 mois : 4 × 520 = 2 080 consultations.",
+   "Matin : 320 + 300 + 280 + 300 = 1 200. Après-midi connu : 210 + 190 + 230 = 630.",
+   "y = 2 080 − 1 200 − 630 = 250."
+  ],
+  "pourquoi": {
+   "0": "Tu as supposé que mars avait exactement 520 consultations (520 − 280) : 520 est une moyenne sur les quatre mois.",
+   "2": "210 est la moyenne des trois après-midis connus, pas la valeur manquante.",
+   "3": "880 est le total des après-midis sur quatre mois : il faut encore retirer 630."
+  },
+  "methode_flash": "Une moyenne donnée = une somme connue : moyenne × nombre de valeurs.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-50b76f8c4f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0014",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "valeur manquante"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Les notes d'un élève sont 12 ; 15 ; x ; 9 ; 14, et leur moyenne vaut 12. Que vaut x ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10",
+   "12",
+   "12,5",
+   "60"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Somme des cinq notes : 5 × 12 = 60.",
+   "Somme des quatre connues : 12 + 15 + 9 + 14 = 50, donc x = 10."
+  ],
+  "pourquoi": {
+   "1": "Une valeur égale à la moyenne n'est pas forcément la valeur manquante : vérifie la somme.",
+   "2": "12,5 est la moyenne des quatre notes connues.",
+   "3": "60 est la somme des cinq notes ; il faut retirer les quatre notes connues."
+  },
+  "methode_flash": "Valeur manquante = moyenne × effectif − somme des valeurs connues.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-50b76f8c4f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0015",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "médiane",
+   "série avec effectifs",
+   "mode"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "On a relevé, pour 25 patients, le nombre de séances de kinésithérapie suivies : 0 séance (8 patients), 1 séance (2), 2 séances (2), 3 séances (4), 4 séances (9). Quelle est la médiane de cette série ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "2,16",
+   "3",
+   "4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Avec 25 valeurs rangées, la médiane est la 13e.",
+   "Effectifs cumulés : 8 ; 10 ; 12 ; 16 ; 25. La 13e valeur est dans la classe « 3 séances ».",
+   "Médiane = 3."
+  ],
+  "pourquoi": {
+   "0": "2 est la valeur du milieu de la liste 0, 1, 2, 3, 4 ; la médiane tient compte des effectifs.",
+   "1": "2,16 est la moyenne de la série.",
+   "3": "4 est le mode (la valeur la plus fréquente), pas la médiane."
+  },
+  "methode_flash": "Médiane d'une série avec effectifs : cherche la valeur où l'effectif cumulé dépasse la moitié.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-50b76f8c4f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0016",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne arithmétique",
+   "somme des entiers"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La moyenne des nombres entiers 1 ; 2 ; 3 ; … ; n vaut 8. Que vaut n ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15",
+   "16",
+   "17",
+   "8"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La somme 1 + 2 + … + n vaut n(n + 1)/2 ; la moyenne vaut donc (n + 1)/2.",
+   "(n + 1)/2 = 8, donc n = 15."
+  ],
+  "pourquoi": {
+   "1": "Tu as écrit n/2 = 8 : la moyenne de 1 à n est (n + 1)/2.",
+   "2": "Tu as écrit (n − 1)/2 = 8 : erreur de signe dans la formule.",
+   "3": "8 est la moyenne, pas le dernier terme."
+  },
+  "methode_flash": "Valeurs régulièrement espacées : moyenne = (premier + dernier)/2.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a3b4338be2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0017",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "médiane",
+   "série à paramètre"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "La série 2 ; 4 ; 9 ; x, avec x > 9, a une moyenne égale à sa médiane. Que vaut x ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "11",
+   "26",
+   "9",
+   "6,5"
+  ],
+  "bonne": 0,
+  "correction": [
+   "x > 9 : la série rangée est 2 ; 4 ; 9 ; x, de médiane (4 + 9)/2 = 6,5.",
+   "Moyenne = (15 + x)/4 = 6,5, donc 15 + x = 26.",
+   "x = 11."
+  ],
+  "pourquoi": {
+   "1": "26 est la somme des quatre valeurs ; il faut encore retirer 2 + 4 + 9.",
+   "2": "x doit être strictement supérieur à 9 ; de plus, avec x = 9, la moyenne vaudrait 6 et la médiane 6,5.",
+   "3": "6,5 est la médiane, pas la valeur de x."
+  },
+  "methode_flash": "Médiane d'un nombre pair de valeurs : moyenne des deux valeurs du milieu, une fois la série rangée.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a3b4338be2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0018",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "transformation affine"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une série a pour moyenne 7. On ajoute 3 à chaque valeur, puis on double chaque résultat. Quelle est la nouvelle moyenne ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10",
+   "14",
+   "17",
+   "20"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ajouter 3 à chaque valeur : la moyenne devient 10.",
+   "Doubler chaque valeur : la moyenne devient 20."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le doublement.",
+   "1": "Tu as oublié l'ajout de 3.",
+   "2": "Tu as doublé d'abord puis ajouté 3 : l'ordre des opérations compte."
+  },
+  "methode_flash": "La moyenne suit les mêmes opérations que chaque valeur.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a3b4338be2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0019",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "écart-type",
+   "dispersion",
+   "ajout de valeurs"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On considère la série 5 ; 7 ; 11 ; 15 ; 17, de moyenne 11. On lui ajoute deux nouvelles valeurs. Quel couple de valeurs fera diminuer l'écart-type ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 et 17",
+   "1 et 21",
+   "9 et 13",
+   "7 et 19"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Variance de départ : (36 + 16 + 0 + 16 + 36)/5 = 104/5 = 20,8.",
+   "Avec 9 et 13, la moyenne reste 11 et la somme des carrés des écarts passe à 104 + 4 + 4 = 112 : variance 112/7 = 16 < 20,8.",
+   "Seul le couple 9 et 13, proche de la moyenne, resserre la série."
+  ],
+  "pourquoi": {
+   "0": "5 et 17 sont déjà dans la série, mais à 6 de la moyenne : la variance passe à 176/7 ≈ 25,1.",
+   "1": "1 et 21 sont très loin de la moyenne : la dispersion augmente fortement.",
+   "3": "7 et 19 déplacent la moyenne et 19 est loin : la variance augmente (≈ 26)."
+  },
+  "methode_flash": "Ajouter des valeurs proches de la moyenne resserre la série ; des valeurs lointaines l'étalent.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-95938ccb0c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0020",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "variance",
+   "ajout de la moyenne"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une série de 9 valeurs a une variance de 10. On lui ajoute une 10e valeur, égale à la moyenne de la série. Quelle est la nouvelle variance ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9",
+   "10",
+   "11",
+   "90"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Somme des carrés des écarts : 9 × 10 = 90 ; la moyenne ne change pas.",
+   "La nouvelle valeur ajoute un écart nul : la somme reste 90.",
+   "Nouvelle variance : 90/10 = 9."
+  ],
+  "pourquoi": {
+   "1": "La moyenne ne change pas, mais la somme des carrés des écarts (90) est maintenant divisée par 10.",
+   "2": "La nouvelle valeur a un écart nul : elle ne peut pas augmenter la dispersion.",
+   "3": "90 est la somme des carrés des écarts ; il faut la diviser par le nouvel effectif 10."
+  },
+  "methode_flash": "Variance = somme des carrés des écarts / effectif : raisonne sur la somme.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-95938ccb0c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0021",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "écart-type",
+   "ajout de valeurs symétriques"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une série a pour moyenne 20 et pour écart-type 2. On lui ajoute deux valeurs : 10 et 30. Que deviennent la moyenne et l'écart-type ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La moyenne augmente et l'écart-type augmente",
+   "La moyenne reste 20 et l'écart-type reste 2",
+   "La moyenne reste 20 et l'écart-type diminue",
+   "La moyenne reste 20 et l'écart-type augmente"
+  ],
+  "bonne": 3,
+  "correction": [
+   "10 et 30 ont pour moyenne 20 : la moyenne globale reste 20.",
+   "Leurs écarts à la moyenne (10) dépassent l'écart-type (2) : l'écart-type augmente."
+  ],
+  "pourquoi": {
+   "0": "10 et 30 sont symétriques par rapport à 20 : la moyenne ne bouge pas.",
+   "1": "Les deux valeurs se compensent pour la moyenne, mais elles sont loin de 20 : la dispersion augmente.",
+   "2": "Des valeurs à 10 de la moyenne (plus que 2) étalent la série."
+  },
+  "methode_flash": "Valeurs ajoutées symétriques autour de la moyenne : moyenne inchangée ; dispersion selon leur distance.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-95938ccb0c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0022",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "diagramme en bâtons",
+   "effectifs",
+   "au moins"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le diagramme ci-dessous donne la durée de séjour des patients d'un service hospitalier au cours d'un mois. Combien de patients sont restés au moins 6 jours ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><line x1='50.0' y1='200.0' x2='340.0' y2='200.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='204.0' font-size='12' text-anchor='end' fill='#222'>0</text><line x1='50.0' y1='174.3' x2='340.0' y2='174.3' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='178.3' font-size='12' text-anchor='end' fill='#222'>20</text><line x1='50.0' y1='148.6' x2='340.0' y2='148.6' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='152.6' font-size='12' text-anchor='end' fill='#222'>40</text><line x1='50.0' y1='122.9' x2='340.0' y2='122.9' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='126.9' font-size='12' text-anchor='end' fill='#222'>60</text><line x1='50.0' y1='97.1' x2='340.0' y2='97.1' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='101.1' font-size='12' text-anchor='end' fill='#222'>80</text><line x1='50.0' y1='71.4' x2='340.0' y2='71.4' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='75.4' font-size='12' text-anchor='end' fill='#222'>100</text><line x1='50.0' y1='45.7' x2='340.0' y2='45.7' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='49.7' font-size='12' text-anchor='end' fill='#222'>120</text><line x1='50.0' y1='20.0' x2='340.0' y2='20.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='24.0' font-size='12' text-anchor='end' fill='#222'>140</text><rect x='57.2' y='122.9' width='21.8' height='77.1' fill='#6a35b3'/><text x='68.1' y='216.0' font-size='12' text-anchor='middle' fill='#222'>1</text><rect x='93.5' y='84.3' width='21.8' height='115.7' fill='#6a35b3'/><text x='104.4' y='216.0' font-size='12' text-anchor='middle' fill='#222'>2</text><rect x='129.8' y='45.7' width='21.8' height='154.3' fill='#6a35b3'/><text x='140.6' y='216.0' font-size='12' text-anchor='middle' fill='#222'>3</text><rect x='166.0' y='71.4' width='21.8' height='128.6' fill='#6a35b3'/><text x='176.9' y='216.0' font-size='12' text-anchor='middle' fill='#222'>4</text><rect x='202.2' y='110.0' width='21.8' height='90.0' fill='#6a35b3'/><text x='213.1' y='216.0' font-size='12' text-anchor='middle' fill='#222'>5</text><rect x='238.5' y='148.6' width='21.8' height='51.4' fill='#6a35b3'/><text x='249.4' y='216.0' font-size='12' text-anchor='middle' fill='#222'>6</text><rect x='274.8' y='161.4' width='21.8' height='38.6' fill='#6a35b3'/><text x='285.6' y='216.0' font-size='12' text-anchor='middle' fill='#222'>7</text><rect x='311.0' y='174.3' width='21.8' height='25.7' fill='#6a35b3'/><text x='321.9' y='216.0' font-size='12' text-anchor='middle' fill='#222'>8</text><line x1='50.0' y1='200.0' x2='340.0' y2='200.0' stroke='#222' stroke-width='1.5'/><line x1='50.0' y1='200.0' x2='50.0' y2='14.0' stroke='#222' stroke-width='1.5'/><text x='195.0' y='238.0' font-size='13' text-anchor='middle' fill='#222'>durée du séjour (jours)</text><text x='8.0' y='12.0' font-size='12' text-anchor='start' fill='#222'>nombre de patients</text></svg>",
+   "alt": "Diagramme en bâtons de la durée de séjour à l'hôpital : 1 jour 60 patients, 2 jours 90, 3 jours 120, 4 jours 100, 5 jours 70, 6 jours 40, 7 jours 30, 8 jours 20."
+  },
+  "texte_long": null,
+  "propositions": [
+   "160",
+   "90",
+   "50",
+   "40"
+  ],
+  "bonne": 1,
+  "correction": [
+   "« Au moins 6 jours » : 6, 7 ou 8 jours.",
+   "40 + 30 + 20 = 90 patients."
+  ],
+  "pourquoi": {
+   "0": "Tu as commencé à 5 jours.",
+   "2": "Tu as compté seulement 7 et 8 jours : « au moins 6 » inclut 6 jours.",
+   "3": "40 est le nombre de patients restés exactement 6 jours ; « au moins 6 » inclut 7 et 8 jours."
+  },
+  "methode_flash": "« Au moins k » inclut k ; « plus de k » ne l'inclut pas.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2963f1e665"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0023",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "diagramme en bâtons",
+   "moyenne pondérée"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un dentiste scolaire a compté les caries de chaque enfant d'une classe (voir diagramme). Quel est le nombre moyen de caries par enfant ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 330 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><line x1='50.0' y1='200.0' x2='310.0' y2='200.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='204.0' font-size='12' text-anchor='end' fill='#222'>0</text><line x1='50.0' y1='164.0' x2='310.0' y2='164.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='168.0' font-size='12' text-anchor='end' fill='#222'>2</text><line x1='50.0' y1='128.0' x2='310.0' y2='128.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='132.0' font-size='12' text-anchor='end' fill='#222'>4</text><line x1='50.0' y1='92.0' x2='310.0' y2='92.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='96.0' font-size='12' text-anchor='end' fill='#222'>6</text><line x1='50.0' y1='56.0' x2='310.0' y2='56.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='60.0' font-size='12' text-anchor='end' fill='#222'>8</text><line x1='50.0' y1='20.0' x2='310.0' y2='20.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='24.0' font-size='12' text-anchor='end' fill='#222'>10</text><rect x='63.0' y='56.0' width='39.0' height='144.0' fill='#3f8fb5'/><text x='82.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>0</text><rect x='128.0' y='92.0' width='39.0' height='108.0' fill='#3f8fb5'/><text x='147.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>1</text><rect x='193.0' y='128.0' width='39.0' height='72.0' fill='#3f8fb5'/><text x='212.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>2</text><rect x='258.0' y='164.0' width='39.0' height='36.0' fill='#3f8fb5'/><text x='277.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>3</text><line x1='50.0' y1='200.0' x2='310.0' y2='200.0' stroke='#222' stroke-width='1.5'/><line x1='50.0' y1='200.0' x2='50.0' y2='14.0' stroke='#222' stroke-width='1.5'/><text x='180.0' y='238.0' font-size='13' text-anchor='middle' fill='#222'>nombre de caries</text><text x='8.0' y='12.0' font-size='12' text-anchor='start' fill='#222'>nombre d'enfants</text></svg>",
+   "alt": "Diagramme en bâtons du nombre de caries par enfant : 0 carie 8 enfants, 1 carie 6 enfants, 2 caries 4 enfants, 3 caries 2 enfants."
+  },
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "1",
+   "1,5",
+   "5"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Nombre d'enfants : 8 + 6 + 4 + 2 = 20.",
+   "Nombre de caries : 0 × 8 + 1 × 6 + 2 × 4 + 3 × 2 = 20.",
+   "Moyenne : 20/20 = 1 carie par enfant."
+  ],
+  "pourquoi": {
+   "0": "0 est le mode (la valeur la plus fréquente), pas la moyenne.",
+   "2": "1,5 est la moyenne des valeurs 0, 1, 2, 3 sans tenir compte des effectifs.",
+   "3": "5 est la moyenne des effectifs (20 enfants / 4 bâtons)."
+  },
+  "methode_flash": "Moyenne d'un diagramme en bâtons = Σ (valeur × effectif) / Σ effectifs.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2963f1e665"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0024",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "diagramme en bâtons",
+   "fréquence",
+   "pourcentage"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le diagramme donne le nombre de frères et sœurs des élèves d'un groupe. Quel pourcentage des élèves a au moins deux frères et sœurs ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 330 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><line x1='50.0' y1='200.0' x2='310.0' y2='200.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='204.0' font-size='12' text-anchor='end' fill='#222'>0</text><line x1='50.0' y1='164.0' x2='310.0' y2='164.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='168.0' font-size='12' text-anchor='end' fill='#222'>2</text><line x1='50.0' y1='128.0' x2='310.0' y2='128.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='132.0' font-size='12' text-anchor='end' fill='#222'>4</text><line x1='50.0' y1='92.0' x2='310.0' y2='92.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='96.0' font-size='12' text-anchor='end' fill='#222'>6</text><line x1='50.0' y1='56.0' x2='310.0' y2='56.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='60.0' font-size='12' text-anchor='end' fill='#222'>8</text><line x1='50.0' y1='20.0' x2='310.0' y2='20.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='24.0' font-size='12' text-anchor='end' fill='#222'>10</text><rect x='63.0' y='110.0' width='39.0' height='90.0' fill='#c77c2b'/><text x='82.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>0</text><rect x='128.0' y='38.0' width='39.0' height='162.0' fill='#c77c2b'/><text x='147.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>1</text><rect x='193.0' y='128.0' width='39.0' height='72.0' fill='#c77c2b'/><text x='212.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>2</text><rect x='258.0' y='164.0' width='39.0' height='36.0' fill='#c77c2b'/><text x='277.5' y='216.0' font-size='12' text-anchor='middle' fill='#222'>3</text><line x1='50.0' y1='200.0' x2='310.0' y2='200.0' stroke='#222' stroke-width='1.5'/><line x1='50.0' y1='200.0' x2='50.0' y2='14.0' stroke='#222' stroke-width='1.5'/><text x='180.0' y='238.0' font-size='13' text-anchor='middle' fill='#222'>nombre de frères et sœurs</text><text x='8.0' y='12.0' font-size='12' text-anchor='start' fill='#222'>nombre d'élèves</text></svg>",
+   "alt": "Diagramme en bâtons du nombre de frères et sœurs : 0 pour 5 élèves, 1 pour 9 élèves, 2 pour 4 élèves, 3 pour 2 élèves."
+  },
+  "texte_long": null,
+  "propositions": [
+   "6 %",
+   "20 %",
+   "30 %",
+   "45 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Au moins deux : 4 + 2 = 6 élèves, sur 5 + 9 + 4 + 2 = 20.",
+   "6/20 = 30 %."
+  ],
+  "pourquoi": {
+   "0": "6 est le nombre d'élèves ; il faut le rapporter aux 20 élèves.",
+   "1": "20 % est la part des élèves qui en ont exactement deux.",
+   "3": "45 % est la part des élèves qui en ont exactement un."
+  },
+  "methode_flash": "Pourcentage = effectif concerné / effectif total × 100.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2963f1e665"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0025",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "minimum d'un trinôme"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On considère la série x² ; 4x ; 3 ; x², où x est un réel, et on note m sa moyenne. Quelle est la plus petite valeur que peut prendre m ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3/4",
+   "0",
+   "−1",
+   "1/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "m = (2x² + 4x + 3)/4.",
+   "Le trinôme 2x² + 4x + 3 est minimal en x = −4/(2 × 2) = −1, où il vaut 2 − 4 + 3 = 1.",
+   "La plus petite valeur de m est 1/4."
+  ],
+  "pourquoi": {
+   "0": "3/4 est la valeur de m pour x = 0, qui n'est pas le minimum.",
+   "1": "2x² + 4x + 3 a un discriminant négatif (16 − 24 < 0) : il ne s'annule jamais, donc m > 0.",
+   "2": "−1 est la valeur de x où le minimum est atteint, pas la valeur de m."
+  },
+  "methode_flash": "Minimum de ax² + bx + c (a > 0) : en x = −b/(2a).",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5c08934352"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0026",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "équation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour quelle valeur de x la série 1 ; 2 ; 3 ; x a-t-elle une moyenne égale à x ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "3",
+   "6",
+   "1,5"
+  ],
+  "bonne": 0,
+  "correction": [
+   "(1 + 2 + 3 + x)/4 = x ⇔ 6 + x = 4x.",
+   "3x = 6, donc x = 2."
+  ],
+  "pourquoi": {
+   "1": "Avec x = 3, la moyenne vaut 9/4 = 2,25 ≠ 3.",
+   "2": "6 est la somme 1 + 2 + 3 ; l'équation est (6 + x)/4 = x.",
+   "3": "Tu as résolu (6 + x)/4 = x comme si x valait 6/4."
+  },
+  "methode_flash": "Ajouter à une série une valeur égale à sa moyenne ne change pas la moyenne : ici, 2 est la moyenne de 1, 2, 3.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5c08934352"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0027",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "médiane",
+   "série à paramètre"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Pour un réel a, on considère la série a ; a + 1 ; a + 5. Pour quelles valeurs de a la moyenne est-elle égale à la médiane ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Pour aucune valeur de a",
+   "Pour a = 1 seulement",
+   "Pour a = 0 seulement",
+   "Pour toute valeur de a"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La série est déjà rangée : médiane = a + 1.",
+   "Moyenne = (3a + 6)/3 = a + 2.",
+   "a + 2 ≠ a + 1 pour tout a : jamais égales."
+  ],
+  "pourquoi": {
+   "1": "Pour a = 1 : moyenne 3, médiane 2. Elles diffèrent.",
+   "2": "Pour a = 0 : moyenne 2, médiane 1. Elles diffèrent.",
+   "3": "La moyenne vaut a + 2 et la médiane a + 1 : elles diffèrent toujours de 1."
+  },
+  "methode_flash": "Une valeur isolée loin des autres tire la moyenne, pas la médiane.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5c08934352"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0028",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "médiane",
+   "écart-type",
+   "ajout de données"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "À une série de 30 mesures, on ajoute deux nouvelles mesures dont on ne connaît pas les valeurs. Laquelle de ces affirmations est nécessairement vraie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La moyenne change forcément",
+   "L'écart-type augmente forcément",
+   "La médiane reste forcément la même",
+   "Aucune des trois autres affirmations n'est nécessairement vraie"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ajouter deux valeurs égales à la moyenne : la moyenne ne change pas et l'écart-type diminue.",
+   "Ajouter deux valeurs très grandes : la médiane peut augmenter.",
+   "Aucune des trois affirmations n'est toujours vraie."
+  ],
+  "pourquoi": {
+   "0": "Si les deux mesures ajoutées ont pour moyenne la moyenne de la série, celle-ci ne change pas.",
+   "1": "Deux mesures égales à la moyenne font diminuer l'écart-type.",
+   "2": "Deux mesures très grandes décalent le milieu de la série rangée : la médiane peut changer."
+  },
+  "methode_flash": "« Nécessairement » : un seul contre-exemple suffit à éliminer une affirmation.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1086db5b2a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0029",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "médiane",
+   "valeur extrême",
+   "robustesse"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Dans une série d'au moins trois valeurs, on remplace la plus grande valeur par une valeur encore plus grande. Laquelle de ces grandeurs ne change pas ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La médiane",
+   "L'écart-type",
+   "La moyenne",
+   "L'étendue"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La série rangée garde le même ordre ; seule la dernière valeur change.",
+   "La valeur du milieu (ou les deux du milieu) ne bouge pas : la médiane est inchangée."
+  ],
+  "pourquoi": {
+   "1": "La plus grande valeur s'éloigne : la dispersion augmente.",
+   "2": "La somme des valeurs augmente : la moyenne aussi.",
+   "3": "L'étendue (max − min) augmente avec le maximum."
+  },
+  "methode_flash": "La médiane résiste aux valeurs extrêmes ; la moyenne et l'écart-type y sont sensibles.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1086db5b2a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0030",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne",
+   "écart-type",
+   "retrait de données"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une série de 12 données a une moyenne de 40 et un écart-type non nul. On retire trois données qui valent chacune 40. Que peut-on dire de la nouvelle série ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Sa moyenne vaut 40 et son écart-type est plus petit qu'avant",
+   "Sa moyenne vaut 40 et son écart-type est le même qu'avant",
+   "Sa moyenne n'est plus 40",
+   "Sa moyenne vaut 40 et son écart-type est plus grand qu'avant"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La somme diminue de 120 et l'effectif de 3 : moyenne (480 − 120)/9 = 40.",
+   "La somme des carrés des écarts ne change pas (on retire des écarts nuls), mais elle est divisée par 9 au lieu de 12.",
+   "La variance est multipliée par 12/9 : l'écart-type augmente."
+  ],
+  "pourquoi": {
+   "0": "On retire des valeurs sans écart : les valeurs restantes sont en moyenne plus éloignées de 40.",
+   "1": "La somme des carrés des écarts ne change pas, mais on la divise maintenant par 9 au lieu de 12.",
+   "2": "Retirer des valeurs égales à la moyenne ne change pas la moyenne."
+  },
+  "methode_flash": "Retirer des valeurs égales à la moyenne : moyenne inchangée, dispersion plus forte.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1086db5b2a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0031",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne pondérée",
+   "diagramme en barres",
+   "complément"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le diagramme donne, chez les adultes et chez les enfants d'une commune, la part des personnes qui ont reçu le schéma complet et celle qui n'ont reçu qu'une seule dose. Les adultes forment 80 % de la population et les enfants 20 %. Quel pourcentage de la population totale n'a reçu aucune dose ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 370 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><line x1='50.0' y1='200.0' x2='262.0' y2='200.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='204.0' font-size='12' text-anchor='end' fill='#222'>0 %</text><line x1='50.0' y1='164.0' x2='262.0' y2='164.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='168.0' font-size='12' text-anchor='end' fill='#222'>20 %</text><line x1='50.0' y1='128.0' x2='262.0' y2='128.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='132.0' font-size='12' text-anchor='end' fill='#222'>40 %</text><line x1='50.0' y1='92.0' x2='262.0' y2='92.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='96.0' font-size='12' text-anchor='end' fill='#222'>60 %</text><line x1='50.0' y1='56.0' x2='262.0' y2='56.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='60.0' font-size='12' text-anchor='end' fill='#222'>80 %</text><line x1='50.0' y1='20.0' x2='262.0' y2='20.0' stroke='#e2e2e2' stroke-width='1'/><text x='44.0' y='24.0' font-size='12' text-anchor='end' fill='#222'>100 %</text><line x1='50.0' y1='200.0' x2='262.0' y2='200.0' stroke='#222' stroke-width='1.5'/><rect x='70' y='59.6' width='34' height='140.4' fill='#6a35b3'/><text x='87.0' y='54.6' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>78 %</text><rect x='108' y='178.4' width='34' height='21.6' fill='#c77c2b'/><text x='125.0' y='173.4' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>12 %</text><text x='106.0' y='218.0' font-size='13' text-anchor='middle' fill='#222'>Adultes</text><rect x='170' y='110.0' width='34' height='90.0' fill='#6a35b3'/><text x='187.0' y='105.0' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>50 %</text><rect x='208' y='164.0' width='34' height='36.0' fill='#c77c2b'/><text x='225.0' y='159.0' font-size='12' text-anchor='middle' fill='#222' font-weight='bold'>20 %</text><text x='206.0' y='218.0' font-size='13' text-anchor='middle' fill='#222'>Enfants</text><rect x='276' y='40' width='14' height='14' fill='#6a35b3'/><text x='296.0' y='52.0' font-size='12' text-anchor='start' fill='#222'>schéma</text><text x='296.0' y='67.0' font-size='12' text-anchor='start' fill='#222'>complet</text><rect x='276' y='90' width='14' height='14' fill='#c77c2b'/><text x='296.0' y='102.0' font-size='12' text-anchor='start' fill='#222'>une seule</text><text x='296.0' y='117.0' font-size='12' text-anchor='start' fill='#222'>dose</text></svg>",
+   "alt": "Diagramme en barres groupées (0 à 100 %). Adultes : schéma complet 78 %, une seule dose 12 %. Enfants : schéma complet 50 %, une seule dose 20 %."
+  },
+  "texte_long": null,
+  "propositions": [
+   "20 %",
+   "40 %",
+   "14 %",
+   "86 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Sans aucune dose : adultes 100 − 78 − 12 = 10 % ; enfants 100 − 50 − 20 = 30 %.",
+   "Moyenne pondérée : 0,8 × 10 % + 0,2 × 30 % = 8 % + 6 % = 14 %."
+  ],
+  "pourquoi": {
+   "0": "20 % est la moyenne simple de 10 % et 30 %, sans tenir compte des 80 % d'adultes.",
+   "1": "Tu as additionné 10 % et 30 % au lieu de les pondérer.",
+   "3": "86 % est la part des personnes qui ont reçu au moins une dose."
+  },
+  "methode_flash": "Taux global = Σ (part du groupe × taux du groupe) ; calcule d'abord le complément dans chaque groupe.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1cd92e91bf"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0032",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne pondérée",
+   "proportion inconnue"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dans une région, 20 % des personnes de la zone A et 50 % des personnes de la zone B sont vaccinées contre la grippe. Au total, 41 % des habitants des deux zones le sont. Quelle part des habitants vit dans la zone A ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "41 %",
+   "50 %",
+   "70 %",
+   "30 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Si p est la part de la zone A : 20p + 50(1 − p) = 41.",
+   "50 − 30p = 41, donc p = 9/30 = 0,3 = 30 %."
+  ],
+  "pourquoi": {
+   "0": "41 % est le taux global de vaccination, pas une part de population.",
+   "1": "Avec deux zones de même taille, le taux global serait 35 %, pas 41 %.",
+   "2": "70 % est la part de la zone B : 41 % est plus proche de 50 %, donc B est la plus peuplée."
+  },
+  "methode_flash": "Le taux global est plus proche de celui du groupe le plus nombreux.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1cd92e91bf"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0033",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne pondérée",
+   "pourcentages de groupes de tailles différentes"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Deux hôpitaux réalisent une même opération. Le premier en a fait 200, avec 4 % de complications ; le second en a fait 800, avec 9 % de complications. Quel est le taux de complications sur l'ensemble des opérations ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "13 %",
+   "8 %",
+   "6,5 %",
+   "5 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Complications : 4 % de 200 = 8 et 9 % de 800 = 72, soit 80.",
+   "80 / 1 000 = 8 %."
+  ],
+  "pourquoi": {
+   "0": "On n'additionne pas des pourcentages de groupes différents.",
+   "2": "6,5 % est la moyenne simple de 4 % et 9 % : les deux hôpitaux n'ont pas le même nombre d'opérations.",
+   "3": "Tu as donné plus de poids au petit hôpital qu'au grand."
+  },
+  "methode_flash": "Pour combiner des pourcentages, reviens aux effectifs.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1cd92e91bf"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0034",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "pourcentage d'un pourcentage",
+   "diagramme circulaire"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le diagramme montre comment les affiliés d'une mutuelle se répartissent entre trois formules. Quel pourcentage des affiliés « premium » devrait passer à la formule de base pour que celle-ci regroupe exactement 42 % des affiliés ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 400 240' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><path d='M120,120 L120.0,20.0 A100,100 0 0,1 207.6,168.2 Z' fill='#6a35b3' stroke='white' stroke-width='2'/><text x='171.6' y='94.5' font-size='13' text-anchor='middle' fill='white' font-weight='bold'>33 %</text><path d='M120,120 L207.6,168.2 A100,100 0 0,1 20.2,113.7 Z' fill='#c77c2b' stroke='white' stroke-width='2'/><text x='103.3' y='182.6' font-size='13' text-anchor='middle' fill='white' font-weight='bold'>43 %</text><path d='M120,120 L20.2,113.7 A100,100 0 0,1 120.0,20.0 Z' fill='#3f8fb5' stroke='white' stroke-width='2'/><text x='78.9' y='81.3' font-size='13' text-anchor='middle' fill='white' font-weight='bold'>24 %</text><rect x='238' y='28' width='14' height='14' fill='#6a35b3'/><text x='258.0' y='40.0' font-size='13' text-anchor='start' fill='#222'>Formule de base</text><rect x='238' y='54' width='14' height='14' fill='#c77c2b'/><text x='258.0' y='66.0' font-size='13' text-anchor='start' fill='#222'>Formule confort</text><rect x='238' y='80' width='14' height='14' fill='#3f8fb5'/><text x='258.0' y='92.0' font-size='13' text-anchor='start' fill='#222'>Formule premium</text></svg>",
+   "alt": "Diagramme circulaire des formules d'une mutuelle : base 33 %, confort 43 %, premium 24 %."
+  },
+  "texte_long": null,
+  "propositions": [
+   "9 %",
+   "37,5 %",
+   "24 %",
+   "42 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Il manque 42 − 33 = 9 points à la formule de base.",
+   "Ces 9 points viennent des 24 % premium : 9/24 = 3/8 = 0,375.",
+   "37,5 % des affiliés premium doivent changer de formule."
+  ],
+  "pourquoi": {
+   "0": "9 points sont la part du total à déplacer ; rapportés aux 24 % premium, cela fait 37,5 %.",
+   "2": "24 % est la part des affiliés premium dans le total, pas la proportion d'entre eux qui doit changer.",
+   "3": "42 % est la part visée pour la formule de base."
+  },
+  "methode_flash": "« a % de b % » = a × b / 100 points : ici on cherche a connaissant le produit et b.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-420ed0b41f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0035",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "pourcentage d'un pourcentage"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un hôpital, 30 % du personnel travaille à temps partiel, et 60 % de ces personnes à temps partiel sont des femmes. Quel pourcentage du personnel total est formé de femmes à temps partiel ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "18 %",
+   "30 %",
+   "60 %",
+   "90 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "60 % de 30 % = 0,6 × 0,3 = 0,18.",
+   "18 % du personnel total."
+  ],
+  "pourquoi": {
+   "1": "30 % est la part du temps partiel, hommes et femmes compris.",
+   "2": "60 % est la part des femmes parmi le temps partiel, pas dans tout le personnel.",
+   "3": "On n'additionne pas les pourcentages : 60 % s'applique aux 30 %."
+  },
+  "methode_flash": "Un pourcentage d'un pourcentage se multiplie.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-420ed0b41f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0036",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "proportion",
+   "évolution en pourcentage"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un club, les adhérents juniors représentent 40 % des membres. Leur nombre augmente de 50 %, tandis que le nombre des autres membres ne change pas. Quelle part des membres représentent alors les juniors ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "90 %",
+   "60 %",
+   "40 %",
+   "50 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Sur 100 membres : 40 juniors deviennent 60 ; les 60 autres restent.",
+   "Nouveau total : 120. Part des juniors : 60/120 = 50 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as ajouté 50 points de pourcentage à 40 %.",
+   "1": "60 est le nouveau nombre de juniors rapporté à l'ancien total ; le total a lui aussi augmenté.",
+   "2": "La part ne reste pas la même : seuls les juniors augmentent."
+  },
+  "methode_flash": "Prends 100 comme effectif de départ et recalcule le total après la modification.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-420ed0b41f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m8-0037",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "médiane",
+   "nombre pair de valeurs"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle est la médiane de la série 7 ; 2 ; 10 ; 4 ; 9 ; 3 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "5,5",
+   "35/6",
+   "7"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Série rangée : 2 ; 3 ; 4 ; 7 ; 9 ; 10.",
+   "Six valeurs : médiane = (4 + 7)/2 = 5,5."
+  ],
+  "pourquoi": {
+   "0": "Avec six valeurs, la médiane est la moyenne des 3e et 4e valeurs rangées (4 et 7).",
+   "2": "35/6 ≈ 5,83 est la moyenne de la série, pas sa médiane.",
+   "3": "Tu as pris la moyenne des deux valeurs du milieu sans ranger la série (10 et 4)."
+  },
+  "methode_flash": "Médiane : range d'abord la série, toujours.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0038",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "boîte à moustaches",
+   "quartiles",
+   "écart interquartile"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La boîte à moustaches ci-dessous résume les durées d'attente aux urgences d'un hôpital, en minutes. Quel est l'écart interquartile ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 140' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><line x1='30.0' y1='100.0' x2='360.0' y2='100.0' stroke='#222' stroke-width='1.5'/><line x1='30.0' y1='96.0' x2='30.0' y2='104.0' stroke='#222' stroke-width='1.2'/><text x='30.0' y='120.0' font-size='12' text-anchor='middle' fill='#222'>0</text><line x1='41.0' y1='96.0' x2='41.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='52.0' y1='96.0' x2='52.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='63.0' y1='96.0' x2='63.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='74.0' y1='96.0' x2='74.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='85.0' y1='96.0' x2='85.0' y2='104.0' stroke='#222' stroke-width='1.2'/><text x='85.0' y='120.0' font-size='12' text-anchor='middle' fill='#222'>5</text><line x1='96.0' y1='96.0' x2='96.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='107.0' y1='96.0' x2='107.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='118.0' y1='96.0' x2='118.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='129.0' y1='96.0' x2='129.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='140.0' y1='96.0' x2='140.0' y2='104.0' stroke='#222' stroke-width='1.2'/><text x='140.0' y='120.0' font-size='12' text-anchor='middle' fill='#222'>10</text><line x1='151.0' y1='96.0' x2='151.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='162.0' y1='96.0' x2='162.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='173.0' y1='96.0' x2='173.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='184.0' y1='96.0' x2='184.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='195.0' y1='96.0' x2='195.0' y2='104.0' stroke='#222' stroke-width='1.2'/><text x='195.0' y='120.0' font-size='12' text-anchor='middle' fill='#222'>15</text><line x1='206.0' y1='96.0' x2='206.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='217.0' y1='96.0' x2='217.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='228.0' y1='96.0' x2='228.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='239.0' y1='96.0' x2='239.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='250.0' y1='96.0' x2='250.0' y2='104.0' stroke='#222' stroke-width='1.2'/><text x='250.0' y='120.0' font-size='12' text-anchor='middle' fill='#222'>20</text><line x1='261.0' y1='96.0' x2='261.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='272.0' y1='96.0' x2='272.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='283.0' y1='96.0' x2='283.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='294.0' y1='96.0' x2='294.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='305.0' y1='96.0' x2='305.0' y2='104.0' stroke='#222' stroke-width='1.2'/><text x='305.0' y='120.0' font-size='12' text-anchor='middle' fill='#222'>25</text><line x1='316.0' y1='96.0' x2='316.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='327.0' y1='96.0' x2='327.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='338.0' y1='96.0' x2='338.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='349.0' y1='96.0' x2='349.0' y2='104.0' stroke='#222' stroke-width='1.2'/><line x1='360.0' y1='96.0' x2='360.0' y2='104.0' stroke='#222' stroke-width='1.2'/><text x='360.0' y='120.0' font-size='12' text-anchor='middle' fill='#222'>30</text><line x1='74.0' y1='55.0' x2='140.0' y2='55.0' stroke='#222' stroke-width='2'/><line x1='272.0' y1='55.0' x2='360.0' y2='55.0' stroke='#222' stroke-width='2'/><line x1='74.0' y1='45.0' x2='74.0' y2='65.0' stroke='#222' stroke-width='2'/><line x1='360.0' y1='45.0' x2='360.0' y2='65.0' stroke='#222' stroke-width='2'/><rect x='140' y='30' width='132' height='50' fill='#ede6f7' stroke='#6a35b3' stroke-width='2.5'/><line x1='184.0' y1='30.0' x2='184.0' y2='80.0' stroke='#6a35b3' stroke-width='3'/><text x='190.0' y='20.0' font-size='12' text-anchor='middle' fill='#888'>durée d'attente (min)</text></svg>",
+   "alt": "Boîte à moustaches sur un axe gradué de 0 à 30 minutes : moustache de gauche à 4, boîte de 10 à 22, trait de la médiane à 14, moustache de droite à 30."
+  },
+  "texte_long": null,
+  "propositions": [
+   "26 min",
+   "14 min",
+   "12 min",
+   "8 min"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La boîte va du 1er quartile (10 min) au 3e quartile (22 min).",
+   "Écart interquartile = 22 − 10 = 12 min."
+  ],
+  "pourquoi": {
+   "0": "26 min est l'étendue (30 − 4), pas l'écart interquartile.",
+   "1": "14 min est la médiane.",
+   "3": "8 min est l'écart entre le 3e quartile et la médiane (22 − 14)."
+  },
+  "methode_flash": "La boîte contient la moitié centrale des données : sa largeur est l'écart interquartile.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0039",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "probabilité uniforme",
+   "deux dés"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On lance deux dés équilibrés à six faces. Quelle est la probabilité que la somme des deux faces vaille 7 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/12",
+   "1/11",
+   "1/6",
+   "7/36"
+  ],
+  "bonne": 2,
+  "correction": [
+   "36 couples (d1 ; d2) équiprobables.",
+   "Somme 7 : (1;6), (2;5), (3;4), (4;3), (5;2), (6;1), soit 6 couples.",
+   "p = 6/36 = 1/6."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté que 3 couples (1-6, 2-5, 3-4) au lieu de 6 : (1 ; 6) et (6 ; 1) sont différents.",
+   "1": "Les 11 sommes possibles (2 à 12) ne sont pas équiprobables.",
+   "3": "Il y a 6 couples favorables, pas 7."
+  },
+  "methode_flash": "Avec deux dés, raisonne toujours sur les 36 couples ordonnés.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0040",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "événement contraire",
+   "lancers indépendants"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "On lance trois fois une pièce équilibrée. Quelle est la probabilité d'obtenir au moins une fois « face » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "3/8",
+   "1/2",
+   "7/8"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Contraire de « au moins une face » : « aucune face », c'est-à-dire PPP.",
+   "P(PPP) = (1/2)³ = 1/8.",
+   "p = 1 − 1/8 = 7/8."
+  ],
+  "pourquoi": {
+   "0": "1/8 est la probabilité de n'obtenir aucune fois face (pile, pile, pile).",
+   "1": "3/8 est la probabilité d'obtenir exactement une fois face.",
+   "2": "Chaque lancer donne face avec probabilité 1/2, mais on demande « au moins une fois » sur trois lancers."
+  },
+  "methode_flash": "« Au moins un » : passe par l'événement contraire « aucun ».",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0041",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "tirage sans remise",
+   "probabilité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une boîte contient 3 gélules rouges et 2 gélules bleues, indiscernables au toucher. On en tire 2 au hasard, sans remise. Quelle est la probabilité de tirer deux gélules rouges ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3/10",
+   "9/25",
+   "1/2",
+   "3/5"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Première rouge : 3/5. Puis, sans remise, 2 rouges sur 4 : 2/4.",
+   "p = 3/5 × 2/4 = 6/20 = 3/10."
+  ],
+  "pourquoi": {
+   "1": "9/25 = (3/5)² correspond à un tirage avec remise.",
+   "2": "Après une rouge, il reste 2 rouges sur 4, mais il faut multiplier par 3/5.",
+   "3": "3/5 est la probabilité que la première soit rouge ; il faut aussi la seconde."
+  },
+  "methode_flash": "Sans remise, les effectifs diminuent à chaque tirage.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0042",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "probabilité conditionnelle",
+   "tableau croisé"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le tableau croisé ci-dessous porte sur 200 personnes. On choisit au hasard une personne parmi les fumeurs. Quelle est la probabilité qu'elle tousse ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 370 130' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><rect x='5' y='5' width='120' height='30' fill='#ede6f7' stroke='#999'/><text x='65.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'></text><rect x='125' y='5' width='70' height='30' fill='#ede6f7' stroke='#999'/><text x='160.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Toux</text><rect x='195' y='5' width='100' height='30' fill='#ede6f7' stroke='#999'/><text x='245.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Pas de toux</text><rect x='295' y='5' width='70' height='30' fill='#ede6f7' stroke='#999'/><text x='330.0' y='25.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Total</text><rect x='5' y='35' width='120' height='30' fill='#ede6f7' stroke='#999'/><text x='65.0' y='55.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Fumeurs</text><rect x='125' y='35' width='70' height='30' fill='white' stroke='#999'/><text x='160.0' y='55.0' font-size='13' text-anchor='middle' fill='#222'>24</text><rect x='195' y='35' width='100' height='30' fill='white' stroke='#999'/><text x='245.0' y='55.0' font-size='13' text-anchor='middle' fill='#222'>36</text><rect x='295' y='35' width='70' height='30' fill='white' stroke='#999'/><text x='330.0' y='55.0' font-size='13' text-anchor='middle' fill='#222'>60</text><rect x='5' y='65' width='120' height='30' fill='#ede6f7' stroke='#999'/><text x='65.0' y='85.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Non-fumeurs</text><rect x='125' y='65' width='70' height='30' fill='white' stroke='#999'/><text x='160.0' y='85.0' font-size='13' text-anchor='middle' fill='#222'>21</text><rect x='195' y='65' width='100' height='30' fill='white' stroke='#999'/><text x='245.0' y='85.0' font-size='13' text-anchor='middle' fill='#222'>119</text><rect x='295' y='65' width='70' height='30' fill='white' stroke='#999'/><text x='330.0' y='85.0' font-size='13' text-anchor='middle' fill='#222'>140</text><rect x='5' y='95' width='120' height='30' fill='#ede6f7' stroke='#999'/><text x='65.0' y='115.0' font-size='13' text-anchor='middle' fill='#222' font-weight='bold'>Total</text><rect x='125' y='95' width='70' height='30' fill='white' stroke='#999'/><text x='160.0' y='115.0' font-size='13' text-anchor='middle' fill='#222'>45</text><rect x='195' y='95' width='100' height='30' fill='white' stroke='#999'/><text x='245.0' y='115.0' font-size='13' text-anchor='middle' fill='#222'>155</text><rect x='295' y='95' width='70' height='30' fill='white' stroke='#999'/><text x='330.0' y='115.0' font-size='13' text-anchor='middle' fill='#222'>200</text></svg>",
+   "alt": "Tableau croisé de 200 personnes : fumeurs 60 (24 avec toux, 36 sans), non-fumeurs 140 (21 avec toux, 119 sans). Total avec toux 45, sans toux 155."
+  },
+  "texte_long": null,
+  "propositions": [
+   "8/15",
+   "2/5",
+   "9/40",
+   "3/25"
+  ],
+  "bonne": 1,
+  "correction": [
+   "On se restreint aux 60 fumeurs.",
+   "Parmi eux, 24 toussent : p = 24/60 = 2/5."
+  ],
+  "pourquoi": {
+   "0": "8/15 = 24/45 est la probabilité d'être fumeur sachant qu'on tousse : condition inversée.",
+   "2": "9/40 = 45/200 est la probabilité de tousser dans toute la population.",
+   "3": "3/25 = 24/200 est la probabilité d'être fumeur ET de tousser, sur toute la population."
+  },
+  "methode_flash": "« Parmi les … » ou « sachant que … » : le dénominateur est l'effectif de la condition.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0043",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "événements indépendants",
+   "réunion"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "A et B sont deux événements indépendants avec P(A) = 0,3 et P(B) = 0,5. Que vaut P(A ∪ B) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,15",
+   "0,35",
+   "0,65",
+   "0,8"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Indépendance : P(A ∩ B) = 0,3 × 0,5 = 0,15.",
+   "P(A ∪ B) = 0,3 + 0,5 − 0,15 = 0,65."
+  ],
+  "pourquoi": {
+   "0": "0,15 est P(A ∩ B) = 0,3 × 0,5, pas P(A ∪ B).",
+   "1": "Tu as fait 1 − 0,65 : c'est la probabilité que ni A ni B ne se produise.",
+   "3": "On ne peut pas additionner : A et B peuvent se produire ensemble, il faut retirer P(A ∩ B)."
+  },
+  "methode_flash": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B), toujours.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0044",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "arbre de probabilités",
+   "probabilité conditionnelle",
+   "formule de Bayes"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "L'arbre ci-dessous décrit un test de dépistage : M = « la personne est malade », + = « le test est positif ». Une personne a un test positif. Quelle est la probabilité qu'elle soit malade ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 255' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='14'><line x1='20.0' y1='130.0' x2='140.0' y2='60.0' stroke='#222' stroke-width='1.8'/><text x='66.0' y='82.0' font-size='13' text-anchor='middle' fill='#6a35b3' font-weight='bold'>0,1</text><line x1='20.0' y1='130.0' x2='140.0' y2='200.0' stroke='#222' stroke-width='1.8'/><text x='66.0' y='186.0' font-size='13' text-anchor='middle' fill='#6a35b3' font-weight='bold'>0,9</text><text x='160.0' y='64.0' font-size='15' text-anchor='middle' fill='#222' font-weight='bold'>M</text><text x='160.0' y='222.0' font-size='14' text-anchor='middle' fill='#222' font-weight='bold'>non M</text><line x1='175.0' y1='60.0' x2='300.0' y2='25.0' stroke='#222' stroke-width='1.8'/><text x='230.0' y='30.0' font-size='13' text-anchor='middle' fill='#6a35b3' font-weight='bold'>0,9</text><line x1='175.0' y1='60.0' x2='300.0' y2='95.0' stroke='#222' stroke-width='1.8'/><text x='230.0' y='94.0' font-size='13' text-anchor='middle' fill='#6a35b3' font-weight='bold'>0,1</text><line x1='175.0' y1='200.0' x2='300.0' y2='165.0' stroke='#222' stroke-width='1.8'/><text x='230.0' y='170.0' font-size='13' text-anchor='middle' fill='#6a35b3' font-weight='bold'>0,2</text><line x1='175.0' y1='200.0' x2='300.0' y2='235.0' stroke='#222' stroke-width='1.8'/><text x='230.0' y='234.0' font-size='13' text-anchor='middle' fill='#6a35b3' font-weight='bold'>0,8</text><text x='318.0' y='30.0' font-size='16' text-anchor='middle' fill='#222' font-weight='bold'>+</text><text x='318.0' y='100.0' font-size='16' text-anchor='middle' fill='#222' font-weight='bold'>−</text><text x='318.0' y='170.0' font-size='16' text-anchor='middle' fill='#222' font-weight='bold'>+</text><text x='318.0' y='240.0' font-size='16' text-anchor='middle' fill='#222' font-weight='bold'>−</text><circle cx='20' cy='130' r='4' fill='#222'/></svg>",
+   "alt": "Arbre de probabilités. Premier niveau : malade M avec 0,1, non malade (non M) avec 0,9. Après M : test positif 0,9, négatif 0,1. Après non M : test positif 0,2, négatif 0,8."
+  },
+  "texte_long": null,
+  "propositions": [
+   "0,9",
+   "1/3",
+   "0,27",
+   "0,09"
+  ],
+  "bonne": 1,
+  "correction": [
+   "P(M et +) = 0,1 × 0,9 = 0,09 et P(non M et +) = 0,9 × 0,2 = 0,18.",
+   "P(+) = 0,09 + 0,18 = 0,27.",
+   "P(M | +) = 0,09/0,27 = 1/3."
+  ],
+  "pourquoi": {
+   "0": "0,9 est la probabilité d'un test positif sachant que la personne est malade : condition inversée.",
+   "2": "0,27 est la probabilité d'un test positif, P(+).",
+   "3": "0,09 est la probabilité d'être malade ET positif ; il faut la diviser par P(+)."
+  },
+  "methode_flash": "P(M | +) = (branche M puis +) / (somme de toutes les branches qui finissent par +).",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0045",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "combinaisons",
+   "dénombrement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "De combien de façons peut-on choisir 3 délégués (sans ordre ni rôle) parmi 6 candidats ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20",
+   "120",
+   "18",
+   "216"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Choix ordonnés : 6 × 5 × 4 = 120.",
+   "Chaque groupe de 3 est compté 3! = 6 fois : 120/6 = 20."
+  ],
+  "pourquoi": {
+   "1": "120 = 6 × 5 × 4 compte les choix ordonnés ; il faut diviser par 3! = 6.",
+   "2": "Tu as multiplié 6 par 3.",
+   "3": "216 = 6³ autorise de choisir plusieurs fois le même candidat."
+  },
+  "methode_flash": "Sans ordre : C(n, p) = n! / (p! (n − p)!).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0046",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "arrangements",
+   "dénombrement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Huit coureurs participent à une course. Combien de podiums différents (1er, 2e, 3e) sont possibles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "512",
+   "24",
+   "56",
+   "336"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1re place : 8 choix ; 2e : 7 ; 3e : 6.",
+   "8 × 7 × 6 = 336."
+  ],
+  "pourquoi": {
+   "0": "512 = 8³ permet qu'un même coureur occupe plusieurs marches.",
+   "1": "24 = 8 × 3 ne compte pas les choix successifs.",
+   "2": "56 = C(8, 3) compte les groupes de trois sans ordre ; sur un podium, l'ordre compte."
+  },
+  "methode_flash": "Avec ordre et sans répétition : n × (n − 1) × … (p facteurs).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0047",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "permutations",
+   "factorielle"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Cinq patients attendent leur tour. De combien de façons différentes peut-on fixer leur ordre de passage ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15",
+   "25",
+   "120",
+   "3 125"
+  ],
+  "bonne": 2,
+  "correction": [
+   "1re place : 5 choix ; 2e : 4 ; 3e : 3 ; 4e : 2 ; 5e : 1.",
+   "5! = 120."
+  ],
+  "pourquoi": {
+   "0": "15 = 1 + 2 + 3 + 4 + 5 : il faut multiplier, pas additionner.",
+   "1": "25 = 5² ne correspond à aucun dénombrement d'ordres.",
+   "3": "3 125 = 5⁵ permettrait de placer le même patient plusieurs fois."
+  },
+  "methode_flash": "Ranger n objets distincts : n! façons.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0048",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "événement contraire",
+   "au moins un"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On lance deux fois un dé équilibré. Quelle est la probabilité d'obtenir au moins un 6 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/3",
+   "11/36",
+   "5/18",
+   "1/36"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Contraire : aucun 6, de probabilité (5/6)² = 25/36.",
+   "p = 1 − 25/36 = 11/36."
+  ],
+  "pourquoi": {
+   "0": "1/6 + 1/6 compte deux fois le cas (6 ; 6).",
+   "2": "5/18 = 10/36 est la probabilité d'obtenir exactement un 6.",
+   "3": "1/36 est la probabilité d'obtenir deux 6."
+  },
+  "methode_flash": "Au moins un : 1 − P(aucun).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0049",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "événements incompatibles",
+   "événements indépendants",
+   "événement contraire"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "A et B sont deux événements de probabilités non nulles.<br>I. Si A et B sont incompatibles, ils ne sont pas indépendants.<br>II. On a toujours P(A ∪ B) = P(A) + P(B).<br>III. On a toujours P(non A) = 1 − P(A).<br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "II et III seulement",
+   "III seulement",
+   "I, II et III",
+   "I et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : incompatibles ⇒ P(A ∩ B) = 0 ≠ P(A) · P(B) : pas indépendants, vraie.",
+   "II : fausse dès que A et B peuvent se produire ensemble.",
+   "III : vraie, c'est l'événement contraire. Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "0": "II n'est vraie que si A et B sont incompatibles.",
+   "1": "I est vraie : incompatibles donne P(A ∩ B) = 0, alors que P(A) · P(B) > 0.",
+   "2": "II est fausse en général : il faut retirer P(A ∩ B)."
+  },
+  "methode_flash": "Incompatibles (jamais ensemble) et indépendants (sans influence) sont deux notions différentes.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0050",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "dénombrement",
+   "loi binomiale (simple)"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On lance trois fois une pièce équilibrée. Quelle est la probabilité d'obtenir exactement deux fois « face » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3/8",
+   "1/8",
+   "2/3",
+   "1/4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "8 suites équiprobables de trois lancers.",
+   "Exactement deux faces : FFP, FPF, PFF, soit 3 suites.",
+   "p = 3/8."
+  ],
+  "pourquoi": {
+   "1": "1/8 est la probabilité d'une suite précise (par exemple FFP) ; il y a 3 suites qui conviennent.",
+   "2": "Tu as raisonné sur « 2 faces sur 3 lancers », mais une probabilité ne se calcule pas ainsi.",
+   "3": "1/4 = (1/2)² oublie le troisième lancer et le nombre de positions possibles."
+  },
+  "methode_flash": "Nombre de suites favorables × probabilité d'une suite.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0051",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "espérance",
+   "jeu de hasard"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "À une tombola, tu gagnes 10 € avec une probabilité de 1/5 ; sinon, tu perds 2 €. Quel est ton gain moyen par partie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−1,60 €",
+   "0,40 €",
+   "2 €",
+   "8 €"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Espérance = (1/5) × 10 + (4/5) × (−2).",
+   "= 2 − 1,60 = 0,40 €."
+  ],
+  "pourquoi": {
+   "0": "−1,60 € est seulement la perte moyenne, sans la part du gain.",
+   "2": "2 € = (1/5) × 10 est seulement la part du gain ; il faut retirer la perte moyenne (4/5) × 2 = 1,60 €.",
+   "3": "Tu as fait 10 − 2 sans pondérer par les probabilités."
+  },
+  "methode_flash": "Espérance = Σ (gain × probabilité), pertes comptées négativement.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0052",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "médiane",
+   "moyenne",
+   "valeur extrême"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans un service, on relève les salaires de 10 personnes, dont celui, très élevé, du chef de service. Quel indicateur est le moins influencé par ce salaire extrême ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'étendue",
+   "L'écart-type",
+   "La moyenne",
+   "La médiane"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La médiane dépend seulement de la position du milieu dans la série rangée.",
+   "Augmenter la plus grande valeur ne la change pas."
+  ],
+  "pourquoi": {
+   "0": "L'étendue (max − min) dépend directement du salaire le plus élevé.",
+   "1": "L'écart-type est très sensible aux valeurs éloignées de la moyenne.",
+   "2": "La moyenne intègre toutes les valeurs : un salaire très élevé la tire vers le haut."
+  },
+  "methode_flash": "Médiane = indicateur robuste ; moyenne, étendue, écart-type = sensibles aux extrêmes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m8-0053",
+  "matiere": "maths",
+  "chapitre": "M8",
+  "notions": [
+   "moyenne de classes",
+   "centre de classe"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le temps de trajet de 20 étudiants est réparti en classes : [0 ; 10[ min : 4 étudiants ; [10 ; 20[ min : 10 étudiants ; [20 ; 30[ min : 6 étudiants. En prenant le centre de chaque classe, quelle est la durée moyenne estimée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "11 min",
+   "15 min",
+   "16 min",
+   "21 min"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Centres des classes : 5, 15 et 25 min.",
+   "(5 × 4 + 15 × 10 + 25 × 6)/20 = (20 + 150 + 150)/20 = 320/20.",
+   "Moyenne ≈ 16 min."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris la borne inférieure de chaque classe (0, 10, 20) au lieu de son centre.",
+   "1": "15 est le centre de la classe la plus fréquente, pas la moyenne pondérée.",
+   "3": "Tu as pris la borne supérieure de chaque classe (10, 20, 30) au lieu de son centre."
+  },
+  "methode_flash": "Données groupées : remplace chaque classe par son centre, puis fais une moyenne pondérée.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

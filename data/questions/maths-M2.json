@@ -1,0 +1,2370 @@
+[
+ {
+  "id": "ma-m2-0001",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "parabole",
+   "signe de a",
+   "sommet",
+   "ordonnée à l'origine"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Quatre paraboles sont tracées dans le même repère. Laquelle représente la fonction g(x) = 2x − 3 + x² ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 330' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='360' height='330' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='28.0' y1='302.0' x2='28.0' y2='28.0'/><line x1='61.8' y1='302.0' x2='61.8' y2='28.0'/><line x1='95.6' y1='302.0' x2='95.6' y2='28.0'/><line x1='129.3' y1='302.0' x2='129.3' y2='28.0'/><line x1='163.1' y1='302.0' x2='163.1' y2='28.0'/><line x1='196.9' y1='302.0' x2='196.9' y2='28.0'/><line x1='230.7' y1='302.0' x2='230.7' y2='28.0'/><line x1='264.4' y1='302.0' x2='264.4' y2='28.0'/><line x1='298.2' y1='302.0' x2='298.2' y2='28.0'/><line x1='332.0' y1='302.0' x2='332.0' y2='28.0'/><line x1='28.0' y1='302.0' x2='332.0' y2='302.0'/><line x1='28.0' y1='280.9' x2='332.0' y2='280.9'/><line x1='28.0' y1='259.8' x2='332.0' y2='259.8'/><line x1='28.0' y1='238.8' x2='332.0' y2='238.8'/><line x1='28.0' y1='217.7' x2='332.0' y2='217.7'/><line x1='28.0' y1='196.6' x2='332.0' y2='196.6'/><line x1='28.0' y1='175.5' x2='332.0' y2='175.5'/><line x1='28.0' y1='154.5' x2='332.0' y2='154.5'/><line x1='28.0' y1='133.4' x2='332.0' y2='133.4'/><line x1='28.0' y1='112.3' x2='332.0' y2='112.3'/><line x1='28.0' y1='91.2' x2='332.0' y2='91.2'/><line x1='28.0' y1='70.2' x2='332.0' y2='70.2'/><line x1='28.0' y1='49.1' x2='332.0' y2='49.1'/><line x1='28.0' y1='28.0' x2='332.0' y2='28.0'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='175.5' x2='340.0' y2='175.5'/><path d='M340.0,175.5 l-7,-4 l0,8 z' fill='#333'/><text x='340.0' y='166.5' font-size='13' fill='#333' stroke='none' text-anchor='end'>x</text><line x1='196.9' y1='302.0' x2='196.9' y2='20.0'/><path d='M196.9,20.0 l-4,7 l8,0 z' fill='#333'/><text x='203.9' y='26.0' font-size='13' fill='#333' stroke='none'>y</text></g><g font-size='13' fill='#333'><line x1='61.8' y1='172.5' x2='61.8' y2='178.5' stroke='#333'/><text x='61.8' y='191.5' text-anchor='middle'>−4</text><line x1='129.3' y1='172.5' x2='129.3' y2='178.5' stroke='#333'/><text x='129.3' y='191.5' text-anchor='middle'>−2</text><line x1='264.4' y1='172.5' x2='264.4' y2='178.5' stroke='#333'/><text x='264.4' y='191.5' text-anchor='middle'>2</text><line x1='332.0' y1='172.5' x2='332.0' y2='178.5' stroke='#333'/><text x='332.0' y='191.5' text-anchor='middle'>4</text><line x1='193.9' y1='259.8' x2='199.9' y2='259.8' stroke='#333'/><text x='190.9' y='263.8' text-anchor='end'>−4</text><line x1='193.9' y1='217.7' x2='199.9' y2='217.7' stroke='#333'/><text x='190.9' y='221.7' text-anchor='end'>−2</text><line x1='193.9' y1='133.4' x2='199.9' y2='133.4' stroke='#333'/><text x='190.9' y='137.4' text-anchor='end'>2</text><line x1='193.9' y1='91.2' x2='199.9' y2='91.2' stroke='#333'/><text x='190.9' y='95.2' text-anchor='end'>4</text><line x1='193.9' y1='49.1' x2='199.9' y2='49.1' stroke='#333'/><text x='190.9' y='53.1' text-anchor='end'>6</text></g><path d='M116.7,19.8 L117.9,25.1 L119.2,30.3 L120.5,35.5 L121.7,40.6 L123.0,45.7 L124.3,50.7 L125.5,55.7 L126.8,60.6 L128.1,65.4 L129.3,70.2 L130.6,74.9 L131.9,79.5 L133.1,84.1 L134.4,88.6 L135.7,93.1 L136.9,97.5 L138.2,101.9 L139.5,106.2 L140.7,110.4 L142.0,114.6 L143.3,118.7 L144.5,122.8 L145.8,126.8 L147.1,130.7 L148.3,134.6 L149.6,138.4 L150.9,142.2 L152.1,145.9 L153.4,149.6 L154.7,153.1 L155.9,156.7 L157.2,160.1 L158.5,163.5 L159.7,166.9 L161.0,170.2 L162.3,173.4 L163.5,176.6 L164.8,179.7 L166.1,182.8 L167.3,185.7 L168.6,188.7 L169.9,191.6 L171.1,194.4 L172.4,197.1 L173.7,199.8 L174.9,202.5 L176.2,205.0 L177.5,207.6 L178.7,210.0 L180.0,212.4 L181.3,214.8 L182.5,217.0 L183.8,219.3 L185.1,221.4 L186.3,223.5 L187.6,225.6 L188.9,227.6 L190.1,229.5 L191.4,231.4 L192.7,233.2 L193.9,234.9 L195.2,236.6 L196.5,238.2 L197.7,239.8 L199.0,241.3 L200.3,242.8 L201.5,244.2 L202.8,245.5 L204.1,246.8 L205.3,248.0 L206.6,249.1 L207.9,250.2 L209.1,251.3 L210.4,252.3 L211.7,253.2 L212.9,254.0 L214.2,254.8 L215.5,255.6 L216.7,256.3 L218.0,256.9 L219.3,257.4 L220.5,257.9 L221.8,258.4 L223.1,258.8 L224.3,259.1 L225.6,259.4 L226.9,259.6 L228.1,259.7 L229.4,259.8 L230.7,259.8 L231.9,259.8 L233.2,259.7 L234.5,259.6 L235.7,259.4 L237.0,259.1 L238.3,258.8 L239.5,258.4 L240.8,257.9 L242.1,257.4 L243.3,256.9 L244.6,256.3 L245.9,255.6 L247.1,254.8 L248.4,254.0 L249.7,253.2 L250.9,252.3 L252.2,251.3 L253.5,250.2 L254.7,249.1 L256.0,248.0 L257.3,246.8 L258.5,245.5 L259.8,244.2 L261.1,242.8 L262.3,241.3 L263.6,239.8 L264.9,238.2 L266.1,236.6 L267.4,234.9 L268.7,233.2 L269.9,231.4 L271.2,229.5 L272.5,227.6 L273.7,225.6 L275.0,223.5 L276.3,221.4 L277.5,219.3 L278.8,217.0 L280.1,214.8 L281.3,212.4 L282.6,210.0 L283.9,207.6 L285.1,205.0 L286.4,202.5 L287.7,199.8 L288.9,197.1 L290.2,194.4 L291.5,191.6 L292.7,188.7 L294.0,185.7 L295.3,182.8 L296.5,179.7 L297.8,176.6 L299.1,173.4 L300.3,170.2 L301.6,166.9 L302.9,163.5 L304.1,160.1 L305.4,156.7 L306.7,153.1 L307.9,149.6 L309.2,145.9 L310.5,142.2 L311.7,138.4 L313.0,134.6 L314.3,130.7 L315.5,126.8 L316.8,122.8 L318.1,118.7 L319.3,114.6 L320.6,110.4 L321.9,106.2 L323.1,101.9 L324.4,97.5 L325.7,93.1 L326.9,88.6 L328.2,84.1 L329.5,79.5 L330.7,74.9 L332.0,70.2' fill='none' stroke='#1f4e9e' stroke-width='2.4' /><path d='M54.6,308.7 L55.9,303.7 L57.1,298.7 L58.4,293.8 L59.7,288.9 L60.9,284.1 L62.2,279.3 L63.5,274.7 L64.7,270.0 L66.0,265.4 L67.3,260.9 L68.5,256.5 L69.8,252.1 L71.1,247.7 L72.3,243.5 L73.6,239.2 L74.9,235.1 L76.1,231.0 L77.4,226.9 L78.7,223.0 L79.9,219.0 L81.2,215.2 L82.5,211.4 L83.7,207.6 L85.0,203.9 L86.3,200.3 L87.5,196.8 L88.8,193.2 L90.1,189.8 L91.3,186.4 L92.6,183.1 L93.9,179.8 L95.1,176.6 L96.4,173.4 L97.7,170.4 L98.9,167.3 L100.2,164.3 L101.5,161.4 L102.7,158.6 L104.0,155.8 L105.3,153.0 L106.5,150.4 L107.8,147.7 L109.1,145.2 L110.3,142.7 L111.6,140.2 L112.9,137.9 L114.1,135.5 L115.4,133.3 L116.7,131.1 L117.9,128.9 L119.2,126.9 L120.5,124.8 L121.7,122.9 L123.0,121.0 L124.3,119.1 L125.5,117.3 L126.8,115.6 L128.1,113.9 L129.3,112.3 L130.6,110.8 L131.9,109.3 L133.1,107.8 L134.4,106.5 L135.7,105.1 L136.9,103.9 L138.2,102.7 L139.5,101.6 L140.7,100.5 L142.0,99.5 L143.3,98.5 L144.5,97.6 L145.8,96.8 L147.1,96.0 L148.3,95.3 L149.6,94.6 L150.9,94.0 L152.1,93.5 L153.4,93.0 L154.7,92.5 L155.9,92.2 L157.2,91.9 L158.5,91.6 L159.7,91.4 L161.0,91.3 L162.3,91.2 L163.5,91.2 L164.8,91.3 L166.1,91.4 L167.3,91.6 L168.6,91.8 L169.9,92.1 L171.1,92.4 L172.4,92.8 L173.7,93.3 L174.9,93.8 L176.2,94.4 L177.5,95.0 L178.7,95.7 L180.0,96.5 L181.3,97.3 L182.5,98.2 L183.8,99.1 L185.1,100.1 L186.3,101.2 L187.6,102.3 L188.9,103.5 L190.1,104.7 L191.4,106.0 L192.7,107.4 L193.9,108.8 L195.2,110.3 L196.5,111.8 L197.7,113.4 L199.0,115.0 L200.3,116.7 L201.5,118.5 L202.8,120.3 L204.1,122.2 L205.3,124.2 L206.6,126.2 L207.9,128.2 L209.1,130.4 L210.4,132.5 L211.7,134.8 L212.9,137.1 L214.2,139.4 L215.5,141.9 L216.7,144.3 L218.0,146.9 L219.3,149.5 L220.5,152.1 L221.8,154.9 L223.1,157.6 L224.3,160.5 L225.6,163.4 L226.9,166.3 L228.1,169.3 L229.4,172.4 L230.7,175.5 L231.9,178.7 L233.2,182.0 L234.5,185.3 L235.7,188.7 L237.0,192.1 L238.3,195.6 L239.5,199.1 L240.8,202.7 L242.1,206.4 L243.3,210.1 L244.6,213.9 L245.9,217.7 L247.1,221.6 L248.4,225.6 L249.7,229.6 L250.9,233.7 L252.2,237.9 L253.5,242.0 L254.7,246.3 L256.0,250.6 L257.3,255.0 L258.5,259.4 L259.8,263.9 L261.1,268.5 L262.3,273.1 L263.6,277.8 L264.9,282.5 L266.1,287.3 L267.4,292.1 L268.7,297.1 L269.9,302.0 L271.2,307.1 L272.5,312.1' fill='none' stroke='#b4551f' stroke-width='2.4' stroke-dasharray='7 4'/><path d='M49.5,21.5 L50.8,26.8 L52.1,32.1 L53.3,37.2 L54.6,42.3 L55.9,47.4 L57.1,52.4 L58.4,57.3 L59.7,62.2 L60.9,67.0 L62.2,71.7 L63.5,76.4 L64.7,81.1 L66.0,85.6 L67.3,90.1 L68.5,94.6 L69.8,99.0 L71.1,103.3 L72.3,107.6 L73.6,111.8 L74.9,116.0 L76.1,120.1 L77.4,124.1 L78.7,128.1 L79.9,132.0 L81.2,135.9 L82.5,139.7 L83.7,143.4 L85.0,147.1 L86.3,150.8 L87.5,154.3 L88.8,157.8 L90.1,161.3 L91.3,164.7 L92.6,168.0 L93.9,171.3 L95.1,174.5 L96.4,177.6 L97.7,180.7 L98.9,183.8 L100.2,186.7 L101.5,189.6 L102.7,192.5 L104.0,195.3 L105.3,198.0 L106.5,200.7 L107.8,203.3 L109.1,205.9 L110.3,208.4 L111.6,210.8 L112.9,213.2 L114.1,215.5 L115.4,217.8 L116.7,220.0 L117.9,222.1 L119.2,224.2 L120.5,226.3 L121.7,228.2 L123.0,230.1 L124.3,232.0 L125.5,233.8 L126.8,235.5 L128.1,237.2 L129.3,238.8 L130.6,240.3 L131.9,241.8 L133.1,243.2 L134.4,244.6 L135.7,245.9 L136.9,247.2 L138.2,248.4 L139.5,249.5 L140.7,250.6 L142.0,251.6 L143.3,252.6 L144.5,253.5 L145.8,254.3 L147.1,255.1 L148.3,255.8 L149.6,256.5 L150.9,257.1 L152.1,257.6 L153.4,258.1 L154.7,258.5 L155.9,258.9 L157.2,259.2 L158.5,259.4 L159.7,259.6 L161.0,259.8 L162.3,259.8 L163.5,259.8 L164.8,259.8 L166.1,259.7 L167.3,259.5 L168.6,259.3 L169.9,259.0 L171.1,258.7 L172.4,258.3 L173.7,257.8 L174.9,257.3 L176.2,256.7 L177.5,256.0 L178.7,255.3 L180.0,254.6 L181.3,253.8 L182.5,252.9 L183.8,251.9 L185.1,250.9 L186.3,249.9 L187.6,248.8 L188.9,247.6 L190.1,246.4 L191.4,245.1 L192.7,243.7 L193.9,242.3 L195.2,240.8 L196.5,239.3 L197.7,237.7 L199.0,236.1 L200.3,234.3 L201.5,232.6 L202.8,230.7 L204.1,228.9 L205.3,226.9 L206.6,224.9 L207.9,222.8 L209.1,220.7 L210.4,218.5 L211.7,216.3 L212.9,214.0 L214.2,211.6 L215.5,209.2 L216.7,206.7 L218.0,204.2 L219.3,201.6 L220.5,198.9 L221.8,196.2 L223.1,193.4 L224.3,190.6 L225.6,187.7 L226.9,184.8 L228.1,181.7 L229.4,178.7 L230.7,175.5 L231.9,172.3 L233.2,169.1 L234.5,165.8 L235.7,162.4 L237.0,159.0 L238.3,155.5 L239.5,152.0 L240.8,148.3 L242.1,144.7 L243.3,141.0 L244.6,137.2 L245.9,133.3 L247.1,129.4 L248.4,125.5 L249.7,121.4 L250.9,117.4 L252.2,113.2 L253.5,109.0 L254.7,104.8 L256.0,100.5 L257.3,96.1 L258.5,91.6 L259.8,87.1 L261.1,82.6 L262.3,78.0 L263.6,73.3 L264.9,68.6 L266.1,63.8 L267.4,58.9 L268.7,54.0 L269.9,49.0 L271.2,44.0 L272.5,38.9 L273.7,33.8 L275.0,28.6 L276.3,23.3 L277.5,18.0' fill='none' stroke='#1e8a5a' stroke-width='2.4' stroke-dasharray='2 3'/><path d='M85.0,20.7 L86.3,24.3 L87.5,27.9 L88.8,31.4 L90.1,34.8 L91.3,38.2 L92.6,41.5 L93.9,44.8 L95.1,48.0 L96.4,51.2 L97.7,54.3 L98.9,57.3 L100.2,60.3 L101.5,63.2 L102.7,66.0 L104.0,68.8 L105.3,71.6 L106.5,74.3 L107.8,76.9 L109.1,79.4 L110.3,81.9 L111.6,84.4 L112.9,86.7 L114.1,89.1 L115.4,91.3 L116.7,93.5 L117.9,95.7 L119.2,97.8 L120.5,99.8 L121.7,101.8 L123.0,103.7 L124.3,105.5 L125.5,107.3 L126.8,109.0 L128.1,110.7 L129.3,112.3 L130.6,113.9 L131.9,115.4 L133.1,116.8 L134.4,118.2 L135.7,119.5 L136.9,120.7 L138.2,121.9 L139.5,123.1 L140.7,124.1 L142.0,125.2 L143.3,126.1 L144.5,127.0 L145.8,127.8 L147.1,128.6 L148.3,129.4 L149.6,130.0 L150.9,130.6 L152.1,131.2 L153.4,131.6 L154.7,132.1 L155.9,132.4 L157.2,132.7 L158.5,133.0 L159.7,133.2 L161.0,133.3 L162.3,133.4 L163.5,133.4 L164.8,133.3 L166.1,133.2 L167.3,133.1 L168.6,132.8 L169.9,132.5 L171.1,132.2 L172.4,131.8 L173.7,131.3 L174.9,130.8 L176.2,130.2 L177.5,129.6 L178.7,128.9 L180.0,128.1 L181.3,127.3 L182.5,126.4 L183.8,125.5 L185.1,124.5 L186.3,123.4 L187.6,122.3 L188.9,121.1 L190.1,119.9 L191.4,118.6 L192.7,117.2 L193.9,115.8 L195.2,114.4 L196.5,112.8 L197.7,111.2 L199.0,109.6 L200.3,107.9 L201.5,106.1 L202.8,104.3 L204.1,102.4 L205.3,100.5 L206.6,98.4 L207.9,96.4 L209.1,94.3 L210.4,92.1 L211.7,89.8 L212.9,87.5 L214.2,85.2 L215.5,82.7 L216.7,80.3 L218.0,77.7 L219.3,75.1 L220.5,72.5 L221.8,69.8 L223.1,67.0 L224.3,64.1 L225.6,61.2 L226.9,58.3 L228.1,55.3 L229.4,52.2 L230.7,49.1 L231.9,45.9 L233.2,42.6 L234.5,39.3 L235.7,36.0 L237.0,32.5 L238.3,29.0 L239.5,25.5 L240.8,21.9 L242.1,18.2' fill='none' stroke='#7a3fc9' stroke-width='2.4' stroke-dasharray='10 3 2 3'/><text x='302.8' y='187.8' fill='#1f4e9e' font-size='13' text-anchor='start' font-weight='bold'>P₁</text><text x='74.0' y='216.6' fill='#b4551f' font-size='13' text-anchor='end' font-weight='bold'>P₂</text><text x='57.2' y='86.6' fill='#1e8a5a' font-size='13' text-anchor='end' font-weight='bold'>P₃</text><text x='235.3' y='61.3' fill='#7a3fc9' font-size='13' text-anchor='start' font-weight='bold'>P₄</text></svg>",
+   "alt": "Quatre paraboles P₁ à P₄ dans un même repère. P₁ : tournée vers le haut, sommet (1 ; −4). P₂ : tournée vers le bas, sommet (−1 ; 4). P₃ : tournée vers le haut, sommet (−1 ; −4). P₄ : tournée vers le haut, sommet (−1 ; 2)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La parabole P₁",
+   "La parabole P₂",
+   "La parabole P₃",
+   "La parabole P₄"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Range d'abord : g(x) = x² + 2x − 3, donc a = 1 > 0 : la parabole est tournée vers le haut (P₂ éliminée).",
+   "g(0) = −3 : la courbe coupe l'axe y en −3 (P₄ éliminée).",
+   "Sommet en x = −b/(2a) = −2/2 = −1 (P₁ éliminée). Réponse : P₃."
+  ],
+  "pourquoi": {
+   "0": "Tu as placé le sommet en x = b/(2a) = 1 : il manque le signe moins, x = −b/(2a) = −1.",
+   "1": "P₂ est tournée vers le bas ; or le coefficient de x² vaut +1 > 0.",
+   "3": "Tu as pris +3 pour g(0) ; le terme constant est −3, la courbe coupe l'axe y en −3."
+  },
+  "methode_flash": "Pour reconnaître une parabole : signe de a (ouverture), puis g(0), puis l'abscisse du sommet −b/(2a).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f402a933da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0002",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "signes de a, b, c",
+   "parabole",
+   "abscisse du sommet"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "La courbe ci-dessous représente f(x) = ax² + bx + c. Quels sont les signes des coefficients a, b et c ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 300' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='340' height='300' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='48.3' y1='272.0' x2='48.3' y2='28.0'/><line x1='88.9' y1='272.0' x2='88.9' y2='28.0'/><line x1='129.4' y1='272.0' x2='129.4' y2='28.0'/><line x1='170.0' y1='272.0' x2='170.0' y2='28.0'/><line x1='210.6' y1='272.0' x2='210.6' y2='28.0'/><line x1='251.1' y1='272.0' x2='251.1' y2='28.0'/><line x1='291.7' y1='272.0' x2='291.7' y2='28.0'/><line x1='28.0' y1='272.0' x2='312.0' y2='272.0'/><line x1='28.0' y1='239.5' x2='312.0' y2='239.5'/><line x1='28.0' y1='206.9' x2='312.0' y2='206.9'/><line x1='28.0' y1='174.4' x2='312.0' y2='174.4'/><line x1='28.0' y1='141.9' x2='312.0' y2='141.9'/><line x1='28.0' y1='109.3' x2='312.0' y2='109.3'/><line x1='28.0' y1='76.8' x2='312.0' y2='76.8'/><line x1='28.0' y1='44.3' x2='312.0' y2='44.3'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='174.4' x2='320.0' y2='174.4'/><path d='M320.0,174.4 l-7,-4 l0,8 z' fill='#333'/><text x='320.0' y='165.4' font-size='13' fill='#333' stroke='none' text-anchor='end'>x</text><line x1='88.9' y1='272.0' x2='88.9' y2='20.0'/><path d='M88.9,20.0 l-4,7 l8,0 z' fill='#333'/><text x='95.9' y='26.0' font-size='13' fill='#333' stroke='none'>y</text></g><g font-size='13' fill='#333'><line x1='129.4' y1='171.4' x2='129.4' y2='177.4' stroke='#333'/><text x='129.4' y='190.4' text-anchor='middle'>1</text><line x1='170.0' y1='171.4' x2='170.0' y2='177.4' stroke='#333'/><text x='170.0' y='190.4' text-anchor='middle'>2</text><line x1='210.6' y1='171.4' x2='210.6' y2='177.4' stroke='#333'/><text x='210.6' y='190.4' text-anchor='middle'>3</text><line x1='251.1' y1='171.4' x2='251.1' y2='177.4' stroke='#333'/><text x='251.1' y='190.4' text-anchor='middle'>4</text><line x1='291.7' y1='171.4' x2='291.7' y2='177.4' stroke='#333'/><text x='291.7' y='190.4' text-anchor='middle'>5</text><line x1='85.9' y1='239.5' x2='91.9' y2='239.5' stroke='#333'/><text x='82.9' y='243.5' text-anchor='end'>−2</text><line x1='85.9' y1='206.9' x2='91.9' y2='206.9' stroke='#333'/><text x='82.9' y='210.9' text-anchor='end'>−1</text><line x1='85.9' y1='141.9' x2='91.9' y2='141.9' stroke='#333'/><text x='82.9' y='145.9' text-anchor='end'>1</text><line x1='85.9' y1='109.3' x2='91.9' y2='109.3' stroke='#333'/><text x='82.9' y='113.3' text-anchor='end'>2</text><line x1='85.9' y1='76.8' x2='91.9' y2='76.8' stroke='#333'/><text x='82.9' y='80.8' text-anchor='end'>3</text><line x1='85.9' y1='44.3' x2='91.9' y2='44.3' stroke='#333'/><text x='82.9' y='48.3' text-anchor='end'>4</text></g><path d='M67.0,286.3 L68.2,281.5 L69.4,276.8 L70.6,272.1 L71.8,267.5 L73.0,262.9 L74.2,258.4 L75.3,253.9 L76.5,249.5 L77.7,245.2 L78.9,240.9 L80.1,236.7 L81.2,232.5 L82.4,228.4 L83.6,224.3 L84.8,220.3 L86.0,216.3 L87.2,212.4 L88.3,208.6 L89.5,204.8 L90.7,201.0 L91.9,197.4 L93.1,193.7 L94.3,190.2 L95.5,186.6 L96.6,183.2 L97.8,179.8 L99.0,176.4 L100.2,173.1 L101.4,169.9 L102.5,166.7 L103.7,163.6 L104.9,160.5 L106.1,157.5 L107.3,154.5 L108.5,151.6 L109.7,148.8 L110.8,146.0 L112.0,143.2 L113.2,140.6 L114.4,137.9 L115.6,135.4 L116.8,132.8 L117.9,130.4 L119.1,128.0 L120.3,125.6 L121.5,123.3 L122.7,121.1 L123.8,118.9 L125.0,116.8 L126.2,114.7 L127.4,112.7 L128.6,110.7 L129.8,108.8 L130.9,106.9 L132.1,105.1 L133.3,103.4 L134.5,101.7 L135.7,100.1 L136.9,98.5 L138.1,97.0 L139.2,95.5 L140.4,94.1 L141.6,92.7 L142.8,91.4 L144.0,90.2 L145.2,89.0 L146.3,87.9 L147.5,86.8 L148.7,85.8 L149.9,84.8 L151.1,83.9 L152.2,83.0 L153.4,82.2 L154.6,81.5 L155.8,80.8 L157.0,80.1 L158.2,79.6 L159.3,79.0 L160.5,78.6 L161.7,78.2 L162.9,77.8 L164.1,77.5 L165.3,77.2 L166.4,77.0 L167.6,76.9 L168.8,76.8 L170.0,76.8 L171.2,76.8 L172.4,76.9 L173.5,77.0 L174.7,77.2 L175.9,77.5 L177.1,77.8 L178.3,78.2 L179.5,78.6 L180.7,79.0 L181.8,79.6 L183.0,80.1 L184.2,80.8 L185.4,81.5 L186.6,82.2 L187.8,83.0 L188.9,83.9 L190.1,84.8 L191.3,85.8 L192.5,86.8 L193.7,87.9 L194.8,89.0 L196.0,90.2 L197.2,91.4 L198.4,92.7 L199.6,94.1 L200.8,95.5 L201.9,97.0 L203.1,98.5 L204.3,100.1 L205.5,101.7 L206.7,103.4 L207.9,105.1 L209.1,106.9 L210.2,108.8 L211.4,110.7 L212.6,112.7 L213.8,114.7 L215.0,116.8 L216.2,118.9 L217.3,121.1 L218.5,123.3 L219.7,125.6 L220.9,128.0 L222.1,130.4 L223.2,132.8 L224.4,135.4 L225.6,137.9 L226.8,140.6 L228.0,143.2 L229.2,146.0 L230.3,148.8 L231.5,151.6 L232.7,154.5 L233.9,157.5 L235.1,160.5 L236.3,163.6 L237.4,166.7 L238.6,169.9 L239.8,173.1 L241.0,176.4 L242.2,179.8 L243.4,183.2 L244.6,186.6 L245.7,190.2 L246.9,193.7 L248.1,197.4 L249.3,201.0 L250.5,204.8 L251.7,208.6 L252.8,212.4 L254.0,216.3 L255.2,220.3 L256.4,224.3 L257.6,228.4 L258.8,232.5 L259.9,236.7 L261.1,240.9 L262.3,245.2 L263.5,249.5 L264.7,253.9 L265.9,258.4 L267.0,262.9 L268.2,267.5 L269.4,272.1 L270.6,276.8 L271.8,281.5 L272.9,286.3' fill='none' stroke='#1f4e9e' stroke-width='2.4' /></svg>",
+   "alt": "Parabole tournée vers le bas, de sommet (2 ; 3), qui coupe l'axe des ordonnées en −1 et l'axe des abscisses en deux points d'abscisses positives."
+  },
+  "texte_long": null,
+  "propositions": [
+   "a < 0, b > 0 et c < 0",
+   "a < 0, b > 0 et c > 0",
+   "a < 0, b < 0 et c < 0",
+   "a > 0, b > 0 et c < 0"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Tournée vers le bas : a < 0.",
+   "c = f(0) = −1 < 0 (lecture sur l'axe y).",
+   "Abscisse du sommet −b/(2a) = 2 > 0 ; comme 2a < 0, il faut −b < 0, donc b > 0."
+  ],
+  "pourquoi": {
+   "1": "c = f(0) se lit sur l'axe des ordonnées (−1), pas à la hauteur du sommet (3).",
+   "2": "Tu as cru que b a le même signe que a ; or −b/(2a) = 2 > 0 avec a < 0 impose b > 0.",
+   "3": "Une parabole qui a un maximum (tournée vers le bas) a a < 0, pas a > 0."
+  },
+  "methode_flash": "c se lit en x = 0 ; le signe de b se déduit de celui de a et de l'abscisse du sommet −b/(2a).",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f402a933da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0003",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "discriminant",
+   "signe de a",
+   "position de la parabole"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "La parabole d'équation y = ax² + bx + c (a ≠ 0) passe par le point (0 ; −2) et n'a <b>aucun</b> point commun avec l'axe des abscisses. Que peux-tu en conclure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "a < 0 et b² − 4ac < 0",
+   "a > 0 et b² − 4ac < 0",
+   "a < 0 et b² − 4ac > 0",
+   "a > 0 et b² − 4ac > 0"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Aucun point commun avec l'axe x : l'équation ax² + bx + c = 0 n'a pas de solution, donc Δ = b² − 4ac < 0.",
+   "La courbe passe par (0 ; −2), sous l'axe, et ne le traverse jamais : elle reste entièrement sous l'axe.",
+   "Une parabole toujours négative est tournée vers le bas : a < 0."
+  ],
+  "pourquoi": {
+   "1": "Avec a > 0, la parabole monterait vers +∞ en partant de y = −2 : elle couperait forcément l'axe x.",
+   "2": "Δ > 0 signifierait deux points communs avec l'axe des abscisses.",
+   "3": "Deux erreurs : la courbe ne coupe pas l'axe (Δ < 0) et reste sous l'axe (a < 0)."
+  },
+  "methode_flash": "Pas de racine : Δ < 0 et le trinôme a partout le signe de a (donc celui de c = f(0)).",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f402a933da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0004",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "discriminant",
+   "paramètre",
+   "cas dégénéré a = 0"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Pour quelles valeurs du réel m l'équation (m + 1)x² + 4x + 2 = 0 possède-t-elle exactement deux solutions réelles distinctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "m ∈ ]−∞ ; −1[ ∪ ]−1 ; 1[",
+   "m ∈ ]1 ; +∞[",
+   "m ∈ ]−1 ; 1[",
+   "m ∈ ]−∞ ; 1["
+  ],
+  "bonne": 0,
+  "correction": [
+   "Il faut une vraie équation du second degré : m + 1 ≠ 0, soit m ≠ −1.",
+   "Δ = 4² − 4·(m + 1)·2 = 8 − 8m > 0 ⇔ m < 1.",
+   "Réponse : m < 1 et m ≠ −1, soit ]−∞ ; −1[ ∪ ]−1 ; 1[."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé le sens : Δ = 8 − 8m > 0 donne m < 1.",
+   "2": "Rien n'impose m + 1 > 0 : un coefficient a négatif donne aussi une parabole avec deux racines.",
+   "3": "Tu as oublié m = −1 : l'équation devient 4x + 2 = 0, du premier degré, avec une seule solution."
+  },
+  "methode_flash": "Coefficient de x² qui dépend d'un paramètre : traite d'abord à part le cas où il s'annule.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fa20a81a3c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0005",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "discriminant",
+   "paramètre",
+   "équation sans solution"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour quelles valeurs du réel m l'équation x² + mx + 4 = 0 n'a-t-elle <b>aucune</b> solution réelle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "m ∈ ]−16 ; 16[",
+   "m ∈ ]−4 ; 4[",
+   "m ∈ ]−∞ ; −4[ ∪ ]4 ; +∞[",
+   "m ∈ ]−2 ; 2["
+  ],
+  "bonne": 1,
+  "correction": [
+   "Aucune solution réelle ⇔ Δ < 0.",
+   "Δ = m² − 4·1·4 = m² − 16 < 0 ⇔ m² < 16 ⇔ −4 < m < 4."
+  ],
+  "pourquoi": {
+   "0": "m² < 16 donne |m| < 4 : il faut prendre la racine carrée de 16.",
+   "2": "C'est l'ensemble où Δ > 0, donc où il y a deux solutions.",
+   "3": "Tu as écrit Δ = m² − 4 en oubliant le facteur 4 de 4ac = 4·1·4 = 16."
+  },
+  "methode_flash": "Δ < 0 : pas de racine ; m² < c² ⇔ −c < m < c.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fa20a81a3c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0006",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "discriminant nul",
+   "racine double",
+   "cas dégénéré a = 0"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Pour quelles valeurs du réel m l'équation (m − 2)x² + 2x − 1 = 0 admet-elle <b>exactement une</b> solution réelle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "m ∈ {1 ; 2}",
+   "m ∈ {1}",
+   "m ∈ {2}",
+   "m ∈ {2 ; 3}"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Si m = 2 : 2x − 1 = 0, une seule solution x = 1/2. Donc m = 2 convient.",
+   "Si m ≠ 2 : une seule solution ⇔ Δ = 0. Δ = 4 − 4(m − 2)(−1) = 4m − 4 = 0 ⇔ m = 1.",
+   "Réponse : m ∈ {1 ; 2}."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié m = 2 : l'équation devient 2x − 1 = 0, qui a une seule solution x = 1/2.",
+   "2": "Pour m = 1, Δ = 0 : il y a une racine double, donc une seule solution aussi.",
+   "3": "Erreur de signe sur c = −1 : Δ = 4 − 4(m − 2)(−1) = 4m − 4, et non 12 − 4m."
+  },
+  "methode_flash": "« Exactement une solution » : pense à Δ = 0 ET au cas où l'équation n'est plus du second degré.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fa20a81a3c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0007",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "discriminant",
+   "paramètre",
+   "nombre de solutions"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Soit k un nombre réel quelconque. Que peux-tu dire du nombre de solutions réelles de l'équation x² − 2kx + k² = 1 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il y en a une ou deux selon k.",
+   "Il y en a toujours deux, distinctes.",
+   "Il n'y en a aucune si k < −1.",
+   "Il y en a toujours une seule."
+  ],
+  "bonne": 1,
+  "correction": [
+   "On écrit x² − 2kx + (k² − 1) = 0.",
+   "Δ = 4k² − 4(k² − 1) = 4 > 0 pour tout k.",
+   "Autre voie : (x − k)² = 1 ⇔ x = k ± 1. Toujours deux solutions distinctes."
+  ],
+  "pourquoi": {
+   "0": "Calcule Δ : le paramètre disparaît (Δ = 4), le nombre de solutions ne dépend pas de k.",
+   "2": "Le terme constant k² − 1 peut être négatif ou positif, mais Δ = 4 reste toujours positif.",
+   "3": "Tu as confondu avec (x − k)² = 0 ; ici (x − k)² = 1 donne x = k + 1 ou x = k − 1."
+  },
+  "methode_flash": "Avant de conclure « ça dépend du paramètre », calcule Δ : il peut se simplifier en une constante.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-cf4b242789"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0008",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "discriminant",
+   "paramètre",
+   "signe d'une expression"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Soit c un réel. Combien de solutions réelles l'équation x² + 4x + c² + 5 = 0 possède-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aucune, quel que soit c",
+   "Deux si c ≠ 0",
+   "Deux, quel que soit c",
+   "Une seule si c = 0"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Δ = 4² − 4(c² + 5) = −4 − 4c².",
+   "−4 − 4c² ≤ −4 < 0 pour tout c : aucune solution réelle."
+  ],
+  "pourquoi": {
+   "1": "Augmenter c² rend Δ encore plus négatif : jamais de solution.",
+   "2": "Erreur de signe dans Δ : 16 − 4(c² + 5), et non 16 + 4(c² + 5).",
+   "3": "Pour c = 0, Δ = 16 − 20 = −4 < 0 : pas de racine double."
+  },
+  "methode_flash": "Un Δ de la forme −(positif) − (carré) est toujours strictement négatif.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf4b242789"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0009",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "intersection droite-parabole",
+   "discriminant",
+   "paramètre"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On considère la parabole y = x² et la droite y = 2x + t, où t est un réel strictement supérieur à −1. Combien de points communs ont-elles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un seul point",
+   "Aucun point",
+   "Cela dépend encore de t",
+   "Deux points"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Points communs : x² = 2x + t ⇔ x² − 2x − t = 0.",
+   "Δ = 4 + 4t > 0 car t > −1.",
+   "Deux solutions, donc deux points communs."
+  ],
+  "pourquoi": {
+   "0": "Un seul point (tangence) correspond à Δ = 0, c'est-à-dire t = −1, exclu ici.",
+   "1": "Aucun point correspond à Δ < 0, c'est-à-dire t < −1.",
+   "2": "Pour tout t > −1, Δ = 4 + 4t est strictement positif : la réponse est la même."
+  },
+  "methode_flash": "Intersection courbe-droite : égale les deux expressions et étudie le Δ de l'équation obtenue.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf4b242789"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0010",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "discriminant",
+   "produit des racines",
+   "paramètre"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pour tout réel k, on considère la parabole d'équation y = (k² + 2)x² − kx − 3. Pour quelles valeurs de k coupe-t-elle l'axe des abscisses en deux points situés de part et d'autre de l'origine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Uniquement pour k > 0",
+   "Pour tout réel k",
+   "Uniquement pour k ≠ 0",
+   "Pour aucune valeur de k"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les points d'intersection avec l'axe des abscisses sont les solutions de (k² + 2)x² − kx − 3 = 0, du second degré car k² + 2 > 0.",
+   "Δ = k² + 12(k² + 2) = 13k² + 24 > 0, et le produit des racines −3/(k² + 2) est négatif.",
+   "Les deux racines sont de signes contraires pour tout réel k."
+  ],
+  "pourquoi": {
+   "0": "Le signe de k ne change rien : le produit des racines −3/(k² + 2) est négatif pour tout k.",
+   "2": "Pour k = 0 : 2x² = 3 donne x = ±√(3/2), une racine de chaque côté de l'origine.",
+   "3": "Δ = 13k² + 24 > 0 et le produit des racines est négatif : il y a toujours une racine de chaque signe."
+  },
+  "methode_flash": "Si a et c sont de signes contraires, Δ > 0 automatiquement et les racines sont de signes opposés.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-df88b2546c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m2-0011",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "somme et produit des racines"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Les deux solutions de 2x² − 7x − 4 = 0 ont pour somme S et pour produit P. Que valent S et P ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "S = 7/2 et P = 2",
+   "S = −7/2 et P = −2",
+   "S = 7 et P = −4",
+   "S = 7/2 et P = −2"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pour ax² + bx + c = 0 : S = −b/a et P = c/a.",
+   "S = 7/2 et P = −4/2 = −2 (contrôle : les racines sont 4 et −1/2)."
+  ],
+  "pourquoi": {
+   "0": "Le produit vaut c/a = −4/2 = −2, pas +2.",
+   "1": "La somme vaut −b/a = −(−7)/2 = +7/2 : attention au signe.",
+   "2": "Tu as oublié de diviser par a = 2 : S = −b/a et P = c/a."
+  },
+  "methode_flash": "Somme −b/a, produit c/a : pas besoin de résoudre l'équation.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-df88b2546c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0012",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "racine double",
+   "discriminant",
+   "paramètre"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour quelle valeur du réel k l'équation x² − (k + 1)x + k = 0 admet-elle une racine double ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "k = 1",
+   "k = −1",
+   "k = 0",
+   "Aucune valeur de k"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Δ = (k + 1)² − 4k = k² − 2k + 1 = (k − 1)².",
+   "Racine double ⇔ Δ = 0 ⇔ k = 1 (l'équation devient (x − 1)² = 0)."
+  ],
+  "pourquoi": {
+   "1": "Δ = (k + 1)² − 4k = (k − 1)² : il s'annule pour k = 1, pas −1.",
+   "2": "Pour k = 0 : x² − x = 0, deux solutions 0 et 1.",
+   "3": "Δ = (k − 1)² est toujours ≥ 0, mais il vaut 0 pour k = 1."
+  },
+  "methode_flash": "Racine double ⇔ Δ = 0 ; un Δ qui est un carré parfait s'annule en un seul point.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-df88b2546c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0013",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "abscisse du sommet",
+   "paramètre",
+   "inéquation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On considère la parabole d'équation y = −x² + (m + 3)x − 2m, avec m réel. Pour quelles valeurs de m son sommet se trouve-t-il sur la droite x = −1 ou à gauche de cette droite ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "m ∈ [−5 ; +∞[",
+   "m ∈ ]−∞ ; −5]",
+   "m ∈ ]−∞ ; −1]",
+   "m ∈ ]−∞ ; −4]"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le sommet a pour abscisse x = −b/(2a) = (m + 3)/2.",
+   "« Sur la droite x = −1 ou à sa gauche » : (m + 3)/2 ≤ −1 ⇔ m + 3 ≤ −2 ⇔ m ≤ −5."
+  ],
+  "pourquoi": {
+   "0": "Le sens de l'inégalité est conservé : (m + 3)/2 ≤ −1 ⇔ m ≤ −5.",
+   "2": "C'est l'abscisse du sommet qui doit être ≤ −1, pas m lui-même.",
+   "3": "Tu as oublié la division par 2a : le sommet est en (m + 3)/2, pas en m + 3."
+  },
+  "methode_flash": "Sommet d'une parabole : toujours en x = −b/(2a), même si b contient un paramètre.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0dea44cff7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m2-0014",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "axe de symétrie",
+   "sommet"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est l'équation de l'axe de symétrie de la parabole y = 3x² − 12x + 7 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = −5",
+   "x = −2",
+   "x = 2",
+   "x = 4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'axe de symétrie est la droite verticale qui passe par le sommet : x = −b/(2a).",
+   "−b/(2a) = 12/6 = 2. Axe : x = 2."
+  ],
+  "pourquoi": {
+   "0": "−5 est l'ordonnée du sommet ; l'axe est vertical, d'équation x = abscisse du sommet.",
+   "1": "Erreur de signe : −b/(2a) = −(−12)/6 = +2.",
+   "3": "Tu as calculé −b/a au lieu de −b/(2a)."
+  },
+  "methode_flash": "Axe de symétrie d'une parabole : x = −b/(2a).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0dea44cff7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0015",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "sommet",
+   "minimum",
+   "coefficient inconnu"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La fonction f(x) = x² + bx + 5 atteint son minimum en x = −3. Que vaut ce minimum ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−22",
+   "−4",
+   "5",
+   "32"
+  ],
+  "bonne": 1,
+  "correction": [
+   "−b/2 = −3 ⇔ b = 6.",
+   "Minimum : f(−3) = 9 − 18 + 5 = −4."
+  ],
+  "pourquoi": {
+   "0": "(−3)² = +9, pas −9.",
+   "2": "5 = f(0) ; le minimum est f(−3).",
+   "3": "Erreur de signe sur b : −b/2 = −3 donne b = +6, pas −6."
+  },
+  "methode_flash": "Abscisse du sommet connue → retrouve b avec −b/(2a), puis calcule f en ce point.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0dea44cff7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0016",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "composition de fonctions",
+   "équation",
+   "fractions"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "La fonction f est définie sur ]0 ; +∞[ par f(x) = 2 + 6/x. Pour quel réel a > 0 a-t-on f(f(a)) = 4 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "a = 3",
+   "a = 2",
+   "Aucun réel a > 0",
+   "a = 6"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pose y = f(a) : il faut f(y) = 4, soit 2 + 6/y = 4, donc y = 3.",
+   "Puis f(a) = 3 : 2 + 6/a = 3, donc 6/a = 1 et a = 6.",
+   "Vérification : f(6) = 3 et f(3) = 4."
+  ],
+  "pourquoi": {
+   "0": "a = 3 donne f(a) = 4 : tu n'as appliqué f qu'une seule fois.",
+   "1": "Tu as oublié le « 2 + » à la seconde étape : 6/a = 3 donne a = 2, alors qu'il faut 2 + 6/a = 3.",
+   "2": "Remonte les étapes : f(y) = 4 donne y = 3, puis f(a) = 3 donne a = 6, qui convient."
+  },
+  "methode_flash": "Pour résoudre f(f(a)) = k, remonte de l'extérieur vers l'intérieur : d'abord f(y) = k, puis f(a) = y.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ec98c2b678"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m2-0017",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "composition de fonctions",
+   "identité remarquable"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Soit f(x) = x² − 1 et g(x) = 2x + 3. Que vaut (f ∘ g)(x) = f(g(x)) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2x³ + 3x² − 2x − 3",
+   "2x² + 1",
+   "4x² + 8",
+   "4x² + 12x + 8"
+  ],
+  "bonne": 3,
+  "correction": [
+   "f(g(x)) = (2x + 3)² − 1.",
+   "= 4x² + 12x + 9 − 1 = 4x² + 12x + 8."
+  ],
+  "pourquoi": {
+   "0": "C'est le produit f(x)·g(x), pas la composée.",
+   "1": "C'est g(f(x)) : dans f ∘ g, on applique g d'abord.",
+   "2": "(2x + 3)² = 4x² + 12x + 9 : tu as oublié le double produit."
+  },
+  "methode_flash": "f ∘ g : on remplace x par g(x) dans f (g agit en premier).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ec98c2b678"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0018",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "fonction réciproque"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la fonction réciproque de f(x) = 3x − 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "f⁻¹(x) = (x + 2)/3",
+   "f⁻¹(x) = 1/(3x − 2)",
+   "f⁻¹(x) = (x − 2)/3",
+   "f⁻¹(x) = 3x + 2"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On résout y = 3x − 2 en x : x = (y + 2)/3.",
+   "On renomme la variable : f⁻¹(x) = (x + 2)/3 (contrôle : f(f⁻¹(x)) = x)."
+  ],
+  "pourquoi": {
+   "1": "La réciproque n'est pas l'inverse 1/f(x) : elle « défait » f.",
+   "2": "Pour défaire « −2 », il faut ajouter 2 avant de diviser par 3.",
+   "3": "Il faut aussi défaire la multiplication par 3 : on divise par 3."
+  },
+  "methode_flash": "Réciproque : on isole x dans y = f(x), puis on échange les noms.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ec98c2b678"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0019",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "somme et produit des racines",
+   "coefficients"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Les solutions de l'équation px² + qx − 6 = 0 sont −1 et 3. Que vaut p + q ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−6",
+   "−2",
+   "2",
+   "6"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Produit des racines : −6/p = (−1)·3 = −3, donc p = 2.",
+   "Somme des racines : −q/p = 2, donc q = −4.",
+   "p + q = 2 − 4 = −2."
+  ],
+  "pourquoi": {
+   "0": "Deux erreurs de signe : p = −2 (au lieu de 2, avec le produit), puis q = 2p = −4 (signe de la somme oublié) ; −2 − 4 = −6. En fait p = 2 et q = −4.",
+   "2": "Le produit des racines vaut −6/p = −3, donc p = +2, pas −2.",
+   "3": "Erreur de signe sur q : la somme des racines vaut −q/p = 2, donc q = −2p = −4."
+  },
+  "methode_flash": "Racines connues : produit = c/a et somme = −b/a donnent directement les coefficients.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ef7fedda1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0020",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "somme des racines"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Le nombre 2 est une solution de x² − 5x + c = 0. Quelle est l'autre solution ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−7",
+   "−3",
+   "3",
+   "7"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Somme des racines : x₁ + x₂ = −b/a = 5.",
+   "x₂ = 5 − 2 = 3 (et c = 2·3 = 6)."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris la somme des racines égale à b/a = −5 au lieu de −b/a = 5 : x₂ = −5 − 2 = −7.",
+   "1": "Tu as calculé 2 − 5 au lieu de 5 − 2 : x₂ = (x₁ + x₂) − x₁ = 5 − 2 = 3.",
+   "3": "Tu as ajouté 2 à 5 au lieu de le retrancher : x₁ + x₂ = 5."
+  },
+  "methode_flash": "Une racine connue : l'autre s'obtient par la somme −b/a (ou le produit c/a).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ef7fedda1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0021",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "équation de racines données",
+   "forme factorisée"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle équation a pour solutions −2 et 5 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x² + 3x − 10 = 0",
+   "x² − 3x + 10 = 0",
+   "x² − 7x + 10 = 0",
+   "x² − 3x − 10 = 0"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Racines −2 et 5 : (x + 2)(x − 5) = 0.",
+   "En développant : x² − 5x + 2x − 10 = x² − 3x − 10 = 0."
+  ],
+  "pourquoi": {
+   "0": "(x + 2)(x − 5) : le terme en x vaut 2x − 5x = −3x, pas +3x.",
+   "1": "Le terme constant vaut 2·(−5) = −10.",
+   "2": "Tu as pris 2 au lieu de −2 : cette équation a pour solutions 2 et 5."
+  },
+  "methode_flash": "Racines r et s : (x − r)(x − s) = x² − (r + s)x + rs.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ef7fedda1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0022",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "extremum",
+   "sommet",
+   "signe de a"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que peux-tu dire de l'extremum de la fonction g(x) = 5 + 6x − 3x² ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C'est un maximum, qui vaut 5.",
+   "C'est un maximum, qui vaut 8.",
+   "C'est un maximum, qui vaut −4.",
+   "C'est un minimum, qui vaut 8."
+  ],
+  "bonne": 1,
+  "correction": [
+   "a = −3 < 0 : maximum.",
+   "Sommet en x = −b/(2a) = −6/(−6) = 1.",
+   "g(1) = 5 + 6 − 3 = 8."
+  ],
+  "pourquoi": {
+   "0": "5 = g(0) ; l'extremum est atteint au sommet x = 1, pas en 0.",
+   "2": "Le sommet est en x = −6/(2·(−3)) = +1 ; g(−1) = −4 n'est pas l'extremum.",
+   "3": "Le coefficient de x² est −3 < 0 : parabole tournée vers le bas, donc maximum."
+  },
+  "methode_flash": "Signe de a → nature de l'extremum ; −b/(2a) → où ; on remplace → combien.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4801d5f913"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0023",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "forme canonique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle est la forme canonique de x² − 6x + 11 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(x − 3)² + 11",
+   "(x + 3)² + 2",
+   "(x − 3)² + 2",
+   "(x − 3)² − 2"
+  ],
+  "bonne": 2,
+  "correction": [
+   "x² − 6x = (x − 3)² − 9.",
+   "x² − 6x + 11 = (x − 3)² − 9 + 11 = (x − 3)² + 2."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié de retrancher le 9 produit par (x − 3)².",
+   "1": "(x + 3)² = x² + 6x + 9 : le terme en x aurait le mauvais signe.",
+   "3": "(x − 3)² = x² − 6x + 9, il faut ajouter 11 − 9 = +2."
+  },
+  "methode_flash": "Forme canonique : x² + bx = (x + b/2)² − (b/2)².",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4801d5f913"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0024",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "ensemble image",
+   "maximum"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des valeurs prises par f(x) = −2x² + 8x − 3 lorsque x parcourt ℝ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−∞ ; 5]",
+   "[5 ; +∞[",
+   "]−∞ ; 2]",
+   "]−∞ ; −3]"
+  ],
+  "bonne": 0,
+  "correction": [
+   "a < 0 : maximum au sommet x = −8/(−4) = 2.",
+   "f(2) = −8 + 16 − 3 = 5.",
+   "f prend toutes les valeurs ≤ 5 : ]−∞ ; 5]."
+  ],
+  "pourquoi": {
+   "1": "a = −2 < 0 : 5 est un maximum, la fonction prend les valeurs inférieures à 5.",
+   "2": "2 est l'abscisse du sommet ; l'ensemble image se lit sur les ordonnées.",
+   "3": "−3 = f(0) ; la valeur maximale est f(2) = 5."
+  },
+  "methode_flash": "Ensemble image d'un trinôme : demi-droite qui commence à l'ordonnée du sommet.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4801d5f913"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0025",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "inéquation du second degré",
+   "signe d'un trinôme"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des réels x tels que 2x² − 3 < 5x ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−3 ; 1/2[",
+   "]−1 ; 6[",
+   "]−∞ ; −1/2[ ∪ ]3 ; +∞[",
+   "]−1/2 ; 3["
+  ],
+  "bonne": 3,
+  "correction": [
+   "On ramène tout à gauche : 2x² − 5x − 3 < 0.",
+   "Δ = 25 + 24 = 49 ; racines (5 ± 7)/4, soit 3 et −1/2.",
+   "a = 2 > 0 : négatif entre les racines. Réponse : ]−1/2 ; 3[."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe sur les racines : 2x² − 5x − 3 = (2x + 1)(x − 3).",
+   "1": "Tu as divisé par a = 2 au lieu de 2a = 4 dans la formule des racines.",
+   "2": "Le trinôme 2x² − 5x − 3 (a > 0) est négatif entre ses racines, pas à l'extérieur."
+  },
+  "methode_flash": "Trinôme : signe de a à l'extérieur des racines, signe contraire entre elles.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-fd1c6826b5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0026",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "inéquation du second degré",
+   "division par une inconnue"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des réels x qui vérifient x² > 4x ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−∞ ; −2[ ∪ ]2 ; +∞[",
+   "]4 ; +∞[",
+   "]−∞ ; 0[ ∪ ]4 ; +∞[",
+   "]0 ; 4["
+  ],
+  "bonne": 2,
+  "correction": [
+   "x² − 4x > 0 ⇔ x(x − 4) > 0.",
+   "Racines 0 et 4, a = 1 > 0 : positif à l'extérieur.",
+   "Réponse : ]−∞ ; 0[ ∪ ]4 ; +∞[."
+  ],
+  "pourquoi": {
+   "0": "Tu as résolu x² > 4, ce n'est pas la même inéquation.",
+   "1": "Tu as divisé par x, ce qui n'est permis (sans changer le sens) que si x > 0 : tu perds les x négatifs.",
+   "3": "x(x − 4) > 0 à l'extérieur des racines, pas entre elles."
+  },
+  "methode_flash": "Ne divise jamais une inéquation par x : factorise et fais l'étude de signe.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fd1c6826b5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0027",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "inéquation du second degré",
+   "discriminant négatif"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des solutions réelles de −x² + 4x − 7 ≥ 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "ℝ",
+   "∅",
+   "[2 ; +∞[",
+   "]−∞ ; 2]"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Δ = 16 − 28 = −12 < 0 : pas de racine.",
+   "Le trinôme a partout le signe de a = −1 : il est toujours strictement négatif.",
+   "Il n'est jamais ≥ 0 : ensemble vide."
+  ],
+  "pourquoi": {
+   "0": "Δ < 0 ne veut pas dire « toujours positif » : le trinôme a le signe de a = −1.",
+   "2": "2 est l'abscisse du sommet, mais le maximum f(2) = −3 est déjà négatif.",
+   "3": "Même le maximum f(2) = −3 est négatif : aucune valeur ne convient."
+  },
+  "methode_flash": "Δ < 0 : le trinôme garde le signe de a sur tout ℝ.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fd1c6826b5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0028",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "parabole",
+   "forme factorisée",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Une partie d'une parabole est dessinée ci-dessous. Cette parabole passe aussi par un point R d'ordonnée −9 et d'abscisse positive, situé hors du dessin. Quelle est l'abscisse de R ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='360' height='290' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='44.9' y1='262.0' x2='44.9' y2='28.0'/><line x1='78.7' y1='262.0' x2='78.7' y2='28.0'/><line x1='112.4' y1='262.0' x2='112.4' y2='28.0'/><line x1='146.2' y1='262.0' x2='146.2' y2='28.0'/><line x1='180.0' y1='262.0' x2='180.0' y2='28.0'/><line x1='213.8' y1='262.0' x2='213.8' y2='28.0'/><line x1='247.6' y1='262.0' x2='247.6' y2='28.0'/><line x1='281.3' y1='262.0' x2='281.3' y2='28.0'/><line x1='315.1' y1='262.0' x2='315.1' y2='28.0'/><line x1='28.0' y1='262.0' x2='332.0' y2='262.0'/><line x1='28.0' y1='230.8' x2='332.0' y2='230.8'/><line x1='28.0' y1='199.6' x2='332.0' y2='199.6'/><line x1='28.0' y1='168.4' x2='332.0' y2='168.4'/><line x1='28.0' y1='137.2' x2='332.0' y2='137.2'/><line x1='28.0' y1='106.0' x2='332.0' y2='106.0'/><line x1='28.0' y1='74.8' x2='332.0' y2='74.8'/><line x1='28.0' y1='43.6' x2='332.0' y2='43.6'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='168.4' x2='340.0' y2='168.4'/><path d='M340.0,168.4 l-7,-4 l0,8 z' fill='#333'/><text x='340.0' y='159.4' font-size='13' fill='#333' stroke='none' text-anchor='end'>x</text><line x1='112.4' y1='262.0' x2='112.4' y2='20.0'/><path d='M112.4,20.0 l-4,7 l8,0 z' fill='#333'/><text x='119.4' y='26.0' font-size='13' fill='#333' stroke='none'>y</text></g><g font-size='13' fill='#333'><line x1='146.2' y1='165.4' x2='146.2' y2='171.4' stroke='#333'/><text x='146.2' y='184.4' text-anchor='middle'>1</text><line x1='180.0' y1='165.4' x2='180.0' y2='171.4' stroke='#333'/><text x='180.0' y='184.4' text-anchor='middle'>2</text><line x1='213.8' y1='165.4' x2='213.8' y2='171.4' stroke='#333'/><text x='213.8' y='184.4' text-anchor='middle'>3</text><line x1='247.6' y1='165.4' x2='247.6' y2='171.4' stroke='#333'/><text x='247.6' y='184.4' text-anchor='middle'>4</text><line x1='109.4' y1='230.8' x2='115.4' y2='230.8' stroke='#333'/><text x='106.4' y='234.8' text-anchor='end'>−2</text><line x1='109.4' y1='199.6' x2='115.4' y2='199.6' stroke='#333'/><text x='106.4' y='203.6' text-anchor='end'>−1</text><line x1='109.4' y1='137.2' x2='115.4' y2='137.2' stroke='#333'/><text x='106.4' y='141.2' text-anchor='end'>1</text><line x1='109.4' y1='106.0' x2='115.4' y2='106.0' stroke='#333'/><text x='106.4' y='110.0' text-anchor='end'>2</text><line x1='109.4' y1='74.8' x2='115.4' y2='74.8' stroke='#333'/><text x='106.4' y='78.8' text-anchor='end'>3</text><line x1='109.4' y1='43.6' x2='115.4' y2='43.6' stroke='#333'/><text x='106.4' y='47.6' text-anchor='end'>4</text></g><path d='M34.8,267.1 L36.0,263.9 L37.2,260.7 L38.4,257.6 L39.6,254.5 L40.8,251.4 L42.0,248.3 L43.2,245.3 L44.4,242.3 L45.6,239.3 L46.9,236.4 L48.1,233.5 L49.3,230.6 L50.5,227.7 L51.7,224.8 L52.9,222.0 L54.1,219.2 L55.3,216.5 L56.5,213.7 L57.8,211.0 L59.0,208.3 L60.2,205.7 L61.4,203.1 L62.6,200.4 L63.8,197.9 L65.0,195.3 L66.2,192.8 L67.4,190.3 L68.6,187.8 L69.9,185.4 L71.1,183.0 L72.3,180.6 L73.5,178.2 L74.7,175.9 L75.9,173.6 L77.1,171.3 L78.3,169.0 L79.5,166.8 L80.7,164.6 L82.0,162.4 L83.2,160.3 L84.4,158.1 L85.6,156.0 L86.8,154.0 L88.0,151.9 L89.2,149.9 L90.4,147.9 L91.6,146.0 L92.9,144.0 L94.1,142.1 L95.3,140.2 L96.5,138.4 L97.7,136.5 L98.9,134.7 L100.1,133.0 L101.3,131.2 L102.5,129.5 L103.7,127.8 L105.0,126.1 L106.2,124.5 L107.4,122.9 L108.6,121.3 L109.8,119.7 L111.0,118.2 L112.2,116.7 L113.4,115.2 L114.6,113.7 L115.9,112.3 L117.1,110.9 L118.3,109.5 L119.5,108.2 L120.7,106.9 L121.9,105.6 L123.1,104.3 L124.3,103.1 L125.5,101.8 L126.7,100.7 L128.0,99.5 L129.2,98.4 L130.4,97.2 L131.6,96.2 L132.8,95.1 L134.0,94.1 L135.2,93.1 L136.4,92.1 L137.6,91.2 L138.8,90.2 L140.1,89.3 L141.3,88.5 L142.5,87.6 L143.7,86.8 L144.9,86.0 L146.1,85.3 L147.3,84.5 L148.5,83.8 L149.7,83.1 L151.0,82.5 L152.2,81.9 L153.4,81.3 L154.6,80.7 L155.8,80.1 L157.0,79.6 L158.2,79.1 L159.4,78.7 L160.6,78.2 L161.8,77.8 L163.1,77.4 L164.3,77.1 L165.5,76.7 L166.7,76.4 L167.9,76.1 L169.1,75.9 L170.3,75.7 L171.5,75.5 L172.7,75.3 L173.9,75.1 L175.2,75.0 L176.4,74.9 L177.6,74.9 L178.8,74.8 L180.0,74.8 L181.2,74.8 L182.4,74.9 L183.6,74.9 L184.8,75.0 L186.1,75.1 L187.3,75.3 L188.5,75.5 L189.7,75.7 L190.9,75.9 L192.1,76.1 L193.3,76.4 L194.5,76.7 L195.7,77.1 L196.9,77.4 L198.2,77.8 L199.4,78.2 L200.6,78.7 L201.8,79.1 L203.0,79.6 L204.2,80.1 L205.4,80.7 L206.6,81.3 L207.8,81.9 L209.0,82.5 L210.3,83.1 L211.5,83.8 L212.7,84.5 L213.9,85.3 L215.1,86.0 L216.3,86.8 L217.5,87.6 L218.7,88.5 L219.9,89.3 L221.2,90.2 L222.4,91.2 L223.6,92.1 L224.8,93.1 L226.0,94.1 L227.2,95.1 L228.4,96.2 L229.6,97.2 L230.8,98.4 L232.0,99.5 L233.3,100.7 L234.5,101.8 L235.7,103.1 L236.9,104.3 L238.1,105.6 L239.3,106.9 L240.5,108.2 L241.7,109.5 L242.9,110.9 L244.1,112.3 L245.4,113.7 L246.6,115.2 L247.8,116.7 L249.0,118.2 L250.2,119.7 L251.4,121.3 L252.6,122.9 L253.8,124.5 L255.0,126.1 L256.3,127.8 L257.5,129.5 L258.7,131.2 L259.9,133.0 L261.1,134.7 L262.3,136.5 L263.5,138.4 L264.7,140.2 L265.9,142.1 L267.1,144.0 L268.4,146.0 L269.6,147.9 L270.8,149.9 L272.0,151.9 L273.2,154.0 L274.4,156.0 L275.6,158.1 L276.8,160.3 L278.0,162.4 L279.3,164.6 L280.5,166.8 L281.7,169.0 L282.9,171.3 L284.1,173.6 L285.3,175.9 L286.5,178.2 L287.7,180.6 L288.9,183.0 L290.1,185.4 L291.4,187.8 L292.6,190.3 L293.8,192.8 L295.0,195.3 L296.2,197.9 L297.4,200.4 L298.6,203.1 L299.8,205.7 L301.0,208.3 L302.2,211.0 L303.5,213.7 L304.7,216.5 L305.9,219.2 L307.1,222.0 L308.3,224.8 L309.5,227.7 L310.7,230.6 L311.9,233.5 L313.1,236.4 L314.4,239.3 L315.6,242.3 L316.8,245.3 L318.0,248.3 L319.2,251.4 L320.4,254.5 L321.6,257.6 L322.8,260.7 L324.0,263.9 L325.2,267.1' fill='none' stroke='#1f4e9e' stroke-width='2.4' /><circle cx='78.7' cy='168.4' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><text x='72.7' y='160.4' fill='#111' font-size='13' text-anchor='end'>(−1 ; 0)</text><circle cx='281.3' cy='168.4' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><text x='287.3' y='160.4' fill='#111' font-size='13' text-anchor='start'>(5 ; 0)</text><circle cx='180.0' cy='74.8' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><text x='188.0' y='68.8' fill='#111' font-size='13' text-anchor='start'>S(2 ; 3)</text></svg>",
+   "alt": "Portion de parabole tournée vers le bas, qui coupe l'axe des abscisses en (−1 ; 0) et (5 ; 0) et dont le sommet est S(2 ; 3)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "x = 8",
+   "x = −4",
+   "x = 6",
+   "x = 4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Sommet S(2 ; 3) et racine 5 : y = a(x − 2)² + 3 avec 9a + 3 = 0, donc a = −1/3.",
+   "−(1/3)(x − 2)² + 3 = −9 ⇔ (x − 2)² = 36 ⇔ x − 2 = 6 ou x − 2 = −6.",
+   "x = 8 ou x = −4 : l'abscisse positive est 8."
+  ],
+  "pourquoi": {
+   "1": "−4 est l'abscisse de l'autre point d'ordonnée −9, mais elle est négative.",
+   "2": "Tu as oublié le décalage du sommet : c'est (x − 2)², pas x².",
+   "3": "Erreur de signe : un sommet d'abscisse 2 donne (x − 2)², pas (x + 2)²."
+  },
+  "methode_flash": "Parabole lue sur un graphe : écris la forme canonique avec le sommet, trouve a avec un autre point, puis résous.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1744c3fe3e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m2-0029",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "forme canonique",
+   "parabole",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Quelle fonction a pour graphe la parabole ci-dessous ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 300' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='340' height='300' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='48.3' y1='272.0' x2='48.3' y2='28.0'/><line x1='88.9' y1='272.0' x2='88.9' y2='28.0'/><line x1='129.4' y1='272.0' x2='129.4' y2='28.0'/><line x1='170.0' y1='272.0' x2='170.0' y2='28.0'/><line x1='210.6' y1='272.0' x2='210.6' y2='28.0'/><line x1='251.1' y1='272.0' x2='251.1' y2='28.0'/><line x1='291.7' y1='272.0' x2='291.7' y2='28.0'/><line x1='28.0' y1='272.0' x2='312.0' y2='272.0'/><line x1='28.0' y1='244.9' x2='312.0' y2='244.9'/><line x1='28.0' y1='217.8' x2='312.0' y2='217.8'/><line x1='28.0' y1='190.7' x2='312.0' y2='190.7'/><line x1='28.0' y1='163.6' x2='312.0' y2='163.6'/><line x1='28.0' y1='136.4' x2='312.0' y2='136.4'/><line x1='28.0' y1='109.3' x2='312.0' y2='109.3'/><line x1='28.0' y1='82.2' x2='312.0' y2='82.2'/><line x1='28.0' y1='55.1' x2='312.0' y2='55.1'/><line x1='28.0' y1='28.0' x2='312.0' y2='28.0'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='136.4' x2='320.0' y2='136.4'/><path d='M320.0,136.4 l-7,-4 l0,8 z' fill='#333'/><text x='320.0' y='127.4' font-size='13' fill='#333' stroke='none' text-anchor='end'>x</text><line x1='129.4' y1='272.0' x2='129.4' y2='20.0'/><path d='M129.4,20.0 l-4,7 l8,0 z' fill='#333'/><text x='136.4' y='26.0' font-size='13' fill='#333' stroke='none'>y</text></g><g font-size='13' fill='#333'><line x1='48.3' y1='133.4' x2='48.3' y2='139.4' stroke='#333'/><text x='48.3' y='152.4' text-anchor='middle'>−2</text><line x1='88.9' y1='133.4' x2='88.9' y2='139.4' stroke='#333'/><text x='88.9' y='152.4' text-anchor='middle'>−1</text><line x1='170.0' y1='133.4' x2='170.0' y2='139.4' stroke='#333'/><text x='170.0' y='152.4' text-anchor='middle'>1</text><line x1='210.6' y1='133.4' x2='210.6' y2='139.4' stroke='#333'/><text x='210.6' y='152.4' text-anchor='middle'>2</text><line x1='251.1' y1='133.4' x2='251.1' y2='139.4' stroke='#333'/><text x='251.1' y='152.4' text-anchor='middle'>3</text><line x1='291.7' y1='133.4' x2='291.7' y2='139.4' stroke='#333'/><text x='291.7' y='152.4' text-anchor='middle'>4</text><line x1='126.4' y1='244.9' x2='132.4' y2='244.9' stroke='#333'/><text x='123.4' y='248.9' text-anchor='end'>−4</text><line x1='126.4' y1='217.8' x2='132.4' y2='217.8' stroke='#333'/><text x='123.4' y='221.8' text-anchor='end'>−3</text><line x1='126.4' y1='190.7' x2='132.4' y2='190.7' stroke='#333'/><text x='123.4' y='194.7' text-anchor='end'>−2</text><line x1='126.4' y1='163.6' x2='132.4' y2='163.6' stroke='#333'/><text x='123.4' y='167.6' text-anchor='end'>−1</text><line x1='126.4' y1='109.3' x2='132.4' y2='109.3' stroke='#333'/><text x='123.4' y='113.3' text-anchor='end'>1</text><line x1='126.4' y1='82.2' x2='132.4' y2='82.2' stroke='#333'/><text x='123.4' y='86.2' text-anchor='end'>2</text><line x1='126.4' y1='55.1' x2='132.4' y2='55.1' stroke='#333'/><text x='123.4' y='59.1' text-anchor='end'>3</text></g><path d='M52.1,15.8 L53.2,20.0 L54.2,24.2 L55.3,28.3 L56.4,32.3 L57.5,36.4 L58.6,40.4 L59.6,44.3 L60.7,48.2 L61.8,52.1 L62.9,55.9 L64.0,59.7 L65.1,63.5 L66.1,67.2 L67.2,70.9 L68.3,74.5 L69.4,78.1 L70.5,81.7 L71.5,85.2 L72.6,88.7 L73.7,92.2 L74.8,95.6 L75.9,99.0 L77.0,102.3 L78.0,105.6 L79.1,108.9 L80.2,112.1 L81.3,115.3 L82.4,118.4 L83.4,121.5 L84.5,124.6 L85.6,127.6 L86.7,130.6 L87.8,133.5 L88.9,136.4 L89.9,139.3 L91.0,142.2 L92.1,144.9 L93.2,147.7 L94.3,150.4 L95.3,153.1 L96.4,155.7 L97.5,158.3 L98.6,160.9 L99.7,163.4 L100.8,165.9 L101.8,168.4 L102.9,170.8 L104.0,173.2 L105.1,175.5 L106.2,177.8 L107.2,180.0 L108.3,182.3 L109.4,184.4 L110.5,186.6 L111.6,188.7 L112.7,190.7 L113.7,192.8 L114.8,194.7 L115.9,196.7 L117.0,198.6 L118.1,200.5 L119.2,202.3 L120.2,204.1 L121.3,205.8 L122.4,207.6 L123.5,209.2 L124.6,210.9 L125.6,212.5 L126.7,214.0 L127.8,215.6 L128.9,217.0 L130.0,218.5 L131.1,219.9 L132.1,221.3 L133.2,222.6 L134.3,223.9 L135.4,225.1 L136.5,226.4 L137.5,227.5 L138.6,228.7 L139.7,229.8 L140.8,230.8 L141.9,231.9 L143.0,232.8 L144.0,233.8 L145.1,234.7 L146.2,235.6 L147.3,236.4 L148.4,237.2 L149.4,237.9 L150.5,238.6 L151.6,239.3 L152.7,240.0 L153.8,240.6 L154.9,241.1 L155.9,241.6 L157.0,242.1 L158.1,242.6 L159.2,243.0 L160.3,243.3 L161.3,243.7 L162.4,243.9 L163.5,244.2 L164.6,244.4 L165.7,244.6 L166.8,244.7 L167.8,244.8 L168.9,244.9 L170.0,244.9 L171.1,244.9 L172.2,244.8 L173.2,244.7 L174.3,244.6 L175.4,244.4 L176.5,244.2 L177.6,243.9 L178.7,243.7 L179.7,243.3 L180.8,243.0 L181.9,242.6 L183.0,242.1 L184.1,241.6 L185.1,241.1 L186.2,240.6 L187.3,240.0 L188.4,239.3 L189.5,238.6 L190.6,237.9 L191.6,237.2 L192.7,236.4 L193.8,235.6 L194.9,234.7 L196.0,233.8 L197.0,232.8 L198.1,231.9 L199.2,230.8 L200.3,229.8 L201.4,228.7 L202.5,227.5 L203.5,226.4 L204.6,225.1 L205.7,223.9 L206.8,222.6 L207.9,221.3 L208.9,219.9 L210.0,218.5 L211.1,217.0 L212.2,215.6 L213.3,214.0 L214.4,212.5 L215.4,210.9 L216.5,209.2 L217.6,207.6 L218.7,205.8 L219.8,204.1 L220.8,202.3 L221.9,200.5 L223.0,198.6 L224.1,196.7 L225.2,194.7 L226.3,192.8 L227.3,190.7 L228.4,188.7 L229.5,186.6 L230.6,184.4 L231.7,182.3 L232.8,180.0 L233.8,177.8 L234.9,175.5 L236.0,173.2 L237.1,170.8 L238.2,168.4 L239.2,165.9 L240.3,163.4 L241.4,160.9 L242.5,158.3 L243.6,155.7 L244.7,153.1 L245.7,150.4 L246.8,147.7 L247.9,144.9 L249.0,142.2 L250.1,139.3 L251.1,136.4 L252.2,133.5 L253.3,130.6 L254.4,127.6 L255.5,124.6 L256.6,121.5 L257.6,118.4 L258.7,115.3 L259.8,112.1 L260.9,108.9 L262.0,105.6 L263.0,102.3 L264.1,99.0 L265.2,95.6 L266.3,92.2 L267.4,88.7 L268.5,85.2 L269.5,81.7 L270.6,78.1 L271.7,74.5 L272.8,70.9 L273.9,67.2 L274.9,63.5 L276.0,59.7 L277.1,55.9 L278.2,52.1 L279.3,48.2 L280.4,44.3 L281.4,40.4 L282.5,36.4 L283.6,32.3 L284.7,28.3 L285.8,24.2 L286.8,20.0 L287.9,15.8' fill='none' stroke='#b4551f' stroke-width='2.4' stroke-dasharray='7 4'/><circle cx='170.0' cy='244.9' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><text x='178.0' y='248.9' fill='#111' font-size='13' text-anchor='start'>S(1 ; −4)</text><circle cx='251.1' cy='136.4' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><text x='257.1' y='128.4' fill='#111' font-size='13' text-anchor='start'>(3 ; 0)</text></svg>",
+   "alt": "Parabole tournée vers le haut, de sommet S(1 ; −4), qui passe par le point (3 ; 0)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "f(x) = −x² + 2x + 3",
+   "f(x) = x² + 2x − 3",
+   "f(x) = x² − 2x − 4",
+   "f(x) = x² − 2x − 3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Sommet (1 ; −4) : f(x) = a(x − 1)² − 4.",
+   "Passage par (3 ; 0) : 4a − 4 = 0, donc a = 1.",
+   "f(x) = (x − 1)² − 4 = x² − 2x − 3."
+  ],
+  "pourquoi": {
+   "0": "Cette parabole est tournée vers le bas ; celle du dessin a un minimum.",
+   "1": "Cette parabole a son sommet en x = −1 : signe de l'abscisse du sommet inversé.",
+   "2": "(x − 1)² − 4 = x² − 2x + 1 − 4 : tu as oublié le + 1 du carré."
+  },
+  "methode_flash": "Sommet (h ; k) connu : pars de a(x − h)² + k et trouve a avec un point.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1744c3fe3e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0030",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "intersection droite-parabole",
+   "position relative",
+   "inéquation"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "On a tracé la parabole P : y = −x² + 2x + 3 et la droite d : y = x + 1, qui se coupent en A et B. Pour quels x la parabole est-elle strictement au-dessus de la droite ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 300' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='340' height='300' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='49.8' y1='272.0' x2='49.8' y2='28.0'/><line x1='93.5' y1='272.0' x2='93.5' y2='28.0'/><line x1='137.2' y1='272.0' x2='137.2' y2='28.0'/><line x1='180.9' y1='272.0' x2='180.9' y2='28.0'/><line x1='224.6' y1='272.0' x2='224.6' y2='28.0'/><line x1='268.3' y1='272.0' x2='268.3' y2='28.0'/><line x1='312.0' y1='272.0' x2='312.0' y2='28.0'/><line x1='28.0' y1='272.0' x2='312.0' y2='272.0'/><line x1='28.0' y1='241.5' x2='312.0' y2='241.5'/><line x1='28.0' y1='211.0' x2='312.0' y2='211.0'/><line x1='28.0' y1='180.5' x2='312.0' y2='180.5'/><line x1='28.0' y1='150.0' x2='312.0' y2='150.0'/><line x1='28.0' y1='119.5' x2='312.0' y2='119.5'/><line x1='28.0' y1='89.0' x2='312.0' y2='89.0'/><line x1='28.0' y1='58.5' x2='312.0' y2='58.5'/><line x1='28.0' y1='28.0' x2='312.0' y2='28.0'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='180.5' x2='320.0' y2='180.5'/><path d='M320.0,180.5 l-7,-4 l0,8 z' fill='#333'/><text x='320.0' y='171.5' font-size='13' fill='#333' stroke='none' text-anchor='end'>x</text><line x1='137.2' y1='272.0' x2='137.2' y2='20.0'/><path d='M137.2,20.0 l-4,7 l8,0 z' fill='#333'/><text x='144.2' y='26.0' font-size='13' fill='#333' stroke='none'>y</text></g><g font-size='13' fill='#333'><line x1='49.8' y1='177.5' x2='49.8' y2='183.5' stroke='#333'/><text x='49.8' y='196.5' text-anchor='middle'>−2</text><line x1='180.9' y1='177.5' x2='180.9' y2='183.5' stroke='#333'/><text x='180.9' y='196.5' text-anchor='middle'>1</text><line x1='224.6' y1='177.5' x2='224.6' y2='183.5' stroke='#333'/><text x='224.6' y='196.5' text-anchor='middle'>2</text><line x1='268.3' y1='177.5' x2='268.3' y2='183.5' stroke='#333'/><text x='268.3' y='196.5' text-anchor='middle'>3</text><line x1='134.2' y1='241.5' x2='140.2' y2='241.5' stroke='#333'/><text x='131.2' y='245.5' text-anchor='end'>−2</text><line x1='134.2' y1='211.0' x2='140.2' y2='211.0' stroke='#333'/><text x='131.2' y='215.0' text-anchor='end'>−1</text><line x1='134.2' y1='150.0' x2='140.2' y2='150.0' stroke='#333'/><text x='131.2' y='154.0' text-anchor='end'>1</text><line x1='134.2' y1='119.5' x2='140.2' y2='119.5' stroke='#333'/><text x='131.2' y='123.5' text-anchor='end'>2</text><line x1='134.2' y1='89.0' x2='140.2' y2='89.0' stroke='#333'/><text x='131.2' y='93.0' text-anchor='end'>3</text><line x1='134.2' y1='58.5' x2='140.2' y2='58.5' stroke='#333'/><text x='131.2' y='62.5' text-anchor='end'>4</text></g><path d='M62.2,283.7 L63.3,279.5 L64.4,275.3 L65.5,271.2 L66.6,267.1 L67.8,263.1 L68.9,259.1 L70.0,255.1 L71.1,251.2 L72.2,247.3 L73.3,243.5 L74.4,239.7 L75.5,236.0 L76.6,232.2 L77.8,228.6 L78.9,224.9 L80.0,221.3 L81.1,217.7 L82.2,214.2 L83.3,210.7 L84.4,207.3 L85.5,203.9 L86.6,200.5 L87.7,197.2 L88.9,193.9 L90.0,190.7 L91.1,187.5 L92.2,184.3 L93.3,181.2 L94.4,178.1 L95.5,175.0 L96.6,172.0 L97.7,169.0 L98.9,166.1 L100.0,163.2 L101.1,160.4 L102.2,157.5 L103.3,154.8 L104.4,152.0 L105.5,149.3 L106.6,146.7 L107.7,144.1 L108.8,141.5 L110.0,139.0 L111.1,136.5 L112.2,134.0 L113.3,131.6 L114.4,129.2 L115.5,126.9 L116.6,124.6 L117.7,122.3 L118.8,120.1 L120.0,117.9 L121.1,115.7 L122.2,113.6 L123.3,111.6 L124.4,109.6 L125.5,107.6 L126.6,105.6 L127.7,103.7 L128.8,101.8 L129.9,100.0 L131.1,98.2 L132.2,96.5 L133.3,94.8 L134.4,93.1 L135.5,91.5 L136.6,89.9 L137.7,88.3 L138.8,86.8 L139.9,85.3 L141.1,83.9 L142.2,82.5 L143.3,81.1 L144.4,79.8 L145.5,78.6 L146.6,77.3 L147.7,76.1 L148.8,75.0 L149.9,73.8 L151.0,72.8 L152.2,71.7 L153.3,70.7 L154.4,69.8 L155.5,68.8 L156.6,68.0 L157.7,67.1 L158.8,66.3 L159.9,65.5 L161.0,64.8 L162.2,64.1 L163.3,63.5 L164.4,62.9 L165.5,62.3 L166.6,61.8 L167.7,61.3 L168.8,60.8 L169.9,60.4 L171.0,60.1 L172.1,59.7 L173.3,59.4 L174.4,59.2 L175.5,59.0 L176.6,58.8 L177.7,58.7 L178.8,58.6 L179.9,58.5 L181.0,58.5 L182.1,58.5 L183.3,58.6 L184.4,58.7 L185.5,58.8 L186.6,59.0 L187.7,59.2 L188.8,59.5 L189.9,59.8 L191.0,60.1 L192.1,60.5 L193.2,60.9 L194.4,61.4 L195.5,61.9 L196.6,62.4 L197.7,63.0 L198.8,63.6 L199.9,64.3 L201.0,65.0 L202.1,65.7 L203.2,66.5 L204.4,67.3 L205.5,68.1 L206.6,69.0 L207.7,69.9 L208.8,70.9 L209.9,71.9 L211.0,73.0 L212.1,74.1 L213.2,75.2 L214.3,76.3 L215.5,77.6 L216.6,78.8 L217.7,80.1 L218.8,81.4 L219.9,82.8 L221.0,84.2 L222.1,85.6 L223.2,87.1 L224.3,88.6 L225.5,90.2 L226.6,91.8 L227.7,93.4 L228.8,95.1 L229.9,96.8 L231.0,98.6 L232.1,100.4 L233.2,102.2 L234.3,104.1 L235.4,106.0 L236.6,108.0 L237.7,109.9 L238.8,112.0 L239.9,114.1 L241.0,116.2 L242.1,118.3 L243.2,120.5 L244.3,122.7 L245.4,125.0 L246.6,127.3 L247.7,129.7 L248.8,132.1 L249.9,134.5 L251.0,136.9 L252.1,139.5 L253.2,142.0 L254.3,144.6 L255.4,147.2 L256.5,149.9 L257.7,152.6 L258.8,155.3 L259.9,158.1 L261.0,160.9 L262.1,163.8 L263.2,166.7 L264.3,169.6 L265.4,172.6 L266.5,175.6 L267.7,178.7 L268.8,181.8 L269.9,184.9 L271.0,188.1 L272.1,191.3 L273.2,194.6 L274.3,197.9 L275.4,201.2 L276.5,204.6 L277.6,208.0 L278.8,211.4 L279.9,214.9 L281.0,218.4 L282.1,222.0 L283.2,225.6 L284.3,229.3 L285.4,233.0 L286.5,236.7 L287.6,240.5 L288.8,244.3 L289.9,248.1 L291.0,252.0 L292.1,255.9 L293.2,259.9 L294.3,263.9 L295.4,267.9 L296.5,272.0 L297.6,276.1 L298.7,280.3 L299.9,284.5' fill='none' stroke='#1f4e9e' stroke-width='2.4' /><path d='M28.0,226.2 L29.2,225.4 L30.3,224.6 L31.5,223.8 L32.7,223.0 L33.8,222.2 L35.0,221.4 L36.2,220.6 L37.3,219.7 L38.5,218.9 L39.7,218.1 L40.8,217.3 L42.0,216.5 L43.1,215.7 L44.3,214.9 L45.5,214.1 L46.6,213.2 L47.8,212.4 L49.0,211.6 L50.1,210.8 L51.3,210.0 L52.5,209.2 L53.6,208.4 L54.8,207.5 L56.0,206.7 L57.1,205.9 L58.3,205.1 L59.5,204.3 L60.6,203.5 L61.8,202.7 L63.0,201.9 L64.1,201.0 L65.3,200.2 L66.4,199.4 L67.6,198.6 L68.8,197.8 L69.9,197.0 L71.1,196.2 L72.3,195.3 L73.4,194.5 L74.6,193.7 L75.8,192.9 L76.9,192.1 L78.1,191.3 L79.3,190.5 L80.4,189.6 L81.6,188.8 L82.8,188.0 L83.9,187.2 L85.1,186.4 L86.3,185.6 L87.4,184.8 L88.6,184.0 L89.8,183.1 L90.9,182.3 L92.1,181.5 L93.2,180.7 L94.4,179.9 L95.6,179.1 L96.7,178.3 L97.9,177.4 L99.1,176.6 L100.2,175.8 L101.4,175.0 L102.6,174.2 L103.7,173.4 L104.9,172.6 L106.1,171.8 L107.2,170.9 L108.4,170.1 L109.6,169.3 L110.7,168.5 L111.9,167.7 L113.1,166.9 L114.2,166.1 L115.4,165.2 L116.5,164.4 L117.7,163.6 L118.9,162.8 L120.0,162.0 L121.2,161.2 L122.4,160.4 L123.5,159.6 L124.7,158.7 L125.9,157.9 L127.0,157.1 L128.2,156.3 L129.4,155.5 L130.5,154.7 L131.7,153.9 L132.9,153.1 L134.0,152.2 L135.2,151.4 L136.4,150.6 L137.5,149.8 L138.7,149.0 L139.9,148.2 L141.0,147.4 L142.2,146.5 L143.3,145.7 L144.5,144.9 L145.7,144.1 L146.8,143.3 L148.0,142.5 L149.2,141.7 L150.3,140.8 L151.5,140.0 L152.7,139.2 L153.8,138.4 L155.0,137.6 L156.2,136.8 L157.3,136.0 L158.5,135.2 L159.7,134.3 L160.8,133.5 L162.0,132.7 L163.2,131.9 L164.3,131.1 L165.5,130.3 L166.7,129.5 L167.8,128.7 L169.0,127.8 L170.1,127.0 L171.3,126.2 L172.5,125.4 L173.6,124.6 L174.8,123.8 L176.0,123.0 L177.1,122.1 L178.3,121.3 L179.5,120.5 L180.6,119.7 L181.8,118.9 L183.0,118.1 L184.1,117.3 L185.3,116.5 L186.5,115.6 L187.6,114.8 L188.8,114.0 L190.0,113.2 L191.1,112.4 L192.3,111.6 L193.4,110.8 L194.6,109.9 L195.8,109.1 L196.9,108.3 L198.1,107.5 L199.3,106.7 L200.4,105.9 L201.6,105.1 L202.8,104.2 L203.9,103.4 L205.1,102.6 L206.3,101.8 L207.4,101.0 L208.6,100.2 L209.8,99.4 L210.9,98.6 L212.1,97.7 L213.3,96.9 L214.4,96.1 L215.6,95.3 L216.8,94.5 L217.9,93.7 L219.1,92.9 L220.2,92.0 L221.4,91.2 L222.6,90.4 L223.7,89.6 L224.9,88.8 L226.1,88.0 L227.2,87.2 L228.4,86.4 L229.6,85.5 L230.7,84.7 L231.9,83.9 L233.1,83.1 L234.2,82.3 L235.4,81.5 L236.6,80.7 L237.7,79.8 L238.9,79.0 L240.1,78.2 L241.2,77.4 L242.4,76.6 L243.5,75.8 L244.7,75.0 L245.9,74.2 L247.0,73.3 L248.2,72.5 L249.4,71.7 L250.5,70.9 L251.7,70.1 L252.9,69.3 L254.0,68.5 L255.2,67.7 L256.4,66.8 L257.5,66.0 L258.7,65.2 L259.9,64.4 L261.0,63.6 L262.2,62.8 L263.4,62.0 L264.5,61.1 L265.7,60.3 L266.9,59.5 L268.0,58.7 L269.2,57.9 L270.3,57.1 L271.5,56.3 L272.7,55.5 L273.8,54.6 L275.0,53.8 L276.2,53.0 L277.3,52.2 L278.5,51.4 L279.7,50.6 L280.8,49.8 L282.0,48.9 L283.2,48.1 L284.3,47.3 L285.5,46.5 L286.7,45.7 L287.8,44.9 L289.0,44.1 L290.2,43.2 L291.3,42.4 L292.5,41.6 L293.6,40.8 L294.8,40.0 L296.0,39.2 L297.1,38.4 L298.3,37.6 L299.5,36.7 L300.6,35.9 L301.8,35.1 L303.0,34.3 L304.1,33.5 L305.3,32.7 L306.5,31.9 L307.6,31.0' fill='none' stroke='#b4551f' stroke-width='2.4' stroke-dasharray='7 4'/><circle cx='93.5' cy='180.5' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><text x='85.5' y='172.5' fill='#111' font-size='13' text-anchor='end'>A</text><circle cx='224.6' cy='89.0' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><text x='240' y='106' fill='#111' font-size='13' text-anchor='start'>B</text><text x='57.3' y='264.7' fill='#1f4e9e' font-size='13' text-anchor='end' font-weight='bold'>P</text><text x='281.0' y='44.4' fill='#b4551f' font-size='13' text-anchor='start' font-weight='bold'>d</text></svg>",
+   "alt": "Parabole P tournée vers le bas (sommet (1 ; 4)) et droite d de pente 1. Elles se coupent en A(−1 ; 0) et B(2 ; 3) ; entre A et B, la parabole est au-dessus de la droite."
+  },
+  "texte_long": null,
+  "propositions": [
+   "]−1 ; 2[",
+   "]−1 ; 3[",
+   "]−∞ ; −1[ ∪ ]2 ; +∞[",
+   "]0 ; 3["
+  ],
+  "bonne": 0,
+  "correction": [
+   "P au-dessus de d ⇔ −x² + 2x + 3 > x + 1 ⇔ −x² + x + 2 > 0.",
+   "Racines −1 et 2 (abscisses de A et B) ; a = −1 < 0 : positif entre les racines.",
+   "Réponse : ]−1 ; 2[."
+  ],
+  "pourquoi": {
+   "1": "−1 et 3 sont les racines de la parabole (coupures avec l'axe x), pas les abscisses de A et B.",
+   "2": "À l'extérieur de [−1 ; 2], c'est la droite qui est au-dessus.",
+   "3": "Tu as lu les ordonnées de A et B (0 et 3) au lieu de leurs abscisses."
+  },
+  "methode_flash": "« Courbe au-dessus de la droite » : étudie le signe de la différence des deux expressions.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1744c3fe3e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0031",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "domaine de définition",
+   "composition de fonctions"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "On pose f(x) = 2/(x − 1) pour x ≠ 1. Pour quel réel x, autre que 1, l'expression f(f(x)) n'a-t-elle pas de sens ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = −1",
+   "x = 2",
+   "x = 3",
+   "x = 0"
+  ],
+  "bonne": 2,
+  "correction": [
+   "f(f(x)) existe si f(x) existe (x ≠ 1) et si f(x) ≠ 1.",
+   "f(x) = 1 ⇔ 2 = x − 1 ⇔ x = 3.",
+   "Pour x = 3 : f(3) = 1 et f(1) n'existe pas. Réponse : x = 3."
+  ],
+  "pourquoi": {
+   "0": "f(x) = 1 ⇔ 2 = x − 1 ⇔ x = 3, et non x = −1 (erreur de signe).",
+   "1": "Pour x = 2, f(2) = 2 puis f(2) = 2 : tout est défini. Le problème survient quand f(x) vaut 1, pas quand x − 1 vaut 1.",
+   "3": "f(0) = −2 et f(−2) = −2/3 : tout est défini."
+  },
+  "methode_flash": "Domaine de f ∘ g : x dans le domaine de g ET g(x) dans le domaine de f.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f3c72ea4a1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m2-0032",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "domaine de définition",
+   "racine carrée",
+   "quotient"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour quels réels x l'expression g(x) = √(3 − x) / (x + 2) peut-elle être calculée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "[3 ; +∞[",
+   "]−∞ ; −2[ ∪ ]−2 ; 3]",
+   "]−∞ ; 3]",
+   "]−2 ; 3]"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Racine : 3 − x ≥ 0 ⇔ x ≤ 3.",
+   "Dénominateur : x + 2 ≠ 0 ⇔ x ≠ −2.",
+   "Domaine : ]−∞ ; −2[ ∪ ]−2 ; 3]."
+  ],
+  "pourquoi": {
+   "0": "3 − x ≥ 0 ⇔ x ≤ 3 : tu as inversé le sens.",
+   "2": "Tu as oublié le dénominateur : x = −2 l'annule.",
+   "3": "Les x < −2 conviennent aussi : 3 − x > 0 et x + 2 ≠ 0."
+  },
+  "methode_flash": "Domaine : sous une racine ≥ 0, au dénominateur ≠ 0 ; puis on combine.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f3c72ea4a1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0033",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "domaine de définition",
+   "composition de fonctions",
+   "racine carrée"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Avec f(x) = √x et g(x) = x − 4, sur quel ensemble la composée f ∘ g est-elle définie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "[0 ; +∞[",
+   "]4 ; +∞[",
+   "[−4 ; +∞[",
+   "[4 ; +∞["
+  ],
+  "bonne": 3,
+  "correction": [
+   "(f ∘ g)(x) = f(x − 4) = √(x − 4).",
+   "Il faut x − 4 ≥ 0, soit x ≥ 4 : [4 ; +∞[."
+  ],
+  "pourquoi": {
+   "0": "C'est le domaine de f (ou de g ∘ f) ; ici on calcule √(x − 4).",
+   "1": "√0 existe : x = 4 est permis.",
+   "2": "x − 4 ≥ 0 ⇔ x ≥ 4, pas x ≥ −4."
+  },
+  "methode_flash": "Écris d'abord l'expression de la composée, puis cherche son domaine.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f3c72ea4a1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0034",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "coordonnées du sommet"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelles sont les coordonnées du sommet de la parabole y = 3x² + 30x + 70 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(−10 ; 70)",
+   "(−5 ; −5)",
+   "(−5 ; 70)",
+   "(5 ; 295)"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Abscisse : −b/(2a) = −30/6 = −5.",
+   "Ordonnée : 3·25 − 150 + 70 = 75 − 150 + 70 = −5.",
+   "Sommet (−5 ; −5)."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé −b/a au lieu de −b/(2a).",
+   "2": "70 est l'ordonnée à l'origine ; l'ordonnée du sommet est f(−5).",
+   "3": "Erreur de signe : −b/(2a) = −30/6 = −5, pas +5."
+  },
+  "methode_flash": "Sommet : x = −b/(2a), puis y = f(x) ; ne confonds pas avec c = f(0).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b20c9d1b0d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0035",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "sommet",
+   "signe de a",
+   "intersection avec l'axe des abscisses"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Une parabole est tournée vers le bas et son sommet est le point (3 ; −2). Combien de points communs a-t-elle avec l'axe des abscisses ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "On ne peut pas le savoir",
+   "Un seul",
+   "Aucun",
+   "Deux"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Tournée vers le bas : le sommet est le point le plus haut.",
+   "Il est à y = −2 < 0 : toute la parabole est sous l'axe des abscisses. Aucun point commun."
+  ],
+  "pourquoi": {
+   "0": "Le point le plus haut est à y = −2 : toute la courbe est sous l'axe.",
+   "1": "Un seul point commun : le sommet serait sur l'axe (ordonnée 0).",
+   "3": "Il en faudrait deux si le sommet (point le plus haut) était au-dessus de l'axe."
+  },
+  "methode_flash": "Signe de a + ordonnée du sommet suffisent pour savoir combien de fois la parabole coupe l'axe x.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b20c9d1b0d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0036",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "optimisation",
+   "maximum",
+   "sommet"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une crèche veut délimiter une aire de jeux rectangulaire contre le mur de son bâtiment. Elle dispose de 40 m de barrière pour les trois autres côtés. Quelle est la plus grande aire possible ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "200 m²",
+   "100 m²",
+   "400 m²",
+   "environ 178 m²"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Côtés perpendiculaires au mur : x ; côté parallèle : 40 − 2x.",
+   "Aire A(x) = x(40 − 2x) = −2x² + 40x, maximale en x = −40/(−4) = 10.",
+   "A(10) = 10·20 = 200 m²."
+  ],
+  "pourquoi": {
+   "1": "Tu as fait un carré de 10 m sur 10 m, mais un côté est fourni par le mur.",
+   "2": "Avec 20 m sur 20 m, il faudrait 60 m de barrière (deux côtés de 20 et un de 20).",
+   "3": "Trois côtés égaux de 40/3 m ne donnent pas le maximum."
+  },
+  "methode_flash": "Problème d'aire maximale : exprime l'aire en fonction d'une seule longueur et prends le sommet.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b20c9d1b0d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0037",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "forme factorisée",
+   "racines",
+   "coefficient a"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une parabole coupe l'axe des abscisses en x = −2 et en x = 4, et son sommet a pour ordonnée 3. Quel est le coefficient de x² dans son équation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−3",
+   "1/3",
+   "−1/3",
+   "−3/8"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Forme factorisée : y = a(x + 2)(x − 4).",
+   "Le sommet est au milieu des racines, en x = 1 : y(1) = a·3·(−3) = −9a.",
+   "−9a = 3, donc a = −1/3."
+  ],
+  "pourquoi": {
+   "0": "De −9a = 3, on tire a = −1/3, pas a = −3.",
+   "1": "Erreur de signe : un sommet au-dessus de l'axe avec deux racines impose une parabole tournée vers le bas, donc a < 0.",
+   "3": "Tu as utilisé x = 0 au lieu de l'abscisse du sommet : le sommet est au milieu des racines, en x = 1."
+  },
+  "methode_flash": "Deux racines : forme a(x − r)(x − s) ; le sommet est au milieu des racines et son ordonnée donne a.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-30fd848be8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m2-0038",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "factorisation",
+   "racines"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle est une factorisation de 2x² − 5x + 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(2x − 2)(x − 1)",
+   "(x − 1/2)(x − 2)",
+   "(2x − 1)(x − 2)",
+   "(2x + 1)(x + 2)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Δ = 25 − 16 = 9 ; racines (5 ± 3)/4, soit 2 et 1/2.",
+   "2x² − 5x + 2 = 2(x − 2)(x − 1/2) = (2x − 1)(x − 2)."
+  ],
+  "pourquoi": {
+   "0": "Ce produit vaut 2x² − 4x + 2.",
+   "1": "Les racines sont justes, mais tu as oublié le facteur a = 2 devant.",
+   "3": "Ce produit vaut 2x² + 5x + 2 : signes inversés."
+  },
+  "methode_flash": "Factorisation : a(x − x₁)(x − x₂) ; n'oublie pas a.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-30fd848be8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0039",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "trinôme par trois points",
+   "système"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "La fonction f(x) = ax² + bx + c vérifie f(0) = 1, f(1) = 0 et f(−1) = 6. Que vaut f(2) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−7",
+   "1",
+   "3",
+   "15"
+  ],
+  "bonne": 2,
+  "correction": [
+   "f(0) = c = 1.",
+   "f(1) = a + b + 1 = 0 et f(−1) = a − b + 1 = 6, d'où a + b = −1 et a − b = 5 : a = 2, b = −3.",
+   "f(2) = 8 − 6 + 1 = 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as échangé a et b : avec a = −3 et b = 2, on trouve f(2) = −12 + 4 + 1 = −7. En fait a = 2 et b = −3.",
+   "1": "1 = f(0) = c ; il faut encore trouver a et b.",
+   "3": "Erreur de signe sur b : a + b = −1 et a − b = 5 donnent b = −3."
+  },
+  "methode_flash": "f(1) et f(−1) : leur somme donne a, leur différence donne b.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-30fd848be8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0040",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "parité",
+   "fonction paire",
+   "fonction impaire"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Voici trois affirmations.<br>I. f(x) = x⁴ − 3x² est une fonction paire.<br>II. g(x) = x³ + x est une fonction impaire.<br>III. h(x) = x² + x est une fonction paire.<br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I et II seulement",
+   "II et III seulement",
+   "I seulement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "f(−x) = (−x)⁴ − 3(−x)² = f(x) : paire. I vraie.",
+   "g(−x) = −x³ − x = −g(x) : impaire. II vraie.",
+   "h(−1) = 0 ≠ h(1) = 2 : pas paire. III fausse."
+  ],
+  "pourquoi": {
+   "0": "h(−1) = 0 et h(1) = 2 : h n'est pas paire (ni impaire).",
+   "2": "f(−x) = x⁴ − 3x² = f(x) : f est paire ; c'est h qui ne l'est pas.",
+   "3": "g(−x) = −x³ − x = −g(x) : g est bien impaire."
+  },
+  "methode_flash": "Parité : calcule f(−x). Égal à f(x) → paire ; égal à −f(x) → impaire.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0041",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "translation de graphe",
+   "forme canonique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment obtient-on le graphe de y = (x + 2)² − 3 à partir de celui de y = x² ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Translation de 3 vers la gauche et de 2 vers le bas",
+   "Translation de 2 vers la droite et de 3 vers le bas",
+   "Translation de 2 vers la gauche et de 3 vers le haut",
+   "Translation de 2 vers la gauche et de 3 vers le bas"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le sommet de y = (x + 2)² − 3 est (−2 ; −3), celui de y = x² est (0 ; 0).",
+   "On passe de l'un à l'autre par 2 unités vers la gauche et 3 vers le bas."
+  ],
+  "pourquoi": {
+   "0": "Tu as échangé les rôles : + 2 agit sur x, − 3 sur y.",
+   "1": "(x + 2)² = (x − (−2))² : le sommet passe en x = −2, donc vers la gauche.",
+   "2": "« − 3 » à l'extérieur fait descendre la courbe."
+  },
+  "methode_flash": "y = f(x − h) + k : décalage de h horizontalement (x − h → vers la droite si h > 0) et de k verticalement.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0042",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "translation de graphe",
+   "maximum"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une fonction f atteint son maximum au point (1 ; 5). On pose g(x) = f(x − 3) − 2. En quel point g atteint-elle son maximum ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(4 ; 3)",
+   "(−2 ; 3)",
+   "(4 ; 7)",
+   "(1 ; 3)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "g(x) = f(x − 3) − 2 : graphe de f décalé de 3 vers la droite et de 2 vers le bas.",
+   "Le maximum (1 ; 5) devient (1 + 3 ; 5 − 2) = (4 ; 3)."
+  ],
+  "pourquoi": {
+   "1": "f(x − 3) décale le graphe de 3 vers la droite : 1 + 3 = 4, pas 1 − 3.",
+   "2": "« − 2 » fait descendre le graphe : 5 − 2 = 3.",
+   "3": "Le décalage horizontal de 3 a été oublié."
+  },
+  "methode_flash": "f(x − a) : vers la droite de a ; f(x) + b : vers le haut de b.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0043",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "équation bicarrée",
+   "changement de variable"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans ℝ, l'équation x⁴ − 3x² − 4 = 0 admet combien de solutions ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On pose X = x² ≥ 0 : X² − 3X − 4 = 0, soit (X − 4)(X + 1) = 0.",
+   "X = 4 ⇒ x = ±2 ; X = −1 est impossible (un carré n'est pas négatif).",
+   "Deux solutions : −2 et 2."
+  ],
+  "pourquoi": {
+   "0": "x² = 4 donne bien deux solutions réelles, 2 et −2.",
+   "1": "x² = 4 donne x = 2 mais aussi x = −2.",
+   "3": "Avec X = x², on trouve X = 4 ou X = −1 ; or x² = −1 n'a pas de solution réelle."
+  },
+  "methode_flash": "Équation bicarrée : pose X = x² et garde seulement les X ≥ 0.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0044",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "antécédent",
+   "lecture de graphe",
+   "équation f(x) = k"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le graphe de la fonction f, définie sur [−4 ; 5], est dessiné ci-dessous. Combien de solutions l'équation f(x) = 1 possède-t-elle ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect width='360' height='260' fill='#fff'/><g stroke='#d9dde3' stroke-width='1'><line x1='43.2' y1='232.0' x2='43.2' y2='28.0'/><line x1='73.6' y1='232.0' x2='73.6' y2='28.0'/><line x1='104.0' y1='232.0' x2='104.0' y2='28.0'/><line x1='134.4' y1='232.0' x2='134.4' y2='28.0'/><line x1='164.8' y1='232.0' x2='164.8' y2='28.0'/><line x1='195.2' y1='232.0' x2='195.2' y2='28.0'/><line x1='225.6' y1='232.0' x2='225.6' y2='28.0'/><line x1='256.0' y1='232.0' x2='256.0' y2='28.0'/><line x1='286.4' y1='232.0' x2='286.4' y2='28.0'/><line x1='316.8' y1='232.0' x2='316.8' y2='28.0'/><line x1='28.0' y1='232.0' x2='332.0' y2='232.0'/><line x1='28.0' y1='198.0' x2='332.0' y2='198.0'/><line x1='28.0' y1='164.0' x2='332.0' y2='164.0'/><line x1='28.0' y1='130.0' x2='332.0' y2='130.0'/><line x1='28.0' y1='96.0' x2='332.0' y2='96.0'/><line x1='28.0' y1='62.0' x2='332.0' y2='62.0'/><line x1='28.0' y1='28.0' x2='332.0' y2='28.0'/></g><g stroke='#333' stroke-width='1.4'><line x1='28.0' y1='164.0' x2='340.0' y2='164.0'/><path d='M340.0,164.0 l-7,-4 l0,8 z' fill='#333'/><text x='340.0' y='155.0' font-size='13' fill='#333' stroke='none' text-anchor='end'>x</text><line x1='164.8' y1='232.0' x2='164.8' y2='20.0'/><path d='M164.8,20.0 l-4,7 l8,0 z' fill='#333'/><text x='171.8' y='26.0' font-size='13' fill='#333' stroke='none'>y</text></g><g font-size='13' fill='#333'><line x1='43.2' y1='161.0' x2='43.2' y2='167.0' stroke='#333'/><text x='43.2' y='180.0' text-anchor='middle'>−4</text><line x1='73.6' y1='161.0' x2='73.6' y2='167.0' stroke='#333'/><text x='73.6' y='180.0' text-anchor='middle'>−3</text><line x1='104.0' y1='161.0' x2='104.0' y2='167.0' stroke='#333'/><text x='104.0' y='180.0' text-anchor='middle'>−2</text><line x1='134.4' y1='161.0' x2='134.4' y2='167.0' stroke='#333'/><text x='134.4' y='180.0' text-anchor='middle'>−1</text><line x1='195.2' y1='161.0' x2='195.2' y2='167.0' stroke='#333'/><text x='195.2' y='180.0' text-anchor='middle'>1</text><line x1='225.6' y1='161.0' x2='225.6' y2='167.0' stroke='#333'/><text x='225.6' y='180.0' text-anchor='middle'>2</text><line x1='256.0' y1='161.0' x2='256.0' y2='167.0' stroke='#333'/><text x='256.0' y='180.0' text-anchor='middle'>3</text><line x1='286.4' y1='161.0' x2='286.4' y2='167.0' stroke='#333'/><text x='286.4' y='180.0' text-anchor='middle'>4</text><line x1='316.8' y1='161.0' x2='316.8' y2='167.0' stroke='#333'/><text x='316.8' y='180.0' text-anchor='middle'>5</text><line x1='161.8' y1='198.0' x2='167.8' y2='198.0' stroke='#333'/><text x='158.8' y='202.0' text-anchor='end'>−1</text><line x1='161.8' y1='130.0' x2='167.8' y2='130.0' stroke='#333'/><text x='158.8' y='134.0' text-anchor='end'>1</text><line x1='161.8' y1='96.0' x2='167.8' y2='96.0' stroke='#333'/><text x='158.8' y='100.0' text-anchor='end'>2</text><line x1='161.8' y1='62.0' x2='167.8' y2='62.0' stroke='#333'/><text x='158.8' y='66.0' text-anchor='end'>3</text></g><path d='M43.2,62.0 L104.0,198.0 L195.2,62.0 L256.0,164.0 L316.8,96.0' fill='none' stroke='#1f4e9e' stroke-width='2.4' stroke-linejoin='round'/><circle cx='43.2' cy='62.0' r='4' fill='#111' stroke='#111' stroke-width='1.5'/><circle cx='316.8' cy='96.0' r='4' fill='#111' stroke='#111' stroke-width='1.5'/></svg>",
+   "alt": "Graphe d'une fonction f définie sur [−4 ; 5], formé de segments reliant les points (−4 ; 3), (−2 ; −1), (1 ; 3), (3 ; 0) et (5 ; 2)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les solutions de f(x) = 1 sont les abscisses des points du graphe à la hauteur y = 1.",
+   "La droite y = 1 coupe le graphe en x = −3, x = −0,5, x = 7/3 et x = 4.",
+   "4 solutions."
+  ],
+  "pourquoi": {
+   "0": "Tu as cherché l'image de 1 (un seul nombre) au lieu des antécédents de 1.",
+   "1": "Il faut compter toutes les intersections avec la droite horizontale y = 1, pas seulement les « montées ».",
+   "2": "Tu as oublié une traversée de la droite y = 1 : compte sur tout l'intervalle, de −4 à 5."
+  },
+  "methode_flash": "f(x) = k : trace la droite horizontale y = k et compte les points d'intersection.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0045",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "ensemble image",
+   "fonction inverse",
+   "décroissance"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La fonction f(x) = 1/x est restreinte à l'intervalle [1 ; 4]. Quel est l'ensemble de ses valeurs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "[1 ; 4]",
+   "]0 ; 1]",
+   "[1/4 ; +∞[",
+   "[1/4 ; 1]"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1/x est décroissante sur ]0 ; +∞[.",
+   "Plus grande valeur f(1) = 1, plus petite f(4) = 1/4.",
+   "Ensemble image : [1/4 ; 1]."
+  ],
+  "pourquoi": {
+   "0": "C'est l'intervalle des x, pas celui des images.",
+   "1": "Sur [1 ; 4], la plus petite valeur est atteinte en 4 : f(4) = 1/4, pas 0.",
+   "2": "x ≥ 1 donne 1/x ≤ 1 : les images sont bornées par 1."
+  },
+  "methode_flash": "Fonction monotone sur un intervalle fermé : les images vont de f(borne) à f(autre borne).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0046",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "croissance",
+   "sommet",
+   "forme canonique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Sur quel intervalle la fonction f(x) = −(x − 1)² + 3 est-elle croissante ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−∞ ; 3]",
+   "]−∞ ; 1]",
+   "[−1 ; +∞[",
+   "[1 ; +∞["
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sommet (1 ; 3), parabole tournée vers le bas (a = −1).",
+   "Elle monte jusqu'au sommet puis descend : croissante sur ]−∞ ; 1]."
+  ],
+  "pourquoi": {
+   "0": "3 est l'ordonnée du sommet ; les intervalles de variation portent sur x.",
+   "2": "Le sommet est en x = +1 : (x − 1)² s'annule pour x = 1.",
+   "3": "Avec a = −1 < 0, la fonction monte jusqu'au sommet puis descend : croissante avant 1."
+  },
+  "methode_flash": "a < 0 : croissante avant le sommet, décroissante après (l'inverse si a > 0).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0047",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "maximum",
+   "sommet",
+   "modélisation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Pendant une séance de rééducation, un patient lance une balle vers le haut. Sa hauteur (en m) après t secondes vaut h(t) = −5t² + 20t + 1. Quelle hauteur maximale la balle atteint-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 m",
+   "21 m",
+   "31 m",
+   "61 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le maximum est au sommet : t = −20/(2·(−5)) = 2 s.",
+   "h(2) = −20 + 40 + 1 = 21 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris t = −b/a = 4 ; le sommet est en t = −b/(2a) = 2.",
+   "2": "En t = 2, −5t² vaut −5·4 = −20, pas −10.",
+   "3": "Tu as oublié le signe moins de −5t²."
+  },
+  "methode_flash": "« Hauteur maximale » d'un trinôme : calcule h au sommet −b/(2a).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0048",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "signe d'un trinôme",
+   "modélisation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un laboratoire estime que son bénéfice (en milliers d'euros) pour un prix de vente p (en euros) d'un test vaut B(p) = −p² + 30p − 200. Pour quels prix le bénéfice est-il strictement positif ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "p ∈ ]10 ; 20[",
+   "p ∈ ]0 ; 30[",
+   "p ∈ ]−20 ; −10[",
+   "p ∈ ]15 ; +∞["
+  ],
+  "bonne": 0,
+  "correction": [
+   "Racines de −p² + 30p − 200 : p² − 30p + 200 = (p − 10)(p − 20) = 0, soit 10 et 20.",
+   "a = −1 < 0 : positif entre les racines.",
+   "Bénéfice positif pour 10 < p < 20."
+  ],
+  "pourquoi": {
+   "1": "0 et 30 sont les racines de −p² + 30p, tu as oublié le − 200.",
+   "2": "Erreur de signe sur les racines : −p² + 30p − 200 = −(p − 10)(p − 20).",
+   "3": "15 est le prix du bénéfice maximal ; au-delà de 20 le bénéfice redevient négatif."
+  },
+  "methode_flash": "Trinôme à a < 0 : positif seulement entre ses deux racines.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0049",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "valeur absolue",
+   "équation du second degré"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans ℝ, combien de nombres x vérifient |x² − 4| = 3 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "2",
+   "3",
+   "4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "|A| = 3 ⇔ A = 3 ou A = −3.",
+   "x² − 4 = 3 ⇔ x² = 7 ⇔ x = ±√7 ; x² − 4 = −3 ⇔ x² = 1 ⇔ x = ±1.",
+   "Quatre solutions."
+  ],
+  "pourquoi": {
+   "0": "|x² − 4| = 3 a bien des solutions, par exemple x = 1 (|1 − 4| = 3).",
+   "1": "Tu as seulement résolu x² − 4 = 3 ; il faut aussi x² − 4 = −3.",
+   "2": "Chaque équation x² = 7 et x² = 1 donne deux solutions : ± √7 et ± 1."
+  },
+  "methode_flash": "|A| = k (k > 0) : deux équations, A = k et A = −k.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0050",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "intersection de deux paraboles",
+   "distance"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Les paraboles y = x² et y = 8 − x² se coupent en deux points. Quelle est la distance entre ces deux points ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4√2",
+   "2",
+   "4",
+   "8"
+  ],
+  "bonne": 2,
+  "correction": [
+   "x² = 8 − x² ⇔ 2x² = 8 ⇔ x = ±2.",
+   "Points (−2 ; 4) et (2 ; 4), à la même hauteur.",
+   "Distance : 2 − (−2) = 4."
+  ],
+  "pourquoi": {
+   "0": "Tu as résolu x² = 8 ; or x² = 8 − x² donne 2x² = 8, soit x² = 4.",
+   "1": "Les points sont (−2 ; 4) et (2 ; 4) : la distance vaut 2 − (−2) = 4, pas 2.",
+   "3": "8 est la distance entre les sommets (0 ; 0) et (0 ; 8), pas entre les points d'intersection."
+  },
+  "methode_flash": "Intersection de deux courbes : égale les expressions, puis calcule les coordonnées.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0051",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "somme et produit des racines",
+   "identité remarquable"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Soit x₁ et x₂ les deux solutions de x² − 3x − 1 = 0. Que vaut x₁² + x₂² ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7",
+   "9",
+   "10",
+   "11"
+  ],
+  "bonne": 3,
+  "correction": [
+   "S = x₁ + x₂ = 3 et P = x₁x₂ = −1.",
+   "x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂ = 9 − 2·(−1) = 11."
+  ],
+  "pourquoi": {
+   "0": "x₁² + x₂² = S² − 2P ; avec P = −1, on ajoute 2 : 9 + 2 = 11.",
+   "1": "S² = (x₁ + x₂)² contient le double produit 2x₁x₂ qu'il faut retirer.",
+   "2": "Il faut retrancher 2P, pas P."
+  },
+  "methode_flash": "x₁² + x₂² = S² − 2P : pas besoin de calculer les racines.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m2-0052",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "signe d'un trinôme",
+   "forme factorisée"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un trinôme f(x) = ax² + bx + c est strictement négatif exactement sur ]−2 ; 3[, et f(0) = −12. Que vaut a ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−2",
+   "1/2",
+   "2",
+   "12"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Négatif seulement entre −2 et 3 : racines −2 et 3, et a > 0.",
+   "f(x) = a(x + 2)(x − 3), donc f(0) = −6a = −12.",
+   "a = 2."
+  ],
+  "pourquoi": {
+   "0": "Négatif entre les racines : la parabole est tournée vers le haut, donc a > 0.",
+   "1": "−6a = −12 donne a = 2, pas 1/2.",
+   "3": "f(0) = a·2·(−3) = −6a : il faut diviser −12 par −6."
+  },
+  "methode_flash": "Tableau de signes d'un trinôme → racines et signe de a → forme factorisée.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

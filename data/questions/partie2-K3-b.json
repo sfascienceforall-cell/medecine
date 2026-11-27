@@ -1,0 +1,1149 @@
+[
+ {
+  "id": "p2-k3-0101",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "équité",
+   "égalité"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle phrase décrit le mieux l'<b>équité</b> dans les soins de santé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Donner à chacun ce dont il a besoin pour avoir les mêmes chances de santé",
+   "Donner exactement la même chose à chaque patient, quels que soient ses besoins",
+   "Soigner d'abord les patients qui cotisent le plus à la sécurité sociale",
+   "Recevoir les patients strictement dans leur ordre d'arrivée"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'égalité donne la même chose à tous ; l'équité adapte les moyens aux besoins de chacun.",
+   "Le but de l'équité est que chacun ait des chances comparables d'être en bonne santé, malgré des points de départ différents.",
+   "Réponse : donner à chacun selon ses besoins."
+  ],
+  "pourquoi": {
+   "1": "C'est la définition de l'égalité : traiter tout le monde de la même façon peut laisser de côté ceux qui ont plus d'obstacles.",
+   "2": "C'est une discrimination selon les moyens, contraire à l'équité.",
+   "3": "L'ordre d'arrivée ignore les besoins et l'urgence de chacun."
+  },
+  "methode_flash": "Égalité : la même chose pour tous. Équité : selon les besoins de chacun.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0102",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "biais implicite",
+   "préjugés"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "En médecine, qu'appelle-t-on un <b>biais implicite</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une erreur de mesure due à un appareil mal réglé ou mal utilisé",
+   "Un refus volontaire et assumé de soigner un groupe de patients",
+   "Une opinion personnelle que le soignant exprime ouvertement au patient",
+   "Un préjugé inconscient qui influence les décisions du soignant"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un biais implicite est une association automatique (liée à l'âge, au poids, à l'origine, au genre…) dont on n'a pas conscience.",
+   "Il peut modifier, sans qu'on le veuille, le temps passé, les examens demandés ou les traitements prescrits.",
+   "Réponse : un préjugé inconscient qui influence les décisions."
+  ],
+  "pourquoi": {
+   "0": "C'est une erreur technique de mesure, pas un biais du jugement humain.",
+   "1": "C'est une discrimination explicite et consciente ; un biais implicite agit sans qu'on s'en rende compte.",
+   "2": "Une opinion exprimée est consciente ; le biais implicite, lui, reste caché à la personne qui l'a."
+  },
+  "methode_flash": "Implicite = inconscient : même un soignant sincère peut en avoir, d'où l'intérêt de le chercher.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0103",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "littératie en santé",
+   "accès aux soins"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Que désigne la <b>littératie en santé</b> d'un patient ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Sa capacité à comprendre et utiliser l'information sur sa santé",
+   "Son niveau de diplôme, qui suffit à prédire ce qu'il comprendra",
+   "Sa connaissance du vocabulaire médical en latin et en grec",
+   "Le nombre de consultations médicales qu'il fait en moyenne chaque année"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La littératie en santé, c'est pouvoir trouver une information de santé, la comprendre, la juger et s'en servir pour décider.",
+   "Une faible littératie en santé est fréquente et ne se voit pas : elle demande d'adapter son langage et de vérifier la compréhension.",
+   "Réponse : la capacité à trouver, comprendre et utiliser l'information de santé."
+  ],
+  "pourquoi": {
+   "1": "Le diplôme joue un rôle, mais ne suffit pas : une personne diplômée peut être perdue face à une information médicale.",
+   "2": "Connaître des termes savants n'est pas l'essentiel : il s'agit de pouvoir utiliser l'information au quotidien.",
+   "3": "Consulter souvent ne garantit pas de bien comprendre ce qu'on vous explique."
+  },
+  "methode_flash": "Littératie en santé : comprendre et utiliser l'info santé ; elle ne se devine pas au diplôme.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0104",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "ombrage diagnostique",
+   "biais",
+   "santé mentale"
+  ],
+  "type": "definition",
+  "niveau": 3,
+  "enonce": "Un patient connu pour une maladie psychiatrique se plaint d'une douleur dans la poitrine, et l'équipe l'attribue d'emblée à son anxiété, sans l'examiner. Comment appelle-t-on ce biais ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'effet placebo : le patient se sent mieux parce qu'on s'occupe de lui",
+   "L'exception thérapeutique : on lui cache une information pour le protéger",
+   "Le consentement présumé : on suppose son accord sans le lui demander",
+   "L'ombrage diagnostique : un trouble connu cache les autres causes"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'ombrage diagnostique consiste à attribuer de nouveaux symptômes à une maladie déjà connue (psychiatrique, handicap…) sans chercher d'autre cause.",
+   "Il retarde des diagnostics graves chez des patients déjà vulnérables : c'est un problème d'équité.",
+   "Réponse : l'ombrage diagnostique."
+  ],
+  "pourquoi": {
+   "0": "L'effet placebo est une amélioration liée à l'attente du patient ; il ne décrit pas une erreur de jugement du soignant.",
+   "1": "L'exception thérapeutique concerne l'information du patient, pas un biais de diagnostic.",
+   "2": "Le consentement présumé concerne l'accord aux soins, pas l'interprétation des symptômes."
+  },
+  "methode_flash": "« C'est sûrement son… » : méfie-toi de l'ombrage diagnostique et examine comme pour tout patient.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0105",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "déterminants sociaux de la santé",
+   "inégalités de santé"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces éléments est un <b>déterminant social</b> de la santé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le groupe sanguin transmis par les parents",
+   "L'âge de la personne au moment du diagnostic",
+   "Le revenu et les conditions de logement",
+   "Le patrimoine génétique reçu à la naissance"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les déterminants sociaux de la santé sont les conditions dans lesquelles on naît, vit, travaille et vieillit : revenu, logement, éducation, emploi, entourage.",
+   "Ils expliquent une grande partie des écarts de santé entre groupes de population.",
+   "Réponse : le revenu et le logement."
+  ],
+  "pourquoi": {
+   "0": "Le groupe sanguin est un caractère biologique hérité, pas un facteur social.",
+   "1": "L'âge est un facteur biologique et démographique, pas un déterminant social.",
+   "3": "La génétique est un facteur biologique ; les déterminants sociaux dépendent des conditions de vie."
+  },
+  "methode_flash": "Santé = biologie + soins + conditions de vie ; les dernières pèsent lourd.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0106",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "interprète",
+   "barrière de la langue",
+   "accès aux soins"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Comment organises-tu la consultation ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Madame Haddadi, 46 ans, arrivée de Syrie il y a quelques mois, consulte pour des saignements entre ses règles et des douleurs dans le bas-ventre. Elle ne parle pas le français. Elle est venue avec son fils de 10 ans, qui parle très bien le français et propose fièrement de traduire. Un service d'interprétariat par téléphone est disponible dans ton cabinet.",
+  "propositions": [
+   "Tu laisses son fils traduire, c'est plus simple et plus rapide",
+   "Tu appelles l'interprète professionnel et tu remercies son fils",
+   "Tu te débrouilles avec des gestes et un traducteur automatique",
+   "Tu lui demandes de revenir quand elle parlera mieux le français"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un enfant ne doit pas servir d'interprète pour des sujets médicaux et intimes : c'est une charge pour lui, et la patiente risque de taire des informations.",
+   "Un interprète professionnel garantit une communication fidèle et confidentielle, donc un consentement réellement éclairé.",
+   "Réponse : interprète professionnel (équité d'accès aux soins, respect de la patiente)."
+  ],
+  "pourquoi": {
+   "0": "Un enfant n'a pas à traduire des sujets intimes : c'est lourd pour lui, sa mère risque de se taire et la traduction peut être fausse.",
+   "2": "Pour des symptômes intimes et un examen gynécologique, une traduction approximative ne permet pas un consentement éclairé.",
+   "3": "Reporter des soins nécessaires à cause de la langue est une inégalité d'accès aux soins."
+  },
+  "methode_flash": "Sujet médical intime : interprète professionnel, jamais un enfant.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0107",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "préjugés",
+   "obésité",
+   "équité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Madame Lefèvre, 52 ans, pèse 118 kg. Elle consulte pour un essoufflement apparu depuis trois semaines, plus marqué la nuit, et ses chevilles ont gonflé. Un autre médecin lui a dit récemment : « C'est votre poids, il faut maigrir », sans l'examiner. Elle te confie qu'elle n'ose plus consulter, car « on ramène tout à mes kilos ». Elle a les larmes aux yeux.",
+  "propositions": [
+   "Tu l'examines et tu cherches une cause, comme pour tout essoufflement",
+   "Tu lui confirmes que perdre du poids réglera ce problème",
+   "Tu lui proposes d'abord un régime, et des examens plus tard si rien ne change",
+   "Tu lui expliques qu'à ce poids, aucun examen ne serait vraiment fiable"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un essoufflement récent, surtout la nuit, avec des chevilles gonflées, peut révéler une maladie grave (par exemple cardiaque) : il doit être exploré.",
+   "Tout ramener au poids est un préjugé qui retarde le diagnostic et éloigne la patiente des soins.",
+   "Réponse : examiner et chercher une cause, sans jugement (équité, lutte contre les préjugés)."
+  ],
+  "pourquoi": {
+   "1": "Tout attribuer au poids sans examen est un préjugé qui peut faire passer à côté d'une maladie grave.",
+   "2": "Retarder le bilan d'un essoufflement récent avec œdèmes peut être dangereux.",
+   "3": "C'est faux et décourageant : les examens restent possibles et nécessaires."
+  },
+  "methode_flash": "Le poids n'explique pas tout : un symptôme nouveau mérite un examen complet.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0108",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "âgisme",
+   "respect",
+   "autonomie"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Monsieur Mertens, 84 ans, vient en consultation avec son fils pour des vertiges. Il entend bien, il est lucide et vit seul chez lui. Dès le début, c'est son fils qui répond aux questions, et tu te surprends à poser toutes tes questions au fils, en regardant à peine Monsieur Mertens. Celui-ci finit par se taire et fixer ses chaussures.",
+  "propositions": [
+   "Tu continues avec le fils, puisqu'il répond plus vite et plus clairement",
+   "Tu demandes au fils de sortir, pour que son père ne soit pas influencé",
+   "Tu parles très fort et très lentement à Monsieur Mertens, comme à un enfant",
+   "Tu t'adresses directement à Monsieur Mertens, son fils pouvant compléter"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'âge ne retire ni la capacité ni le droit d'être l'interlocuteur principal : Monsieur Mertens est lucide.",
+   "Le fils peut apporter des informations, mais le patient reste au centre de l'échange.",
+   "Réponse : s'adresser au patient (respect, autonomie, lutte contre l'âgisme)."
+  ],
+  "pourquoi": {
+   "0": "Ignorer un patient lucide à cause de son âge est une forme d'âgisme ; c'est lui le patient.",
+   "1": "Exclure le fils sans que le patient l'ait demandé n'est pas nécessaire : il suffit de redonner la parole au patient.",
+   "2": "Il entend bien et il est lucide : lui parler comme à un enfant est infantilisant."
+  },
+  "methode_flash": "C'est au patient qu'on parle, même s'il est accompagné.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0109",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "handicap",
+   "surdité",
+   "consentement éclairé"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Madame Claessens, 38 ans, est sourde depuis la naissance. Elle communique en langue des signes et lit un peu sur les lèvres. Elle arrive à l'hôpital pour une opération prévue de la thyroïde. L'anesthésiste, pressé, lui parle vite en marchant dans le couloir, les yeux sur ses papiers, puis lui tend le formulaire de consentement. Elle hoche la tête, mais elle semble perdue.",
+  "propositions": [
+   "La faire signer, puisqu'elle a hoché la tête en recevant le formulaire",
+   "Faire venir un interprète en langue des signes, avant toute signature",
+   "Lui parler beaucoup plus fort, pour qu'elle entende mieux les explications",
+   "Lui donner la brochure écrite et passer rapidement au patient suivant"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Adapter la communication fait partie de l'égalité d'accès aux soins : ici, langue des signes et contact visuel.",
+   "Sans information comprise, le consentement n'est pas éclairé ; il faut ensuite vérifier ce qu'elle a compris.",
+   "Réponse : interprète en langue des signes, face à face (équité, consentement éclairé)."
+  ],
+  "pourquoi": {
+   "0": "Un hochement de tête n'est pas une preuve de compréhension.",
+   "2": "Elle est sourde : parler plus fort n'aide pas ; il faut changer de moyen de communication.",
+   "3": "Un écrit peut aider, mais ne remplace pas un échange où elle peut poser ses questions."
+  },
+  "methode_flash": "Handicap sensoriel : adapter le moyen de communication, pas parler plus fort.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0110",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "préjugés",
+   "précarité",
+   "urgence"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Il est 23 heures aux urgences. Un homme d'environ 50 ans, sans domicile, arrive en se tenant le ventre. Ses vêtements sont sales et il sent l'alcool. Il dit qu'il a très mal depuis le matin. Une collègue lance : « Encore lui, il vient chaque semaine pour dormir au chaud. Mets-le dans un coin, il cuvera. » Tu remarques qu'il est pâle et qu'il transpire.",
+  "propositions": [
+   "Tu le laisses se reposer et tu reviendras le voir demain matin",
+   "Tu l'examines avec rigueur, comme tout patient qui a mal au ventre",
+   "Tu lui demandes d'abord d'arrêter de boire avant de l'examiner",
+   "Tu le fais sortir, car les urgences ne sont pas un lieu d'hébergement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pâleur, sueurs et douleur abdominale intense sont des signes d'alarme, quel que soit le patient.",
+   "Ses visites fréquentes et l'odeur d'alcool ne doivent pas faire oublier une cause grave : ce préjugé peut coûter une vie.",
+   "Réponse : examen complet et sans jugement (équité, non-malfaisance)."
+  ],
+  "pourquoi": {
+   "0": "Pâleur, sueurs et douleur intense sont des signes d'alarme : attendre peut être fatal.",
+   "2": "Conditionner l'examen à un changement de comportement retarde des soins urgents.",
+   "3": "Renvoyer un patient qui présente des signes d'alarme est dangereux et discriminatoire."
+  },
+  "methode_flash": "Signes d'alarme = examen, que le patient soit connu, sans abri ou alcoolisé.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0111",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "biais de genre",
+   "préjugés",
+   "infarctus"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Madame Bastin, 58 ans, diabétique et fumeuse, consulte aux urgences pour une fatigue intense, des nausées et une gêne dans la mâchoire depuis deux heures. Elle n'a jamais eu de problème cardiaque connu. Elle est anxieuse et pleure un peu. L'interne qui l'a vue en premier a noté « crise d'angoisse probable » et propose de la renvoyer chez elle avec un calmant, sans électrocardiogramme.",
+  "propositions": [
+   "Tu la renvoies avec un calmant, puisqu'elle pleure et semble angoissée",
+   "Tu lui conseilles de revenir si une vraie douleur apparaît dans la poitrine",
+   "Tu la gardes en observation quelques heures, mais sans examen cardiaque",
+   "Tu fais un électrocardiogramme sans attendre : c'est peut-être un infarctus"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chez la femme, et plus encore chez la personne diabétique, l'infarctus se manifeste plus souvent sans douleur typique dans la poitrine : fatigue, nausées, douleur à la mâchoire.",
+   "Classer d'emblée ses symptômes comme « angoisse » est un biais fréquent qui retarde le diagnostic chez les femmes.",
+   "Réponse : électrocardiogramme immédiat (équité, lutte contre les biais de genre)."
+  ],
+  "pourquoi": {
+   "0": "Ses pleurs n'excluent pas une cause cardiaque : c'est un biais fréquent chez les femmes.",
+   "1": "Chez la femme diabétique, l'infarctus peut se manifester sans douleur thoracique typique.",
+   "2": "Observer sans électrocardiogramme fait perdre un temps précieux en cas d'infarctus."
+  },
+  "methode_flash": "Femme, diabète, symptômes atypiques : pense au cœur avant de penser au stress.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-k3-0112",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "accès aux soins",
+   "personne sans titre de séjour",
+   "secret médical"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Monsieur Diallo, 29 ans, vit en Belgique sans titre de séjour. Il consulte dans ta maison médicale pour une toux qui dure depuis deux mois, avec de la fièvre le soir et un amaigrissement. Il a peur : « Si vous me soignez, vous allez prévenir la police ? Et je n'ai pas d'argent. » Ta secrétaire hésite à l'inscrire, car il n'a ni papiers ni mutuelle.",
+  "propositions": [
+   "Tu le soignes, tu le rassures et tu l'orientes vers le CPAS",
+   "Tu refuses de le voir tant qu'il n'a pas de mutuelle en ordre",
+   "Tu le soignes, mais tu signales sa situation à la police",
+   "Tu lui conseilles d'attendre que sa situation soit régularisée"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le médecin soigne toute personne, quelle que soit sa situation administrative ; une toux de deux mois avec fièvre et amaigrissement impose un bilan rapide.",
+   "Le secret médical le protège ; en Belgique, l'aide médicale urgente, demandée au CPAS, peut prendre en charge les soins nécessaires des personnes sans titre de séjour.",
+   "Réponse : soigner, rassurer, orienter vers le CPAS (équité d'accès aux soins, secret médical)."
+  ],
+  "pourquoi": {
+   "1": "Le médecin soigne toute personne, quelle que soit sa situation administrative ou financière.",
+   "2": "Ce serait une violation du secret médical, et cela l'éloignerait des soins.",
+   "3": "Ses symptômes demandent un bilan rapide, pour lui et pour protéger son entourage."
+  },
+  "methode_flash": "Pas de papiers ne veut pas dire pas de soins : soigner, rassurer, orienter.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0113",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "ombrage diagnostique",
+   "santé mentale",
+   "équité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Monsieur Jacobs, 35 ans, est suivi pour une schizophrénie stabilisée. Il est amené aux urgences par l'éducateur de son foyer, car il est confus, se plaint d'un violent mal de tête et a 39,5 °C de fièvre. Un collègue dit : « Il délire encore, il a dû arrêter son traitement ; on appelle le psychiatre et c'est tout. » En l'examinant, tu constates que sa nuque est raide.",
+  "propositions": [
+   "Appeler le psychiatre et attendre son avis avant tout examen",
+   "Augmenter son traitement antipsychotique pour le calmer",
+   "Chercher d'abord une cause physique, comme une méningite",
+   "Attendre que l'éducateur confirme l'arrêt de son traitement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Fièvre, mal de tête violent, confusion et raideur de la nuque font penser à une méningite : c'est une urgence.",
+   "Attribuer ces signes à sa schizophrénie serait un ombrage diagnostique, un biais qui prive les patients psychiatriques de soins somatiques.",
+   "Réponse : rechercher la cause physique en priorité (équité, non-malfaisance)."
+  ],
+  "pourquoi": {
+   "0": "Attendre fait perdre un temps précieux : fièvre, mal de tête et nuque raide évoquent une urgence infectieuse.",
+   "1": "Traiter la confusion comme un symptôme psychiatrique, sans chercher de cause physique, est un ombrage diagnostique.",
+   "3": "Que le traitement ait été arrêté ou non ne change rien à l'urgence du bilan physique."
+  },
+  "methode_flash": "Antécédent psychiatrique : on examine le corps comme chez tout le monde.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0114",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "respect des différences",
+   "identité de genre",
+   "dignité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin aux urgences. Sur sa carte d'identité, ta patiente de 24 ans porte encore son ancien prénom masculin, Thomas. En arrivant, elle t'explique qu'elle est une femme transgenre et qu'elle s'appelle Léna. Elle consulte pour une entorse du poignet. Dans le couloir, un collègue l'appelle bruyamment « Monsieur Thomas » à plusieurs reprises, et elle baisse les yeux. Elle semble très tendue.",
+  "propositions": [
+   "Tu utilises « Thomas », car seul le nom officiel compte à l'hôpital",
+   "Tu l'appelles Léna, au féminin, et tu demandes à ton collègue d'en faire autant",
+   "Tu évites de l'appeler par un prénom, pour ne prendre aucun parti",
+   "Tu l'interroges en détail sur sa transition, alors qu'elle vient pour son poignet"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Appeler une personne par le prénom et le genre qu'elle utilise est une marque de respect élémentaire.",
+   "L'identité administrative reste notée correctement au dossier ; les questions posées doivent être utiles à sa prise en charge.",
+   "Réponse : prénom et pronom choisis, et rappel à ton collègue (respect des différences, dignité)."
+  ],
+  "pourquoi": {
+   "0": "L'identité officielle sert au dossier, mais on s'adresse à la patiente avec le prénom qu'elle utilise.",
+   "2": "Éviter son prénom reste une façon de ne pas la reconnaître ; ce n'est pas neutre.",
+   "3": "Des questions intimes sans lien avec la consultation sont intrusives et irrespectueuses."
+  },
+  "methode_flash": "Prénom et pronom choisis par le patient : une question de respect, pas d'opinion.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0115",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "convictions religieuses",
+   "autonomie",
+   "diabète"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Monsieur Benjelloun, 55 ans, a un diabète de type 2 traité par des comprimés et une injection d'insuline le soir. Il t'annonce qu'il fera le jeûne du ramadan le mois prochain, comme chaque année, et qu'il y tient beaucoup. L'an dernier, il a fait deux malaises par hypoglycémie pendant le jeûne, sans en parler à personne. Il craint que tu lui interdises de jeûner.",
+  "propositions": [
+   "Tu lui interdis de jeûner, car sa santé passe avant sa religion",
+   "Tu ne changes rien, puisque c'est une question religieuse qui ne te regarde pas",
+   "Tu lui conseilles de jeûner un jour sur deux, sans modifier son traitement",
+   "Tu respectes son choix, tu l'informes et tu adaptes son traitement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le patient capable décide pour lui-même ; le médecin l'informe clairement des risques, y compris celui des hypoglycémies déjà vécues.",
+   "Respecter ses convictions permet de construire une solution avec lui : adapter les doses et les horaires, renforcer les contrôles de glycémie, savoir quand rompre le jeûne.",
+   "Réponse : respecter, informer, adapter (respect des différences, autonomie, bienfaisance)."
+  ],
+  "pourquoi": {
+   "0": "Interdire ne respecte pas son autonomie et risque surtout qu'il jeûne sans rien te dire, comme l'an dernier.",
+   "1": "Ne rien adapter l'expose de nouveau à des hypoglycémies dangereuses.",
+   "2": "Garder les mêmes doses pendant les jours de jeûne laisse le même risque d'hypoglycémie."
+  },
+  "methode_flash": "Conviction du patient : l'interdire ne marche pas, l'accompagner protège.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0116",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "respect des différences",
+   "libre choix du praticien",
+   "pudeur"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Madame Ouali, 31 ans, a rendez-vous en gynécologie pour un suivi de grossesse sans aucune urgence. En voyant que le médecin présent est un homme, elle demande, gênée, si une femme médecin pourrait la recevoir. Elle s'excuse de déranger. Une gynécologue est disponible dans le service, avec une heure d'attente. Le médecin trouve la demande « pas normale » et veut la recevoir quand même.",
+  "propositions": [
+   "Refuser sa demande, car on ne choisit pas le sexe de son médecin",
+   "Lui proposer la gynécologue, puisqu'il n'y a pas d'urgence",
+   "La recevoir quand même avec le médecin présent, pour gagner du temps",
+   "Lui conseiller de changer d'hôpital si cela ne lui convient pas"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le patient a droit au libre choix du praticien, dans les limites de l'organisation des soins.",
+   "Sans urgence et avec une gynécologue disponible, accepter est simple et respecte sa pudeur ; en urgence, on soigne avec le médecin présent, en l'expliquant.",
+   "Réponse : accéder à sa demande (respect des différences, libre choix du praticien)."
+  ],
+  "pourquoi": {
+   "0": "Le patient a le libre choix du praticien, dans les limites de l'organisation des soins ; ici, c'est possible.",
+   "2": "Passer outre sa demande alors qu'une solution existe ne respecte pas sa pudeur.",
+   "3": "C'est une façon de rejeter la patiente au lieu de répondre à une demande simple."
+  },
+  "methode_flash": "Préférence raisonnable, pas d'urgence, solution disponible : on la respecte.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0117",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "accès aux soins",
+   "précarité",
+   "écoute"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Madame Dumont, 63 ans, retraitée, revient avec une tension toujours trop élevée. En discutant, elle avoue qu'elle ne prend son médicament qu'un jour sur deux pour « faire durer la boîte » : ce mois-ci, elle a du mal à payer à la fois ses médicaments et son loyer. Elle vit seule. Elle a honte d'en parler et s'excuse plusieurs fois.",
+  "propositions": [
+   "Tu doubles la dose prescrite, puisque sa tension reste trop haute",
+   "Tu lui reproches de ne pas suivre ton traitement correctement",
+   "Tu cherches un traitement moins cher et une aide sociale avec elle",
+   "Tu lui dis que la santé n'a pas de prix et qu'elle doit trouver l'argent"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La cause du problème est financière : il faut l'entendre avant d'ajuster le traitement.",
+   "Accueillir sa confidence sans jugement, chercher un médicament générique ou moins cher et l'orienter vers une aide (mutuelle, service social, CPAS) rend le traitement possible.",
+   "Réponse : adapter et orienter (équité d'accès aux soins, écoute)."
+  ],
+  "pourquoi": {
+   "0": "Le problème est financier, pas médical : doubler la dose sur le papier ne règle rien et pourrait être dangereux.",
+   "1": "Le reproche augmente sa honte et l'incite à cacher ses difficultés.",
+   "3": "C'est nier sa difficulté réelle au lieu de chercher une solution."
+  },
+  "methode_flash": "Traitement mal suivi : demande pourquoi avant de juger.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0118",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "littératie en santé",
+   "vérifier la compréhension",
+   "écoute"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Monsieur Lemmens, 67 ans, a quitté l'école à 14 ans et lit difficilement. Tu viens de lui expliquer son nouveau traitement anticoagulant : la dose, les médicaments à éviter et les signes de saignement qui doivent l'alerter. Il a répété plusieurs fois « oui, oui, d'accord », sans poser une seule question. Il doit commencer ce soir. Tu as un doute sur ce qu'il a vraiment retenu.",
+  "propositions": [
+   "Tu lui demandes simplement s'il a bien tout compris",
+   "Tu lui demandes de te réexpliquer son traitement avec ses mots",
+   "Tu lui remets la notice du médicament pour qu'il la lise chez lui",
+   "Tu répètes mot pour mot la même explication, en ajoutant des termes précis"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un patient qui dit « oui » ne montre pas qu'il a compris : beaucoup n'osent pas dire qu'ils sont perdus.",
+   "Lui faire reformuler (« Expliquez-moi comment vous allez faire ce soir ») vérifie la compréhension et permet de corriger, avec des mots simples et des repères visuels.",
+   "Réponse : faire reformuler (écoute, équité face à la littératie en santé)."
+  ],
+  "pourquoi": {
+   "0": "Beaucoup de patients répondent « oui » par gêne : cette question ne vérifie rien.",
+   "2": "Il lit difficilement : la notice, très technique, ne l'aidera pas.",
+   "3": "Répéter la même chose avec plus de termes techniques n'améliore pas la compréhension."
+  },
+  "methode_flash": "Ne demande pas « Vous avez compris ? », demande « Comment allez-vous faire ? ».",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0119",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "préjugés",
+   "douleur",
+   "dépendance"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Monsieur Wauters, 32 ans, est traité par méthadone pour une dépendance à l'héroïne. Il arrive aux urgences avec une fracture du fémur après une chute à vélo, confirmée par la radiographie. Il n'a pas d'autre maladie connue. Il a très mal et demande un antidouleur puissant. Une collègue refuse : « Ce genre de patient vient chercher sa dose. On lui donne du paracétamol, ça suffira bien. »",
+  "propositions": [
+   "Traiter sa douleur de façon adaptée, sans arrêter la méthadone",
+   "Lui donner seulement du paracétamol, pour ne pas entretenir sa dépendance",
+   "Arrêter sa méthadone, puisqu'il va recevoir d'autres opioïdes",
+   "Attendre l'avis de son centre de traitement, demain matin, avant de le soulager"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une fracture du fémur est très douloureuse : toute personne a droit à un traitement correct de sa douleur.",
+   "Chez un patient sous méthadone, la tolérance aux opioïdes impose souvent des doses plus élevées ; on poursuit la méthadone et on surveille, plutôt que de le laisser souffrir.",
+   "Réponse : soulager de façon adaptée et surveillée (équité, bienfaisance, lutte contre les préjugés)."
+  ],
+  "pourquoi": {
+   "1": "Une fracture du fémur est très douloureuse : le paracétamol seul ne suffit pas, et le priver d'antalgique est un préjugé.",
+   "2": "Arrêter la méthadone provoque un sevrage et aggrave la douleur ; elle doit être poursuivie.",
+   "3": "Laisser souffrir toute une nuit un patient avec une fracture n'est pas acceptable."
+  },
+  "methode_flash": "Dépendance ne veut pas dire douleur inventée : on soulage, on adapte, on surveille.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0120",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "accès aux soins",
+   "fracture numérique",
+   "équité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que proposes-tu ?",
+  "figure": null,
+  "texte_long": "Tu travailles dans une maison médicale qui vient de passer à des rendez-vous uniquement en ligne, pour soulager le secrétariat. Après deux mois, tu remarques que plusieurs patients âgés ou sans ordinateur ne viennent plus à leurs consultations de suivi. Madame Gillet, 79 ans, explique qu'elle n'a « pas internet » et n'a pas osé appeler. Tes collègues trouvent pourtant le nouveau système très pratique.",
+  "propositions": [
+   "Garder le système tel quel, puisque la majorité des patients l'apprécie",
+   "Conseiller à Madame Gillet de faire réserver ses rendez-vous par un voisin",
+   "Garder aussi une prise de rendez-vous par téléphone et à l'accueil",
+   "Demander à l'accueil de conseiller aux patients âgés d'apprendre internet"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un système pratique pour la majorité peut exclure les patients qui ont moins accès au numérique : c'est une inégalité d'accès aux soins.",
+   "L'équité demande d'adapter l'organisation pour que chacun puisse consulter, par exemple en gardant un accès par téléphone ou au guichet.",
+   "Réponse : maintenir un autre moyen de prise de rendez-vous (équité d'accès aux soins)."
+  ],
+  "pourquoi": {
+   "0": "Un système qui convient à la majorité peut exclure ceux qui ont moins accès au numérique.",
+   "1": "Elle devient dépendante d'un tiers, qui apprend en plus quand et pourquoi elle consulte.",
+   "3": "C'est faire porter tout l'effort aux patients, au lieu d'adapter l'organisation."
+  },
+  "methode_flash": "Une organisation équitable n'oublie pas ceux qui n'ont pas internet.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0121",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "équité",
+   "égalité",
+   "accès aux soins"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Ta maison médicale applique une règle stricte : un patient qui arrive plus de quinze minutes en retard n'est pas reçu. Monsieur Petit, 47 ans, suivi pour un diabète mal équilibré, a déjà été renvoyé deux fois. Il vit dans un village éloigné, sans voiture, et doit prendre deux bus aux horaires irréguliers. Il te dit qu'il pense « laisser tomber les rendez-vous », puisqu'on le renvoie de toute façon.",
+  "propositions": [
+   "Adapter avec lui l'horaire à ses bus, quitte à assouplir la règle",
+   "Appliquer la règle, car elle doit être la même pour tous les patients",
+   "Lui conseiller de partir de chez lui deux heures plus tôt à chaque fois",
+   "Lui proposer d'arrêter de venir et de surveiller son diabète seul"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une règle identique pour tous (égalité) peut défavoriser ceux qui ont le plus d'obstacles : ici, la distance et les transports.",
+   "L'équité consiste à adapter l'organisation à ses contraintes (horaire calé sur les bus, consultation à distance quand c'est possible) pour qu'il ne décroche pas de son suivi.",
+   "Réponse : adapter l'organisation (équité, accès aux soins)."
+  ],
+  "pourquoi": {
+   "1": "Une règle identique pour tous peut défavoriser ceux qui ont plus d'obstacles : c'est l'égalité, pas l'équité.",
+   "2": "C'est lui faire porter tout l'effort, sans tenir compte de ses contraintes réelles.",
+   "3": "Un diabète mal équilibré a besoin d'un suivi : l'abandonner lui ferait du tort."
+  },
+  "methode_flash": "Même règle pour tous ne veut pas dire même chance pour tous.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0122",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "équité",
+   "triage",
+   "écoute"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que lui réponds-tu ?",
+  "figure": null,
+  "texte_long": "Tu es médecin aux urgences. Monsieur Laurent, 40 ans, attend depuis une heure et demie pour une entorse de la cheville. Il voit passer devant lui une dame arrivée vingt minutes après lui, qui se plaint d'une douleur dans la poitrine. Il s'énerve : « C'est injuste, j'étais là avant elle ! Ici, on fait passer qui on veut ! » D'autres patients de la salle d'attente le regardent.",
+  "propositions": [
+   "Tu reconnais son attente et tu expliques le tri par gravité",
+   "Tu le fais passer tout de suite, pour calmer la situation",
+   "Tu lui dis que la dame connaît le chef de service, voilà tout",
+   "Tu lui détailles les symptômes de la dame pour qu'il comprenne"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Aux urgences, les patients sont pris en charge selon la gravité de leur état (triage), pas selon l'heure d'arrivée : c'est une application de l'équité.",
+   "Reconnaître son attente et expliquer la règle, sans parler de l'autre patiente, apaise sans rien céder sur la justice ni sur le secret.",
+   "Réponse : écouter et expliquer le triage (équité, secret médical)."
+  ],
+  "pourquoi": {
+   "1": "Céder à la pression ferait passer un cas moins urgent devant d'autres : c'est injuste pour eux.",
+   "2": "C'est faux et cela confirme l'idée d'un passe-droit.",
+   "3": "Révéler l'état de santé d'une autre patiente viole le secret médical."
+  },
+  "methode_flash": "Aux urgences, on passe selon la gravité : c'est l'équité, et on l'explique avec calme.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0123",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "handicap",
+   "consentement",
+   "respect des différences"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Kevin, 26 ans, a une déficience intellectuelle légère. Il vit en appartement supervisé et travaille dans un atelier adapté. Il doit se faire enlever une dent de sagesse infectée. Le dentiste explique l'intervention à son éducateur avec des termes techniques, puis demande à l'éducateur de signer. Kevin, assis à côté, demande plusieurs fois : « Ça va faire mal ? On va m'endormir ? » Personne ne lui répond.",
+  "propositions": [
+   "Faire signer l'éducateur, puisque Kevin a une déficience intellectuelle",
+   "Rassurer Kevin en lui disant que l'intervention ne fera pas mal du tout",
+   "Expliquer à Kevin avec des mots simples et lui demander son accord",
+   "Reporter l'intervention jusqu'à ce qu'un juge se prononce sur sa capacité"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une déficience intellectuelle ne retire pas automatiquement la capacité de consentir : Kevin comprend une explication simple et pose des questions pertinentes.",
+   "L'éducateur peut l'accompagner, mais il n'est pas son représentant légal ; on adapte l'information (mots simples, dessins) et on recueille l'accord de Kevin.",
+   "Réponse : informer Kevin de façon adaptée et obtenir son consentement (respect des différences, autonomie)."
+  ],
+  "pourquoi": {
+   "0": "Une déficience ne retire pas automatiquement la capacité de consentir, et l'éducateur n'est pas son représentant légal.",
+   "1": "Promettre l'absence totale de douleur est malhonnête ; il faut lui répondre vraiment.",
+   "3": "Un retard inutile laisse évoluer l'infection, alors que Kevin peut comprendre une explication adaptée."
+  },
+  "methode_flash": "Adapter l'information au patient, plutôt que le contourner.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0124",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "biais implicite",
+   "équité",
+   "remise en question"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle est la réaction la plus appropriée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste depuis cinq ans. En relisant tes dossiers pour un audit de qualité, tu constates que, pour des douleurs de dos semblables, tu demandes moins souvent des examens et tu prescris moins d'antidouleurs à tes patients d'origine étrangère qu'aux autres. Tu n'avais jamais eu l'impression de traiter tes patients différemment, et cette découverte te met très mal à l'aise.",
+  "propositions": [
+   "Ignorer ce résultat, puisque tu n'as jamais eu l'intention de discriminer",
+   "Prescrire désormais plus d'examens à ces patients, quelle que soit leur situation",
+   "Reconnaître un possible biais et décider avec des critères identiques pour tous",
+   "Conclure que ces patients exagèrent sans doute moins leurs douleurs"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un écart systématique entre groupes, à situation égale, suggère un biais implicite : il existe même sans intention de discriminer.",
+   "La bonne réaction est de le reconnaître et d'appuyer ses décisions sur des critères cliniques identiques pour tous (recommandations, échelles de douleur), puis de réévaluer sa pratique.",
+   "Réponse : reconnaître et corriger le biais avec des critères objectifs (équité, justice)."
+  ],
+  "pourquoi": {
+   "0": "Un biais implicite agit justement sans intention : l'absence d'intention ne supprime pas l'écart constaté.",
+   "1": "Corriger à l'aveugle remplace un biais par un autre ; il faut des critères cliniques communs.",
+   "3": "C'est une explication qui repose elle-même sur un stéréotype."
+  },
+  "methode_flash": "Biais implicite : on ne le sent pas, on le mesure, puis on se donne des critères communs.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k3-0125",
+  "matiere": "partie2",
+  "chapitre": "K3",
+  "notions": [
+   "préjugés",
+   "stéréotypes",
+   "douleur",
+   "travail en équipe"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Pendant la pause, en salle de repos, un collègue raconte en riant l'histoire d'une patiente d'origine africaine qu'il vient de voir. Il imite son accent et ajoute : « De toute façon, avec eux, il faut toujours diviser la douleur par deux. » Deux internes rient. Tu sais que cette patiente doit être revue par l'équipe cet après-midi pour adapter son traitement contre la douleur.",
+  "propositions": [
+   "Tu ne dis rien, puisqu'il ne l'a pas dit devant la patiente elle-même",
+   "Tu ris avec eux, pour ne pas créer de tension inutile dans l'équipe",
+   "Tu l'humilies devant tout le monde en le traitant de raciste",
+   "Tu lui dis calmement que ces propos blessent et faussent les soins"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'idée que certains groupes « exagèrent » leur douleur n'est pas une simple blague : elle conduit à un sous-traitement réel de la douleur.",
+   "Réagir calmement, sur les faits et les conséquences pour la patiente, protège celle-ci et aide l'équipe à changer ; si cela se répète, on en parle au responsable.",
+   "Réponse : intervenir de façon calme et ferme (respect des différences, équité)."
+  ],
+  "pourquoi": {
+   "0": "Le stéréotype risque d'influencer le traitement de sa douleur cet après-midi, même hors de sa présence.",
+   "1": "Rire cautionne le stéréotype et l'installe dans l'équipe.",
+   "2": "Une attaque humiliante provoque une défense, pas une remise en question ; mieux vaut une remarque calme et argumentée."
+  },
+  "methode_flash": "Un stéréotype dit en riant peut devenir une décision clinique : on le relève, calmement.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

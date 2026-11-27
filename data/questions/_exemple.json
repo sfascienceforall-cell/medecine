@@ -1,0 +1,550 @@
+[
+ {
+  "id": "ma-m2-9001",
+  "matiere": "maths",
+  "chapitre": "M2",
+  "notions": [
+   "second degré",
+   "somme et produit des racines"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelles sont les solutions de l'équation x<sup>2</sup> − 5x + 6 = 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = 2 et x = 3",
+   "x = −2 et x = −3",
+   "x = 1 et x = 6",
+   "x = −1 et x = 6"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pour x² − Sx + P = 0, les racines ont pour somme S = 5 et pour produit P = 6.",
+   "2 + 3 = 5 et 2 × 3 = 6.",
+   "Les solutions sont x = 2 et x = 3."
+  ],
+  "pourquoi": {
+   "1": "Le produit vaut bien 6, mais la somme vaut −5 : tu as inversé le signe de la somme.",
+   "2": "1 × 6 = 6, mais 1 + 6 = 7 et non 5 : seule la condition sur le produit est vérifiée.",
+   "3": "−1 + 6 = 5, mais −1 × 6 = −6 : le signe du produit a été oublié."
+  },
+  "methode_flash": "Devant x² − Sx + P = 0, cherche de tête deux nombres de somme S et de produit P.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "publiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m3-9002",
+  "matiere": "maths",
+  "chapitre": "M3",
+  "notions": [
+   "logarithme népérien",
+   "propriétés du logarithme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Que vaut ln(e<sup>3</sup>) − ln(e) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "2",
+   "ln 2",
+   "e<sup>2</sup>"
+  ],
+  "bonne": 1,
+  "correction": [
+   "ln(e³) = 3 et ln(e) = 1, car ln(eˣ) = x.",
+   "3 − 1 = 2.",
+   "La différence vaut 2."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé ln(e³) mais oublié de soustraire ln(e) = 1.",
+   "2": "Tu as écrit ln(e³) − ln(e) = ln(3 − 1) : on soustrait les logarithmes, pas les exposants dans le ln.",
+   "3": "ln(e³) − ln(e) = ln(e²), et ln(e²) vaut 2, pas e² : le ln a été oublié."
+  },
+  "methode_flash": "ln(eˣ) = x : le logarithme « rend » l'exposant.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p1-9003",
+  "matiere": "physique",
+  "chapitre": "P1",
+  "notions": [
+   "graphe v(t)",
+   "distance = aire sous la courbe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphe donne la vitesse d'un mobile en fonction du temps. Quelle distance parcourt-il entre t = 0 s et t = 6 s ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 210' xmlns='http://www.w3.org/2000/svg' font-family='system-ui, sans-serif' font-size='13'><line x1='50' y1='170' x2='300' y2='170' stroke='#0f1b2d' stroke-width='1.5'/><line x1='50' y1='170' x2='50' y2='20' stroke='#0f1b2d' stroke-width='1.5'/><line x1='50' y1='70' x2='290' y2='70' stroke='#e3e7ed' stroke-dasharray='4 4'/><line x1='210' y1='70' x2='210' y2='170' stroke='#e3e7ed' stroke-dasharray='4 4'/><polyline points='50,170 210,70 290,70' fill='none' stroke='#1D6FD6' stroke-width='3'/><line x1='290' y1='70' x2='290' y2='170' stroke='#e3e7ed' stroke-dasharray='4 4'/><text x='44' y='74' text-anchor='end' fill='#0f1b2d'>10</text><text x='44' y='174' text-anchor='end' fill='#0f1b2d'>0</text><text x='210' y='190' text-anchor='middle' fill='#0f1b2d'>4</text><text x='290' y='190' text-anchor='middle' fill='#0f1b2d'>6</text><text x='50' y='190' text-anchor='middle' fill='#0f1b2d'>0</text><text x='56' y='18' fill='#5f6b7a'>v (m/s)</text><text x='300' y='160' text-anchor='end' fill='#5f6b7a'>t (s)</text></svg>",
+   "alt": "Graphe vitesse-temps : la vitesse croît en ligne droite de 0 à 10 m/s entre 0 et 4 s, puis reste à 10 m/s jusqu'à 6 s."
+  },
+  "texte_long": null,
+  "propositions": [
+   "60 m",
+   "20 m",
+   "40 m",
+   "30 m"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La distance est l'aire sous la courbe v(t).",
+   "De 0 à 4 s : triangle, ½ × 4 s × 10 m/s = 20 m. De 4 à 6 s : rectangle, 2 s × 10 m/s = 20 m.",
+   "Distance totale : 20 m + 20 m = 40 m."
+  ],
+  "pourquoi": {
+   "0": "10 m/s × 6 s : tu as fait comme si le mobile roulait à 10 m/s dès le départ.",
+   "1": "Tu n'as compté qu'une des deux phases (le triangle ou le rectangle).",
+   "3": "½ × 6 s × 10 m/s : tu as pris un seul triangle sur toute la durée."
+  },
+  "methode_flash": "Sur un graphe v(t), la distance parcourue est l'aire sous la courbe : découpe en triangles et rectangles.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "publiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p5-9004",
+  "matiere": "physique",
+  "chapitre": "P5",
+  "notions": [
+   "résistances en parallèle",
+   "résistance équivalente"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Deux résistances de 6 Ω et de 3 Ω sont montées en parallèle. Que vaut la résistance équivalente ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9 Ω",
+   "4,5 Ω",
+   "0,5 Ω",
+   "2 Ω"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En parallèle : 1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6 = 1/2 (en Ω⁻¹).",
+   "Donc R = 2 Ω (ou directement R = 6 × 3 / (6 + 3) = 18/9).",
+   "La résistance équivalente vaut 2 Ω."
+  ],
+  "pourquoi": {
+   "0": "6 + 3 = 9 Ω : c'est la formule du montage en série.",
+   "1": "4,5 Ω est la moyenne des deux résistances, qui ne correspond à aucun montage.",
+   "2": "1/R = 1/2 : tu t'es arrêté avant d'inverser, R vaut 2 Ω et non 0,5 Ω."
+  },
+  "methode_flash": "En parallèle, la résistance équivalente est toujours plus petite que la plus petite des résistances.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-9005",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "masse molaire",
+   "quantité de matière"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Combien de moles y a-t-il dans 22 g de dioxyde de carbone CO<sub>2</sub> ? (M(C) = 12 g/mol, M(O) = 16 g/mol)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 mol",
+   "0,5 mol",
+   "0,79 mol",
+   "0,25 mol"
+  ],
+  "bonne": 1,
+  "correction": [
+   "M(CO₂) = 12 + 2 × 16 = 44 g/mol.",
+   "n = m / M = 22 g / 44 g/mol.",
+   "n = 0,5 mol."
+  ],
+  "pourquoi": {
+   "0": "44 / 22 = 2 : tu as calculé M / m au lieu de m / M.",
+   "2": "22 / 28 ≈ 0,79 : tu as compté un seul atome d'oxygène (M = 28 g/mol, celle de CO).",
+   "3": "22 / 88 = 0,25 : la masse molaire a été comptée deux fois (88 g/mol au lieu de 44)."
+  },
+  "methode_flash": "n = m / M : la masse molaire d'une molécule est la somme des masses molaires de tous ses atomes.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "publiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c7-9006",
+  "matiere": "chimie",
+  "chapitre": "C7",
+  "notions": [
+   "pH d'une base forte",
+   "pH + pOH = 14"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On dispose d'une solution d'hydroxyde de sodium (base forte) de concentration 10<sup>−2</sup> mol/L, à 25 °C. Quel est son pH ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "−2",
+   "12",
+   "16"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Base forte totalement dissociée : [OH⁻] = 10⁻² mol/L, donc pOH = 2.",
+   "À 25 °C, pH + pOH = 14, donc pH = 14 − 2.",
+   "Le pH vaut 12."
+  ],
+  "pourquoi": {
+   "0": "2 est le pOH : pour une base, on calcule d'abord le pOH, puis pH = 14 − pOH.",
+   "1": "−2 = log(10⁻²) : le signe moins de pOH = −log[OH⁻] a été oublié, et il reste à passer au pH.",
+   "3": "14 + 2 = 16 : on soustrait le pOH de 14, on ne l'ajoute pas."
+  },
+  "methode_flash": "Une base a un pH supérieur à 7 : pour une base forte, pH = 14 − pOH.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b3-9007",
+  "matiere": "biologie",
+  "chapitre": "B3",
+  "notions": [
+   "méiose",
+   "réduction chromosomique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une cellule humaine (2n = 46) réalise une méiose. Combien de chromosomes contient chacune des cellules filles obtenues à la fin ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "92",
+   "46",
+   "4",
+   "23"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La méiose produit quatre cellules haploïdes (n) à partir d'une cellule diploïde (2n).",
+   "n = 46 / 2 = 23.",
+   "Chaque cellule fille contient 23 chromosomes."
+  ],
+  "pourquoi": {
+   "0": "92 est le nombre de chromatides de la cellule de départ après réplication, pas un nombre de chromosomes des cellules filles.",
+   "1": "46 chromosomes, c'est le résultat d'une mitose : la méiose divise le nombre de chromosomes par deux.",
+   "2": "4 est le nombre de cellules filles, pas le nombre de chromosomes de chacune."
+  },
+  "methode_flash": "Mitose : 2n → 2n. Méiose : 2n → n, en quatre cellules.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "brouillon",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-9008",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "hérédité autosomique récessive",
+   "probabilité d'un génotype"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Deux parents sains ont un premier enfant atteint d'une maladie autosomique récessive. Quelle est la probabilité que leur deuxième enfant soit atteint ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "1/2",
+   "0",
+   "3/4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'enfant atteint est aa : chaque parent, sain, porte donc un allèle a. Les deux parents sont Aa.",
+   "Aa × Aa donne AA, Aa, Aa, aa : un cas sur quatre est aa.",
+   "Chaque naissance est indépendante : la probabilité est 1/4."
+  ],
+  "pourquoi": {
+   "1": "1/2 correspond à un croisement Aa × aa, où un des parents serait atteint.",
+   "2": "Le hasard n'a pas de mémoire : avoir déjà un enfant atteint ne protège pas le suivant.",
+   "3": "3/4 est la probabilité que l'enfant soit sain (AA ou Aa), pas qu'il soit atteint."
+  },
+  "methode_flash": "Deux parents sains qui ont un enfant atteint sont tous deux hétérozygotes : 1/4 à chaque naissance.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "brouillon",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k1-9009",
+  "matiere": "partie2",
+  "chapitre": "K1",
+  "notions": [
+   "consultation",
+   "plainte de fin de consultation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle est la réaction la plus adaptée du médecin ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Monsieur D., 58 ans, vient pour renouveler une ordonnance. La consultation se termine. Alors qu'il a déjà la main sur la poignée de la porte, il ajoute : « Au fait, ma femme trouve que je tousse beaucoup ces temps-ci, mais ce n'est sûrement rien. »",
+  "propositions": [
+   "Lui proposer de reprendre rendez-vous, puisque la consultation est terminée.",
+   "Le rassurer : une toux passagère est presque toujours sans gravité.",
+   "L'inviter à se rasseoir et lui demander depuis quand il tousse et ce qui l'inquiète.",
+   "Lui prescrire un sirop contre la toux sans lui poser d'autres questions."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une plainte glissée « sur le pas de la porte » est souvent la vraie raison de la venue.",
+   "Le médecin explore avant de conclure : durée, symptômes associés, inquiétude du patient.",
+   "La bonne réaction : l'inviter à se rasseoir et lui poser des questions ouvertes."
+  ],
+  "pourquoi": {
+   "0": "Renvoyer à plus tard risque de laisser filer une plainte importante que le patient a eu du mal à exprimer.",
+   "1": "Rassurer sans avoir exploré, c'est conclure sans savoir : la toux peut avoir une cause sérieuse.",
+   "3": "Traiter un symptôme sans l'explorer passe à côté de sa cause."
+  },
+  "methode_flash": "Ce qui est dit sur le pas de la porte compte souvent le plus : on explore avant de rassurer ou de traiter.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "publiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-9010",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "secret professionnel",
+   "droits du patient"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Parmi ces affirmations, lesquelles sont vraies ?<br>I. Le secret professionnel du médecin continue de s'appliquer après le décès du patient.<br>II. Un médecin peut librement informer la famille d'un patient adulte de son état de santé, sans l'accord du patient.<br>III. Un patient a le droit de consulter son dossier médical.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III",
+   "I, II et III",
+   "I et III"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I est vraie : le secret ne s'arrête pas au décès du patient.",
+   "II est fausse : sans l'accord du patient adulte, le médecin ne partage pas ses informations de santé avec la famille.",
+   "III est vraie : la consultation du dossier est un droit du patient. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "Le droit de consulter son dossier (III) a été oublié.",
+   "1": "II est fausse : la famille n'a pas accès aux informations d'un adulte sans son accord.",
+   "2": "II est fausse : le secret vaut aussi envers les proches."
+  },
+  "methode_flash": "Le secret protège le patient, y compris vis-à-vis de sa famille et après sa mort.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-9011",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "syllogisme",
+   "réciproque"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Tous les internes de ce service sont de garde le week-end. Aucun médecin de garde le week-end ne travaille le lundi matin. Que peut-on conclure avec certitude ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aucun interne de ce service ne travaille le lundi matin.",
+   "Certains internes de ce service travaillent le lundi matin.",
+   "Tous ceux qui ne travaillent pas le lundi matin sont des internes.",
+   "Aucun médecin de garde le week-end n'est interne."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les internes du service font partie des médecins de garde le week-end.",
+   "Or aucun médecin de garde le week-end ne travaille le lundi matin.",
+   "Donc aucun interne de ce service ne travaille le lundi matin."
+  ],
+  "pourquoi": {
+   "1": "Cette conclusion contredit les deux prémisses réunies.",
+   "2": "C'est une réciproque abusive : d'autres personnes peuvent ne pas travailler le lundi matin.",
+   "3": "Les internes du service sont justement de garde le week-end : cette affirmation contredit la première prémisse."
+  },
+  "methode_flash": "Dessine des ensembles emboîtés : internes ⊂ gardes du week-end, et gardes du week-end ∩ lundi matin = ∅.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "brouillon",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r3-9012",
+  "matiere": "partie2",
+  "chapitre": "R3",
+  "notions": [
+   "diagramme en barres",
+   "variation en pourcentage"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le diagramme donne le nombre de consultations par jour dans un cabinet médical pendant une semaine. De combien de pourcents le nombre de consultations augmente-t-il entre jeudi et vendredi ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 220' xmlns='http://www.w3.org/2000/svg' font-family='system-ui, sans-serif' font-size='13'><g stroke='#e3e7ed'><line x1='45' y1='40' x2='325' y2='40'/><line x1='45' y1='80' x2='325' y2='80'/><line x1='45' y1='120' x2='325' y2='120'/><line x1='45' y1='160' x2='325' y2='160'/></g><line x1='45' y1='200' x2='325' y2='200' stroke='#0f1b2d' stroke-width='1.5'/><line x1='45' y1='200' x2='45' y2='30' stroke='#0f1b2d' stroke-width='1.5'/><g fill='#0f1b2d' text-anchor='end'><text x='39' y='204'>0</text><text x='39' y='164'>10</text><text x='39' y='124'>20</text><text x='39' y='84'>30</text><text x='39' y='44'>40</text></g><g fill='#D22D22'><rect x='60' y='100' width='36' height='100'/><rect x='114' y='80' width='36' height='120'/><rect x='168' y='140' width='36' height='60'/><rect x='222' y='120' width='36' height='80'/><rect x='276' y='80' width='36' height='120'/></g><g fill='#0f1b2d' text-anchor='middle'><text x='78' y='216'>lun</text><text x='132' y='216'>mar</text><text x='186' y='216'>mer</text><text x='240' y='216'>jeu</text><text x='294' y='216'>ven</text></g><text x='50' y='22' fill='#5f6b7a'>consultations</text></svg>",
+   "alt": "Diagramme en barres : lundi 25, mardi 30, mercredi 15, jeudi 20, vendredi 30 consultations."
+  },
+  "texte_long": null,
+  "propositions": [
+   "+10 %",
+   "+50 %",
+   "+33 %",
+   "+150 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Jeudi : 20 consultations ; vendredi : 30. L'augmentation est de 10 consultations.",
+   "On rapporte à la valeur de départ : 10 / 20 = 0,5.",
+   "L'augmentation est de +50 %."
+  ],
+  "pourquoi": {
+   "0": "10 est l'augmentation en nombre de consultations, pas en pourcentage.",
+   "2": "10 / 30 : tu as divisé par la valeur d'arrivée au lieu de la valeur de départ.",
+   "3": "30 / 20 = 1,5 signifie « × 1,5 », c'est-à-dire +50 %, et non +150 %."
+  },
+  "methode_flash": "Variation en % = (arrivée − départ) / départ × 100.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "publiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

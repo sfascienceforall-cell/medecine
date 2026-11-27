@@ -1,0 +1,2739 @@
+[
+ {
+  "id": "bi-b2-0001",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "matière minérale",
+   "carbone oxydé",
+   "CO₂"
+  ],
+  "type": "definition",
+  "niveau": 3,
+  "enonce": "Le dioxyde de carbone CO₂ contient du carbone, et pourtant on le classe parmi les molécules minérales. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est rejeté par les êtres vivants qui respirent.",
+   "Il se dissout dans l'eau en donnant un acide.",
+   "Il est gazeux à température ambiante.",
+   "Son carbone est oxydé, sans liaison C–H ni C–C."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Molécule organique : carbone réduit, engagé dans des liaisons C–H ou C–C.",
+   "Dans CO₂, le carbone n'est lié qu'à des oxygènes : il est oxydé au maximum.",
+   "Réponse : carbone totalement oxydé, donc minéral."
+  ],
+  "pourquoi": {
+   "0": "L'origine n'est pas le critère : l'eau aussi est rejetée et elle est minérale.",
+   "1": "Être acide n'est pas un critère : l'acide acétique du vinaigre est organique.",
+   "2": "L'état physique n'est pas un critère : le méthane, gazeux, est organique."
+  },
+  "methode_flash": "Organique = carbone réduit (C–H, C–C) ; CO₂, carbonates : carbone oxydé, minéral.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-032c87103d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0002",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "matière organique",
+   "carbonate"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Laquelle de ces molécules est organique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'éthanol C₂H₅OH",
+   "Le dioxyde de carbone CO₂",
+   "Le carbonate de calcium CaCO₃",
+   "L'eau H₂O"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Cherche une molécule avec des liaisons C–H ou C–C.",
+   "L'éthanol a une liaison C–C et plusieurs C–H.",
+   "Réponse : l'éthanol."
+  ],
+  "pourquoi": {
+   "1": "Son carbone est oxydé, sans liaison C–H : minéral.",
+   "2": "Contient du carbone, mais oxydé (lié à 3 O) : minéral.",
+   "3": "Pas de carbone : molécule minérale."
+  },
+  "methode_flash": "Contenir du carbone ne suffit pas : il faut du carbone réduit.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-032c87103d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0003",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "matière organique",
+   "matière minérale"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Le méthane CH₄ est une molécule organique.<br>II. Le CO₂ est organique puisqu'il contient du carbone.<br>III. Une molécule minérale peut contenir de l'azote.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I seulement",
+   "I, II et III",
+   "I et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : vrai, CH₄ porte quatre liaisons C–H.",
+   "II : faux, carbone oxydé. III : vrai, l'ammoniac et les nitrates sont minéraux.",
+   "Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "II est faux : le carbone du CO₂ est oxydé, la molécule est minérale.",
+   "1": "III est vrai aussi : NH₃ ou NO₃⁻ contiennent de l'azote et sont minéraux.",
+   "2": "II est faux : présence de carbone ≠ molécule organique."
+  },
+  "methode_flash": "Le critère est l'état du carbone, pas la présence d'azote, d'oxygène ou de carbone seul.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-032c87103d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0004",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "matière organique",
+   "carbone réduit",
+   "glycérol"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le glycérol C₃H₈O₃ est une molécule organique. Quel critère le justifie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est liquide à température ambiante.",
+   "Ses carbones sont liés à des H et entre eux.",
+   "Il est très soluble dans l'eau.",
+   "Il a un goût sucré."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Critère : carbone réduit, engagé dans des liaisons C–H et C–C.",
+   "Le glycérol a une chaîne de 3 carbones portant des H.",
+   "Réponse : liaisons C–H et C–C."
+  ],
+  "pourquoi": {
+   "0": "L'état physique n'est pas un critère : l'eau est liquide et minérale.",
+   "2": "Beaucoup de sels minéraux sont solubles : ce n'est pas un critère.",
+   "3": "Le goût n'est pas un critère chimique de classement."
+  },
+  "methode_flash": "Organique ⇔ liaisons C–H / C–C.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d7e69c5b1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0005",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "photosynthèse",
+   "réduction du carbone",
+   "oxydoréduction"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pendant la photosynthèse, le carbone passe :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "de l'état oxydé (CO₂) à l'état réduit (glucose)",
+   "de l'état réduit (CO₂) à l'état oxydé (glucose)",
+   "de la forme organique à la forme minérale",
+   "du glucose vers le dioxygène libéré"
+  ],
+  "bonne": 0,
+  "correction": [
+   "CO₂ : carbone oxydé (minéral).",
+   "Glucose : carbone réduit (liaisons C–H).",
+   "La photosynthèse réduit le carbone grâce à l'énergie lumineuse."
+  ],
+  "pourquoi": {
+   "1": "C'est l'inverse : le carbone du CO₂ est oxydé, celui du glucose réduit.",
+   "2": "La photosynthèse fabrique de la matière organique à partir de matière minérale.",
+   "3": "Le O₂ libéré vient de l'eau, pas du carbone."
+  },
+  "methode_flash": "Photosynthèse = réduction du carbone ; respiration = oxydation du carbone.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d7e69c5b1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0006",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "respiration cellulaire",
+   "oxydation du carbone",
+   "CO₂"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Au cours de la respiration cellulaire, que devient le carbone du glucose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est réduit et forme de l'eau.",
+   "Il est stocké dans l'ATP produit.",
+   "Il est oxydé et sort sous forme de CO₂.",
+   "Il est transformé en dioxygène."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le glucose est oxydé par étapes (glycolyse, cycle de Krebs).",
+   "Ses 6 carbones sortent sous forme de 6 CO₂.",
+   "Réponse : oxydé en CO₂."
+  ],
+  "pourquoi": {
+   "0": "L'eau ne contient pas de carbone ; elle vient de la réduction du O₂.",
+   "1": "L'ATP contient l'énergie récupérée, pas le carbone du glucose.",
+   "3": "Un atome de carbone ne devient pas de l'oxygène."
+  },
+  "methode_flash": "Carbone du glucose → CO₂ ; oxygène du O₂ → H₂O.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d7e69c5b1d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0007",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "cycle de Krebs",
+   "matrice mitochondriale"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans une cellule musculaire, où se déroule précisément le cycle de Krebs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans l'espace entre les deux membranes mitochondriales.",
+   "Dans le cytosol.",
+   "Dans la membrane externe de la mitochondrie.",
+   "Dans la matrice mitochondriale."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le pyruvate entre dans la mitochondrie.",
+   "Il y est transformé et le cycle de Krebs tourne dans la matrice.",
+   "Réponse : la matrice."
+  ],
+  "pourquoi": {
+   "0": "C'est là que s'accumulent les protons pompés, pas le lieu du cycle.",
+   "1": "Le cytosol est le lieu de la glycolyse.",
+   "2": "Les enzymes du cycle sont dissoutes dans la matrice."
+  },
+  "methode_flash": "Glycolyse : cytosol ; Krebs : matrice ; chaîne respiratoire : membrane interne.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-dde7f962fd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0008",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "glycolyse",
+   "cycle de Krebs",
+   "chaîne respiratoire",
+   "localisation"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quelle association « étape de la respiration – lieu » est entièrement correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Glycolyse : cytosol ; Krebs : membrane interne ; chaîne respiratoire : matrice",
+   "Glycolyse : cytosol ; Krebs : matrice ; chaîne respiratoire : membrane interne",
+   "Glycolyse : matrice ; Krebs : cytosol ; chaîne respiratoire : membrane interne",
+   "Glycolyse : cytosol ; Krebs : matrice ; chaîne respiratoire : membrane externe"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Glycolyse : dans le cytosol, avant la mitochondrie.",
+   "Cycle de Krebs : matrice ; chaîne respiratoire et ATP synthase : membrane interne.",
+   "Réponse : cytosol, matrice, membrane interne."
+  ],
+  "pourquoi": {
+   "0": "Krebs et chaîne respiratoire sont inversés.",
+   "2": "Glycolyse et Krebs sont inversés.",
+   "3": "La chaîne respiratoire est dans la membrane interne (les crêtes)."
+  },
+  "methode_flash": "De l'extérieur vers l'intérieur : cytosol (glycolyse) → membrane interne (chaîne) → matrice (Krebs).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dde7f962fd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0009",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "respiration bactérienne",
+   "membrane plasmique",
+   "chaîne respiratoire"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une bactérie aérobie respire, mais n'a pas de mitochondries. Où se trouve sa chaîne de transport des électrons ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans ses mitochondries, très petites.",
+   "Dans son nucléoïde, contre l'ADN.",
+   "Dans ses ribosomes.",
+   "Dans sa membrane plasmique."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La chaîne respiratoire a besoin d'une membrane pour créer un gradient de protons.",
+   "Chez la bactérie, la seule membrane est la membrane plasmique.",
+   "Réponse : la membrane plasmique (comme la membrane interne de la mitochondrie, qui en descend)."
+  ],
+  "pourquoi": {
+   "0": "Une bactérie n'a aucun organite membranaire.",
+   "1": "Le nucléoïde est une zone d'ADN, pas une membrane.",
+   "2": "Les ribosomes traduisent les ARNm ; ils n'ont pas de membrane."
+  },
+  "methode_flash": "Bactérie : la membrane plasmique fait le travail de la membrane interne mitochondriale.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dde7f962fd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0010",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "chaîne respiratoire",
+   "accepteur final",
+   "dioxygène"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans la chaîne respiratoire, quel est l'accepteur final des électrons ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le CO₂, qui est réduit en glucose.",
+   "Le NAD⁺, qui est réduit en NADH.",
+   "Le dioxygène, qui est réduit en eau.",
+   "Le pyruvate, qui est réduit en lactate."
+  ],
+  "bonne": 2,
+  "correction": [
+   "NADH et FADH₂ cèdent leurs électrons au début de la chaîne.",
+   "Les électrons passent de transporteur en transporteur.",
+   "À la fin, ils sont captés par O₂, qui devient H₂O."
+  ],
+  "pourquoi": {
+   "0": "Réduire le CO₂ en glucose, c'est la photosynthèse.",
+   "1": "Le NADH APPORTE les électrons au début de la chaîne.",
+   "3": "La réduction du pyruvate en lactate, c'est la fermentation lactique, sans chaîne respiratoire."
+  },
+  "methode_flash": "Sans O₂ pour recevoir les électrons, la chaîne s'arrête : c'est pour cela qu'on respire.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-adb8e6ce8b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0011",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "ATP synthase",
+   "gradient de protons",
+   "phosphorylation oxydative"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Qu'est-ce qui fait fonctionner l'ATP synthase de la mitochondrie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'entrée du glucose dans la matrice.",
+   "Le retour des protons H⁺ vers la matrice.",
+   "Le passage des électrons à travers elle.",
+   "La sortie du CO₂ produit dans la matrice."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La chaîne respiratoire pompe des H⁺ vers l'espace intermembranaire.",
+   "Les H⁺ reviennent vers la matrice en traversant l'ATP synthase.",
+   "Ce flux fait tourner l'enzyme, qui fabrique l'ATP."
+  ],
+  "pourquoi": {
+   "0": "Le glucose n'entre pas dans la mitochondrie.",
+   "2": "Les électrons restent dans la chaîne de transporteurs ; c'est le flux de protons qui actionne l'ATP synthase.",
+   "3": "Le CO₂ diffuse librement ; il ne fournit pas d'énergie."
+  },
+  "methode_flash": "Électrons → pompage de H⁺ → flux de H⁺ dans l'ATP synthase → ATP.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-adb8e6ce8b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0012",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "NADH",
+   "FADH₂",
+   "chaîne respiratoire"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "D'où viennent les électrons qui alimentent la chaîne respiratoire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Du NADH et du FADH₂.",
+   "De l'eau, décomposée par la lumière.",
+   "Du dioxygène respiré.",
+   "De l'ATP produit dans la matrice."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La dégradation du glucose produit des transporteurs réduits : NADH et FADH₂.",
+   "Ils déposent leurs électrons au début de la chaîne.",
+   "Réponse : NADH et FADH₂."
+  ],
+  "pourquoi": {
+   "1": "La photolyse de l'eau a lieu dans le chloroplaste, pas dans la mitochondrie.",
+   "2": "Le O₂ reçoit les électrons en fin de chaîne : il ne les fournit pas.",
+   "3": "L'ATP est le produit final, pas une source d'électrons."
+  },
+  "methode_flash": "NADH et FADH₂ = « navettes » d'électrons entre Krebs et la chaîne.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-adb8e6ce8b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0013",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "cycle de Krebs",
+   "bilan",
+   "décarboxylation"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Que produit un tour du cycle de Krebs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Beaucoup d'ATP, en consommant directement du O₂.",
+   "Du CO₂, du NADH, du FADH₂ et un peu d'ATP.",
+   "Du lactate, quand le dioxygène manque.",
+   "Du O₂, en consommant du CO₂."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Chaque tour oxyde un groupement acétyle.",
+   "Il libère 2 CO₂ et produit 3 NADH, 1 FADH₂ et 1 ATP.",
+   "L'essentiel de l'énergie part donc vers la chaîne respiratoire via NADH et FADH₂."
+  ],
+  "pourquoi": {
+   "0": "Le cycle ne consomme pas de O₂ ; il ne produit qu'un ATP par tour.",
+   "2": "Le lactate vient de la fermentation, dans le cytosol, pas du cycle de Krebs.",
+   "3": "C'est le bilan de la photosynthèse."
+  },
+  "methode_flash": "Krebs : peu d'ATP, beaucoup de NADH/FADH₂, et le CO₂ qu'on expire.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3cee57bdc8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0014",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "cycle de Krebs",
+   "CO₂",
+   "stœchiométrie"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une molécule de glucose donne 2 pyruvates, chacun transformé en un groupement acétyle (avec perte d'un CO₂), qui fait ensuite un tour de cycle de Krebs. Combien de CO₂ le cycle de Krebs libère-t-il à lui seul, pour ce glucose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "4",
+   "6",
+   "12"
+  ],
+  "bonne": 1,
+  "correction": [
+   "1 glucose → 2 pyruvates → 2 acétyles (2 CO₂ perdus avant le cycle).",
+   "Chaque acétyle fait un tour de cycle : 2 CO₂ par tour.",
+   "2 tours × 2 CO₂ = 4 CO₂ (6 au total avec les 2 précédents)."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté un seul tour : il y a 2 acétyles, donc 2 tours.",
+   "2": "6 est le total ; il inclut les 2 CO₂ libérés avant le cycle, lors de la formation des acétyles.",
+   "3": "Tu as doublé deux fois : 2 tours × 2 CO₂ = 4."
+  },
+  "methode_flash": "Compte les carbones : 6 C du glucose = 2 (avant Krebs) + 4 (Krebs).",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3cee57bdc8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0015",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "glycolyse",
+   "cycle de Krebs",
+   "cytosol"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un poison bloque une enzyme du cycle de Krebs. Quelle étape de la dégradation du glucose peut encore avoir lieu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La glycolyse, dans le cytosol.",
+   "La chaîne respiratoire, à pleine vitesse.",
+   "Toute la respiration, le cycle étant facultatif.",
+   "Aucune, la cellule meurt instantanément."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La glycolyse est la première étape, dans le cytosol, sans besoin du cycle de Krebs.",
+   "Les étapes mitochondriales sont bloquées ou ralenties.",
+   "Réponse : la glycolyse continue."
+  ],
+  "pourquoi": {
+   "1": "Sans Krebs, elle reçoit beaucoup moins de NADH et FADH₂ : elle ralentit fortement.",
+   "2": "Le cycle de Krebs est indispensable à l'oxydation complète du glucose.",
+   "3": "La glycolyse ne dépend pas du cycle de Krebs : elle continue."
+  },
+  "methode_flash": "Glycolyse = étape indépendante, partagée par la respiration et la fermentation.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3cee57bdc8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0016",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "fonctions des protéines",
+   "protéines de structure",
+   "glycogène"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelle association « protéine – rôle » est fausse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Collagène – soutien des tissus",
+   "Insuline – message hormonal",
+   "Kératine – réserve de glucose",
+   "Myosine – contraction des muscles"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Collagène (structure), insuline (hormone), myosine (mouvement) : rôles corrects.",
+   "La kératine est une protéine de structure (cheveux, ongles) ; le glucose est mis en réserve en glycogène, un glucide.",
+   "Réponse : kératine – réserve de glucose."
+  ],
+  "pourquoi": {
+   "0": "Le collagène est bien la protéine de soutien de la peau, des tendons et des os.",
+   "1": "L'insuline est une hormone protéique qui fait baisser la glycémie.",
+   "3": "La myosine, avec l'actine, fait se contracter le muscle."
+  },
+  "methode_flash": "Protéines : structure, mouvement, signal, défense, catalyse ; la réserve de glucose est un glucide (glycogène).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b95c2e448b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0017",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "protéines",
+   "hormones",
+   "gène",
+   "glycogène"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. L'insuline, une hormone, est une protéine.<br>II. L'ordre des acides aminés d'une protéine est dicté par un gène.<br>III. Le glycogène du foie est une protéine de réserve.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I seulement",
+   "II et III seulement",
+   "I et II seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : vrai, l'insuline est une petite protéine.",
+   "II : vrai, la séquence d'un gène code la suite des acides aminés.",
+   "III : faux, le glycogène est un glucide (polymère de glucose). Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "III est faux : le glycogène est un glucide.",
+   "1": "II est vrai aussi : un gène code l'ordre des acides aminés.",
+   "2": "III est faux et I est vrai."
+  },
+  "methode_flash": "Protéine = suite d'acides aminés codée par un gène ; glycogène = sucre de réserve.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b95c2e448b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0018",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "protéines",
+   "liaison peptidique",
+   "acides aminés"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une protéine est un enchaînement de :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "glucoses reliés par des liaisons osidiques",
+   "acides gras fixés sur un glycérol",
+   "nucléotides reliés par des liaisons phosphodiester",
+   "acides aminés reliés par des liaisons peptidiques"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Monomère des protéines : l'acide aminé (20 sortes).",
+   "Liaison entre deux acides aminés : liaison peptidique.",
+   "Réponse : acides aminés + liaisons peptidiques."
+  ],
+  "pourquoi": {
+   "0": "Ce sont des polysaccharides (amidon, glycogène, cellulose).",
+   "1": "Ce sont des lipides (triglycérides).",
+   "2": "Ce sont des acides nucléiques (ADN, ARN)."
+  },
+  "methode_flash": "Protéine/acide aminé/peptidique ; glucide/ose/osidique ; acide nucléique/nucléotide/phosphodiester.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b95c2e448b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0019",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "acide aminé",
+   "chaîne latérale",
+   "groupes fonctionnels"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "La molécule dessinée est l'un des acides aminés de nos protéines. Quelle partie la distingue des autres acides aminés ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 330 220' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='330' height='220' fill='#ffffff'/><text x='70' y='105' text-anchor='middle' font-size='15' fill='#222'>H₂N</text><line x1='94' y1='100' x2='132' y2='100' stroke='#222' stroke-width='1'/><text x='145' y='105' text-anchor='middle' font-size='15' fill='#222' font-weight='bold'>C</text><line x1='158' y1='100' x2='196' y2='100' stroke='#222' stroke-width='1'/><text x='218' y='105' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='222' y1='88' x2='222' y2='62' stroke='#222' stroke-width='1'/><line x1='214' y1='88' x2='214' y2='62' stroke='#222' stroke-width='1'/><text x='218' y='55' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='232' y1='100' x2='262' y2='100' stroke='#222' stroke-width='1'/><text x='285' y='105' text-anchor='middle' font-size='15' fill='#222'>OH</text><line x1='145' y1='88' x2='145' y2='62' stroke='#222' stroke-width='1'/><text x='145' y='55' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='145' y1='112' x2='145' y2='138' stroke='#222' stroke-width='1'/><text x='145' y='157' text-anchor='middle' font-size='15' fill='#222'>CH₂</text><line x1='145' y1='164' x2='145' y2='186' stroke='#222' stroke-width='1'/><text x='145' y='205' text-anchor='middle' font-size='15' fill='#222'>OH</text></svg>",
+   "alt": "Formule développée : un carbone central lié à un groupe H₂N à gauche, à un atome H au-dessus, à un groupe CH₂–OH en dessous, et à droite à un carbone qui porte un O par double liaison et un groupe OH."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le groupe H₂N",
+   "Le groupe COOH",
+   "Le groupe CH₂–OH",
+   "L'atome H du carbone central"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Tous les acides aminés ont un carbone central qui porte H₂N–, –COOH et un H.",
+   "Seule la chaîne latérale change d'un acide aminé à l'autre : ici –CH₂OH.",
+   "Réponse : le groupe CH₂–OH (c'est la sérine)."
+  ],
+  "pourquoi": {
+   "0": "Le groupe amine est commun à tous les acides aminés.",
+   "1": "Le groupe acide carboxylique est commun à tous les acides aminés.",
+   "3": "Ce H se retrouve sur le carbone central de tous les acides aminés."
+  },
+  "methode_flash": "Acide aminé = tronc commun (NH₂, COOH, H) + chaîne latérale qui fait son identité.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-64f7cd342a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0020",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "liaison peptidique",
+   "dipeptide"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La molécule dessinée est formée de deux unités. Quel nom porte la liaison repérée par la flèche ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 330 215' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='330' height='215' fill='#ffffff'/><text x='34' y='115' text-anchor='middle' font-size='15' fill='#222'>H₂N</text><line x1='56' y1='110' x2='74' y2='110' stroke='#222' stroke-width='1'/><text x='84' y='115' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='84' y1='98' x2='84' y2='80' stroke='#222' stroke-width='1'/><text x='84' y='74' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='84' y1='122' x2='84' y2='140' stroke='#222' stroke-width='1'/><text x='84' y='158' text-anchor='middle' font-size='15' fill='#222'>CH₃</text><line x1='94' y1='110' x2='114' y2='110' stroke='#222' stroke-width='1'/><text x='124' y='115' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='120' y1='98' x2='120' y2='80' stroke='#222' stroke-width='1'/><line x1='128' y1='98' x2='128' y2='80' stroke='#222' stroke-width='1'/><text x='124' y='74' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='134' y1='110' x2='160' y2='110' stroke='#B4551F' stroke-width='3'/><text x='172' y='115' text-anchor='middle' font-size='15' fill='#222'>N</text><line x1='172' y1='122' x2='172' y2='140' stroke='#222' stroke-width='1'/><text x='172' y='158' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='182' y1='110' x2='202' y2='110' stroke='#222' stroke-width='1'/><text x='212' y='115' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='212' y1='98' x2='212' y2='80' stroke='#222' stroke-width='1'/><text x='212' y='74' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='212' y1='122' x2='212' y2='140' stroke='#222' stroke-width='1'/><text x='212' y='158' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='222' y1='110' x2='242' y2='110' stroke='#222' stroke-width='1'/><text x='252' y='115' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='248' y1='98' x2='248' y2='80' stroke='#222' stroke-width='1'/><line x1='256' y1='98' x2='256' y2='80' stroke='#222' stroke-width='1'/><text x='252' y='74' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='262' y1='110' x2='282' y2='110' stroke='#222' stroke-width='1'/><text x='300' y='115' text-anchor='middle' font-size='15' fill='#222'>OH</text><line x1='147' y1='190' x2='147' y2='122' stroke='#B4551F' stroke-width='2'/><polygon points='141,128 153,128 147,116' fill='#B4551F'/><text x='147' y='206' text-anchor='middle' font-size='12' fill='#B4551F'>liaison repérée</text></svg>",
+   "alt": "Molécule formée de deux unités reliées : à gauche H₂N–CH(CH₃)–C(=O)–, à droite –NH–CH₂–C(=O)–OH. Une flèche montre la liaison entre le carbone qui porte le O double (à gauche) et l'atome N (à droite)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Une liaison ester",
+   "Une liaison peptidique",
+   "Une liaison hydrogène",
+   "Une liaison osidique"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les deux unités sont des acides aminés (alanine, glycine).",
+   "La flèche montre le lien entre le C=O du premier et le N–H du second.",
+   "Ce lien –CO–NH– est la liaison peptidique."
+  ],
+  "pourquoi": {
+   "0": "Une liaison ester relie un C(=O) à un O, pas à un N.",
+   "2": "C'est une liaison faible entre molécules, pas un lien covalent C–N.",
+   "3": "Elle unit deux oses par un pont –O–, pas un C(=O)–N."
+  },
+  "methode_flash": "–CO–NH– = peptidique ; –CO–O– = ester ; C–O–C entre oses = osidique.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-64f7cd342a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0021",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "liaison peptidique",
+   "condensation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Combien de molécules d'eau sont libérées quand 10 acides aminés s'unissent en une seule chaîne ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9",
+   "10",
+   "11",
+   "20"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chaque liaison peptidique se forme en libérant une molécule d'eau.",
+   "Une chaîne de 10 acides aminés compte 10 − 1 = 9 liaisons.",
+   "Réponse : 9 molécules d'eau."
+  ],
+  "pourquoi": {
+   "1": "Il y a une liaison de moins que d'acides aminés.",
+   "2": "Une chaîne de n maillons a n − 1 liaisons, pas n + 1.",
+   "3": "Chaque liaison libère une seule molécule d'eau."
+  },
+  "methode_flash": "n monomères → n − 1 liaisons → n − 1 H₂O.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-64f7cd342a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0022",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "respiration cellulaire",
+   "dioxygène",
+   "fermentation"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une seule de ces affirmations sur la respiration aérobie d'une levure est fausse. Laquelle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle se poursuit normalement quand le dioxygène vient à manquer.",
+   "Elle rejette du CO₂ et de l'eau.",
+   "Une partie de ses étapes a lieu dans les mitochondries.",
+   "Elle rapporte bien plus d'ATP par glucose que la fermentation."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La respiration aérobie a besoin de O₂, accepteur final des électrons.",
+   "Sans O₂, la chaîne respiratoire s'arrête et la levure passe à la fermentation.",
+   "Fausse : « elle se poursuit quand le dioxygène manque »."
+  ],
+  "pourquoi": {
+   "1": "Vrai : le carbone du glucose sort en CO₂ et le O₂ devient H₂O.",
+   "2": "Vrai : le cycle de Krebs et la chaîne respiratoire sont dans les mitochondries.",
+   "3": "Vrai : au maximum une trentaine d'ATP par glucose, contre 2 par fermentation."
+  },
+  "methode_flash": "Pas de O₂, pas de chaîne respiratoire : la levure fermente.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a6b8576d5a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b2-0023",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "respiration cellulaire",
+   "équation-bilan"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quelle équation résume la respiration cellulaire aérobie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂",
+   "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
+   "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O",
+   "C₆H₁₂O₆ + 3 O₂ → 6 CO₂ + 6 H₂O"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Réactifs : glucose et dioxygène ; produits : CO₂ et eau.",
+   "Équilibrage : 6 C → 6 CO₂ ; 12 H → 6 H₂O ; O : 6 + 12 = 18 = 12 + 6.",
+   "Réponse : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O."
+  ],
+  "pourquoi": {
+   "0": "C'est la fermentation alcoolique, sans O₂.",
+   "1": "C'est le bilan de la photosynthèse.",
+   "3": "Équation non équilibrée : il faut 6 O₂ (compte les atomes d'oxygène)."
+  },
+  "methode_flash": "Respiration et photosynthèse : mêmes molécules, sens inverse.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a6b8576d5a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0024",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "respiration cellulaire",
+   "stœchiométrie",
+   "CO₂"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une culture de cellules oxyde complètement 180 mg de glucose (M = 180 g/mol). Quelle masse de CO₂ (M = 44 g/mol) est rejetée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "44 mg",
+   "180 mg",
+   "264 mg",
+   "528 mg"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(glucose) = 180 mg ÷ 180 g/mol = 1 mmol.",
+   "1 glucose → 6 CO₂ : n(CO₂) = 6 mmol.",
+   "m = 6 mmol × 44 g/mol = 264 mg."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié que 1 glucose donne 6 CO₂.",
+   "1": "La masse ne se conserve pas molécule à molécule : passe par les moles.",
+   "3": "Tu as compté 12 CO₂ par glucose ; il y en a 6."
+  },
+  "methode_flash": "Passe toujours par les moles : masse → moles → rapport de l'équation → masse.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a6b8576d5a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0025",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "cellulose",
+   "polysaccharide",
+   "paroi"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Une seule de ces affirmations sur la cellulose est fausse. Laquelle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C'est un polymère de glucose.",
+   "Elle forme l'essentiel de la paroi des cellules végétales.",
+   "L'humain ne peut pas la digérer, faute d'enzyme adaptée.",
+   "Comme l'amidon, elle sert de réserve d'énergie à la plante."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La cellulose est un polymère de glucose, comme l'amidon.",
+   "Mais son rôle est de structure : elle rigidifie la paroi ; la réserve, c'est l'amidon.",
+   "Fausse : « elle sert de réserve d'énergie »."
+  ],
+  "pourquoi": {
+   "0": "Cette affirmation est vraie : la cellulose est une longue chaîne de glucoses.",
+   "1": "Cette affirmation est vraie : avec la pectine, elle forme la paroi.",
+   "2": "Cette affirmation est vraie : ce sont les « fibres » de l'alimentation."
+  },
+  "methode_flash": "Cellulose, amidon, glycogène : trois polymères du glucose, trois rôles différents.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-32f3897c0d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0026",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "amidon",
+   "réserve glucidique",
+   "végétaux"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Sous quelle forme les végétaux mettent-ils le glucose en réserve ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La cellulose",
+   "L'amidon",
+   "La chitine",
+   "Le glycogène"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les plantes stockent le glucose sous forme d'amidon (tubercules, graines, chloroplastes).",
+   "Les animaux le stockent sous forme de glycogène.",
+   "Réponse : l'amidon."
+  ],
+  "pourquoi": {
+   "0": "Polymère de glucose de structure (paroi), pas de réserve.",
+   "2": "Polymère de structure de la carapace des insectes et de la paroi des champignons.",
+   "3": "C'est la réserve de glucose des animaux et des champignons."
+  },
+  "methode_flash": "Amidon = réserve végétale ; glycogène = réserve animale ; cellulose = structure.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-32f3897c0d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0027",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "autotrophie",
+   "photosynthèse",
+   "respiration des plantes"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes sur une plante verte.<br>I. Elle fabrique son amidon à partir du glucose issu de la photosynthèse.<br>II. La nuit, ses feuilles rejettent du CO₂.<br>III. Les cellules de ses racines, dans le sol obscur, font la photosynthèse.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I seulement",
+   "I, II et III",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai, l'amidon est un polymère du glucose produit dans les chloroplastes.",
+   "II : vrai, la nuit seule la respiration fonctionne : du CO₂ est rejeté.",
+   "III : faux, sans lumière, pas de photosynthèse. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "1": "II est vrai aussi : la nuit, les feuilles respirent sans faire de photosynthèse.",
+   "2": "III est faux : les racines, à l'obscurité, ne font pas de photosynthèse.",
+   "3": "III est faux et I est vrai."
+  },
+  "methode_flash": "Photosynthèse : seulement à la lumière, dans les cellules à chloroplastes ; respiration : partout, tout le temps.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-32f3897c0d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0028",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "phospholipide",
+   "amphiphile",
+   "bicouche"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Comment des molécules comme celle dessinée s'organisent-elles spontanément dans l'eau ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 440' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='440' fill='#ffffff'/><text x='34' y='61' text-anchor='middle' font-size='15' fill='#222'>H₃N⁺</text><line x1='58' y1='56' x2='76' y2='56' stroke='#222' stroke-width='1'/><text x='94' y='61' text-anchor='middle' font-size='15' fill='#222'>CH₂</text><line x1='112' y1='56' x2='128' y2='56' stroke='#222' stroke-width='1'/><text x='146' y='61' text-anchor='middle' font-size='15' fill='#222'>CH₂</text><line x1='164' y1='56' x2='180' y2='56' stroke='#222' stroke-width='1'/><text x='190' y='61' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='200' y1='56' x2='216' y2='56' stroke='#222' stroke-width='1'/><text x='228' y='61' text-anchor='middle' font-size='16' fill='#222' font-weight='bold'>P</text><line x1='224' y1='44' x2='224' y2='28' stroke='#222' stroke-width='1'/><line x1='232' y1='44' x2='232' y2='28' stroke='#222' stroke-width='1'/><text x='228' y='23' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='240' y1='56' x2='258' y2='56' stroke='#222' stroke-width='1'/><text x='274' y='61' text-anchor='middle' font-size='15' fill='#222'>O⁻</text><line x1='228' y1='68' x2='228' y2='86' stroke='#222' stroke-width='1'/><text x='228' y='104' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='228' y1='110' x2='228' y2='126' stroke='#222' stroke-width='1'/><text x='228' y='149' text-anchor='middle' font-size='15' fill='#222'>CH₂</text><line x1='210' y1='144' x2='192' y2='144' stroke='#222' stroke-width='1'/><text x='176' y='149' text-anchor='middle' font-size='15' fill='#222'>CH</text><line x1='160' y1='144' x2='142' y2='144' stroke='#222' stroke-width='1'/><text x='124' y='149' text-anchor='middle' font-size='15' fill='#222'>CH₂</text><line x1='176' y1='156' x2='176' y2='172' stroke='#222' stroke-width='1'/><text x='176' y='190' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='176' y1='196' x2='176' y2='212' stroke='#222' stroke-width='1'/><text x='176' y='230' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='186' y1='222' x2='202' y2='222' stroke='#222' stroke-width='1'/><line x1='186' y1='228' x2='202' y2='228' stroke='#222' stroke-width='1'/><text x='212' y='230' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='124' y1='156' x2='124' y2='172' stroke='#222' stroke-width='1'/><text x='124' y='190' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='124' y1='196' x2='124' y2='212' stroke='#222' stroke-width='1'/><text x='124' y='230' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='114' y1='222' x2='98' y2='222' stroke='#222' stroke-width='1'/><line x1='114' y1='228' x2='98' y2='228' stroke='#222' stroke-width='1'/><text x='88' y='230' text-anchor='middle' font-size='15' fill='#222'>O</text><polyline points='124,238 130,250 118,262 130,274 118,286 130,298 118,310 130,322 118,334 130,346 118,358 130,370 118,382 130,394 118,406 130,418' fill='none' stroke='#444' stroke-width='2'/><polyline points='176,238 182,250 170,262 182,274 170,286 182,298 170,310 182,322 179,334 200,346 197,358 218,370 215,382 236,394 233,406 254,418' fill='none' stroke='#444' stroke-width='2'/><text x='300' y='294' text-anchor='middle' font-size='12' fill='#555'>longues chaînes</text><text x='300' y='310' text-anchor='middle' font-size='12' fill='#555'>carbonées</text><text x='300' y='326' text-anchor='middle' font-size='12' fill='#555'>(≈ 16 à 18 C)</text></svg>",
+   "alt": "Formule d'une molécule : en haut, un groupe H₃N⁺–CH₂–CH₂–O– relié à un atome de phosphore qui porte un O par double liaison et un O⁻ ; ce phosphore est lié par un O à un enchaînement CH₂–CH–CH₂ ; deux de ces carbones portent chacun un O lié à un C=O, prolongé par une longue chaîne carbonée en zigzag (l'une droite, l'autre coudée)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Elles se dissolvent complètement, comme du sel.",
+   "En bicouche, chaînes carbonées vers l'eau, têtes chargées au centre.",
+   "En bicouche, têtes chargées vers l'eau, chaînes carbonées au centre.",
+   "Elles tombent au fond sans interagir avec l'eau."
+  ],
+  "bonne": 2,
+  "correction": [
+   "La molécule a une tête chargée (phosphate, groupe azoté) hydrophile.",
+   "Elle a deux longues chaînes d'acides gras hydrophobes : elle est amphiphile.",
+   "Dans l'eau, elle forme une bicouche : têtes dehors, queues dedans."
+  ],
+  "pourquoi": {
+   "0": "Les longues chaînes carbonées sont hydrophobes : la molécule ne se dissout pas comme un sel.",
+   "1": "Orientation inversée : les chaînes fuient l'eau, les têtes chargées la recherchent.",
+   "3": "La tête chargée interagit fortement avec l'eau."
+  },
+  "methode_flash": "Phospholipide = tête qui aime l'eau + 2 queues qui la fuient → bicouche des membranes.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9b12aeb40c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0029",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "phospholipide",
+   "triglycéride",
+   "glycérol"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Qu'est-ce qui distingue un phospholipide d'un triglycéride ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est fait d'acides aminés et non d'acides gras.",
+   "Il ne contient pas de glycérol.",
+   "Il contient trois groupements phosphate.",
+   "Un acide gras y est remplacé par un groupe phosphaté."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Triglycéride : glycérol + 3 acides gras (molécule entièrement hydrophobe).",
+   "Phospholipide : glycérol + 2 acides gras + 1 groupement phosphaté (tête polaire).",
+   "Réponse : un acide gras remplacé par un phosphate."
+  ],
+  "pourquoi": {
+   "0": "Les lipides ne contiennent pas d'acides aminés.",
+   "1": "Les deux sont construits sur un glycérol.",
+   "2": "Il n'en contient qu'un."
+  },
+  "methode_flash": "Triglycéride = réserve d'énergie ; phospholipide = brique des membranes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9b12aeb40c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0030",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "acide gras insaturé",
+   "fluidité membranaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une double liaison C=C dans la chaîne d'un acide gras de phospholipide :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "crée un coude et rend la membrane plus fluide",
+   "transforme l'acide gras en glucide",
+   "rend la chaîne hydrophile",
+   "rigidifie la membrane en serrant les chaînes"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une double liaison cis plie la chaîne (acide gras insaturé).",
+   "Les chaînes coudées s'empilent moins bien les unes contre les autres.",
+   "La membrane est plus fluide."
+  ],
+  "pourquoi": {
+   "1": "Une double liaison ne change pas la famille de la molécule.",
+   "2": "La chaîne reste faite de C et de H : elle reste hydrophobe.",
+   "3": "C'est l'inverse : le coude empêche les chaînes de se serrer."
+  },
+  "methode_flash": "Insaturé = coudé = fluide (huile) ; saturé = droit = rigide (beurre).",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9b12aeb40c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0031",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "fixation du diazote",
+   "procaryotes",
+   "métabolisme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel organisme peut utiliser directement le diazote N₂ de l'air comme source d'azote ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le blé, une plante à fleurs.",
+   "La cyanobactérie <i>Anabaena</i>.",
+   "La levure de boulanger, un champignon.",
+   "Une algue verte unicellulaire."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Fixer le N₂ demande une enzyme, la nitrogénase.",
+   "Seuls certains procaryotes la fabriquent (bactéries, cyanobactéries), parfois logés dans une plante.",
+   "Réponse : la cyanobactérie fixatrice."
+  ],
+  "pourquoi": {
+   "0": "Les plantes ne fixent pas le N₂ elles-mêmes : elles absorbent nitrates et ammonium.",
+   "2": "La levure, un champignon, n'a pas de nitrogénase : elle absorbe de l'azote déjà combiné.",
+   "3": "Une algue verte fait la photosynthèse mais ne fixe pas le N₂ : elle absorbe nitrates et ammonium."
+  },
+  "methode_flash": "Ni les plantes ni les animaux ne savent utiliser le N₂ de l'air.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-543677aa2d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b2-0032",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "glycolyse",
+   "métabolisme universel"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle voie métabolique trouve-t-on chez pratiquement tous les êtres vivants cellulaires ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La photosynthèse",
+   "La fixation du diazote",
+   "La glycolyse",
+   "La fermentation alcoolique"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La glycolyse (glucose → pyruvate) se fait dans le cytoplasme de presque toutes les cellules.",
+   "Elle sert à la fois à la respiration et à la fermentation.",
+   "Réponse : la glycolyse."
+  ],
+  "pourquoi": {
+   "0": "Seuls les organismes chlorophylliens (plantes, algues, certaines bactéries) la réalisent.",
+   "1": "Elle est réservée à certains procaryotes.",
+   "3": "Elle est surtout propre aux levures et à quelques bactéries."
+  },
+  "methode_flash": "Glycolyse = tronc commun très ancien du métabolisme.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-543677aa2d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0033",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "fixation du diazote",
+   "symbiose",
+   "légumineuses"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le trèfle et les pois poussent bien dans des sols pauvres en azote. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Leurs chloroplastes fixent le diazote.",
+   "Leurs feuilles absorbent le diazote et l'utilisent tel quel.",
+   "Ces plantes n'ont pas besoin d'azote pour leurs protéines.",
+   "Des bactéries logées dans leurs racines fixent le diazote de l'air."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les protéines et les acides nucléiques contiennent de l'azote.",
+   "Les légumineuses hébergent des bactéries dans des nodosités de leurs racines.",
+   "Ces bactéries fixent N₂ et fournissent de l'azote utilisable à la plante."
+  ],
+  "pourquoi": {
+   "0": "Aucun chloroplaste ne fixe N₂ : c'est le travail de bactéries.",
+   "1": "Les plantes ne savent pas utiliser N₂ directement.",
+   "2": "Toute protéine contient de l'azote (groupes amine)."
+  },
+  "methode_flash": "Légumineuses + bactéries des nodosités = symbiose fixatrice d'azote.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-543677aa2d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0034",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "oses",
+   "formule brute",
+   "glucose"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "La molécule dessinée est un ose. Quelle est sa formule brute ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 262' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='340' height='262' fill='#ffffff'/><text x='170' y='45' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='178' y1='34' x2='196' y2='22' stroke='#222' stroke-width='1'/><line x1='182' y1='38' x2='200' y2='26' stroke='#222' stroke-width='1'/><text x='210' y='22' text-anchor='middle' font-size='15' fill='#222'>O</text><line x1='160' y1='40' x2='140' y2='40' stroke='#222' stroke-width='1'/><text x='130' y='45' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='170' y1='47' x2='170' y2='68' stroke='#222' stroke-width='1'/><text x='170' y='85' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='160' y1='80' x2='140' y2='80' stroke='#222' stroke-width='1'/><text x='130' y='85' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='180' y1='80' x2='200' y2='80' stroke='#222' stroke-width='1'/><text x='216' y='85' text-anchor='middle' font-size='15' fill='#222'>OH</text><line x1='170' y1='87' x2='170' y2='108' stroke='#222' stroke-width='1'/><text x='170' y='125' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='160' y1='120' x2='140' y2='120' stroke='#222' stroke-width='1'/><text x='124' y='125' text-anchor='middle' font-size='15' fill='#222'>HO</text><line x1='180' y1='120' x2='200' y2='120' stroke='#222' stroke-width='1'/><text x='210' y='125' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='170' y1='127' x2='170' y2='148' stroke='#222' stroke-width='1'/><text x='170' y='165' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='160' y1='160' x2='140' y2='160' stroke='#222' stroke-width='1'/><text x='130' y='165' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='180' y1='160' x2='200' y2='160' stroke='#222' stroke-width='1'/><text x='216' y='165' text-anchor='middle' font-size='15' fill='#222'>OH</text><line x1='170' y1='167' x2='170' y2='188' stroke='#222' stroke-width='1'/><text x='170' y='205' text-anchor='middle' font-size='15' fill='#222'>C</text><line x1='160' y1='200' x2='140' y2='200' stroke='#222' stroke-width='1'/><text x='130' y='205' text-anchor='middle' font-size='15' fill='#222'>H</text><line x1='180' y1='200' x2='200' y2='200' stroke='#222' stroke-width='1'/><text x='216' y='205' text-anchor='middle' font-size='15' fill='#222'>OH</text><line x1='170' y1='207' x2='170' y2='228' stroke='#222' stroke-width='1'/><text x='176' y='245' text-anchor='middle' font-size='15' fill='#222'>CH₂OH</text></svg>",
+   "alt": "Formule développée d'une chaîne de six carbones écrite verticalement : en haut un carbone portant un O par double liaison et un H, puis quatre carbones portant chacun un H et un OH (le OH à gauche pour le deuxième de ces carbones, à droite pour les autres), et en bas un groupe CH₂OH."
+  },
+  "texte_long": null,
+  "propositions": [
+   "C₆H₁₂O₆",
+   "C₆H₁₀O₅",
+   "C₅H₁₀O₅",
+   "C₆H₁₄O₆"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Carbones : 1 (en haut, C=O et H) + 4 (H et OH) + 1 (CH₂OH) = 6.",
+   "Hydrogènes : 1 + 4 × 2 + 3 = 12 ; oxygènes : 1 + 4 + 1 = 6.",
+   "Réponse : C₆H₁₂O₆ (le glucose, sous forme linéaire)."
+  ],
+  "pourquoi": {
+   "1": "C₆H₁₀O₅ est le motif du glucose dans un polymère, après perte d'une molécule d'eau.",
+   "2": "Tu as compté 5 carbones : n'oublie pas le CH₂OH du bas.",
+   "3": "Tu as compté 2 H de trop : le carbone du haut ne porte qu'un H."
+  },
+  "methode_flash": "Hexose : (CH₂O)₆ = C₆H₁₂O₆.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-55c3818275"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0035",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "saccharose",
+   "disaccharide"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le saccharose (le sucre de table) est formé de :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un glucose et un galactose",
+   "un glucose et un fructose",
+   "un glycérol et trois acides gras",
+   "deux glucoses"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le saccharose est un disaccharide.",
+   "Il unit un glucose et un fructose par une liaison osidique.",
+   "Réponse : glucose + fructose."
+  ],
+  "pourquoi": {
+   "0": "Cette association forme le lactose, le sucre du lait.",
+   "2": "C'est un triglycéride, un lipide.",
+   "3": "Deux glucoses forment le maltose."
+  },
+  "methode_flash": "Saccharose = glu + fru ; maltose = glu + glu ; lactose = glu + gal.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-55c3818275"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0036",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "condensation",
+   "disaccharide",
+   "formule brute"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Le maltose se forme par l'union de deux glucoses C₆H₁₂O₆. Quelle est sa formule brute ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C₆H₁₂O₆",
+   "C₁₂H₂₀O₁₀",
+   "C₁₂H₂₄O₁₂",
+   "C₁₂H₂₂O₁₁"
+  ],
+  "bonne": 3,
+  "correction": [
+   "2 glucoses : C₁₂H₂₄O₁₂.",
+   "La liaison osidique libère une molécule d'eau H₂O.",
+   "C₁₂H₂₄O₁₂ − H₂O = C₁₂H₂₂O₁₁."
+  ],
+  "pourquoi": {
+   "0": "C'est la formule d'un seul glucose.",
+   "1": "Tu as retiré deux molécules d'eau ; une seule liaison = une seule eau.",
+   "2": "Tu as additionné les deux glucoses sans retirer l'eau libérée par la liaison."
+  },
+  "methode_flash": "Condensation : on additionne les monomères et on retire une eau par liaison.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-55c3818275"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0037",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "autotrophie",
+   "hétérotrophie",
+   "assimilation du carbone"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un fragment de feuille fortement éclairé et un fragment de muscle sont placés chacun dans un flacon fermé. Comment évolue la quantité de CO₂ dans chaque flacon ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle augmente dans les deux flacons.",
+   "Elle diminue dans les deux flacons.",
+   "Elle diminue avec la feuille et augmente avec le muscle.",
+   "Elle augmente avec la feuille et diminue avec le muscle."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le muscle ne fait que respirer : il rejette du CO₂.",
+   "La feuille respire aussi, mais en forte lumière sa photosynthèse fixe plus de CO₂ qu'elle n'en rejette.",
+   "Réponse : le CO₂ diminue avec la feuille et augmente avec le muscle."
+  ],
+  "pourquoi": {
+   "0": "Tu oublies que la feuille éclairée fixe le CO₂ par photosynthèse.",
+   "1": "Le muscle ne fixe pas le CO₂ : il ne fait que respirer.",
+   "3": "Tu as inversé les rôles : c'est la feuille qui fixe le CO₂."
+  },
+  "methode_flash": "Différence clé animal/plante : la source du carbone (CO₂ ou matière organique).",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0b9e9d69d7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0038",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "autotrophie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un organisme autotrophe :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "vit sans aucune source d'énergie extérieure",
+   "produit sa matière organique à partir de minéraux",
+   "n'a jamais besoin de respirer pour vivre",
+   "se nourrit de la matière organique d'autres êtres"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Autotrophe : « qui se nourrit lui-même ».",
+   "Il produit ses molécules organiques à partir de CO₂, d'eau et d'ions minéraux.",
+   "Réponse : matière organique à partir de matière minérale."
+  ],
+  "pourquoi": {
+   "0": "Il utilise une source d'énergie, la lumière pour les plantes.",
+   "2": "Les autotrophes respirent aussi.",
+   "3": "C'est la définition d'un hétérotrophe."
+  },
+  "methode_flash": "Autotrophe = producteur ; hétérotrophe = consommateur de matière organique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0b9e9d69d7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0039",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "respiration des plantes",
+   "échanges gazeux",
+   "nuit"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Pendant la nuit, une feuille :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "respire : elle absorbe du O₂ et rejette du CO₂",
+   "ne fait plus aucun échange gazeux",
+   "continue la photosynthèse grâce à l'énergie stockée",
+   "rejette du O₂ et absorbe du CO₂"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La nuit, plus de photosynthèse.",
+   "La respiration, elle, continue jour et nuit.",
+   "Bilan nocturne : O₂ absorbé, CO₂ rejeté."
+  ],
+  "pourquoi": {
+   "1": "La respiration continue, donc les échanges aussi.",
+   "2": "La photosynthèse a besoin de lumière.",
+   "3": "Ce sont les échanges de la photosynthèse, qui s'arrête la nuit."
+  },
+  "methode_flash": "La plante respire toujours ; elle fait la photosynthèse seulement à la lumière.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0b9e9d69d7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0040",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "enzymes",
+   "concentration en substrat",
+   "saturation"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique montre la vitesse d'une réaction enzymatique selon la concentration en substrat, la quantité d'enzyme restant fixe. Pourquoi la vitesse finit-elle par plafonner ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='350' height='230' fill='#ffffff'/><line x1='56' y1='186' x2='330' y2='186' stroke='#222' stroke-width='1.5'/><line x1='56' y1='16' x2='56' y2='186' stroke='#222' stroke-width='1.5'/><text x='193.0' y='220' text-anchor='middle' font-size='13' fill='#222'>concentration en substrat</text><text x='14' y='101.0' text-anchor='middle' font-size='13' fill='#222' transform='rotate(-90 14 101.0)'>vitesse de réaction</text><polyline points='56.0,186.0 58.7,172.9 61.5,161.7 64.2,152.0 67.0,143.5 69.7,136.0 72.4,129.3 75.2,123.4 77.9,118.0 80.7,113.1 83.4,108.7 86.1,104.7 88.9,101.0 91.6,97.6 94.4,94.5 97.1,91.6 99.8,88.9 102.6,86.3 105.3,84.0 108.1,81.8 110.8,79.8 113.5,77.8 116.3,76.0 119.0,74.3 121.8,72.7 124.5,71.1 127.2,69.7 130.0,68.3 132.7,67.0 135.5,65.8 138.2,64.6 140.9,63.4 143.7,62.4 146.4,61.3 149.2,60.3 151.9,59.4 154.6,58.5 157.4,57.6 160.1,56.8 162.9,56.0 165.6,55.2 168.3,54.5 171.1,53.8 173.8,53.1 176.6,52.4 179.3,51.8 182.0,51.2 184.8,50.6 187.5,50.0 190.3,49.4 193.0,48.9 195.7,48.4 198.5,47.9 201.2,47.4 204.0,46.9 206.7,46.4 209.4,46.0 212.2,45.6 214.9,45.1 217.7,44.7 220.4,44.3 223.1,43.9 225.9,43.6 228.6,43.2 231.4,42.8 234.1,42.5 236.8,42.2 239.6,41.8 242.3,41.5 245.1,41.2 247.8,40.9 250.5,40.6 253.3,40.3 256.0,40.0 258.8,39.7 261.5,39.4 264.2,39.2 267.0,38.9 269.7,38.7 272.5,38.4 275.2,38.2 277.9,37.9 280.7,37.7 283.4,37.5 286.2,37.2 288.9,37.0 291.6,36.8 294.4,36.6 297.1,36.4 299.9,36.2 302.6,36.0 305.3,35.8 308.1,35.6 310.8,35.4 313.6,35.2 316.3,35.1 319.0,34.9 321.8,34.7 324.5,34.5 327.3,34.4 330.0,34.2' fill='none' stroke='#1E8A5A' stroke-width='2.5'/><line x1='56' y1='34.2' x2='330' y2='34.2' stroke='#999' stroke-dasharray='5 4'/></svg>",
+   "alt": "Courbe de la vitesse d'une réaction enzymatique en fonction de la concentration en substrat : la vitesse part de zéro, monte d'abord vite et presque en ligne droite, puis s'infléchit et se rapproche d'un plafond horizontal (pointillé) sans jamais redescendre."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le substrat en excès dénature l'enzyme.",
+   "Le substrat est épuisé dès le début.",
+   "Tous les sites actifs sont occupés en permanence.",
+   "Le produit formé détruit peu à peu l'enzyme."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Plus il y a de substrat, plus les sites actifs sont souvent occupés : la vitesse augmente.",
+   "Quand tous les sites actifs sont occupés, ajouter du substrat ne change plus rien : l'enzyme est saturée.",
+   "Réponse : saturation des sites actifs."
+  ],
+  "pourquoi": {
+   "0": "La vitesse ne redescend pas : l'enzyme n'est pas dénaturée, elle travaille à plein régime.",
+   "1": "Au contraire, le plateau apparaît quand le substrat est abondant.",
+   "3": "Si l'enzyme était détruite, la vitesse baisserait au lieu de rester au plafond."
+  },
+  "methode_flash": "Plateau = enzyme saturée : tous ses sites actifs sont occupés.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0aad8e4639"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0041",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "enzymes",
+   "température",
+   "dénaturation"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique montre l'activité d'une enzyme en fonction de la température. Pourquoi la vitesse s'effondre-t-elle au-delà de 40 °C ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='350' height='230' fill='#ffffff'/><line x1='56' y1='186.0' x2='330' y2='186.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='190.0' text-anchor='end' font-size='12' fill='#333'>0</text><line x1='56' y1='143.5' x2='330' y2='143.5' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='147.5' text-anchor='end' font-size='12' fill='#333'>25</text><line x1='56' y1='101.0' x2='330' y2='101.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='105.0' text-anchor='end' font-size='12' fill='#333'>50</text><line x1='56' y1='58.5' x2='330' y2='58.5' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='62.5' text-anchor='end' font-size='12' fill='#333'>75</text><line x1='56' y1='16.0' x2='330' y2='16.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='20.0' text-anchor='end' font-size='12' fill='#333'>100</text><line x1='56.0' y1='16' x2='56.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='56.0' y='202' text-anchor='middle' font-size='12' fill='#333'>0</text><line x1='101.7' y1='16' x2='101.7' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='101.7' y='202' text-anchor='middle' font-size='12' fill='#333'>10</text><line x1='147.3' y1='16' x2='147.3' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='147.3' y='202' text-anchor='middle' font-size='12' fill='#333'>20</text><line x1='193.0' y1='16' x2='193.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='193.0' y='202' text-anchor='middle' font-size='12' fill='#333'>30</text><line x1='238.7' y1='16' x2='238.7' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='238.7' y='202' text-anchor='middle' font-size='12' fill='#333'>40</text><line x1='284.3' y1='16' x2='284.3' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='284.3' y='202' text-anchor='middle' font-size='12' fill='#333'>50</text><line x1='330.0' y1='16' x2='330.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='330.0' y='202' text-anchor='middle' font-size='12' fill='#333'>60</text><line x1='56' y1='186' x2='330' y2='186' stroke='#222' stroke-width='1.5'/><line x1='56' y1='16' x2='56' y2='186' stroke='#222' stroke-width='1.5'/><text x='193.0' y='220' text-anchor='middle' font-size='13' fill='#222'>température (°C)</text><text x='14' y='101.0' text-anchor='middle' font-size='13' fill='#222' transform='rotate(-90 14 101.0)'>vitesse (% du max.)</text><polyline points='56.0,175.4 58.3,175.0 60.6,174.6 62.9,174.2 65.1,173.8 67.4,173.4 69.7,172.9 72.0,172.5 74.3,172.0 76.5,171.5 78.8,171.0 81.1,170.4 83.4,169.9 85.7,169.3 88.0,168.7 90.2,168.1 92.5,167.5 94.8,166.8 97.1,166.2 99.4,165.5 101.7,164.8 104.0,164.0 106.2,163.2 108.5,162.4 110.8,161.6 113.1,160.7 115.4,159.8 117.7,158.9 119.9,158.0 122.2,157.0 124.5,155.9 126.8,154.9 129.1,153.8 131.3,152.7 133.6,151.5 135.9,150.3 138.2,149.0 140.5,147.7 142.8,146.3 145.1,144.9 147.3,143.5 149.6,142.0 151.9,140.4 154.2,138.8 156.5,137.2 158.8,135.5 161.0,133.7 163.3,131.8 165.6,129.9 167.9,127.9 170.2,125.9 172.4,123.8 174.7,121.6 177.0,119.3 179.3,117.0 181.6,114.5 183.9,112.0 186.2,109.4 188.4,106.7 190.7,103.9 193.0,101.0 195.3,98.0 197.6,94.9 199.8,91.7 202.1,88.4 204.4,84.9 206.7,81.4 209.0,77.7 211.3,73.8 213.6,69.9 215.8,65.8 218.1,61.6 220.4,57.2 222.7,52.6 225.0,47.9 227.2,43.0 229.5,38.0 231.8,32.8 234.1,27.4 236.4,21.8 238.7,16.0 240.9,16.3 243.2,17.2 245.5,18.7 247.8,20.7 250.1,23.4 252.4,26.6 254.7,30.5 256.9,34.9 259.2,39.9 261.5,45.5 263.8,51.7 266.1,58.5 268.4,65.9 270.6,73.8 272.9,82.4 275.2,91.6 277.5,101.3 279.8,111.6 282.1,122.5 284.3,134.1 286.6,146.2 288.9,158.8 291.2,172.1 293.5,186.0 295.8,186.0 298.0,186.0 300.3,186.0 302.6,186.0 304.9,186.0 307.2,186.0 309.4,186.0 311.7,186.0 314.0,186.0 316.3,186.0 318.6,186.0 320.9,186.0 323.1,186.0 325.4,186.0 327.7,186.0 330.0,186.0' fill='none' stroke='#B4551F' stroke-width='2.5'/></svg>",
+   "alt": "Vitesse d'une réaction enzymatique (en % du maximum) en fonction de la température : 6 % à 0 °C, 25 % à 20 °C, 50 % à 30 °C, maximum (100 %) à 40 °C, puis chute rapide : environ 30 % à 50 °C et 0 dès 52 °C."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Le substrat est épuisé à haute température.",
+   "L'enzyme se multiplie moins à haute température.",
+   "Les molécules bougent moins vite quand il fait chaud.",
+   "L'enzyme est dénaturée : son site actif est détruit."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Jusqu'à 40 °C, la chaleur accélère les rencontres enzyme-substrat : la vitesse augmente.",
+   "Au-delà, la protéine perd sa forme 3D : le site actif ne reconnaît plus le substrat.",
+   "Réponse : dénaturation de l'enzyme."
+  ],
+  "pourquoi": {
+   "0": "La quantité de substrat ne dépend pas de la température choisie.",
+   "1": "Une enzyme est une protéine : elle ne se multiplie pas.",
+   "2": "C'est l'inverse : l'agitation augmente avec la température."
+  },
+  "methode_flash": "Une enzyme est une protéine : trop chaud → dénaturée, le plus souvent de façon irréversible.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0aad8e4639"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0042",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "enzymes",
+   "pH optimal",
+   "digestion"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique montre l'activité de deux enzymes digestives selon le pH. Quelle affirmation est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='350' height='230' fill='#ffffff'/><line x1='56' y1='186.0' x2='330' y2='186.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='190.0' text-anchor='end' font-size='12' fill='#333'>0</text><line x1='56' y1='143.5' x2='330' y2='143.5' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='147.5' text-anchor='end' font-size='12' fill='#333'>25</text><line x1='56' y1='101.0' x2='330' y2='101.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='105.0' text-anchor='end' font-size='12' fill='#333'>50</text><line x1='56' y1='58.5' x2='330' y2='58.5' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='62.5' text-anchor='end' font-size='12' fill='#333'>75</text><line x1='56' y1='16.0' x2='330' y2='16.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='20.0' text-anchor='end' font-size='12' fill='#333'>100</text><line x1='56.0' y1='16' x2='56.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='56.0' y='202' text-anchor='middle' font-size='12' fill='#333'>0</text><line x1='101.7' y1='16' x2='101.7' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='101.7' y='202' text-anchor='middle' font-size='12' fill='#333'>2</text><line x1='147.3' y1='16' x2='147.3' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='147.3' y='202' text-anchor='middle' font-size='12' fill='#333'>4</text><line x1='193.0' y1='16' x2='193.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='193.0' y='202' text-anchor='middle' font-size='12' fill='#333'>6</text><line x1='238.7' y1='16' x2='238.7' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='238.7' y='202' text-anchor='middle' font-size='12' fill='#333'>8</text><line x1='284.3' y1='16' x2='284.3' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='284.3' y='202' text-anchor='middle' font-size='12' fill='#333'>10</text><line x1='330.0' y1='16' x2='330.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='330.0' y='202' text-anchor='middle' font-size='12' fill='#333'>12</text><line x1='56' y1='186' x2='330' y2='186' stroke='#222' stroke-width='1.5'/><line x1='56' y1='16' x2='56' y2='186' stroke='#222' stroke-width='1.5'/><text x='193.0' y='220' text-anchor='middle' font-size='13' fill='#222'>pH</text><text x='14' y='101.0' text-anchor='middle' font-size='13' fill='#222' transform='rotate(-90 14 101.0)'>activité (% du max.)</text><polyline points='56.0,179.8 58.3,177.4 60.6,174.3 62.9,170.4 65.1,165.5 67.4,159.5 69.7,152.4 72.0,143.9 74.3,134.3 76.5,123.5 78.8,111.6 81.1,99.0 83.4,85.8 85.7,72.6 88.0,59.7 90.2,47.7 92.5,37.1 94.8,28.2 97.1,21.5 99.4,17.4 101.7,16.0 103.9,17.4 106.2,21.5 108.5,28.2 110.8,37.1 113.1,47.7 115.4,59.7 117.7,72.6 119.9,85.8 122.2,99.0 124.5,111.6 126.8,123.5 129.1,134.3 131.3,143.9 133.6,152.4 135.9,159.5 138.2,165.5 140.5,170.4 142.8,174.3 145.1,177.4 147.3,179.8 149.6,181.6 151.9,182.9 154.2,183.9 156.5,184.5 158.8,185.0 161.0,185.4 163.3,185.6 165.6,185.7 167.9,185.8 170.2,185.9 172.4,185.9 174.7,186.0 177.0,186.0 179.3,186.0 181.6,186.0 183.9,186.0 186.2,186.0 188.4,186.0 190.7,186.0 193.0,186.0 195.3,186.0 197.6,186.0 199.8,186.0 202.1,186.0 204.4,186.0 206.7,186.0 209.0,186.0 211.3,186.0 213.6,186.0 215.8,186.0 218.1,186.0 220.4,186.0 222.7,186.0 225.0,186.0 227.2,186.0 229.5,186.0 231.8,186.0 234.1,186.0 236.4,186.0 238.7,186.0 241.0,186.0 243.2,186.0 245.5,186.0 247.8,186.0 250.1,186.0 252.4,186.0 254.6,186.0 256.9,186.0 259.2,186.0 261.5,186.0 263.8,186.0 266.1,186.0 268.4,186.0 270.6,186.0 272.9,186.0 275.2,186.0 277.5,186.0 279.8,186.0 282.0,186.0 284.3,186.0 286.6,186.0 288.9,186.0 291.2,186.0 293.5,186.0 295.8,186.0 298.0,186.0 300.3,186.0 302.6,186.0 304.9,186.0 307.2,186.0 309.5,186.0 311.7,186.0 314.0,186.0 316.3,186.0 318.6,186.0 320.9,186.0 323.1,186.0 325.4,186.0 327.7,186.0 330.0,186.0' fill='none' stroke='#2f6db0' stroke-width='2.5'/><polyline points='56.0,186.0 58.3,186.0 60.6,186.0 62.9,186.0 65.1,186.0 67.4,186.0 69.7,186.0 72.0,186.0 74.3,186.0 76.5,186.0 78.8,186.0 81.1,186.0 83.4,186.0 85.7,186.0 88.0,186.0 90.2,186.0 92.5,186.0 94.8,186.0 97.1,186.0 99.4,186.0 101.7,186.0 103.9,186.0 106.2,186.0 108.5,186.0 110.8,186.0 113.1,186.0 115.4,186.0 117.7,186.0 119.9,186.0 122.2,186.0 124.5,186.0 126.8,186.0 129.1,186.0 131.3,186.0 133.6,186.0 135.9,186.0 138.2,186.0 140.5,186.0 142.8,186.0 145.1,186.0 147.3,186.0 149.6,186.0 151.9,186.0 154.2,186.0 156.5,186.0 158.8,186.0 161.0,185.9 163.3,185.9 165.6,185.9 167.9,185.8 170.2,185.7 172.4,185.5 174.7,185.3 177.0,184.9 179.3,184.4 181.6,183.8 183.9,182.9 186.2,181.7 188.4,180.1 190.7,178.0 193.0,175.4 195.3,172.1 197.6,168.1 199.8,163.2 202.1,157.3 204.4,150.4 206.7,142.4 209.0,133.4 211.3,123.5 213.6,112.6 215.8,101.1 218.1,89.1 220.4,77.0 222.7,65.0 225.0,53.6 227.2,43.1 229.5,33.9 231.8,26.3 234.1,20.7 236.4,17.2 238.7,16.0 241.0,17.2 243.2,20.7 245.5,26.3 247.8,33.9 250.1,43.1 252.4,53.6 254.6,65.0 256.9,77.0 259.2,89.1 261.5,101.1 263.8,112.6 266.1,123.5 268.4,133.4 270.6,142.4 272.9,150.4 275.2,157.3 277.5,163.2 279.8,168.1 282.0,172.1 284.3,175.4 286.6,178.0 288.9,180.1 291.2,181.7 293.5,182.9 295.8,183.8 298.0,184.4 300.3,184.9 302.6,185.3 304.9,185.5 307.2,185.7 309.5,185.8 311.7,185.9 314.0,185.9 316.3,185.9 318.6,186.0 320.9,186.0 323.1,186.0 325.4,186.0 327.7,186.0 330.0,186.0' fill='none' stroke='#B4551F' stroke-width='2.5' stroke-dasharray='7 4'/><text x='101.66666666666666' y='12' text-anchor='middle' font-size='14' font-weight='bold' fill='#2f6db0'>1</text><text x='238.66666666666666' y='12' text-anchor='middle' font-size='14' font-weight='bold' fill='#B4551F'>2</text></svg>",
+   "alt": "Activité de deux enzymes en fonction du pH (0 à 12). Enzyme 1 (trait plein) : maximum à pH 2, activité presque nulle au-delà de pH 4,5. Enzyme 2 (tirets) : nulle sous pH 5, maximum à pH 8, presque nulle au-delà de pH 11."
+  },
+  "texte_long": null,
+  "propositions": [
+   "À pH 5, les deux enzymes ont leur activité maximale.",
+   "L'enzyme 1 pourrait agir dans l'estomac (pH ≈ 2).",
+   "L'enzyme 1 est adaptée à l'intestin grêle (pH ≈ 8).",
+   "L'enzyme 2 garde la moitié de son activité à pH 2."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Enzyme 1 : optimum à pH 2, comme le suc gastrique.",
+   "Enzyme 2 : optimum à pH 8, comme dans l'intestin grêle.",
+   "Réponse : l'enzyme 1 convient à l'estomac."
+  ],
+  "pourquoi": {
+   "0": "À pH 5, les deux courbes sont presque à zéro.",
+   "2": "À pH 8, l'enzyme 1 est inactive.",
+   "3": "À pH 2, l'enzyme 2 est complètement inactive."
+  },
+  "methode_flash": "Chaque enzyme a un pH optimal qui correspond au milieu où elle travaille.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0aad8e4639"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0043",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "ATP",
+   "structure",
+   "nucléotide"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "De quoi est formée une molécule d'ATP ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "D'adénine, de ribose et de trois phosphates.",
+   "D'adénine, de ribose et d'un seul phosphate.",
+   "De trois adénines et d'un ribose.",
+   "D'adénine, de désoxyribose et de trois phosphates."
+  ],
+  "bonne": 0,
+  "correction": [
+   "ATP = adénosine triphosphate.",
+   "Adénosine = adénine + ribose ; triphosphate = 3 groupements phosphate.",
+   "Réponse : adénine + ribose + 3 phosphates."
+  ],
+  "pourquoi": {
+   "1": "Avec un phosphate, c'est l'AMP ; l'ATP en a trois (« tri »).",
+   "2": "Une seule adénine ; le « tri » concerne les phosphates.",
+   "3": "Le désoxyribose est le sucre de l'ADN ; l'ATP contient du ribose."
+  },
+  "methode_flash": "ATP → ADP → AMP : on perd un phosphate à chaque étape.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0044",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "ATP",
+   "hydrolyse",
+   "énergie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quand une cellule utilise de l'ATP pour faire travailler une pompe membranaire, que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'ATP est converti en glucose, qui fournit l'énergie.",
+   "L'ATP gagne un phosphate et devient plus énergétique.",
+   "L'ATP est détruit en CO₂ et en eau.",
+   "L'ATP est hydrolysé en ADP + Pi, ce qui libère de l'énergie."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Utilisation : ATP + H₂O → ADP + Pi + énergie.",
+   "La respiration recharge ensuite l'ADP en ATP.",
+   "Réponse : hydrolyse en ADP + phosphate."
+  ],
+  "pourquoi": {
+   "0": "L'ATP n'est pas transformé en sucre.",
+   "1": "C'est la fabrication de l'ATP (à partir d'ADP), pas son utilisation.",
+   "2": "Il est recyclé : l'ADP est rechargé en ATP par la respiration."
+  },
+  "methode_flash": "ATP = « pile rechargeable » : ATP → ADP en libérant, ADP → ATP en rechargeant.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0045",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "glycolyse",
+   "bilan"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel est le bilan net de la glycolyse pour une molécule de glucose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 pyruvates, 2 ATP et 2 NADH",
+   "1 pyruvate, 2 ATP et 1 NADH",
+   "6 CO₂, 2 ATP et 2 NADH",
+   "2 pyruvates, 32 ATP et 2 NADH"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Glucose (6 C) → 2 pyruvates (3 C).",
+   "Bilan net : 2 ATP et 2 NADH.",
+   "Pas de O₂ consommé, pas de CO₂ libéré."
+  ],
+  "pourquoi": {
+   "1": "Le glucose (6 C) donne DEUX pyruvates (3 C chacun).",
+   "2": "La glycolyse ne libère pas de CO₂ ; elle coupe le glucose en 2 pyruvates.",
+   "3": "Une trentaine d'ATP (30 à 32), c'est le bilan de toute la respiration, pas de la glycolyse seule."
+  },
+  "methode_flash": "Glycolyse : 1 glucose → 2 pyruvates + 2 ATP + 2 NADH, dans le cytosol.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0046",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "fermentation lactique",
+   "muscle",
+   "anaérobie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pendant un sprint, des cellules musculaires manquent de dioxygène. Quelle molécule produisent-elles alors en quantité ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Du dioxygène.",
+   "De l'éthanol.",
+   "Du lactate.",
+   "Du glucose."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Sans assez de O₂, le pyruvate ne peut pas entrer dans la respiration.",
+   "Il est transformé en lactate : fermentation lactique (cytosol).",
+   "Réponse : du lactate."
+  ],
+  "pourquoi": {
+   "0": "Seule la photosynthèse produit du O₂.",
+   "1": "L'éthanol est produit par la fermentation des levures, pas par nos muscles.",
+   "3": "Le muscle consomme du glucose ; il ne le fabrique pas dans ce cas."
+  },
+  "methode_flash": "Muscle sans O₂ → lactate ; levure sans O₂ → éthanol + CO₂.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0047",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "fermentation alcoolique",
+   "levure",
+   "CO₂"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pourquoi une pâte à pain additionnée de levure gonfle-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La levure produit du dioxygène qui forme des bulles.",
+   "La levure fermente les sucres en libérant du CO₂.",
+   "La levure absorbe l'eau et gonfle elle-même.",
+   "La levure fabrique de l'amidon qui prend du volume."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Dans la pâte, la levure dégrade les sucres par fermentation alcoolique.",
+   "Glucose → 2 éthanol + 2 CO₂.",
+   "Le CO₂ forme des bulles prisonnières de la pâte (l'éthanol s'évapore à la cuisson)."
+  ],
+  "pourquoi": {
+   "0": "La levure ne fait pas de photosynthèse ; elle ne produit pas de O₂.",
+   "2": "Les cellules de levure restent microscopiques ; ce sont les bulles de gaz qui gonflent la pâte.",
+   "3": "Elle dégrade les sucres ; elle ne fabrique pas d'amidon."
+  },
+  "methode_flash": "Fermentation alcoolique : pain (CO₂), bière et vin (éthanol).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0048",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "rendement énergétique",
+   "fermentation",
+   "respiration"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On admet qu'un glucose rapporte 2 ATP par fermentation et, par respiration, au maximum une trentaine d'ATP (prends 30). Pour produire 60 ATP, combien de glucoses une levure consomme-t-elle en fermentation, puis en respiration ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30 puis 2",
+   "120 puis 1 800",
+   "30 puis 30",
+   "2 puis 30"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Fermentation : 60 ÷ 2 = 30 glucoses.",
+   "Respiration : 60 ÷ 30 = 2 glucoses.",
+   "Réponse : 30 puis 2 (la fermentation consomme 15 fois plus de glucose)."
+  ],
+  "pourquoi": {
+   "1": "Tu as multiplié au lieu de diviser : 60 ÷ 2 = 30 et 60 ÷ 30 = 2.",
+   "2": "La respiration rapporte 15 fois plus d'ATP par glucose : il en faut 15 fois moins.",
+   "3": "Tu as inversé : la fermentation, la voie la moins rentable, demande le plus de glucose."
+  },
+  "methode_flash": "Fermentation : 2 ATP par glucose ; respiration : une trentaine (30 à 32), environ 15 fois plus.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b2-0049",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "photosynthèse",
+   "photolyse de l'eau",
+   "origine du O₂"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "D'où provient le dioxygène libéré par une plante pendant la photosynthèse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De la respiration des mitochondries.",
+   "Du glucose fabriqué.",
+   "De l'eau, décomposée à la lumière.",
+   "Du CO₂ absorbé par les feuilles."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Phase lumineuse : l'eau est décomposée (photolyse) dans les thylakoïdes.",
+   "Elle fournit des électrons, des H⁺, et libère O₂.",
+   "Réponse : le O₂ vient de l'eau."
+  ],
+  "pourquoi": {
+   "0": "La respiration consomme du O₂.",
+   "1": "Le glucose est un produit, il n'est pas décomposé pendant la photosynthèse.",
+   "3": "Piège classique : l'oxygène du CO₂ se retrouve dans le glucose, pas dans le O₂."
+  },
+  "methode_flash": "O₂ dégagé ← H₂O ; carbone du glucose ← CO₂.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0050",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "photosynthèse",
+   "thylakoïdes",
+   "stroma",
+   "cycle de Calvin"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Où se déroulent les deux phases de la photosynthèse dans le chloroplaste ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les deux phases : dans les thylakoïdes",
+   "Phase lumineuse : stroma ; fixation du CO₂ : thylakoïdes",
+   "Phase lumineuse : thylakoïdes ; fixation du CO₂ : cytosol",
+   "Phase lumineuse : thylakoïdes ; fixation du CO₂ : stroma"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les pigments (chlorophylle) sont dans les membranes des thylakoïdes : la lumière y est captée.",
+   "L'ATP et le NADPH produits servent dans le stroma à fixer le CO₂ (cycle de Calvin).",
+   "Réponse : thylakoïdes puis stroma."
+  ],
+  "pourquoi": {
+   "0": "La fixation du CO₂ (cycle de Calvin) a lieu dans le stroma.",
+   "1": "Inversé : la chlorophylle est dans les membranes des thylakoïdes.",
+   "2": "La fixation du CO₂ se fait à l'intérieur du chloroplaste."
+  },
+  "methode_flash": "Thylakoïde = panneau solaire ; stroma = atelier de fabrication du sucre.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0051",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "facteur limitant",
+   "photosynthèse",
+   "CO₂",
+   "lumière"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique montre le dégagement de O₂ par une plante aquatique selon l'intensité lumineuse, pour deux teneurs en CO₂ de l'eau. Quelle conclusion est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='350' height='230' fill='#ffffff'/><line x1='56' y1='186.0' x2='330' y2='186.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='190.0' text-anchor='end' font-size='12' fill='#333'>0</text><line x1='56' y1='143.5' x2='330' y2='143.5' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='147.5' text-anchor='end' font-size='12' fill='#333'>25</text><line x1='56' y1='101.0' x2='330' y2='101.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='105.0' text-anchor='end' font-size='12' fill='#333'>50</text><line x1='56' y1='58.5' x2='330' y2='58.5' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='62.5' text-anchor='end' font-size='12' fill='#333'>75</text><line x1='56' y1='16.0' x2='330' y2='16.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='20.0' text-anchor='end' font-size='12' fill='#333'>100</text><line x1='56.0' y1='16' x2='56.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='56.0' y='202' text-anchor='middle' font-size='12' fill='#333'>0</text><line x1='110.8' y1='16' x2='110.8' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='110.8' y='202' text-anchor='middle' font-size='12' fill='#333'>20</text><line x1='165.6' y1='16' x2='165.6' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='165.6' y='202' text-anchor='middle' font-size='12' fill='#333'>40</text><line x1='220.4' y1='16' x2='220.4' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='220.4' y='202' text-anchor='middle' font-size='12' fill='#333'>60</text><line x1='275.2' y1='16' x2='275.2' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='275.2' y='202' text-anchor='middle' font-size='12' fill='#333'>80</text><line x1='330.0' y1='16' x2='330.0' y2='186' stroke='#e0e0e0' stroke-width='1'/><text x='330.0' y='202' text-anchor='middle' font-size='12' fill='#333'>100</text><line x1='56' y1='186' x2='330' y2='186' stroke='#222' stroke-width='1.5'/><line x1='56' y1='16' x2='56' y2='186' stroke='#222' stroke-width='1.5'/><text x='193.0' y='220' text-anchor='middle' font-size='13' fill='#222'>intensité lumineuse (u.a.)</text><text x='14' y='101.0' text-anchor='middle' font-size='13' fill='#222' transform='rotate(-90 14 101.0)'>O₂ dégagé (u.a.)</text><polyline points='56.0,186.0 57.4,184.6 58.7,183.3 60.1,181.9 61.5,180.6 62.9,179.2 64.2,177.9 65.6,176.5 67.0,175.2 68.3,173.8 69.7,172.5 71.1,171.1 72.4,169.8 73.8,168.4 75.2,167.1 76.5,165.8 77.9,164.4 79.3,163.1 80.7,161.8 82.0,160.4 83.4,159.1 84.8,157.8 86.1,156.5 87.5,155.1 88.9,153.8 90.2,152.5 91.6,151.2 93.0,149.9 94.4,148.6 95.7,147.3 97.1,146.0 98.5,144.7 99.8,143.4 101.2,142.1 102.6,140.8 104.0,139.5 105.3,138.2 106.7,136.9 108.1,135.7 109.4,134.4 110.8,133.1 112.2,131.9 113.5,130.6 114.9,129.3 116.3,128.1 117.7,126.8 119.0,125.6 120.4,124.4 121.8,123.1 123.1,121.9 124.5,120.7 125.9,119.5 127.2,118.3 128.6,117.1 130.0,115.9 131.3,114.7 132.7,113.5 134.1,112.3 135.5,111.1 136.8,110.0 138.2,108.8 139.6,107.7 140.9,106.5 142.3,105.4 143.7,104.3 145.1,103.2 146.4,102.1 147.8,101.0 149.2,99.9 150.5,98.8 151.9,97.7 153.3,96.7 154.6,95.6 156.0,94.6 157.4,93.6 158.8,92.6 160.1,91.6 161.5,90.6 162.9,89.6 164.2,88.6 165.6,87.7 167.0,86.7 168.3,85.8 169.7,84.9 171.1,84.0 172.4,83.1 173.8,82.2 175.2,81.4 176.6,80.6 177.9,79.7 179.3,78.9 180.7,78.1 182.0,77.3 183.4,76.6 184.8,75.8 186.2,75.1 187.5,74.4 188.9,73.7 190.3,73.0 191.6,72.3 193.0,71.7 194.4,71.0 195.7,70.4 197.1,69.8 198.5,69.2 199.8,68.6 201.2,68.0 202.6,67.5 204.0,67.0 205.3,66.4 206.7,65.9 208.1,65.4 209.4,64.9 210.8,64.5 212.2,64.0 213.6,63.6 214.9,63.1 216.3,62.7 217.7,62.3 219.0,61.9 220.4,61.5 221.8,61.1 223.1,60.8 224.5,60.4 225.9,60.1 227.2,59.7 228.6,59.4 230.0,59.1 231.4,58.8 232.7,58.5 234.1,58.2 235.5,57.9 236.8,57.6 238.2,57.3 239.6,57.1 240.9,56.8 242.3,56.6 243.7,56.3 245.1,56.1 246.4,55.9 247.8,55.6 249.2,55.4 250.5,55.2 251.9,55.0 253.3,54.8 254.7,54.6 256.0,54.4 257.4,54.2 258.8,54.1 260.1,53.9 261.5,53.7 262.9,53.5 264.2,53.4 265.6,53.2 267.0,53.1 268.4,52.9 269.7,52.8 271.1,52.6 272.5,52.5 273.8,52.3 275.2,52.2 276.6,52.1 277.9,51.9 279.3,51.8 280.7,51.7 282.1,51.5 283.4,51.4 284.8,51.3 286.2,51.2 287.5,51.1 288.9,51.0 290.3,50.9 291.6,50.8 293.0,50.7 294.4,50.6 295.8,50.5 297.1,50.4 298.5,50.3 299.9,50.2 301.2,50.1 302.6,50.0 304.0,49.9 305.3,49.8 306.7,49.7 308.1,49.7 309.4,49.6 310.8,49.5 312.2,49.4 313.6,49.3 314.9,49.3 316.3,49.2 317.7,49.1 319.0,49.1 320.4,49.0 321.8,48.9 323.1,48.8 324.5,48.8 325.9,48.7 327.3,48.6 328.6,48.6 330.0,48.5' fill='none' stroke='#1E8A5A' stroke-width='2.5'/><polyline points='56.0,186.0 57.4,184.6 58.7,183.3 60.1,181.9 61.5,180.6 62.9,179.2 64.2,177.9 65.6,176.6 67.0,175.2 68.3,173.9 69.7,172.6 71.1,171.2 72.4,169.9 73.8,168.6 75.2,167.3 76.5,166.0 77.9,164.7 79.3,163.4 80.7,162.2 82.0,160.9 83.4,159.6 84.8,158.4 86.1,157.1 87.5,155.9 88.9,154.7 90.2,153.5 91.6,152.3 93.0,151.1 94.4,150.0 95.7,148.8 97.1,147.7 98.5,146.6 99.8,145.5 101.2,144.4 102.6,143.3 104.0,142.3 105.3,141.3 106.7,140.3 108.1,139.4 109.4,138.5 110.8,137.6 112.2,136.7 113.5,135.9 114.9,135.1 116.3,134.3 117.7,133.6 119.0,132.9 120.4,132.2 121.8,131.6 123.1,131.0 124.5,130.4 125.9,129.9 127.2,129.4 128.6,128.9 130.0,128.4 131.3,128.0 132.7,127.6 134.1,127.2 135.5,126.9 136.8,126.5 138.2,126.2 139.6,125.9 140.9,125.6 142.3,125.3 143.7,125.1 145.1,124.9 146.4,124.6 147.8,124.4 149.2,124.2 150.5,124.0 151.9,123.8 153.3,123.7 154.6,123.5 156.0,123.4 157.4,123.2 158.8,123.1 160.1,122.9 161.5,122.8 162.9,122.7 164.2,122.6 165.6,122.5 167.0,122.4 168.3,122.3 169.7,122.2 171.1,122.1 172.4,122.0 173.8,121.9 175.2,121.8 176.6,121.7 177.9,121.7 179.3,121.6 180.7,121.5 182.0,121.4 183.4,121.4 184.8,121.3 186.2,121.3 187.5,121.2 188.9,121.1 190.3,121.1 191.6,121.0 193.0,121.0 194.4,120.9 195.7,120.9 197.1,120.8 198.5,120.8 199.8,120.7 201.2,120.7 202.6,120.7 204.0,120.6 205.3,120.6 206.7,120.5 208.1,120.5 209.4,120.5 210.8,120.4 212.2,120.4 213.6,120.4 214.9,120.3 216.3,120.3 217.7,120.3 219.0,120.2 220.4,120.2 221.8,120.2 223.1,120.2 224.5,120.1 225.9,120.1 227.2,120.1 228.6,120.1 230.0,120.0 231.4,120.0 232.7,120.0 234.1,120.0 235.5,119.9 236.8,119.9 238.2,119.9 239.6,119.9 240.9,119.9 242.3,119.8 243.7,119.8 245.1,119.8 246.4,119.8 247.8,119.8 249.2,119.7 250.5,119.7 251.9,119.7 253.3,119.7 254.7,119.7 256.0,119.7 257.4,119.6 258.8,119.6 260.1,119.6 261.5,119.6 262.9,119.6 264.2,119.6 265.6,119.6 267.0,119.5 268.4,119.5 269.7,119.5 271.1,119.5 272.5,119.5 273.8,119.5 275.2,119.5 276.6,119.5 277.9,119.4 279.3,119.4 280.7,119.4 282.1,119.4 283.4,119.4 284.8,119.4 286.2,119.4 287.5,119.4 288.9,119.3 290.3,119.3 291.6,119.3 293.0,119.3 294.4,119.3 295.8,119.3 297.1,119.3 298.5,119.3 299.9,119.3 301.2,119.3 302.6,119.3 304.0,119.2 305.3,119.2 306.7,119.2 308.1,119.2 309.4,119.2 310.8,119.2 312.2,119.2 313.6,119.2 314.9,119.2 316.3,119.2 317.7,119.2 319.0,119.2 320.4,119.1 321.8,119.1 323.1,119.1 324.5,119.1 325.9,119.1 327.3,119.1 328.6,119.1 330.0,119.1' fill='none' stroke='#2f6db0' stroke-width='2.5' stroke-dasharray='7 4'/><text x='308.08000000000004' y='33.5' text-anchor='end' font-size='12' fill='#1E8A5A'>CO₂ : 0,1 %</text><text x='308.08000000000004' y='110.0' text-anchor='end' font-size='12' fill='#2f6db0'>CO₂ : 0,03 %</text></svg>",
+   "alt": "Dégagement de O₂ par une plante aquatique en fonction de l'intensité lumineuse, pour deux teneurs en CO₂. Aux faibles intensités (jusqu'à environ 20), les deux courbes sont confondues et montent ensemble. Avec 0,03 % de CO₂ (tirets), la courbe plafonne vers 40 ; avec 0,1 % de CO₂ (trait plein), elle continue de monter et plafonne vers 85."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Plus de CO₂ diminue le dégagement de O₂.",
+   "À forte lumière, la teneur en CO₂ limite la photosynthèse.",
+   "Au-delà de 60, la lumière n'a plus aucun effet, quelle que soit la teneur en CO₂.",
+   "À faible lumière, la teneur en CO₂ limite la photosynthèse."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Faible lumière : les deux courbes sont confondues, le CO₂ ne change rien.",
+   "Forte lumière : la courbe à 0,03 % plafonne vers 40, celle à 0,1 % monte jusque vers 85.",
+   "Donc, à forte lumière, c'est le CO₂ qui limite."
+  ],
+  "pourquoi": {
+   "0": "Avec 0,1 % de CO₂, le dégagement est plus élevé.",
+   "2": "Avec 0,1 % de CO₂, la courbe monte encore entre 60 et 100.",
+   "3": "À faible lumière, les deux courbes sont confondues : c'est la lumière qui limite."
+  },
+  "methode_flash": "Facteur limitant : celui dont l'augmentation fait encore monter la courbe.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0052",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "spécificité enzymatique",
+   "site actif"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "L'amylase hydrolyse l'amidon mais n'a aucun effet sur la cellulose, pourtant aussi faite de glucose. Ce fait illustre :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "la spécificité de l'enzyme pour son substrat",
+   "le fait que l'amylase est consommée par la réaction",
+   "la dénaturation de l'amylase par la cellulose",
+   "l'effet d'un pH trop acide"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Amidon et cellulose diffèrent par le type de liaison entre les glucoses.",
+   "Le site actif de l'amylase ne reconnaît que les liaisons de l'amidon.",
+   "Réponse : spécificité de substrat."
+  ],
+  "pourquoi": {
+   "1": "Une enzyme n'est pas consommée ; elle est réutilisée.",
+   "2": "La cellulose ne dénature pas l'amylase ; elle n'entre simplement pas dans son site actif.",
+   "3": "Le pH n'est pas en cause : la différence vient du substrat."
+  },
+  "methode_flash": "Site actif et substrat : forme complémentaire (modèle clé-serrure).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0053",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "enzymes",
+   "catalyseur",
+   "protéines"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Lis les affirmations suivantes sur les enzymes.<br>I. Une enzyme accélère une réaction sans être consommée.<br>II. La plupart des enzymes sont des protéines.<br>III. Une enzyme peut rendre possible une réaction qui libère de l'énergie mais qui était impossible sans elle, quelle que soit la durée.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "II et III seulement",
+   "I seulement",
+   "I et II seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai, une enzyme est un catalyseur, réutilisé à chaque réaction.",
+   "II : vrai, presque toutes les enzymes sont des protéines.",
+   "III : faux, elle accélère une réaction possible, elle ne la crée pas. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "III est faux et I est vrai.",
+   "1": "II est vrai aussi : la grande majorité des enzymes sont des protéines.",
+   "3": "III est faux : une enzyme accélère une réaction qui pourrait se faire seule, très lentement."
+  },
+  "methode_flash": "Enzyme = catalyseur biologique : accélère, n'est pas consommée, spécifique.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0054",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "lipides",
+   "glucides",
+   "valeur énergétique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On admet qu'un gramme de lipides fournit environ 9 kcal et un gramme de glucides environ 4 kcal. Quelle masse de glucides fournit autant d'énergie que 10 g de lipides ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4,4 g",
+   "10 g",
+   "22,5 g",
+   "90 g"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Énergie des lipides : 10 g × 9 kcal/g = 90 kcal.",
+   "Masse de glucides : 90 kcal ÷ 4 kcal/g.",
+   "= 22,5 g."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé le rapport : il faut PLUS de glucides que de lipides.",
+   "1": "Les deux familles n'ont pas la même valeur énergétique.",
+   "3": "90 est l'énergie en kcal ; il faut encore la diviser par 4 kcal/g."
+  },
+  "methode_flash": "Lipides ≈ 2 fois plus énergétiques que glucides par gramme : réserve compacte.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0055",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "nucléotide",
+   "ADN"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un nucléotide d'ADN est formé de :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un acide aminé, un sucre et une base azotée",
+   "un phosphate, un ribose et une base azotée",
+   "un glycérol, un phosphate et deux acides gras",
+   "un phosphate, un désoxyribose et une base azotée"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Nucléotide = phosphate + sucre (pentose) + base azotée.",
+   "Dans l'ADN, le sucre est le désoxyribose.",
+   "Réponse : phosphate, désoxyribose, base."
+  ],
+  "pourquoi": {
+   "0": "Les acides aminés sont les briques des protéines.",
+   "1": "Le ribose est le sucre de l'ARN ; l'ADN contient du désoxyribose.",
+   "2": "C'est la composition d'un phospholipide."
+  },
+  "methode_flash": "ADN : désoxyribose et A, T, G, C ; ARN : ribose et A, U, G, C.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0056",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "ARN",
+   "ADN",
+   "uracile",
+   "ribose"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Qu'est-ce qui distingue chimiquement un ARN d'un ADN ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'ARN ne contient pas de phosphate.",
+   "Le ribose remplace le désoxyribose et l'uracile remplace la thymine.",
+   "L'ARN contient des acides aminés à la place des bases.",
+   "Le désoxyribose remplace le ribose et la thymine remplace l'uracile."
+  ],
+  "bonne": 1,
+  "correction": [
+   "ADN : désoxyribose, bases A, T, G, C.",
+   "ARN : ribose, bases A, U, G, C (en général un seul brin).",
+   "Réponse : ribose et uracile."
+  ],
+  "pourquoi": {
+   "0": "L'ARN est aussi un enchaînement de nucléotides avec phosphate.",
+   "2": "L'ARN porte des bases azotées, pas d'acides aminés.",
+   "3": "Inversé : c'est l'ARN qui contient ribose et uracile."
+  },
+  "methode_flash": "Dans l'ARN : R pour ribose, U pour uracile.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0057",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "glycogène",
+   "réserve",
+   "foie",
+   "muscle"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez l'humain, sous quelle forme et où le glucose est-il surtout mis en réserve ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En glycogène, dans le foie et les muscles.",
+   "En glycogène, dans le cerveau surtout.",
+   "En cellulose, dans la peau.",
+   "En amidon, dans le foie et les muscles."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le glucose en excès est assemblé en glycogène.",
+   "Les principaux stocks sont dans le foie et les muscles.",
+   "Réponse : glycogène, foie et muscles."
+  ],
+  "pourquoi": {
+   "1": "Le cerveau en stocke très peu ; il dépend du glucose du sang.",
+   "2": "La cellulose est un polymère végétal de structure.",
+   "3": "L'amidon est la réserve des plantes."
+  },
+  "methode_flash": "Foie : glycogène pour tout le corps ; muscle : glycogène pour lui-même.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0058",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "dénaturation",
+   "protéines",
+   "structure 3D"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Le blanc d'œuf, transparent et liquide, devient blanc et solide à la cuisson. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ses protéines sont hydrolysées en acides aminés.",
+   "Ses protéines sont dénaturées et s'agglomèrent.",
+   "Ses glucides caramélisent.",
+   "Ses lipides fondent puis durcissent."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La chaleur casse les liaisons faibles qui maintiennent la forme 3D des protéines.",
+   "Les chaînes se déplient et se lient entre elles.",
+   "Réponse : dénaturation des protéines."
+  ],
+  "pourquoi": {
+   "0": "La cuisson change leur forme, elle ne coupe pas les liaisons peptidiques.",
+   "2": "Le blanc d'œuf contient surtout de l'eau et des protéines, très peu de sucres.",
+   "3": "Le blanc d'œuf ne contient presque pas de lipides."
+  },
+  "methode_flash": "Dénaturation = perte de forme, pas rupture de la chaîne d'acides aminés.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b2-0059",
+  "matiere": "biologie",
+  "chapitre": "B2",
+  "notions": [
+   "anabolisme",
+   "catabolisme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Laquelle de ces réactions est une réaction de l'anabolisme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'oxydation du glucose en CO₂ et en eau.",
+   "L'hydrolyse d'une protéine en acides aminés.",
+   "La synthèse du glycogène à partir de glucose.",
+   "La dégradation du glucose en pyruvate."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Anabolisme : fabriquer de grosses molécules à partir de petites (consomme de l'énergie).",
+   "Catabolisme : dégrader des molécules (libère de l'énergie).",
+   "Réponse : la synthèse du glycogène."
+  ],
+  "pourquoi": {
+   "0": "La respiration est catabolique : elle libère de l'énergie.",
+   "1": "Couper une grosse molécule en petites = catabolisme.",
+   "3": "Dégrader une molécule = catabolisme."
+  },
+  "methode_flash": "Ana = construire ; cata = démolir.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

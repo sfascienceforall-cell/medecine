@@ -1,0 +1,3940 @@
+[
+ {
+  "id": "ph-p2-0001",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "frottement cinétique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Sur un quai de gare, tu tires une valise de 20 kg avec une sangle horizontale. Avec une force de 120 N, elle accélère à 1 m/s². Le frottement du sol restant le même, quelle force faut-il exercer pour qu’elle accélère à 3 m/s² ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "160 N",
+   "360 N",
+   "60 N",
+   "180 N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Premier essai : f = F − m·a = 120 − 20 × 1 = 100 N.",
+   "Deuxième essai : F′ = f + m·a′ = 100 + 20 × 3.",
+   "F′ = 160 N."
+  ],
+  "pourquoi": {
+   "1": "Tu as triplé la force comme si elle était proportionnelle à l’accélération : 100 N servent seulement à vaincre le frottement.",
+   "2": "C’est m·a′ seul (20 × 3) : il faut encore compenser les 100 N de frottement.",
+   "3": "Tu as ajouté 60 N aux 120 N du départ : ces 120 N contenaient déjà 20 N pour accélérer ; le frottement vaut 100 N."
+  },
+  "methode_flash": "Trouve d’abord le frottement (F − m·a), puis réutilise-le.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Diagramme de forces : trouve la résultante et l'accélération",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c03-forces/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-49f6773067"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0002",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "frottement cinétique",
+   "décélération"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un bloc de 12 kg glisse sur un sol horizontal ; plus personne ne le pousse. Le coefficient de frottement cinétique vaut 0,25. Quelle est la valeur de sa décélération ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2,5 m/s²",
+   "0,25 m/s²",
+   "30 m/s²",
+   "0 m/s²"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Seule force horizontale : le frottement f = μ·m·g.",
+   "a = f/m = μ·g : la masse se simplifie.",
+   "a = 0,25 × 10 = 2,5 m/s² (opposée au mouvement)."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris μ comme accélération : il faut le multiplier par g.",
+   "2": "Tu as calculé le frottement μ·m·g = 30 N, une force, sans la diviser par la masse.",
+   "3": "Sans force motrice, le frottement reste : il freine le bloc, l’accélération n’est pas nulle."
+  },
+  "methode_flash": "Glissement libre sur le plat : décélération = μ·g, quelle que soit la masse.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-49f6773067"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0003",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "frottement cinétique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une caisse de 8 kg est posée sur un sol horizontal (μ<sub>c</sub> = 0,25). Quelle force horizontale faut-il exercer pour qu’elle accélère à 2 m/s² ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "16 N",
+   "20 N",
+   "4 N",
+   "36 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Frottement : f = 0,25 × 8 × 10 = 20 N.",
+   "F − f = m·a, donc F = m·a + f.",
+   "F = 16 + 20 = 36 N."
+  ],
+  "pourquoi": {
+   "0": "C’est m·a seulement : tu as oublié de vaincre le frottement de 20 N.",
+   "1": "C’est le frottement seul : avec cette force, la caisse glisserait à vitesse constante.",
+   "2": "Tu as retranché m·a du frottement : la force doit couvrir les deux, elle est plus grande que chacun."
+  },
+  "methode_flash": "Force à fournir = m·a + frottement.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-49f6773067"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0004",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement statique",
+   "équilibre",
+   "plan incliné"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un livre de 400 g est posé sur un pupitre incliné de 30° et ne glisse pas. Le coefficient de frottement statique entre le livre et le pupitre vaut 0,9. Que vaut la force de frottement exercée par le pupitre sur le livre ? (g = 10 m/s², sin 30° = 0,5 ; cos 30° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,1 N",
+   "2 N",
+   "4 N",
+   "0 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le livre est immobile : le long de la pente, le frottement compense la composante du poids.",
+   "f = m·g·sin 30° = 0,4 × 10 × 0,5.",
+   "f = 2 N (moins que le maximum μ<sub>s</sub>·N ≈ 3,1 N)."
+  ],
+  "pourquoi": {
+   "0": "C’est μ<sub>s</sub>·N, le frottement maximal possible : tant que le livre ne glisse pas, le frottement vaut seulement ce qu’il faut pour le retenir.",
+   "2": "C’est le poids entier : seule sa composante le long de la pente (m·g·sin 30°) doit être compensée.",
+   "3": "Sans frottement, le livre glisserait : c’est le frottement statique qui le retient."
+  },
+  "methode_flash": "Objet immobile : frottement statique = ce qu’il faut pour l’équilibre, au plus μ<sub>s</sub>·N.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-73001c9aaa"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0005",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement statique",
+   "frottement cinétique"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Un carton est posé sur un sol horizontal. On considère les affirmations :<br>I. La force de frottement statique vaut toujours μ<sub>s</sub>·N.<br>II. Le frottement statique s’oppose à la tendance au glissement.<br>III. Quand le carton glisse, la force de frottement vaut μ<sub>c</sub>·N.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I et II seulement",
+   "III seulement",
+   "II et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : faux, μ<sub>s</sub>·N est le maximum ; en dessous, f est égal à la force appliquée.",
+   "II : vrai ; III : vrai (frottement cinétique).",
+   "Réponse : II et III."
+  ],
+  "pourquoi": {
+   "0": "μ<sub>s</sub>·N est la valeur maximale du frottement statique, atteinte seulement au moment où le glissement démarre.",
+   "1": "I est faux (c’est un maximum) et III est vrai : en glissement, f = μ<sub>c</sub>·N.",
+   "2": "II est vrai : le frottement statique est toujours opposé au sens dans lequel le carton glisserait."
+  },
+  "methode_flash": "Statique : 0 ≤ f ≤ μ<sub>s</sub>·N ; cinétique : f = μ<sub>c</sub>·N.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-73001c9aaa"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0006",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement statique",
+   "frottement cinétique",
+   "coefficients de frottement"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "On tire horizontalement, de plus en plus fort, un colis de 5 kg posé sur une table horizontale, et on mesure la force de frottement f en fonction de la force appliquée F (graphe). Que valent les coefficients de frottement ? (g = 10 m/s²)",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 240' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='240' fill='#fff'/><line x1='54' y1='196' x2='337' y2='196' stroke='#222' stroke-width='1.6'/><polygon points='344,196 337,192.8 337,199.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='54' y1='196' x2='54' y2='28' stroke='#222' stroke-width='1.6'/><polygon points='54,21 50.9,28 57.1,28' fill='#222' stroke='#222' stroke-width='1'/><text x='340' y='189' font-size='13' text-anchor='end' fill='#222' font-style='italic'>F (N)</text><text x='60' y='25' font-size='13' text-anchor='start' fill='#222' font-style='italic'>f (N)</text><line x1='149' y1='196' x2='149' y2='200' stroke='#222' stroke-width='1.2'/><text x='149' y='214' font-size='12' text-anchor='middle' fill='#222'>10</text><line x1='244' y1='196' x2='244' y2='200' stroke='#222' stroke-width='1.2'/><text x='244' y='214' font-size='12' text-anchor='middle' fill='#222'>20</text><line x1='339' y1='196' x2='339' y2='200' stroke='#222' stroke-width='1.2'/><text x='339' y='214' font-size='12' text-anchor='middle' fill='#222'>30</text><line x1='50' y1='161' x2='54' y2='161' stroke='#222' stroke-width='1.2'/><text x='46' y='165' font-size='12' text-anchor='end' fill='#222'>5</text><line x1='54' y1='161' x2='329.5' y2='161' stroke='#e3e6ea' stroke-width='1'/><line x1='50' y1='126' x2='54' y2='126' stroke='#222' stroke-width='1.2'/><text x='46' y='130' font-size='12' text-anchor='end' fill='#222'>10</text><line x1='54' y1='126' x2='329.5' y2='126' stroke='#e3e6ea' stroke-width='1'/><line x1='50' y1='91' x2='54' y2='91' stroke='#222' stroke-width='1.2'/><text x='46' y='95' font-size='12' text-anchor='end' fill='#222'>15</text><line x1='54' y1='91' x2='329.5' y2='91' stroke='#e3e6ea' stroke-width='1'/><line x1='50' y1='56' x2='54' y2='56' stroke='#222' stroke-width='1.2'/><text x='46' y='60' font-size='12' text-anchor='end' fill='#222'>20</text><line x1='54' y1='56' x2='329.5' y2='56' stroke='#e3e6ea' stroke-width='1'/><polyline points='54,196 244,56' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><line x1='244' y1='56' x2='244' y2='91' stroke='#1D6FD6' stroke-width='1.5' stroke-dasharray='4 3'/><polyline points='244,91 329.5,91' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='139.5' y='85' font-size='13' text-anchor='middle' fill='#8a8f98'>immobile</text><text x='291.5' y='83' font-size='13' text-anchor='middle' fill='#8a8f98'>glisse</text></svg>",
+   "alt": "Graphe de la force de frottement f en fonction de la force appliquée F : f croît comme F jusqu’à 20 N, puis chute à 15 N et reste constante quand le colis glisse."
+  },
+  "texte_long": null,
+  "propositions": [
+   "μ<sub>s</sub> = 0,3 et μ<sub>c</sub> = 0,4",
+   "μ<sub>s</sub> = 4 et μ<sub>c</sub> = 3",
+   "μ<sub>s</sub> = 0,4 et μ<sub>c</sub> = 0,3",
+   "μ<sub>s</sub> = μ<sub>c</sub> = 0,4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Normale : N = 5 × 10 = 50 N.",
+   "Maximum avant le glissement : 20 N, donc μ<sub>s</sub> = 20/50 = 0,4.",
+   "Pendant le glissement : 15 N, donc μ<sub>c</sub> = 15/50 = 0,3."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé : le maximum (20 N, juste avant le départ) donne le coefficient statique.",
+   "1": "Tu as divisé par la masse (5 kg) au lieu de la normale (50 N).",
+   "3": "Après le départ, le frottement retombe à 15 N : le coefficient cinétique est plus petit."
+  },
+  "methode_flash": "Pic du graphe → μ<sub>s</sub> ; palier → μ<sub>c</sub> ; on divise toujours par N.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-73001c9aaa"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0007",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "frottement cinétique",
+   "première loi de Newton"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Deux déménageurs font descendre un piano de 40 kg le long d’une rampe inclinée de 30°. Ils le retiennent avec une sangle parallèle à la rampe, pour qu’il descende à vitesse constante. Le frottement de la rampe sur le piano vaut 80 N. Quelle force la sangle exerce-t-elle ? (g = 10 m/s², sin 30° = 0,5)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "280 N",
+   "200 N",
+   "80 N",
+   "120 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Vitesse constante : somme des forces nulle le long de la rampe.",
+   "Vers le bas : m·g·sin 30° = 40 × 10 × 0,5 = 200 N ; vers le haut : la sangle et le frottement.",
+   "T = 200 − 80 = 120 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as ajouté le frottement : en descente, il s’oppose au mouvement, donc il aide les déménageurs à retenir le piano.",
+   "1": "C’est la composante du poids le long de la rampe : le frottement en retient déjà une partie.",
+   "2": "C’est le frottement : la sangle retient ce qu’il reste de la composante du poids."
+  },
+  "methode_flash": "Descente retenue à vitesse constante : T + f = m·g·sin α.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Plan incliné avec frottement : glisse ou ne glisse pas ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c05-incline-frott/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6822c2e5a9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0008",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "deuxième loi de Newton",
+   "décomposition du poids"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour charger une moto de 80 kg dans une camionnette, on la tire avec une sangle parallèle à une planche de 4 m de long qui monte de 1 m. La sangle exerce 300 N ; les frottements sont négligeables. Quelle est l’accélération de la moto le long de la planche ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,75 m/s²",
+   "6,25 m/s²",
+   "1,25 m/s²",
+   "0 m/s²"
+  ],
+  "bonne": 2,
+  "correction": [
+   "sin α = h/L = 1/4 ; composante du poids le long de la planche : 800 × 1/4 = 200 N.",
+   "Résultante le long de la planche : 300 − 200 = 100 N.",
+   "a = 100/80 = 1,25 m/s²."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié la composante du poids : 300/80 = 3,75 m/s² vaudrait sur un sol plat.",
+   "1": "Tu as ajouté la composante du poids (200 N) à la traction : en montée, elle s’y oppose.",
+   "3": "La traction (300 N) dépasse la composante du poids (200 N) : la résultante n’est pas nulle."
+  },
+  "methode_flash": "Sur une rampe : sin α = hauteur/longueur ; a = (F − m·g·sin α)/m.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Plan incliné : moins de force, plus de distance",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-plan-incline/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6822c2e5a9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0009",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "frottement",
+   "première loi de Newton"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une caisse de 10 kg glisse vers le bas d’une pente inclinée de 30°, à vitesse constante, sans que personne ne la touche. Que vaut la force de frottement qui s’exerce sur elle ? (g = 10 m/s², sin 30° = 0,5 ; cos 30° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 N",
+   "50 N",
+   "100 N",
+   "87 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vitesse constante : somme des forces nulle le long de la pente.",
+   "Le frottement compense la composante du poids parallèle à la pente.",
+   "f = m·g·sin 30° = 10 × 10 × 0,5 = 50 N."
+  ],
+  "pourquoi": {
+   "0": "Vitesse constante ne veut pas dire « aucune force » : le frottement doit compenser la composante du poids qui l’entraîne.",
+   "2": "C’est le poids entier ; le long de la pente, il ne compte que pour m·g·sin 30°.",
+   "3": "Tu as pris la composante perpendiculaire (m·g·cos 30°) : c’est elle que compense la normale, pas le frottement."
+  },
+  "methode_flash": "Descente à vitesse constante : f = m·g·sin α.",
+  "temps_cible": 55,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Plan incliné avec frottement : glisse ou ne glisse pas ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c05-incline-frott/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6822c2e5a9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0010",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "vitesse limite",
+   "résultante des forces"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Une bille d’acier de 40 g est lâchée dans une éprouvette remplie d’huile. Très vite, elle descend à la vitesse constante de 5 cm/s. Pendant cette descente régulière, que vaut la résultante des forces qui agissent sur la bille ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,4 N",
+   "0,002 N",
+   "4 N",
+   "0 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Mouvement rectiligne à vitesse constante : 1re loi de Newton.",
+   "La somme des forces (poids, poussée d’Archimède, frottement de l’huile) est donc nulle.",
+   "Résultante : 0 N."
+  ],
+  "pourquoi": {
+   "0": "C’est le poids de la bille ; l’huile exerce une force égale vers le haut, la résultante est nulle.",
+   "1": "Tu as multiplié la masse (0,04 kg) par la vitesse (0,05 m/s) : c’est une quantité de mouvement, pas une force.",
+   "2": "Tu as pris 40 g pour 0,4 kg ; et de toute façon, à vitesse constante, la résultante est nulle."
+  },
+  "methode_flash": "Vitesse constante en ligne droite ⇔ résultante nulle (même si plusieurs forces agissent).",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9cb696a71e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0011",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "vitesse limite",
+   "frottement de l’air",
+   "deuxième loi de Newton"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un parachutiste descend à vitesse constante, parachute fermé. Il ouvre son parachute : pendant les secondes qui suivent, il ralentit fortement. Pendant ce ralentissement, comment est la force exercée par l’air par rapport à son poids ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Plus grande que le poids",
+   "Égale au poids",
+   "Plus petite que le poids, mais non nulle",
+   "Nulle, le parachute supprime la chute"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Il ralentit en descendant : son accélération est dirigée vers le haut.",
+   "La résultante est donc vers le haut : force de l’air > poids.",
+   "Elle redevient égale au poids quand la nouvelle vitesse limite (plus faible) est atteinte."
+  ],
+  "pourquoi": {
+   "1": "L’égalité correspond à une vitesse constante ; ici la vitesse diminue, donc la résultante n’est pas nulle.",
+   "2": "Si l’air poussait moins fort que le poids, le parachutiste accélérerait vers le bas.",
+   "3": "Le parachute augmente la force de l’air, il ne la supprime pas."
+  },
+  "methode_flash": "Ralentir = résultante opposée à la vitesse.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9cb696a71e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0012",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "deuxième loi de Newton",
+   "frottement de l’air"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un parachutiste de 75 kg, avec un sac de 15 kg accroché sous lui, descend à vitesse constante, parachute ouvert. Il largue soudain son sac. Juste après le largage, la force de l’air sur le parachutiste n’a pas encore changé. Que vaut alors son accélération ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 m/s²",
+   "2 m/s² vers le bas",
+   "2 m/s² vers le haut",
+   "10 m/s² vers le bas"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Avant : vitesse constante, force de l’air = (75 + 15) × 10 = 900 N.",
+   "Après : poids = 750 N, résultante = 900 − 750 = 150 N vers le haut.",
+   "a = 150/75 = 2 m/s² vers le haut : il ralentit."
+  ],
+  "pourquoi": {
+   "0": "Avant le largage, la force de l’air (900 N) compensait le poids total ; après, elle dépasse le poids du parachutiste seul (750 N).",
+   "1": "La force de l’air est plus grande que le nouveau poids : la résultante est vers le haut, le parachutiste freine.",
+   "3": "Le parachute est toujours ouvert : seul le sac tombe en chute libre, pas le parachutiste."
+  },
+  "methode_flash": "Changement brusque : garde les forces qui n’ont pas eu le temps de changer, puis applique F = m·a.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9cb696a71e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0013",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement statique",
+   "équilibre",
+   "force normale"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Tu plaques un livre de 1 kg contre un mur vertical en le poussant horizontalement avec ta main, avec une force de 40 N. Le coefficient de frottement statique entre le livre et le mur vaut 0,5 ; le livre ne glisse pas. Que vaut la force de frottement exercée par le mur sur le livre ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 N",
+   "20 N",
+   "40 N",
+   "0 N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Horizontalement : la normale du mur compense ta poussée, N = 40 N.",
+   "Verticalement, le livre est immobile : le frottement compense le poids, 1 × 10 = 10 N, vers le haut.",
+   "f = 10 N (moins que le maximum μ<sub>s</sub>·N = 20 N)."
+  ],
+  "pourquoi": {
+   "1": "C’est μ<sub>s</sub>·N, le maximum que le mur peut fournir : le livre immobile n’en demande que 10 N.",
+   "2": "C’est la force de ta main : elle est horizontale et compensée par la normale du mur.",
+   "3": "Sans frottement, rien ne retiendrait le livre vers le haut : il tomberait."
+  },
+  "methode_flash": "Frottement statique : il vaut ce qu’il faut pour l’équilibre, au plus μ<sub>s</sub>·N.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a2c8b69088"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0014",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement cinétique",
+   "frottement statique",
+   "deuxième loi de Newton"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une malle de 20 kg est posée sur un sol horizontal (μ<sub>s</sub> = 0,5 ; μ<sub>c</sub> = 0,3). Tu la pousses horizontalement avec 120 N. Que vaut son accélération ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 m/s²",
+   "1 m/s²",
+   "6 m/s²",
+   "0 m/s²"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Maximum statique : 0,5 × 200 = 100 N < 120 N, donc la malle glisse.",
+   "Frottement cinétique : 0,3 × 200 = 60 N.",
+   "a = (120 − 60)/20 = 3 m/s²."
+  ],
+  "pourquoi": {
+   "1": "Tu as retranché le frottement statique maximal (100 N) : une fois la malle en mouvement, c’est μ<sub>c</sub>·N qui agit.",
+   "2": "Tu as oublié le frottement : une malle sur un sol réel est freinée.",
+   "3": "120 N dépasse le frottement statique maximal (100 N) : la malle se met en mouvement."
+  },
+  "methode_flash": "Ça glisse ? → μ<sub>s</sub>. Combien ça accélère ? → μ<sub>c</sub>.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Plan incliné avec frottement : glisse ou ne glisse pas ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c05-incline-frott/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a2c8b69088"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0015",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement statique",
+   "force minimale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un sac de sable de 40 kg est posé sur un sol en béton (μ<sub>s</sub> = 0,6 ; μ<sub>c</sub> = 0,4). Quelle force horizontale minimale faut-il dépasser pour le mettre en mouvement ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "160 N",
+   "400 N",
+   "24 N",
+   "240 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Normale : N = 40 × 10 = 400 N.",
+   "Il faut dépasser μ<sub>s</sub>·N = 0,6 × 400.",
+   "F min = 240 N."
+  ],
+  "pourquoi": {
+   "0": "C’est la force nécessaire pour le garder en mouvement (μ<sub>c</sub>·N) ; pour le décoller, c’est μ<sub>s</sub> qui compte.",
+   "1": "C’est le poids : sur un sol horizontal, on ne doit pas soulever le sac.",
+   "2": "Tu as multiplié μ<sub>s</sub> par la masse sans multiplier par g."
+  },
+  "methode_flash": "Démarrer : F > μ<sub>s</sub>·N.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a2c8b69088"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0016",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "frottement statique"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un aimant décoratif tient sur la porte verticale d’un frigo sans glisser vers le bas. Quelle force forme une paire action-réaction avec le frottement que la porte exerce sur l’aimant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le poids de l’aimant",
+   "La force de frottement exercée par l’aimant sur la porte",
+   "L’attraction magnétique de la porte sur l’aimant",
+   "La force exercée par l’aimant sur la Terre"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Une paire action-réaction : deux corps, la même interaction, les rôles inversés.",
+   "Action : frottement porte → aimant.",
+   "Réaction : frottement aimant → porte, même intensité, sens opposé."
+  ],
+  "pourquoi": {
+   "0": "Le poids compense ce frottement (même objet, l’aimant) : c’est un équilibre, pas une paire action-réaction.",
+   "2": "Cette force est perpendiculaire à la porte et agit sur l’aimant : elle n’est pas la réaction du frottement.",
+   "3": "Elle forme une paire avec le poids, pas avec le frottement."
+  },
+  "methode_flash": "Pour trouver la réaction de « A sur B », écris « B sur A », même type de force.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-55d184d21d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0017",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "force normale",
+   "poids"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Un vase est posé sur une étagère. On considère les affirmations :<br>I. Une action et sa réaction s’exercent sur le même corps.<br>II. Une action et sa réaction ont la même intensité et des sens opposés.<br>III. Le poids du vase et la force exercée par l’étagère sur le vase forment une paire action-réaction.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "II seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : faux (deux corps différents).",
+   "II : vrai.",
+   "III : faux (le poids a pour réaction l’attraction du vase sur la Terre)."
+  ],
+  "pourquoi": {
+   "1": "Action et réaction s’exercent sur deux corps différents : c’est pour cela qu’elles ne s’annulent pas.",
+   "2": "Poids et normale agissent tous deux sur le vase et sont de natures différentes : ils s’équilibrent, ils ne forment pas une paire.",
+   "3": "I et III sont fausses : une paire concerne deux corps et une seule interaction."
+  },
+  "methode_flash": "Équilibre : deux forces sur le même corps. Action-réaction : une force sur chacun des deux corps.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-55d184d21d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0018",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un moustique s’écrase sur le pare-brise d’un camion qui roule sur l’autoroute. Pendant le choc, comment se comparent la force exercée par le camion sur le moustique et celle exercée par le moustique sur le camion ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Celle du camion sur le moustique est bien plus grande",
+   "Celle du moustique sur le camion est plus grande",
+   "Elles ont la même intensité",
+   "Le moustique n’exerce aucune force sur le camion"
+  ],
+  "bonne": 2,
+  "correction": [
+   "3e loi : les deux forces ont la même intensité et des sens opposés.",
+   "Les effets diffèrent car les masses diffèrent : a = F/m est énorme pour le moustique.",
+   "Réponse : même intensité."
+  ],
+  "pourquoi": {
+   "0": "Les effets sont très différents (le moustique est écrasé), mais les deux forces ont la même intensité.",
+   "1": "Rien ne permet d’inverser : la 3e loi impose l’égalité des intensités.",
+   "3": "Toute force a une réaction : le moustique pousse aussi le camion, avec la même intensité."
+  },
+  "methode_flash": "Mêmes forces, effets différents : c’est la masse qui fait la différence.",
+  "temps_cible": 30,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux patineurs qui se repoussent",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-patineurs/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-55d184d21d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0019",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "analyse dimensionnelle",
+   "unités SI",
+   "frottement fluide"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour une bille qui descend lentement dans du miel, la force de frottement vaut F = k·v. Dans le Système international, quelle est l’unité du rapport m/k, où m est la masse de la bille ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "kg²/s",
+   "m/s",
+   "s⁻¹",
+   "s"
+  ],
+  "bonne": 3,
+  "correction": [
+   "k = F/v : N/(m/s) = (kg·m·s⁻²)·(s·m⁻¹) = kg/s.",
+   "m/k : kg/(kg/s) = s.",
+   "Le rapport m/k est un temps (il fixe la durée pour approcher la vitesse limite)."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié m par k au lieu de diviser : kg × kg/s = kg²/s.",
+   "1": "C’est F/k qui est une vitesse (F/k = v), pas m/k.",
+   "2": "Tu as inversé le rapport : k/m s’exprime en s⁻¹, m/k en secondes."
+  },
+  "methode_flash": "Unité d’un coefficient : isole-le, puis remplace N par kg·m·s⁻².",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-dba4342499"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0020",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "unités SI",
+   "newton"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "À quelle combinaison d’unités de base du SI le newton est-il égal ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "kg·m²·s⁻²",
+   "kg·m·s⁻¹",
+   "kg·s²·m⁻¹",
+   "kg·m·s⁻²"
+  ],
+  "bonne": 3,
+  "correction": [
+   "F = m·a.",
+   "kg × m·s⁻² = kg·m·s⁻²."
+  ],
+  "pourquoi": {
+   "0": "C’est le joule (N·m), l’unité de l’énergie.",
+   "1": "C’est l’unité de la quantité de mouvement (m·v).",
+   "2": "Les exposants sont inversés : F = m·a, et a s’exprime en m·s⁻²."
+  },
+  "methode_flash": "N = kg·m/s² ; J = N·m ; quantité de mouvement en kg·m/s.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dba4342499"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0021",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "analyse dimensionnelle",
+   "force centripète"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une masse m tourne à la vitesse v sur un cercle de rayon r. Parmi ces expressions, laquelle peut représenter une force ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "m·v²/r",
+   "m·v/r",
+   "m·v²·r",
+   "m·r/v"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On cherche kg·m·s⁻².",
+   "m·v²/r : kg × m²·s⁻² / m = kg·m·s⁻².",
+   "C’est m·v²/r (la force centripète)."
+  ],
+  "pourquoi": {
+   "1": "Unité : kg·s⁻¹, il manque un facteur m/s pour obtenir des newtons.",
+   "2": "Unité : kg·m³·s⁻² ; c’est r au dénominateur qui donne des newtons.",
+   "3": "Unité : kg·s, très loin du newton (kg·m·s⁻²)."
+  },
+  "methode_flash": "Avant de calculer, vérifie que l’unité de ta formule est la bonne.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dba4342499"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0022",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement cinétique",
+   "MRUA",
+   "décélération"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Sur une flaque gelée, un enfant lancé à 3 m/s glisse sur ses semelles, sans pousser, jusqu’à l’arrêt. Le coefficient de frottement cinétique semelles-glace vaut 0,1. Combien de temps dure sa glissade ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,3 s",
+   "4,5 s",
+   "3 s",
+   "30 s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Seul le frottement freine : décélération a = μ·g = 0,1 × 10 = 1 m/s².",
+   "Durée jusqu’à l’arrêt : t = v/a = 3/1.",
+   "t = 3 s."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié v par μ : la durée est v divisée par la décélération μ·g.",
+   "1": "C’est la distance de glissade en mètres (v²/(2·μ·g) = 4,5 m), pas sa durée.",
+   "3": "Tu as oublié g : la décélération vaut μ·g = 1 m/s², pas 0,1 m/s²."
+  },
+  "methode_flash": "Arrêt par frottement : a = μ·g, puis t = v/a.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5f6db43504"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0023",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement cinétique",
+   "distance d’arrêt"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Au curling, une pierre quitte la main à 2 m/s et glisse sur une glace très lisse (μ<sub>c</sub> = 0,01). Quelle distance parcourt-elle avant de s’arrêter ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "40 m",
+   "20 m",
+   "200 m",
+   "0,2 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Décélération : a = μ·g = 0,1 m/s².",
+   "d = v²/(2a) = 4/0,2.",
+   "d = 20 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le 2 de v² = 2·a·d.",
+   "2": "Tu as pris a = μ = 0,01 m/s², sans multiplier par g.",
+   "3": "Tu as calculé v²/(2g) : il manque μ au dénominateur."
+  },
+  "methode_flash": "d = v²/(2·μ·g) : petit μ, grande distance.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5f6db43504"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0024",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement cinétique",
+   "indépendance de la masse"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Deux palets en caoutchouc, l’un de 100 g et l’autre de 400 g, sont lancés à la même vitesse sur la même glace. Lequel s’arrête après la plus courte distance ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le palet de 400 g",
+   "Ils s’arrêtent après la même distance",
+   "Le palet de 100 g",
+   "On ne peut pas savoir sans connaître μ"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Frottement : f = μ·m·g.",
+   "Décélération : a = f/m = μ·g, indépendante de la masse.",
+   "Même vitesse initiale, même décélération : même distance."
+  ],
+  "pourquoi": {
+   "0": "Il subit un frottement 4 fois plus grand, mais il a aussi 4 fois plus d’inertie : la décélération μ·g est la même.",
+   "2": "Plus léger ne veut pas dire moins freiné : force et masse varient dans le même rapport.",
+   "3": "Même sans la valeur de μ, on sait qu’elle est commune : la masse se simplifie."
+  },
+  "methode_flash": "Sur le plat, la masse se simplifie dans a = μ·g.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5f6db43504"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0025",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "gravitation"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un satellite tourne autour de la Terre. Quelle force forme une paire action-réaction avec la force d’attraction exercée par la Terre sur le satellite ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La force centripète qui agit sur le satellite",
+   "L’attraction exercée par le satellite sur la Terre",
+   "L’attraction exercée par le Soleil sur le satellite",
+   "Aucune, car le satellite ne touche pas la Terre"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Action : Terre → satellite (gravitation).",
+   "Réaction : satellite → Terre, même interaction, rôles inversés.",
+   "Même intensité, sens opposés."
+  ],
+  "pourquoi": {
+   "0": "La force centripète, c’est justement l’attraction de la Terre : une force ne peut pas être sa propre réaction.",
+   "2": "C’est une autre interaction, entre d’autres corps.",
+   "3": "La 3e loi vaut aussi pour les forces à distance : le satellite attire la Terre."
+  },
+  "methode_flash": "La réaction d’une gravitation est une gravitation, entre les deux mêmes corps.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b38db251e9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0026",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "gravitation",
+   "poids"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un ballon de 0,5 kg tombe vers le sol. La Terre l’attire avec une force de 5 N. Avec quelle force le ballon attire-t-il la Terre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 N",
+   "0 N",
+   "Une force minuscule, de l’ordre de 10⁻²⁴ N",
+   "0,5 N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "3e loi : la réaction a la même intensité que l’action.",
+   "Le ballon attire la Terre avec 5 N."
+  ],
+  "pourquoi": {
+   "1": "Le ballon attire bien la Terre : chaque corps qui a une masse en attire un autre.",
+   "2": "C’est l’accélération de la Terre qui est minuscule, pas la force.",
+   "3": "Tu as confondu la masse (0,5 kg) avec la force."
+  },
+  "methode_flash": "Même intensité des deux côtés, quelle que soit la différence de masse.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b38db251e9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0027",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "deuxième loi de Newton"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "La Terre et un caillou qui tombe s’attirent mutuellement avec des forces de même intensité. Pourquoi est-ce le caillou qui se précipite vers la Terre, et pas la Terre vers le caillou ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La force exercée par la Terre est beaucoup plus grande",
+   "La Terre est retenue par le Soleil",
+   "Même force, mais la masse énorme de la Terre rend son accélération infime",
+   "Seul le caillou est soumis à la gravitation"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Forces égales : F (3e loi).",
+   "2e loi : a = F/m ; m de la Terre ≈ 6·10²⁴ kg.",
+   "L’accélération de la Terre est donc négligeable."
+  ],
+  "pourquoi": {
+   "0": "La 3e loi impose des intensités égales : la différence vient des masses.",
+   "1": "Le Soleil n’intervient pas dans ce mouvement relatif à très courte distance.",
+   "3": "La Terre subit aussi la force, appliquée à son centre ; elle accélère, très peu."
+  },
+  "methode_flash": "Action = réaction, mais accélération = force/masse.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b38db251e9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0028",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "accélération constante",
+   "point de demi-tour"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On lance un petit chariot vers le haut d’une rampe rectiligne inclinée d’un angle α sur l’horizontale ; les frottements sont négligeables. Il monte, s’arrête un instant, puis redescend. Au point le plus haut, que vaut son accélération ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "g·sin α, vers le bas de la rampe, comme pendant tout le trajet",
+   "Zéro, puisque le chariot est arrêté",
+   "g, verticale vers le bas",
+   "g·sin α vers le haut, puis vers le bas en redescendant"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Forces : poids et normale, constantes pendant tout le trajet.",
+   "Résultante le long de la rampe : m·g·sin α, vers le bas.",
+   "a = g·sin α, la même partout, y compris au sommet."
+  ],
+  "pourquoi": {
+   "1": "Vitesse nulle n’implique pas accélération nulle : les forces (poids, normale) n’ont pas changé.",
+   "2": "Le chariot reste sur la rampe : la normale compense la composante perpendiculaire du poids.",
+   "3": "L’accélération est dirigée vers le bas de la rampe à la montée comme à la descente."
+  },
+  "methode_flash": "Sommet d’une trajectoire : v = 0, mais a ≠ 0.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le poids sur un plan incliné",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c01-incline/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7da917f918"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0029",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "graphe v(t)",
+   "accélération constante"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un chariot est lancé vers le haut d’une rampe sans frottement ; il monte, s’arrête puis redescend. On compte la vitesse positive vers le haut de la rampe. Quel graphe représente sa vitesse en fonction du temps ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='280' fill='#fff'/><text x='16' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='30' y1='84' x2='173' y2='84' stroke='#222' stroke-width='1.6'/><polygon points='180,84 173,80.8 173,87.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='134' x2='30' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='30,34 26.9,41 33.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='77' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='30,51.6 32.3,52.7 34.5,53.8 36.8,54.8 39.1,55.9 41.3,57 43.6,58.1 45.9,59.2 48.1,60.2 50.4,61.3 52.7,62.4 54.9,63.5 57.2,64.6 59.5,65.6 61.7,66.7 64,67.8 66.3,68.9 68.5,70 70.8,71 73.1,72.1 75.3,73.2 77.6,74.3 79.9,75.4 82.1,76.4 84.4,77.5 86.7,78.6 88.9,79.7 91.2,80.8 93.5,81.8 95.7,82.9 98,84 100.3,84 102.5,84 104.8,84 107.1,84 109.3,84 111.6,84 113.9,84 116.1,84 118.4,84 120.7,84 122.9,84 125.2,84 127.5,84 129.7,84 132,84 134.3,84 136.5,84 138.8,84 141.1,84 143.3,84 145.6,84 147.9,84 150.1,84 152.4,84 154.7,84 156.9,84 159.2,84 161.5,84 163.7,84 166,84' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><line x1='205' y1='84' x2='348' y2='84' stroke='#222' stroke-width='1.6'/><polygon points='355,84 348,80.8 348,87.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='134' x2='205' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='205,34 201.8,41 208.2,41' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='77' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='205,51.6 207.3,52.7 209.5,53.8 211.8,54.8 214.1,55.9 216.3,57 218.6,58.1 220.9,59.2 223.1,60.2 225.4,61.3 227.7,62.4 229.9,63.5 232.2,64.6 234.5,65.6 236.7,66.7 239,67.8 241.3,68.9 243.5,70 245.8,71 248.1,72.1 250.3,73.2 252.6,74.3 254.9,75.4 257.1,76.4 259.4,77.5 261.7,78.6 263.9,79.7 266.2,80.8 268.5,81.8 270.7,82.9 273,84 275.3,82.9 277.5,81.8 279.8,80.8 282.1,79.7 284.3,78.6 286.6,77.5 288.9,76.4 291.1,75.4 293.4,74.3 295.7,73.2 297.9,72.1 300.2,71 302.5,70 304.7,68.9 307,67.8 309.3,66.7 311.5,65.6 313.8,64.6 316.1,63.5 318.3,62.4 320.6,61.3 322.9,60.2 325.1,59.2 327.4,58.1 329.7,57 331.9,55.9 334.2,54.8 336.5,53.8 338.7,52.7 341,51.6' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='16' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='30' y1='219' x2='173' y2='219' stroke='#222' stroke-width='1.6'/><polygon points='180,219 173,215.8 173,222.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='269' x2='30' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='30,169 26.9,176 33.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='212' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='30,186.6 32.3,187.7 34.5,188.8 36.8,189.8 39.1,190.9 41.3,192 43.6,193.1 45.9,194.2 48.1,195.2 50.4,196.3 52.7,197.4 54.9,198.5 57.2,199.6 59.5,200.6 61.7,201.7 64,202.8 66.3,203.9 68.5,205 70.8,206 73.1,207.1 75.3,208.2 77.6,209.3 79.9,210.4 82.1,211.4 84.4,212.5 86.7,213.6 88.9,214.7 91.2,215.8 93.5,216.8 95.7,217.9 98,219 100.3,220.1 102.5,221.2 104.8,222.2 107.1,223.3 109.3,224.4 111.6,225.5 113.9,226.6 116.1,227.6 118.4,228.7 120.7,229.8 122.9,230.9 125.2,232 127.5,233 129.7,234.1 132,235.2 134.3,236.3 136.5,237.4 138.8,238.4 141.1,239.5 143.3,240.6 145.6,241.7 147.9,242.8 150.1,243.8 152.4,244.9 154.7,246 156.9,247.1 159.2,248.2 161.5,249.2 163.7,250.3 166,251.4' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>4</text><line x1='205' y1='219' x2='348' y2='219' stroke='#222' stroke-width='1.6'/><polygon points='355,219 348,215.8 348,222.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='269' x2='205' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='205,169 201.8,176 208.2,176' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='212' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='205,186.6 207.3,189.7 209.5,192.7 211.8,195.4 214.1,197.9 216.3,200.2 218.6,202.4 220.9,204.4 223.1,206.2 225.4,207.9 227.7,209.4 229.9,210.8 232.2,212 234.5,213.1 236.7,214.1 239,214.9 241.3,215.7 243.5,216.4 245.8,216.9 248.1,217.4 250.3,217.8 252.6,218.1 254.9,218.4 257.1,218.6 259.4,218.7 261.7,218.8 263.9,218.9 266.2,219 268.5,219 270.7,219 273,219 275.3,219 277.5,219 279.8,219 282.1,219.1 284.3,219.2 286.6,219.3 288.9,219.4 291.1,219.6 293.4,219.9 295.7,220.2 297.9,220.6 300.2,221.1 302.5,221.6 304.7,222.3 307,223.1 309.3,223.9 311.5,224.9 313.8,226 316.1,227.2 318.3,228.6 320.6,230.1 322.9,231.8 325.1,233.6 327.4,235.6 329.7,237.8 331.9,240.1 334.2,242.6 336.5,245.3 338.7,248.3 341,251.4' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Quatre graphes de la vitesse en fonction du temps : 1, droite décroissante qui s’arrête à zéro et reste nulle ; 2, en V, la vitesse redevient positive ; 3, droite décroissante qui traverse l’axe ; 4, courbe qui s’aplatit autour de zéro avant de devenir négative."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Graphe 1",
+   "Graphe 2",
+   "Graphe 3",
+   "Graphe 4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Accélération constante (g·sin α vers le bas) : v(t) est une droite de pente négative.",
+   "La vitesse passe de positive à négative sans palier.",
+   "C’est le graphe 3."
+  ],
+  "pourquoi": {
+   "0": "Le chariot ne reste pas arrêté au sommet : rien ne le retient, il redescend aussitôt.",
+   "1": "En redescendant, le chariot va vers le bas de la rampe : sa vitesse devient négative.",
+   "3": "L’accélération est constante : la pente du graphe v(t) ne varie pas, c’est une droite."
+  },
+  "methode_flash": "a constante ⇔ v(t) rectiligne ; le changement de sens se lit au passage par zéro.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7da917f918"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0030",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "MRUA",
+   "distance parcourue"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un skateur lancé à 10 m/s aborde une rampe rectiligne inclinée de 30° ; on néglige les frottements. Quelle distance parcourt-il le long de la rampe avant de s’arrêter ? (g = 10 m/s², sin 30° = 0,5)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 m",
+   "20 m",
+   "2 m",
+   "10 m"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le long de la rampe : a = g·sin 30° = 5 m/s² (freinage).",
+   "d = v²/(2a) = 100/10.",
+   "d = 10 m (soit 5 m de hauteur)."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris a = g : c’est ce qu’il ferait en montant à la verticale, et cela donne la hauteur atteinte, pas la distance sur la rampe.",
+   "1": "Tu as oublié le 2 de v² = 2·a·d.",
+   "2": "Tu as divisé v par a : c’est la durée de la montée (en secondes), pas la distance."
+  },
+  "methode_flash": "Sur une rampe, remplace g par g·sin α.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le poids sur un plan incliné",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c01-incline/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7da917f918"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0031",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "frottement cinétique",
+   "proportionnalité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Sur la neige plate, tu tires à vitesse constante une luge chargée (luge et bagages : 15 kg) avec une corde horizontale : il te faut 30 N. Ta petite sœur, 25 kg, s’assoit sur la luge. Quelle force horizontale faut-il maintenant pour avancer à vitesse constante ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30 N",
+   "50 N",
+   "80 N",
+   "280 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Vitesse constante : f = 30 N, donc μ = 30/150 = 0,2.",
+   "Avec ta sœur : N = (15 + 25) × 10 = 400 N.",
+   "F = 0,2 × 400 = 80 N."
+  ],
+  "pourquoi": {
+   "0": "Le frottement cinétique est proportionnel à la force normale : avec ta sœur, la luge appuie plus fort sur la neige.",
+   "1": "C’est seulement le frottement dû à ta sœur (0,2 × 250 N) : il faut y ajouter les 30 N de la luge chargée.",
+   "3": "Tu as ajouté tout le poids de ta sœur (250 N) : seule la fraction μ = 0,2 de ce poids s’ajoute au frottement."
+  },
+  "methode_flash": "f = μ·N : le frottement suit la force normale.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ccd8ceab76"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0032",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "frottement cinétique",
+   "force normale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une caisse est tirée à vitesse constante sur un sol horizontal par une force horizontale de 80 N. Le coefficient de frottement cinétique vaut 0,4. Quelle est la masse de la caisse ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "32 kg",
+   "20 kg",
+   "200 kg",
+   "2 kg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vitesse constante : f = 80 N.",
+   "N = f/μ = 80/0,4 = 200 N.",
+   "m = N/g = 20 kg."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié 80 par 0,4 : il faut diviser, f = μ·N donne N = f/μ.",
+   "2": "N = 200 N est une force ; il reste à la diviser par g pour obtenir la masse.",
+   "3": "Tu as divisé deux fois par 10 : N = 200 N, donc m = 20 kg."
+  },
+  "methode_flash": "f = μ·m·g : à vitesse constante, f se lit directement.",
+  "temps_cible": 55,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ccd8ceab76"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0033",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "inertie",
+   "frottement"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Un traîneau est tiré horizontalement sur la neige à vitesse constante. On considère :<br>I. La résultante des forces sur le traîneau est nulle.<br>II. La traction est plus grande que le frottement, sinon le traîneau n’avancerait pas.<br>III. Si la corde casse, le traîneau ralentit puis s’arrête.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I et III seulement",
+   "II et III seulement",
+   "III seulement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : vrai (1re loi).",
+   "II : faux, traction = frottement.",
+   "III : vrai, il ne reste que le frottement, qui freine."
+  ],
+  "pourquoi": {
+   "0": "II est faux : un mouvement à vitesse constante ne demande aucune force résultante.",
+   "2": "I est vrai : vitesse constante en ligne droite ⇔ résultante nulle.",
+   "3": "I est vrai aussi (1re loi de Newton)."
+  },
+  "methode_flash": "Une force ne sert pas à entretenir une vitesse, mais à la changer.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le palet sur la glace : sans frottement, pas de force nécessaire",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c02-palet/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ccd8ceab76"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0034",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "frottement cinétique",
+   "MRUA"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un transpalette électrique fait démarrer une palette de 50 kg sur un sol d’entrepôt horizontal (μ<sub>c</sub> = 0,2). Partie du repos, la palette atteint 3 m/s en 2 s, avec une accélération constante. Quelle force horizontale le transpalette exerce-t-il ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "75 N",
+   "175 N",
+   "100 N",
+   "25 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Accélération : a = Δv/Δt = 3/2 = 1,5 m/s².",
+   "Frottement : 0,2 × 50 × 10 = 100 N.",
+   "F = m·a + f = 75 + 100 = 175 N."
+  ],
+  "pourquoi": {
+   "0": "C’est m·a seul : le transpalette doit aussi vaincre les 100 N de frottement.",
+   "2": "C’est le frottement seul : cette force suffirait pour avancer à vitesse constante, pas pour accélérer.",
+   "3": "Tu as retranché m·a du frottement : les deux s’ajoutent, la force doit vaincre le frottement et accélérer."
+  },
+  "methode_flash": "F = m·a + μ·m·g : la force motrice paie l’accélération et le frottement.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Diagramme de forces : trouve la résultante et l'accélération",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c03-forces/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1a7bb95dc0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0035",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "frottement cinétique",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une palette de 50 kg, tirée par une force horizontale de 300 N sur un sol où μ<sub>c</sub> = 0,2, accélère à 4 m/s². On double sa charge (100 kg) sans changer la force ni le sol. Que devient l’accélération ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 m/s²",
+   "1 m/s²",
+   "4 m/s²",
+   "0 m/s²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Nouveau frottement : 0,2 × 100 × 10 = 200 N.",
+   "Résultante : 300 − 200 = 100 N.",
+   "a = 100/100 = 1 m/s²."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 2 en pensant seulement à la masse : le frottement double aussi, la résultante diminue.",
+   "2": "La masse ne se simplifie pas ici, car la force de 300 N, elle, ne double pas.",
+   "3": "Le frottement (200 N) reste inférieur à la traction (300 N) : la palette accélère encore."
+  },
+  "methode_flash": "Si la masse change, recalcule le frottement avant d’appliquer F = m·a.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1a7bb95dc0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0036",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "frottement cinétique",
+   "MRUA"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un chariot de 20 kg, au repos, est tiré horizontalement avec une force constante de 100 N ; le frottement correspond à μ<sub>c</sub> = 0,25. Quelle est sa vitesse après 4 s ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 m/s",
+   "10 m/s",
+   "2,5 m/s",
+   "5 m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Frottement : 0,25 × 200 = 50 N ; résultante : 50 N.",
+   "a = 50/20 = 2,5 m/s².",
+   "v = a·t = 2,5 × 4 = 10 m/s."
+  ],
+  "pourquoi": {
+   "0": "C’est la vitesse sans frottement (a = 5 m/s²).",
+   "2": "C’est l’accélération ; il faut encore la multiplier par la durée.",
+   "3": "Tu as pris l’accélération sans frottement (5 m/s²) sans la multiplier par le temps."
+  },
+  "methode_flash": "D’abord a par Newton, ensuite v = a·t.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1a7bb95dc0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0037",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "chute libre",
+   "tension",
+   "impesanteur"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans une boîte fermée, une masse de 2 kg est suspendue à un dynamomètre fixé au couvercle. On lâche la boîte d’une grande hauteur et on néglige l’air. Pendant la chute, qu’indique le dynamomètre ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 N",
+   "10 N",
+   "0 N",
+   "40 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Boîte et masse tombent avec la même accélération g.",
+   "Pour la masse : m·g − T = m·g, donc T = 0.",
+   "Le dynamomètre indique 0 N."
+  ],
+  "pourquoi": {
+   "0": "C’est l’indication quand la boîte est immobile ; en chute libre, la masse n’a plus besoin d’être retenue.",
+   "1": "Aucune raison de diviser par 2 : la masse et la boîte tombent avec la même accélération.",
+   "3": "La chute n’augmente pas la tension : elle l’annule."
+  },
+  "methode_flash": "En chute libre, tout tombe ensemble : plus aucune tension ni réaction.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9f95553887"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0038",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "chute libre",
+   "apesanteur apparente",
+   "deuxième loi de Newton"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une gymnaste saute sur un trampoline en tenant une gourde de 0,5 kg. Une fois qu’elle a quitté la toile (air négligé), quelle force sa main doit-elle exercer sur la gourde pour la garder immobile par rapport à elle ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 N vers le haut, pendant tout le vol",
+   "Plus de 5 N à la montée, moins de 5 N à la descente",
+   "0 N, à la montée comme à la descente",
+   "10 N vers le haut"
+  ],
+  "bonne": 2,
+  "correction": [
+   "En l’air, la gymnaste et la gourde ne subissent que leur poids : même accélération g vers le bas.",
+   "Pour la gourde : m·g + F<sub>main</sub> = m·g, donc F<sub>main</sub> = 0.",
+   "La main n’exerce aucune force, à la montée comme à la descente."
+  ],
+  "pourquoi": {
+   "0": "Ce serait le cas au sol : en vol, la gymnaste et la gourde tombent ensemble avec l’accélération g, la gourde n’a pas besoin d’être soutenue.",
+   "1": "Après avoir quitté la toile, plus rien ne pousse : la montée est déjà une chute libre (accélération g vers le bas).",
+   "3": "Rien ne justifie de doubler le poids ; en vol, la gourde ne pèse pas sur la main."
+  },
+  "methode_flash": "Chute libre = seul le poids agit, que l’objet monte ou descende.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9f95553887"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0039",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "chute libre",
+   "impesanteur",
+   "pression"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une bouteille en plastique remplie d’eau est percée d’un petit trou près du fond : l’eau gicle. Tu lâches la bouteille du haut d’un balcon (air négligé). Que se passe-t-il pendant la chute ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L’eau sort plus fort, entraînée par la chute",
+   "L’eau sort comme avant",
+   "L’eau remonte dans la bouteille",
+   "L’eau cesse de sortir par le trou"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Eau et bouteille ont la même accélération g.",
+   "L’eau n’appuie plus sur les parois : la pression due au poids disparaît.",
+   "Le jet s’arrête."
+  ],
+  "pourquoi": {
+   "0": "L’eau et la bouteille tombent avec la même accélération : l’eau ne « pousse » plus sur le fond.",
+   "1": "Le jet vient du poids de l’eau qui presse sur le fond ; en chute libre, cette pression disparaît.",
+   "2": "Rien ne pousse l’eau vers le haut par rapport à la bouteille : elle reste en place."
+  },
+  "methode_flash": "Chute libre : plus de poids « apparent », donc plus de pression hydrostatique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9f95553887"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0040",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "décomposition d’une force",
+   "deuxième loi de Newton"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Tu tires une valise à roulettes par sa poignée avec une force de 50 N dirigée à 60° au-dessus de l’horizontale ; les frottements sont négligeables. Ton ami propose de la pousser horizontalement à ta place. Quelle force doit-il exercer pour donner à la valise la même accélération ? (cos 60° = 0,5 ; sin 60° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "50 N",
+   "43,5 N",
+   "100 N",
+   "25 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L’accélération est due à la seule composante horizontale de ta traction.",
+   "F<sub>x</sub> = 50 × cos 60° = 25 N.",
+   "Ton ami doit donc pousser avec 25 N."
+  ],
+  "pourquoi": {
+   "0": "Seule la composante horizontale de ta traction fait avancer la valise : 50 × cos 60° = 25 N.",
+   "1": "Tu as pris la composante verticale (F·sin 60°) : elle soulage les roues, elle ne fait pas avancer.",
+   "2": "Tu as divisé par cos 60° au lieu de multiplier : la composante horizontale est plus petite que la force."
+  },
+  "methode_flash": "Seule la composante dans le sens du mouvement accélère.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Tirer une valise : le travail W = F·d·cos θ",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c05-valise/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8b5352d682"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0041",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "décomposition d’une force",
+   "force normale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une caisse de 12 kg est posée sur un sol horizontal. On la tire avec une corde qui fait 30° avec l’horizontale, vers le haut, avec une force de 50 N. Que vaut la force exercée par le sol sur la caisse (normale) ? (g = 10 m/s², sin 30° = 0,5)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "120 N",
+   "145 N",
+   "95 N",
+   "76,5 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Verticalement : N + F·sin 30° = m·g.",
+   "N = 120 − 50 × 0,5.",
+   "N = 95 N."
+  ],
+  "pourquoi": {
+   "0": "C’est le poids : la corde, en tirant un peu vers le haut, soulage le sol.",
+   "1": "Tu as ajouté la composante verticale : elle est dirigée vers le haut, elle se retranche.",
+   "3": "Tu as pris la composante horizontale (F·cos 30° ≈ 43,5 N) au lieu de la verticale."
+  },
+  "methode_flash": "Tirer vers le haut diminue la normale (et donc le frottement).",
+  "temps_cible": 55,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8b5352d682"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0042",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "décomposition d’une force",
+   "deuxième loi de Newton",
+   "cosinus"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un bloc glisse sans frottement sur un sol horizontal. Tu le tires avec une force de même intensité, d’abord horizontalement, puis en inclinant la corde vers le haut (le bloc reste au sol). Pour quel angle avec l’horizontale l’accélération est-elle divisée par 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "45°",
+   "30°",
+   "90°",
+   "60°"
+  ],
+  "bonne": 3,
+  "correction": [
+   "a = F·cos θ/m.",
+   "On veut cos θ = 1/2.",
+   "θ = 60°."
+  ],
+  "pourquoi": {
+   "0": "cos 45° ≈ 0,7 : l’accélération ne serait réduite que de 30 %.",
+   "1": "cos 30° ≈ 0,87 : la perte n’est que de 13 %.",
+   "2": "À 90°, la composante horizontale est nulle : le bloc n’accélère plus du tout."
+  },
+  "methode_flash": "cos 0° = 1 ; cos 60° = 1/2 ; cos 90° = 0.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8b5352d682"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0043",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "vitesse limite",
+   "première loi de Newton",
+   "puissances de dix"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une samare (graine d’érable à ailette) de 0,4 g tombe en tournoyant. La force de l’air qui la freine est proportionnelle à sa vitesse : F = k·v, avec k = 2·10⁻³ kg/s. Quelle vitesse limite atteint-elle ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 m/s",
+   "0,5 m/s",
+   "0,2 m/s",
+   "2 000 m/s"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Vitesse limite : la force de l’air compense le poids, k·v = m·g.",
+   "m·g = 4·10⁻⁴ × 10 = 4·10⁻³ N.",
+   "v = 4·10⁻³/(2·10⁻³) = 2 m/s."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé le rapport : v = m·g/k, pas k/(m·g).",
+   "2": "Tu as oublié g : m/k = 0,2 s est un temps, pas une vitesse.",
+   "3": "Tu as laissé la masse en grammes : 0,4 g = 4·10⁻⁴ kg."
+  },
+  "methode_flash": "Vitesse limite : F<sub>air</sub> = poids ; avec F = k·v, v = m·g/k.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ce4f377511"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0044",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "vitesse limite",
+   "frottement fluide",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pour une goutte qui tombe vite, la force de l’air vaut F = k·v², avec k qui dépend seulement de la forme et de la taille. Une goutte de même forme, mais lestée pour être 4 fois plus lourde, atteindrait une vitesse limite multipliée par…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "16",
+   "2",
+   "1, la vitesse limite ne dépend pas de la masse"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Vitesse limite : k·v² = m·g.",
+   "v = √(m·g/k) : v est proportionnelle à √m.",
+   "m × 4 → v × √4 = 2."
+  ],
+  "pourquoi": {
+   "0": "À la vitesse limite, c’est v² qui est proportionnel au poids : il faut prendre la racine carrée.",
+   "1": "Tu as élevé au carré au lieu de prendre la racine.",
+   "3": "C’est vrai pour la chute libre sans air, pas pour la vitesse limite."
+  },
+  "methode_flash": "À la vitesse limite : force de l’air = poids.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ce4f377511"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0045",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "frottement de l’air",
+   "deuxième loi de Newton"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un grêlon tombe dans l’air. À un certain instant, la force de l’air vaut exactement la moitié de son poids. Que vaut son accélération à cet instant ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 m/s² vers le bas",
+   "0 m/s²",
+   "5 m/s² vers le bas",
+   "15 m/s² vers le bas"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Résultante : m·g − m·g/2 = m·g/2.",
+   "a = (m·g/2)/m = g/2.",
+   "a = 5 m/s² vers le bas."
+  ],
+  "pourquoi": {
+   "0": "C’est l’accélération de la chute libre : la force de l’air en enlève une partie.",
+   "1": "L’accélération n’est nulle que lorsque la force de l’air égale le poids.",
+   "3": "La force de l’air freine : elle se retranche du poids."
+  },
+  "methode_flash": "a = g·(1 − F<sub>air</sub>/poids).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ce4f377511"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0046",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "système de masses liées",
+   "poulie"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un fil léger passe sur une poulie fixe sans frottement ; à un bout pend un sac de 3 kg, à l’autre un sac de 2 kg. On lâche le système sans vitesse. Quelle est son accélération ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 m/s²",
+   "10 m/s²",
+   "2 m/s²",
+   "3,3 m/s²"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Force motrice : différence des poids, 30 − 20 = 10 N.",
+   "Masse entraînée : 3 + 2 = 5 kg.",
+   "a = 10/5 = 2 m/s²."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé la force motrice (10 N) par la masse du sac léger seul : les deux sacs sont entraînés.",
+   "1": "Aucun sac n’est en chute libre : le fil retient le plus lourd et soulève l’autre.",
+   "3": "Tu as divisé la force motrice par la masse du sac lourd seul : il faut diviser par la masse totale, 5 kg."
+  },
+  "methode_flash": "Masses liées : a = force motrice/masse totale.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5a71f3e46f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0047",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "tension",
+   "système de masses liées"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un bloc de 4 kg posé sur une table horizontale sans frottement est relié par un fil, passant sur une poulie légère au bord de la table, à un bloc de 1 kg suspendu ; le système accélère à 2 m/s². Que vaut la tension du fil ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 N",
+   "2 N",
+   "0 N",
+   "8 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pour le bloc sur la table, seule la tension agit horizontalement.",
+   "T = 4 × 2 = 8 N.",
+   "Vérification sur le bloc suspendu : 10 − 8 = 1 × 2."
+  ],
+  "pourquoi": {
+   "0": "C’est le poids du bloc suspendu : si la tension lui était égale, ce bloc ne descendrait pas en accélérant.",
+   "1": "C’est m·a pour le bloc de 1 kg : la tension est la force qui accélère le bloc posé sur la table.",
+   "2": "Le fil est tendu : c’est lui qui tire le bloc sur la table."
+  },
+  "methode_flash": "Tension = force qui accélère la partie « tirée » du système.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le chariot tiré par une masse suspendue",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c03-chariot/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5a71f3e46f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0048",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "système de masses liées",
+   "deuxième loi de Newton",
+   "équation"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Sur une table horizontale sans frottement, un chariot de 3 kg est relié par un fil, passant sur une poulie au bord de la table, à une masse suspendue. Quelle masse faut-il suspendre pour que l’accélération du système vaille g/4 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 kg",
+   "0,75 kg",
+   "3 kg",
+   "12 kg"
+  ],
+  "bonne": 0,
+  "correction": [
+   "a = m·g/(3 + m), avec m la masse suspendue.",
+   "m/(3 + m) = 1/4, donc 4m = 3 + m.",
+   "m = 1 kg."
+  ],
+  "pourquoi": {
+   "1": "Tu as écrit a = m·g/3 en oubliant que la masse suspendue doit, elle aussi, être accélérée.",
+   "2": "Avec 3 kg suspendus, la masse totale vaut 6 kg et a = 30/6 = g/2, pas g/4.",
+   "3": "Tu as multiplié la masse du chariot par 4 : une masse suspendue plus lourde que le chariot donnerait plus que g/2."
+  },
+  "methode_flash": "Masses liées : a = poids moteur/masse totale ; écris l’équation puis isole la masse.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5a71f3e46f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0049",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "deuxième loi de Newton",
+   "frottement fluide"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un remorqueur tire une barge de 200 tonnes sur un canal, en ligne droite et à vitesse constante ; le câble exerce 5·10³ N. Soudain, le câble est largué. Juste après, la résistance de l’eau n’a pas encore changé. Quelle est la décélération de la barge ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2,5·10⁻² m/s²",
+   "0 m/s²",
+   "40 m/s²",
+   "2,5 m/s²"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Avant le largage : vitesse constante, résistance de l’eau = traction = 5·10³ N.",
+   "Après : seule la résistance de l’eau agit horizontalement.",
+   "a = 5·10³/(2·10⁵) = 2,5·10⁻² m/s²."
+  ],
+  "pourquoi": {
+   "1": "Sans câble, plus rien ne compense la résistance de l’eau : la barge ralentit.",
+   "2": "Tu as divisé la masse par la force : a = F/m, pas m/F.",
+   "3": "Tu as pris 200 tonnes pour 2 000 kg : 1 t = 1 000 kg, donc 200 t = 2·10⁵ kg."
+  },
+  "methode_flash": "Vitesse constante → frottement = traction ; on retire la traction → a = f/m.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-43121226e1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0050",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "résultante des forces"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Deux enfants tirent une caisse en sens opposés : Léo vers la droite avec 80 N, Inès vers la gauche avec 30 N. La caisse glisse vers la droite à vitesse constante. Que vaut la force de frottement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "50 N vers la droite",
+   "110 N vers la gauche",
+   "80 N vers la gauche",
+   "50 N vers la gauche"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Résultante des tractions : 80 − 30 = 50 N vers la droite.",
+   "Vitesse constante : le frottement compense cette résultante.",
+   "f = 50 N vers la gauche."
+  ],
+  "pourquoi": {
+   "0": "Le frottement s’oppose au glissement, qui se fait vers la droite.",
+   "1": "Les deux tractions sont opposées : leur résultante vaut 80 − 30, pas 80 + 30.",
+   "2": "Tu as oublié la traction d’Inès, qui aide déjà à retenir la caisse."
+  },
+  "methode_flash": "Additionne les forces avec leur sens, puis applique « résultante nulle ».",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-43121226e1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0051",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "frottement"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une caisse de 40 kg avance à vitesse constante quand on la tire horizontalement avec 120 N. On augmente la traction à 160 N, le frottement restant le même. Quelle est alors l’accélération de la caisse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4 m/s²",
+   "1 m/s²",
+   "3 m/s²",
+   "0 m/s²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vitesse constante à 120 N : frottement = 120 N.",
+   "Nouvelle résultante : 160 − 120 = 40 N.",
+   "a = 40/40 = 1 m/s²."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé toute la traction par la masse : il faut retrancher le frottement (120 N).",
+   "2": "C’est 120/40 : la force qui équilibre le frottement ne produit aucune accélération.",
+   "3": "La traction dépasse maintenant le frottement : la caisse accélère."
+  },
+  "methode_flash": "Seul l’excédent de force sur le frottement accélère.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-43121226e1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0052",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "indépendance de la masse",
+   "MRUA"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Lâchée sans vitesse du haut d’une pente rectiligne, ta luge vide (5 kg) met 4 s pour arriver en bas ; on néglige les frottements. Tu t’assois sur la luge (50 kg en tout) et tu pars sans vitesse d’un point situé au quart de la pente, compté depuis le bas. Combien de temps dure ta descente ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 s",
+   "4 s",
+   "0,4 s",
+   "2 s"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Sans frottement, a = g·sin α : la masse ne joue aucun rôle.",
+   "Depuis le repos, d = ½·a·t² : la durée varie comme √d.",
+   "Distance divisée par 4 → durée divisée par 2 : t = 2 s."
+  ],
+  "pourquoi": {
+   "0": "Tu as supposé la durée proportionnelle à la distance : depuis le repos, d = ½·a·t², donc t ∝ √d.",
+   "1": "L’accélération est bien la même, mais la distance à parcourir est 4 fois plus courte : la descente dure moins longtemps.",
+   "2": "Tu as cru qu’une luge 10 fois plus lourde va 10 fois plus vite : sans frottement, a = g·sin α ne dépend pas de la masse."
+  },
+  "methode_flash": "Plan incliné sans frottement : la masse se simplifie ; depuis le repos, t ∝ √d.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Course de blocs sur une pente : quel matériau gagne ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c05-blocs/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c4e8b7c5f9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0053",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "deuxième loi de Newton"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un bloc de 2 kg et un bloc de 6 kg sont lâchés sans vitesse du haut de la même pente sans frottement. Quelle grandeur est différente pour les deux blocs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L’accélération",
+   "La force résultante",
+   "La vitesse en bas de la pente",
+   "La durée de la descente"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Résultante : m·g·sin α, proportionnelle à la masse (3 fois plus grande pour le bloc de 6 kg).",
+   "Accélération : résultante/masse, la même.",
+   "C’est donc la force résultante qui diffère."
+  ],
+  "pourquoi": {
+   "0": "a = g·sin α : la même pour les deux.",
+   "2": "Elle ne dépend que de la hauteur descendue : v = √(2gh).",
+   "3": "Même accélération et même distance : même durée."
+  },
+  "methode_flash": "Forces ∝ m, accélération identique.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c4e8b7c5f9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0054",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "plan incliné",
+   "conservation de l’énergie",
+   "durée de descente"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Deux rampes sans frottement ont la même hauteur ; la rampe A est inclinée de 30°, la rampe B de 60°. Un même bloc part du repos en haut de chacune. Que peux-tu dire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Vitesse plus grande en bas de B ; mêmes durées",
+   "Même vitesse et même durée",
+   "Même vitesse en bas ; la descente est plus courte sur A",
+   "Même vitesse en bas ; la descente est plus courte sur B"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Énergie : ½·m·v² = m·g·h, même h donc même v.",
+   "Sur B, a = g·sin 60° est plus grande et la distance h/sin 60° plus courte.",
+   "Descente plus rapide sur B."
+  ],
+  "pourquoi": {
+   "0": "La vitesse finale ne dépend que de la hauteur ; c’est la durée qui change.",
+   "1": "Sur B, le chemin est plus court et l’accélération plus forte : la descente dure moins.",
+   "2": "Sur A, l’accélération est plus faible (g·sin 30°) et le chemin plus long."
+  },
+  "methode_flash": "Vitesse finale : la hauteur seule. Durée : la pente aussi.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c4e8b7c5f9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0055",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "tension d’un câble"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une grue descend une poutre de 250 kg. Le câble exerce sur elle une force de 2 250 N, vers le haut. Quelle est l’accélération de la poutre ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 m/s² vers le haut",
+   "1 m/s² vers le bas",
+   "9 m/s² vers le bas",
+   "0 m/s²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Poids : 250 × 10 = 2 500 N, vers le bas.",
+   "Résultante : 2 500 − 2 250 = 250 N, vers le bas.",
+   "a = 250/250 = 1 m/s², vers le bas."
+  ],
+  "pourquoi": {
+   "0": "Le câble tire moins fort que le poids (2 500 N) : la résultante est vers le bas.",
+   "2": "Tu as divisé la tension par la masse : c’est la résultante (poids − tension) qu’il faut diviser par m.",
+   "3": "L’accélération n’est nulle que si le câble compense exactement le poids, 2 500 N."
+  },
+  "methode_flash": "Accélération vers le haut : T = m(g + a) ; vers le bas : T = m(g − a).",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L'ascenseur et la balance : le poids apparent",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c03-ascenseur/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8cd850d0bc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0056",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "poids apparent",
+   "deuxième loi de Newton",
+   "ascenseur"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Tu es debout sur un pèse-personne dans un ascenseur qui descend. Juste avant d’arriver au rez-de-chaussée, l’ascenseur freine avec une décélération de 2 m/s². Ta masse est de 70 kg. Quelle force indique le pèse-personne ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "560 N",
+   "700 N",
+   "140 N",
+   "840 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Descendre en freinant : accélération vers le haut.",
+   "N − m·g = m·a, donc N = 70 × (10 + 2).",
+   "N = 840 N."
+  ],
+  "pourquoi": {
+   "0": "L’ascenseur descend, mais il freine : l’accélération est dirigée vers le haut, tu parais plus lourd.",
+   "1": "C’est ton poids, indiqué seulement à vitesse constante ou à l’arrêt.",
+   "2": "C’est m·a seul : la balance doit aussi compenser ton poids."
+  },
+  "methode_flash": "Le poids apparent dépend du sens de l’accélération, pas du sens du mouvement.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L'ascenseur et la balance : le poids apparent",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c03-ascenseur/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8cd850d0bc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0057",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "tension d’un câble"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Une cabine d’ascenseur de 800 kg monte à la vitesse constante de 2 m/s. Quelle est la tension du câble ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9 600 N",
+   "8 000 N",
+   "1 600 N",
+   "0 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vitesse constante : a = 0, résultante nulle.",
+   "T = m·g = 800 × 10.",
+   "T = 8 000 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as utilisé 2 m/s comme une accélération : à vitesse constante, a = 0.",
+   "2": "Tu as multiplié la masse par la vitesse : ce n’est pas une force.",
+   "3": "Sans câble, la cabine tomberait : il doit compenser le poids."
+  },
+  "methode_flash": "Vitesse constante, quelle que soit sa valeur : T = poids.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L'ascenseur et la balance : le poids apparent",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c03-ascenseur/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8cd850d0bc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0058",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "équilibre des forces",
+   "poussée d’Archimède"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un hors-bord de 500 kg avance en ligne droite à vitesse constante sur un lac calme. L’eau exerce sur sa coque une résistance de 2 000 N, vers l’arrière. Que valent la poussée verticale de l’eau sur le bateau et la force de propulsion de l’hélice ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Poussée 5 000 N ; hélice plus de 2 000 N",
+   "Poussée 5 000 N ; hélice 2 000 N",
+   "Poussée 500 N ; hélice 2 000 N",
+   "Poussée plus de 5 000 N ; hélice 2 000 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vitesse constante en ligne droite : résultante nulle.",
+   "Verticalement : poussée de l’eau = poids = 500 × 10 = 5 000 N.",
+   "Horizontalement : hélice = résistance de l’eau = 2 000 N."
+  ],
+  "pourquoi": {
+   "0": "Si l’hélice poussait plus fort que la résistance de l’eau, le bateau accélérerait.",
+   "2": "500 kg est la masse : la poussée de l’eau compense le poids, m·g = 5 000 N.",
+   "3": "Une poussée plus grande que le poids ferait monter le bateau : verticalement aussi, la résultante est nulle."
+  },
+  "methode_flash": "Mouvement uniforme : chaque force a sa partenaire opposée et égale.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-abdd69fe48"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0059",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "résultante des forces"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un avion de ligne monte en ligne droite, avec une pente constante et à vitesse constante. Quelle est la direction de la résultante des forces qui agissent sur lui ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il n’y en a pas : la résultante est nulle",
+   "Vers le haut, puisqu’il monte",
+   "Vers l’avant, dans le sens du mouvement",
+   "Le long de la trajectoire, vers le haut et l’avant"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ligne droite et vitesse constante : vecteur vitesse constant.",
+   "1re loi de Newton : résultante nulle."
+  ],
+  "pourquoi": {
+   "1": "Monter à vitesse constante ne demande aucune résultante : c’est un changement de vitesse qui en demande une.",
+   "2": "Une résultante vers l’avant ferait accélérer l’avion.",
+   "3": "Même combinée, une résultante non nulle changerait la vitesse."
+  },
+  "methode_flash": "Montée, descente ou palier : si v⃗ est constant, ΣF⃗ = 0⃗.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-abdd69fe48"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0060",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "équilibre des forces"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Une voiture roule en ligne droite à vitesse constante sur une route horizontale. Le schéma montre les forces horizontales. Que vaut la force de résistance au roulement ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='200' fill='#fff'/><line x1='10' y1='150' x2='350' y2='150' stroke='#222' stroke-width='2'/><rect x='110' y='100' width='140' height='40' rx='8' fill='#cfe0f5' stroke='#222' stroke-width='1.5'/><rect x='140' y='78' width='75' height='26' rx='6' fill='#e8eef7' stroke='#222' stroke-width='1.5'/><circle cx='140' cy='145' r='12' fill='#555' stroke='#222' stroke-width='1.5'/><circle cx='222' cy='145' r='12' fill='#555' stroke='#222' stroke-width='1.5'/><line x1='250' y1='116' x2='310' y2='116' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='320,116 310,111.5 310,120.5' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='322' y='108' font-size='13' text-anchor='end' fill='#1D6FD6' font-weight='bold'>1 500 N</text><text x='300' y='134' font-size='12' text-anchor='middle' fill='#1D6FD6'>moteur</text><line x1='110' y1='108' x2='65' y2='108' stroke='#C8641E' stroke-width='2.5'/><polygon points='55,108 65,112.5 65,103.5' fill='#C8641E' stroke='#C8641E' stroke-width='1'/><text x='58' y='98' font-size='13' text-anchor='start' fill='#C8641E' font-weight='bold'>900 N</text><text x='58' y='126' font-size='12' text-anchor='start' fill='#C8641E'>air</text><line x1='170' y1='158' x2='120' y2='158' stroke='#2E8B57' stroke-width='2.5'/><polygon points='110,158 120,162.5 120,153.5' fill='#2E8B57' stroke='#2E8B57' stroke-width='1'/><text x='108' y='178' font-size='13' text-anchor='start' fill='#2E8B57' font-weight='bold'>roulement : ?</text></svg>",
+   "alt": "Voiture vue de profil : force motrice de 1 500 N vers l’avant, résistance de l’air de 900 N vers l’arrière, force de roulement inconnue vers l’arrière."
+  },
+  "texte_long": null,
+  "propositions": [
+   "2 400 N",
+   "1 500 N",
+   "0 N",
+   "600 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Vitesse constante : la somme des forces horizontales est nulle.",
+   "1 500 = 900 + R.",
+   "R = 600 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné force motrice et résistance de l’air : elles sont de sens opposés.",
+   "1": "C’est la force motrice ; elle est compensée par la somme des deux résistances, pas par une seule.",
+   "2": "La résistance de l’air seule (900 N) ne compense pas la force motrice (1 500 N)."
+  },
+  "methode_flash": "À vitesse constante : force motrice = somme des résistances.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-abdd69fe48"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0061",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "vitesse limite",
+   "frottement fluide",
+   "graphe v(t)"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Une bille lâchée sans vitesse initiale tombe dans un grand tube d’huile ; la force de frottement augmente avec la vitesse. Quel graphe représente le mieux la vitesse de la bille en fonction du temps ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='280' fill='#fff'/><text x='16' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='30' y1='134' x2='173' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='180,134 173,130.8 173,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='134' x2='30' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='30,34 26.9,41 33.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='30,134 32.3,132.7 34.5,131.3 36.8,130 39.1,128.7 41.3,127.3 43.6,126 45.9,124.7 48.1,123.4 50.4,122 52.7,120.7 54.9,119.4 57.2,118 59.5,116.7 61.7,115.4 64,114 66.3,112.7 68.5,111.4 70.8,110.1 73.1,108.7 75.3,107.4 77.6,106.1 79.9,104.7 82.1,103.4 84.4,102.1 86.7,100.8 88.9,99.4 91.2,98.1 93.5,96.8 95.7,95.4 98,94.1 100.3,92.8 102.5,91.4 104.8,90.1 107.1,88.8 109.3,87.4 111.6,86.1 113.9,84.8 116.1,83.5 118.4,82.1 120.7,80.8 122.9,79.5 125.2,78.1 127.5,76.8 129.7,75.5 132,74.2 134.3,72.8 136.5,71.5 138.8,70.2 141.1,68.8 143.3,67.5 145.6,66.2 147.9,64.8 150.1,63.5 152.4,62.2 154.7,60.9 156.9,59.5 159.2,58.2 161.5,56.9 163.7,55.5 166,54.2' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><line x1='205' y1='134' x2='348' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='355,134 348,130.8 348,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='134' x2='205' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='205,34 201.8,41 208.2,41' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='205,134 207.3,127.6 209.5,121.7 211.8,116.3 214.1,111.4 216.3,106.8 218.6,102.6 220.9,98.7 223.1,95.2 225.4,91.9 227.7,88.9 229.9,86.1 232.2,83.6 234.5,81.2 236.7,79 239,77.1 241.3,75.2 243.5,73.6 245.8,72 248.1,70.6 250.3,69.3 252.6,68.1 254.9,67 257.1,65.9 259.4,65 261.7,64.1 263.9,63.3 266.2,62.6 268.5,61.9 270.7,61.3 273,60.8 275.3,60.2 277.5,59.7 279.8,59.3 282.1,58.9 284.3,58.5 286.6,58.2 288.9,57.9 291.1,57.6 293.4,57.3 295.7,57 297.9,56.8 300.2,56.6 302.5,56.4 304.7,56.2 307,56.1 309.3,55.9 311.5,55.8 313.8,55.7 316.1,55.5 318.3,55.4 320.6,55.3 322.9,55.2 325.1,55.2 327.4,55.1 329.7,55 331.9,55 334.2,54.9 336.5,54.8 338.7,54.8 341,54.7' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='16' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='30' y1='269' x2='173' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='180,269 173,265.9 173,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='269' x2='30' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='30,169 26.9,176 33.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='30,269 32.3,262.6 34.5,256.7 36.8,251.3 39.1,246.4 41.3,241.8 43.6,237.6 45.9,233.7 48.1,230.2 50.4,226.9 52.7,223.9 54.9,221.1 57.2,218.6 59.5,216.2 61.7,214 64,212.1 66.3,210.2 68.5,208.6 70.8,207 73.1,205.6 75.3,204.3 77.6,203.1 79.9,202 82.1,200.9 84.4,200 86.7,199.1 88.9,198.3 91.2,197.6 93.5,199.5 95.7,201.5 98,203.4 100.3,205.3 102.5,207.2 104.8,209.1 107.1,210.9 109.3,212.7 111.6,214.5 113.9,216.2 116.1,217.9 118.4,219.6 120.7,221.2 122.9,222.8 125.2,224.3 127.5,225.9 129.7,227.3 132,228.7 134.3,230.1 136.5,231.4 138.8,232.7 141.1,234 143.3,235.2 145.6,236.4 147.9,237.5 150.1,238.6 152.4,239.7 154.7,240.7 156.9,241.7 159.2,242.7 161.5,243.6 163.7,244.5 166,245.4' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>4</text><line x1='205' y1='269' x2='348' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='355,269 348,265.9 348,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='269' x2='205' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='205,169 201.8,176 208.2,176' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='205,269 207.3,269 209.5,268.9 211.8,268.8 214.1,268.6 216.3,268.4 218.6,268.2 220.9,267.9 223.1,267.6 225.4,267.2 227.7,266.8 229.9,266.3 232.2,265.8 234.5,265.3 236.7,264.7 239,264 241.3,263.3 243.5,262.6 245.8,261.8 248.1,261 250.3,260.1 252.6,259.2 254.9,258.3 257.1,257.3 259.4,256.2 261.7,255.1 263.9,254 266.2,252.8 268.5,251.6 270.7,250.4 273,249.1 275.3,247.7 277.5,246.3 279.8,244.9 282.1,243.4 284.3,241.8 286.6,240.3 288.9,238.7 291.1,237 293.4,235.3 295.7,233.5 297.9,231.7 300.2,229.9 302.5,228 304.7,226.1 307,224.1 309.3,222.1 311.5,220 313.8,217.9 316.1,215.8 318.3,213.6 320.6,211.3 322.9,209.1 325.1,206.7 327.4,204.4 329.7,201.9 331.9,199.5 334.2,197 336.5,194.4 338.7,191.8 341,189.2' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Quatre graphes de la vitesse en fonction du temps : 1, droite croissante ; 2, croissance qui s’aplatit vers un palier ; 3, croissance puis décroissance ; 4, croissance de plus en plus rapide."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Graphe 1",
+   "Graphe 2",
+   "Graphe 3",
+   "Graphe 4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Au départ, v = 0 : pas de frottement, accélération maximale (pente forte).",
+   "Le frottement augmente avec v : l’accélération diminue (la courbe s’aplatit).",
+   "La vitesse tend vers une vitesse limite : graphe 2."
+  ],
+  "pourquoi": {
+   "0": "Une droite correspond à une accélération constante : ce serait une chute sans frottement.",
+   "2": "Rien ne fait ralentir la bille : le frottement ne dépasse jamais le poids (moins la poussée), il finit par l’égaler.",
+   "3": "Une accélération qui augmente supposerait une force motrice qui grandit ; ici c’est le frottement qui grandit."
+  },
+  "methode_flash": "Frottement croissant avec v : v(t) monte puis plafonne.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c6937eedf2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0062",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "vitesse limite",
+   "frottement fluide",
+   "graphe a(t)"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Un parachutiste saute d’un hélicoptère immobile, parachute fermé ; la force de l’air augmente avec la vitesse jusqu’à ce que la vitesse devienne constante. Quel graphe représente le mieux son accélération en fonction du temps ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='280' fill='#fff'/><text x='16' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='30' y1='134' x2='173' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='180,134 173,130.8 173,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='134' x2='30' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='30,34 26.9,41 33.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>a</text><polyline points='30,56.7 32.3,56.7 34.5,56.7 36.8,56.7 39.1,56.7 41.3,56.7 43.6,56.7 45.9,56.7 48.1,56.7 50.4,56.7 52.7,56.7 54.9,56.7 57.2,56.7 59.5,56.7 61.7,56.7 64,56.7 66.3,56.7 68.5,56.7 70.8,56.7 73.1,56.7 75.3,56.7 77.6,56.7 79.9,56.7 82.1,56.7 84.4,56.7 86.7,56.7 88.9,56.7 91.2,56.7 93.5,56.7 95.7,56.7 98,56.7 100.3,56.7 102.5,56.7 104.8,56.7 107.1,56.7 109.3,56.7 111.6,56.7 113.9,56.7 116.1,56.7 118.4,56.7 120.7,56.7 122.9,56.7 125.2,56.7 127.5,56.7 129.7,56.7 132,56.7 134.3,56.7 136.5,56.7 138.8,56.7 141.1,56.7 143.3,56.7 145.6,56.7 147.9,56.7 150.1,56.7 152.4,56.7 154.7,56.7 156.9,56.7 159.2,56.7 161.5,56.7 163.7,56.7 166,56.7' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><line x1='205' y1='134' x2='348' y2='134' stroke='#222' stroke-width='1.6'/><polygon points='355,134 348,130.8 348,137.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='134' x2='205' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='205,34 201.8,41 208.2,41' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='127' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>a</text><polyline points='205,134 207.3,127.8 209.5,122.1 211.8,116.9 214.1,112.1 216.3,107.7 218.6,103.6 220.9,99.8 223.1,96.4 225.4,93.2 227.7,90.3 229.9,87.6 232.2,85.1 234.5,82.9 236.7,80.8 239,78.9 241.3,77.1 243.5,75.5 245.8,74 248.1,72.6 250.3,71.3 252.6,70.1 254.9,69.1 257.1,68.1 259.4,67.2 261.7,66.3 263.9,65.6 266.2,64.9 268.5,64.2 270.7,63.6 273,63.1 275.3,62.6 277.5,62.1 279.8,61.7 282.1,61.3 284.3,60.9 286.6,60.6 288.9,60.3 291.1,60 293.4,59.7 295.7,59.5 297.9,59.3 300.2,59.1 302.5,58.9 304.7,58.7 307,58.5 309.3,58.4 311.5,58.3 313.8,58.1 316.1,58 318.3,57.9 320.6,57.8 322.9,57.7 325.1,57.7 327.4,57.6 329.7,57.5 331.9,57.4 334.2,57.4 336.5,57.3 338.7,57.3 341,57.2' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='16' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='30' y1='269' x2='173' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='180,269 173,265.9 173,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='269' x2='30' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='30,169 26.9,176 33.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>a</text><polyline points='30,191.7 32.3,193 34.5,194.3 36.8,195.6 39.1,196.9 41.3,198.2 43.6,199.4 45.9,200.7 48.1,202 50.4,203.3 52.7,204.6 54.9,205.9 57.2,207.2 59.5,208.5 61.7,209.8 64,211 66.3,212.3 68.5,213.6 70.8,214.9 73.1,216.2 75.3,217.5 77.6,218.8 79.9,220.1 82.1,221.3 84.4,222.6 86.7,223.9 88.9,225.2 91.2,226.5 93.5,227.8 95.7,229.1 98,230.4 100.3,231.6 102.5,232.9 104.8,234.2 107.1,235.5 109.3,236.8 111.6,238.1 113.9,239.4 116.1,240.7 118.4,242 120.7,243.2 122.9,244.5 125.2,245.8 127.5,247.1 129.7,248.4 132,249.7 134.3,251 136.5,252.3 138.8,253.5 141.1,254.8 143.3,256.1 145.6,257.4 147.9,258.7 150.1,260 152.4,261.3 154.7,262.6 156.9,263.8 159.2,265.1 161.5,266.4 163.7,267.7 166,269' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>4</text><line x1='205' y1='269' x2='348' y2='269' stroke='#222' stroke-width='1.6'/><polygon points='355,269 348,265.9 348,272.1' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='269' x2='205' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='205,169 201.8,176 208.2,176' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='262' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>a</text><polyline points='205,191.7 207.3,197.9 209.5,203.6 211.8,208.8 214.1,213.6 216.3,218.1 218.6,222.1 220.9,225.9 223.1,229.3 225.4,232.5 227.7,235.4 229.9,238.1 232.2,240.6 234.5,242.8 236.7,244.9 239,246.9 241.3,248.6 243.5,250.3 245.8,251.8 248.1,253.1 250.3,254.4 252.6,255.6 254.9,256.6 257.1,257.6 259.4,258.5 261.7,259.4 263.9,260.1 266.2,260.9 268.5,261.5 270.7,262.1 273,262.7 275.3,263.2 277.5,263.6 279.8,264.1 282.1,264.5 284.3,264.8 286.6,265.2 288.9,265.5 291.1,265.7 293.4,266 295.7,266.2 297.9,266.5 300.2,266.7 302.5,266.9 304.7,267 307,267.2 309.3,267.3 311.5,267.5 313.8,267.6 316.1,267.7 318.3,267.8 320.6,267.9 322.9,268 325.1,268.1 327.4,268.1 329.7,268.2 331.9,268.3 334.2,268.3 336.5,268.4 338.7,268.4 341,268.5' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Quatre graphes de l’accélération en fonction du temps : 1, constante ; 2, croissance vers un palier ; 3, droite décroissante qui atteint zéro ; 4, décroissance qui tend vers zéro."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Graphe 1",
+   "Graphe 2",
+   "Graphe 3",
+   "Graphe 4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Au départ, v = 0 : a = g (valeur maximale).",
+   "La force de l’air croît avec v : a diminue.",
+   "a tend vers 0 quand la vitesse limite est atteinte : graphe 4."
+  ],
+  "pourquoi": {
+   "0": "Une accélération constante, c’est la chute sans air ; ici la force de l’air la réduit peu à peu.",
+   "1": "C’est l’allure de la vitesse, pas de l’accélération.",
+   "2": "L’accélération décroît de moins en moins vite et ne s’annule qu’à la limite ; une droite qui atteint zéro est trop brutale."
+  },
+  "methode_flash": "a(t) est la pente de v(t) : quand v plafonne, a s’annule.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c6937eedf2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0063",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "vitesse limite",
+   "première loi de Newton",
+   "graphe v(t)"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphe donne la vitesse d’un parachutiste en fonction du temps ; il ouvre son parachute au début de la phase 3. Dans quelle(s) phase(s) la force exercée par l’air est-elle égale à son poids ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='230' fill='#fff'/><line x1='40' y1='190' x2='343' y2='190' stroke='#222' stroke-width='1.6'/><polygon points='350,190 343,186.8 343,193.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='40' y1='190' x2='40' y2='22' stroke='#222' stroke-width='1.6'/><polygon points='40,15 36.9,22 43.1,22' fill='#222' stroke='#222' stroke-width='1'/><text x='346' y='183' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='46' y='19' font-size='13' text-anchor='start' fill='#222' font-style='italic'>v</text><polyline points='40,190 43,175 46,161.1 49,148.3 52,136.5 55,125.7 58,115.8 61,106.8 64,98.7 67,91.4 70,84.9 73,79.1 76,73.9 79,69.4 82,65.5 85,62.2 88,59.4 91,57 94,55.1 97,53.5 100,52.3 103,51.4 106,50.8 109,50.4 112,50.1 115,50 118,49.9 121,49.9 205,49.9 208,61.4 211,71.8 214,81.4 217,90 220,97.7 223,104.7 226,110.9 229,116.3 232,121.1 235,125.2 238,128.7 241,131.7 244,134.2 247,136.3 250,137.9 253,139.2 256,140.2 259,140.9 262,141.3 265,141.6 268,141.7 271,141.8 274,141.8 340,141.8' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='80.5' y='208' font-size='14' text-anchor='middle' fill='#C8641E' font-weight='bold'>1</text><text x='163' y='208' font-size='14' text-anchor='middle' fill='#C8641E' font-weight='bold'>2</text><text x='239.5' y='208' font-size='14' text-anchor='middle' fill='#C8641E' font-weight='bold'>3</text><text x='307' y='208' font-size='14' text-anchor='middle' fill='#C8641E' font-weight='bold'>4</text><line x1='121' y1='190' x2='121' y2='20' stroke='#8a8f98' stroke-width='1' stroke-dasharray='3 4'/><line x1='205' y1='190' x2='205' y2='20' stroke='#8a8f98' stroke-width='1' stroke-dasharray='3 4'/><line x1='274' y1='190' x2='274' y2='20' stroke='#8a8f98' stroke-width='1' stroke-dasharray='3 4'/></svg>",
+   "alt": "Vitesse d’un parachutiste en fonction du temps, en quatre phases : 1, la vitesse augmente ; 2, elle est constante ; 3, elle diminue fortement ; 4, elle est de nouveau constante, plus faible."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Phases 2 et 4",
+   "Phase 2 seulement",
+   "Phases 1 et 3",
+   "Phase 3 seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Force de l’air = poids ⇔ résultante nulle ⇔ vitesse constante.",
+   "La vitesse est constante pendant les phases 2 et 4."
+  ],
+  "pourquoi": {
+   "1": "En phase 4, la vitesse est aussi constante (plus faible) : il y a de nouveau équilibre.",
+   "2": "Dans ces phases la vitesse change : la résultante n’est pas nulle.",
+   "3": "En phase 3, il ralentit : la force de l’air dépasse le poids."
+  },
+  "methode_flash": "Palier sur v(t) = forces équilibrées.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c6937eedf2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p2-0064",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "vitesse limite",
+   "frottement fluide"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un bocal contenant de l’huile est posé sur une balance, qui indique 5,0 N. Tu y lâches une bille d’acier. Freinée par l’huile, la bille descend très vite à vitesse constante, sans toucher les parois. Pendant cette descente régulière, la balance indique 5,3 N. Quelle est la masse de la bille ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "300 g",
+   "530 g",
+   "30 g",
+   "On ne peut pas savoir : la bille ne touche pas le bocal"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Bille à vitesse constante : l’huile exerce sur elle une force vers le haut égale à son poids.",
+   "3e loi : la bille exerce la même force vers le bas sur l’huile, donc sur la balance : 5,3 − 5,0 = 0,3 N.",
+   "m = 0,3/10 = 0,03 kg = 30 g."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié de diviser par g : 0,3 N correspond à 0,03 kg.",
+   "1": "Tu as divisé toute l’indication par g : seule l’augmentation (0,3 N) vient de la bille.",
+   "3": "L’huile freine la bille ; par réaction, la bille pousse l’huile, donc le bocal, vers le bas."
+  },
+  "methode_flash": "Un objet freiné par un fluide transmet son poids au récipient (action-réaction).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ae7fbc424a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p2-0065",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "deuxième loi de Newton",
+   "frottement fluide"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un bocal contenant de l’huile est posé sur une balance, qui indique 5,0 N. Tu lâches sans vitesse, juste sous la surface de l’huile, une bille d’acier de 30 g, qui finira par descendre à vitesse constante. Juste après le lâcher, la bille va encore lentement et accélère : la force de l’huile sur elle est plus petite que son poids. Que mesure la balance à ce moment ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Entre 5,0 N et 5,3 N",
+   "Exactement 5,3 N",
+   "Plus de 5,3 N",
+   "Moins de 5,0 N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Force de la bille sur l’huile = force de l’huile sur la bille (3e loi), comprise entre 0 et 0,3 N.",
+   "Balance : 5,0 N + cette force.",
+   "Indication entre 5,0 N et 5,3 N."
+  ],
+  "pourquoi": {
+   "1": "Ce serait le cas à vitesse constante ; ici la force de l’huile n’égale pas encore le poids de la bille.",
+   "2": "La force de l’huile sur la bille est inférieure à son poids : sa réaction sur l’huile aussi.",
+   "3": "La bille n’exerce aucune force vers le haut sur l’huile : la balance ne peut pas descendre sous 5,0 N."
+  },
+  "methode_flash": "Balance = poids du récipient + réaction de la force du fluide sur l’objet.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ae7fbc424a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p2-0066",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "troisième loi de Newton",
+   "équilibre",
+   "système fermé"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une boîte fermée de 2 kg, posée sur une balance, contient un mini-drone de 200 g. Le drone décolle puis reste immobile en vol stationnaire à l’intérieur de la boîte. Que mesure alors la balance, en moyenne ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 N",
+   "24 N",
+   "Moins de 20 N",
+   "22 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Drone immobile : l’air exerce sur lui une force vers le haut égale à son poids, 2 N.",
+   "3e loi : le drone pousse l’air vers le bas avec 2 N ; l’air, enfermé, transmet cette force au fond de la boîte.",
+   "Balance : 20 + 2 = 22 N."
+  ],
+  "pourquoi": {
+   "0": "Le drone ne touche pas la boîte, mais il pousse l’air vers le bas pour se maintenir ; cet air transmet la force à la boîte.",
+   "1": "Le drone n’accélère pas : il pousse l’air avec une force égale à son poids, 2 N, pas davantage.",
+   "2": "Le drone ne tire pas la boîte vers le haut : il repousse l’air vers le bas."
+  },
+  "methode_flash": "Système fermé à l’équilibre : la balance mesure le poids de tout ce qu’il contient.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ae7fbc424a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p2-0067",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un chariot de 3 kg est soumis à une force résultante de 12 N. Quelle est son accélération ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "36 m/s²",
+   "0,25 m/s²",
+   "4 m/s²",
+   "15 m/s²"
+  ],
+  "bonne": 2,
+  "correction": [
+   "2e loi : a = F/m.",
+   "a = 12/3 = 4 m/s²."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié force et masse : a = F/m.",
+   "1": "Tu as fait m/F au lieu de F/m.",
+   "3": "Additionner une force et une masse n’a pas de sens physique."
+  },
+  "methode_flash": "a = ΣF/m.",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Diagramme de forces : trouve la résultante et l'accélération",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c03-forces/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0068",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "première loi de Newton",
+   "inertie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un palet glisse sur une patinoire parfaitement lisse (aucun frottement). Quelle force horizontale faut-il lui appliquer pour qu’il garde la même vitesse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une force constante dans le sens du mouvement",
+   "Une force qui diminue peu à peu",
+   "Aucune",
+   "Une force égale à son poids"
+  ],
+  "bonne": 2,
+  "correction": [
+   "1re loi de Newton : sans force résultante, le mouvement est rectiligne uniforme.",
+   "Il ne faut donc aucune force pour garder la vitesse."
+  ],
+  "pourquoi": {
+   "0": "Une force constante le ferait accélérer.",
+   "1": "Toute force horizontale non nulle change la vitesse.",
+   "3": "Le poids est vertical et compensé par la glace ; horizontalement, rien n’est nécessaire."
+  },
+  "methode_flash": "Il faut une force pour changer la vitesse, pas pour la garder.",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le palet sur la glace : sans frottement, pas de force nécessaire",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c02-palet/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0069",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "deuxième loi de Newton",
+   "graphe a(F)"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "On applique à un même chariot (sans frottement) différentes forces et on mesure son accélération (graphe). Quelle est la masse du chariot ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='230' fill='#fff'/><line x1='50' y1='190' x2='343' y2='190' stroke='#222' stroke-width='1.6'/><polygon points='350,190 343,186.8 343,193.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='50' y1='190' x2='50' y2='22' stroke='#222' stroke-width='1.6'/><polygon points='50,15 46.9,22 53.1,22' fill='#222' stroke='#222' stroke-width='1'/><text x='346' y='183' font-size='13' text-anchor='end' fill='#222' font-style='italic'>F (N)</text><text x='56' y='19' font-size='13' text-anchor='start' fill='#222' font-style='italic'>a (m/s²)</text><line x1='106' y1='190' x2='106' y2='194' stroke='#222' stroke-width='1.2'/><text x='106' y='208' font-size='12' text-anchor='middle' fill='#222'>2</text><line x1='162' y1='190' x2='162' y2='194' stroke='#222' stroke-width='1.2'/><text x='162' y='208' font-size='12' text-anchor='middle' fill='#222'>4</text><line x1='218' y1='190' x2='218' y2='194' stroke='#222' stroke-width='1.2'/><text x='218' y='208' font-size='12' text-anchor='middle' fill='#222'>6</text><line x1='274' y1='190' x2='274' y2='194' stroke='#222' stroke-width='1.2'/><text x='274' y='208' font-size='12' text-anchor='middle' fill='#222'>8</text><line x1='330' y1='190' x2='330' y2='194' stroke='#222' stroke-width='1.2'/><text x='330' y='208' font-size='12' text-anchor='middle' fill='#222'>10</text><line x1='46' y1='150' x2='50' y2='150' stroke='#222' stroke-width='1.2'/><text x='42' y='154' font-size='12' text-anchor='end' fill='#222'>1</text><line x1='50' y1='150' x2='344' y2='150' stroke='#e3e6ea' stroke-width='1'/><line x1='46' y1='110' x2='50' y2='110' stroke='#222' stroke-width='1.2'/><text x='42' y='114' font-size='12' text-anchor='end' fill='#222'>2</text><line x1='50' y1='110' x2='344' y2='110' stroke='#e3e6ea' stroke-width='1'/><line x1='46' y1='70' x2='50' y2='70' stroke='#222' stroke-width='1.2'/><text x='42' y='74' font-size='12' text-anchor='end' fill='#222'>3</text><line x1='50' y1='70' x2='344' y2='70' stroke='#e3e6ea' stroke-width='1'/><line x1='46' y1='30' x2='50' y2='30' stroke='#222' stroke-width='1.2'/><text x='42' y='34' font-size='12' text-anchor='end' fill='#222'>4</text><line x1='50' y1='30' x2='344' y2='30' stroke='#e3e6ea' stroke-width='1'/><polyline points='50,190 330,30' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Graphe de l’accélération en fonction de la force : une droite passant par l’origine et par le point (10 N ; 4 m/s²)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "0,4 kg",
+   "40 kg",
+   "4 kg",
+   "2,5 kg"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Point lu : F = 10 N, a = 4 m/s².",
+   "m = F/a = 10/4.",
+   "m = 2,5 kg."
+  ],
+  "pourquoi": {
+   "0": "C’est la pente du graphe (a/F) : la masse en est l’inverse.",
+   "1": "Tu as multiplié F par a : m = F/a.",
+   "2": "Tu as lu l’accélération maximale au lieu de faire le rapport F/a."
+  },
+  "methode_flash": "Sur un graphe a(F), la pente vaut 1/m.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0070",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "force centripète",
+   "mouvement circulaire uniforme"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une voiture de 1000 kg aborde un virage plat de 50 m de rayon en roulant à 10 m/s, sans changer de vitesse. Quelle force centripète doit-elle subir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "200 N",
+   "10 000 N",
+   "2 000 N",
+   "1 000 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "F = m·v²/r.",
+   "F = 1000 × 100/50.",
+   "F = 2 000 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé m·v/r : la vitesse doit être élevée au carré.",
+   "1": "C’est le poids de la voiture, sans lien avec le virage.",
+   "3": "Tu as ajouté un facteur ½ venu de l’énergie cinétique : F = m·v²/r, sans ½."
+  },
+  "methode_flash": "Force centripète : m·v²/r, dirigée vers le centre.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La pierre au bout d'une corde : vitesse constante, accélération non nulle",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c06-pierre/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0071",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "mouvement circulaire uniforme",
+   "accélération centripète"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Tu fais tourner une pierre au bout d’une ficelle, dans un plan horizontal, à vitesse constante. Son accélération est…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "nulle, puisque la vitesse est constante",
+   "tangente au cercle, dans le sens du mouvement",
+   "dirigée vers le centre du cercle",
+   "dirigée vers l’extérieur du cercle"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Vitesse constante en norme, mais direction qui tourne.",
+   "L’accélération qui fait tourner v⃗ est perpendiculaire à v⃗, vers le centre."
+  ],
+  "pourquoi": {
+   "0": "La norme de la vitesse est constante, mais sa direction change : il y a une accélération.",
+   "1": "Une accélération tangente changerait la norme de la vitesse.",
+   "3": "C’est l’impression ressentie (« force centrifuge ») ; la ficelle tire la pierre vers le centre."
+  },
+  "methode_flash": "MCU : accélération centripète a = v²/r, jamais nulle.",
+  "temps_cible": 30,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La pierre au bout d'une corde : vitesse constante, accélération non nulle",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c06-pierre/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0072",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "mouvement circulaire",
+   "première loi de Newton",
+   "force centripète"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Une pierre attachée à une ficelle tourne dans un plan horizontal (vue de dessus, sens des aiguilles d’une montre). Au moment où elle passe au point le plus haut du schéma, la ficelle casse. Quelle trajectoire suit-elle ensuite (vue de dessus) ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='250' fill='#fff'/><circle cx='150' cy='150' r='80' fill='none' stroke='#8a8f98' stroke-width='1.5' stroke-dasharray='5 4'/><circle cx='150' cy='150' r='3' fill='#222' stroke='#222' stroke-width='1.5'/><line x1='150' y1='150' x2='150' y2='70' stroke='#8a8f98' stroke-width='1.2'/><circle cx='150' cy='70' r='8' fill='#8a6e4b' stroke='#222' stroke-width='1.5'/><line x1='58' y1='175' x2='58' y2='134' stroke='#8a8f98' stroke-width='1.8'/><polygon points='58,125 54,134 62,134' fill='#8a8f98' stroke='#8a8f98' stroke-width='1'/><line x1='160' y1='70' x2='260' y2='70' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='270,70 260,65.5 260,74.5' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='276' y='75' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='150' y1='60' x2='150' y2='35' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='150,25 145.5,35 154.5,35' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='142' y='20' font-size='15' text-anchor='end' fill='#C8641E' font-weight='bold'>2</text><polyline points='160,72 210,76 255,92' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round' stroke-dasharray='6 4'/><text x='262' y='102' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='142' y1='64' x2='88.8' y2='34.8' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='80,30 86.6,38.8 90.9,30.9' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='72' y='28' font-size='15' text-anchor='end' fill='#C8641E' font-weight='bold'>4</text><text x='154' y='168' font-size='13' text-anchor='start' fill='#222'>O</text></svg>",
+   "alt": "Une pierre tourne sur un cercle de centre O, dans le sens horaire (flèche grise à gauche du cercle, vers le haut), et se trouve au sommet du cercle. Quatre trajectoires possibles après la rupture : 1, droite tangente au cercle ; 2, verticale vers le haut, en prolongement du rayon ; 3, courbe qui s’incurve vers le bas ; 4, oblique vers l’arrière et l’extérieur."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Trajectoire 1",
+   "Trajectoire 2",
+   "Trajectoire 3",
+   "Trajectoire 4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Ficelle cassée : plus de force horizontale.",
+   "1re loi : la pierre garde sa vitesse, tangente au cercle au point de rupture.",
+   "Trajectoire 1 (droite tangente)."
+  ],
+  "pourquoi": {
+   "1": "Elle ne part pas le long du rayon : aucune force ne la pousse vers l’extérieur.",
+   "2": "Vu de dessus, plus rien ne la fait tourner : sa trajectoire devient une droite.",
+   "3": "Elle continue dans le sens où elle allait, pas vers l’arrière."
+  },
+  "methode_flash": "Sans force centripète, l’objet part tout droit, tangent au cercle.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Rupture de corde : la pierre part tout droit, tangente au cercle",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c06-rupture/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0073",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "force centripète",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une moto prend un premier virage à une certaine vitesse. Elle prend ensuite un virage de rayon deux fois plus grand, à une vitesse deux fois plus grande. La force centripète nécessaire est multipliée par…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "2",
+   "1",
+   "8"
+  ],
+  "bonne": 1,
+  "correction": [
+   "F = m·v²/r.",
+   "v × 2 → v² × 4 ; r × 2 → ÷ 2.",
+   "F × 4/2 = × 2."
+  ],
+  "pourquoi": {
+   "0": "Tu as seulement tenu compte de la vitesse au carré : le rayon double aussi, ce qui divise par 2.",
+   "2": "La vitesse intervient au carré, le rayon à la puissance 1 : les effets ne se compensent pas.",
+   "3": "Le rayon est au dénominateur : le doubler divise la force par 2, il ne la multiplie pas."
+  },
+  "methode_flash": "F ∝ v²/r : regarde séparément chaque facteur.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0074",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "force centripète",
+   "frottement statique",
+   "virage"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une voiture tourne dans un virage plat (non relevé) à vitesse constante. Quelle force joue le rôle de force centripète ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le frottement latéral des pneus sur la route",
+   "Le poids de la voiture",
+   "La force centrifuge",
+   "La force du moteur"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Il faut une force horizontale dirigée vers le centre.",
+   "Seul le contact pneus-route peut la fournir : frottement statique latéral.",
+   "Sur verglas, sans ce frottement, la voiture part tout droit."
+  ],
+  "pourquoi": {
+   "1": "Le poids est vertical : il ne peut pas pousser la voiture vers le centre d’un virage horizontal.",
+   "2": "Elle n’existe que dans le référentiel de la voiture ; aucune force réelle ne pousse vers l’extérieur.",
+   "3": "Le moteur pousse vers l’avant, dans le sens du mouvement, pas vers le centre."
+  },
+  "methode_flash": "Virage plat : la force centripète vient des pneus.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le virage relevé : à quelle vitesse tient-on sans frottement ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c06-virage/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0075",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "force centripète",
+   "frottement statique",
+   "vitesse maximale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un vélo prend un virage plat de 20 m de rayon. Le frottement latéral maximal pneus-route correspond à μ<sub>s</sub> = 0,5. Quelle est la vitesse maximale possible dans ce virage ? (g = 10 m/s²)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100 m/s",
+   "10 m/s",
+   "14 m/s",
+   "7 m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Limite : m·v²/r = μ<sub>s</sub>·m·g.",
+   "v² = μ<sub>s</sub>·g·r = 0,5 × 10 × 20 = 100.",
+   "v = 10 m/s (36 km/h), quelle que soit la masse."
+  ],
+  "pourquoi": {
+   "0": "C’est v² : il faut encore prendre la racine carrée.",
+   "2": "Tu as oublié μ : √(g·r) = √200 ≈ 14 m/s.",
+   "3": "Tu as ajouté un facteur ½ qui n’existe pas dans m·v²/r."
+  },
+  "methode_flash": "Virage plat : v<sub>max</sub> = √(μ·g·r).",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le virage relevé : à quelle vitesse tient-on sans frottement ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c06-virage/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0076",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "quantité de mouvement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un ballon de 0,4 kg file à 15 m/s. Que vaut sa quantité de mouvement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 kg·m/s",
+   "6 kg·m/s",
+   "45 kg·m/s",
+   "37,5 kg·m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "p = m·v.",
+   "p = 0,4 × 15 = 6 kg·m/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as mis un ½ : il n’y en a que dans l’énergie cinétique.",
+   "2": "Tu as calculé ½·m·v² (énergie cinétique), et changé l’unité.",
+   "3": "Tu as divisé v par m au lieu de multiplier."
+  },
+  "methode_flash": "p = m·v (vecteur, en kg·m/s).",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux chariots sur un rail : p se conserve, pas toujours Ec",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-chocs/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0077",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "conservation de la quantité de mouvement",
+   "recul"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Deux patineurs immobiles sur la glace se repoussent. Samuel (60 kg) part à 2 m/s. Avec quelle vitesse part Nora (40 kg) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 m/s, en sens opposé",
+   "3 m/s, en sens opposé",
+   "1,3 m/s, en sens opposé",
+   "3 m/s, dans le même sens que Samuel"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Avant : p = 0.",
+   "Après : 60 × 2 = 40 × v.",
+   "v = 3 m/s, en sens opposé."
+  ],
+  "pourquoi": {
+   "0": "Les vitesses ne sont égales que si les masses sont égales.",
+   "2": "Tu as fait le rapport à l’envers : la plus légère part le plus vite.",
+   "3": "Au départ p = 0 : les deux quantités de mouvement doivent être opposées."
+  },
+  "methode_flash": "Système au repos qui « explose » : m₁·v₁ = m₂·v₂, sens opposés.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux patineurs qui se repoussent",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-patineurs/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0078",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "conservation de la quantité de mouvement",
+   "choc mou"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Sur une voie horizontale, un wagon de 2 tonnes roulant à 3 m/s heurte un wagon de 1 tonne à l’arrêt ; ils restent accrochés. Quelle est leur vitesse juste après ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 m/s",
+   "2 m/s",
+   "1,5 m/s",
+   "6 m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Avant : p = 2000 × 3 = 6 000 kg·m/s.",
+   "Après : (2000 + 1000)·v = 6 000.",
+   "v = 2 m/s."
+  ],
+  "pourquoi": {
+   "0": "L’ensemble est plus lourd : à quantité de mouvement égale, sa vitesse est plus faible.",
+   "2": "Tu as fait la moyenne des vitesses sans tenir compte des masses.",
+   "3": "Tu as divisé par la masse du wagon à l’arrêt seulement."
+  },
+  "methode_flash": "Choc où les objets restent collés : v = p<sub>total</sub>/m<sub>totale</sub>.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux chariots sur un rail : p se conserve, pas toujours Ec",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-chocs/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0079",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "conservation de la quantité de mouvement",
+   "recul"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un canon de 1 000 kg, libre de reculer sans frottement, tire horizontalement un boulet de 10 kg à 200 m/s. Quelle est la vitesse de recul du canon ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "200 m/s",
+   "20 m/s",
+   "2 m/s",
+   "0 m/s"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Avant : p = 0.",
+   "10 × 200 = 1 000 × v.",
+   "v = 2 m/s, vers l’arrière."
+  ],
+  "pourquoi": {
+   "0": "Le canon est 100 fois plus lourd : il recule 100 fois moins vite.",
+   "1": "Tu as fait une erreur d’un facteur 10 dans le rapport des masses (1000/10 = 100).",
+   "3": "Avant le tir, p = 0 : le boulet emporte une quantité de mouvement, le canon doit prendre l’opposée."
+  },
+  "methode_flash": "Recul : m<sub>canon</sub>·v<sub>canon</sub> = m<sub>boulet</sub>·v<sub>boulet</sub>.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le recul du canon : même p, énergies très différentes",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-canon/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0080",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "impulsion",
+   "variation de quantité de mouvement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une balle de tennis de 50 g arrive perpendiculairement sur un mur à 20 m/s et repart dans l’autre sens à 20 m/s. Le contact dure 0,01 s. Quelle force moyenne le mur exerce-t-il sur la balle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "200 N",
+   "100 N",
+   "0 N",
+   "2 N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Δp = m·Δv = 0,05 × 40 = 2 kg·m/s.",
+   "F = Δp/Δt = 2/0,01.",
+   "F = 200 N."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris Δv = 20 m/s : la vitesse change de sens, Δv = 20 − (−20) = 40 m/s.",
+   "2": "La norme de la vitesse est la même, mais le vecteur s’inverse : la quantité de mouvement change.",
+   "3": "Tu as oublié de diviser par la durée du contact (0,01 s)."
+  },
+  "methode_flash": "Un rebond double la variation de vitesse : Δv = 2v.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Airbag et crash test : la durée du choc change tout",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-airbag/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0081",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "impulsion",
+   "durée du choc",
+   "sécurité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Lors d’un choc frontal, l’airbag réduit les blessures du conducteur. Quelle explication est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il allonge la durée de l’arrêt, ce qui diminue la force pour la même variation de quantité de mouvement",
+   "Il diminue la variation de quantité de mouvement du conducteur",
+   "Il absorbe la quantité de mouvement, qui n’est donc pas conservée",
+   "Il raccourcit la durée du choc"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F·Δt = Δp, et Δp est fixé (de v à 0).",
+   "Δt plus grand → F plus petite."
+  ],
+  "pourquoi": {
+   "1": "Le conducteur passe de la même vitesse à 0 avec ou sans airbag : Δp est le même.",
+   "2": "C’est la durée du choc qui change, pas la variation de p.",
+   "3": "C’est l’inverse : un choc plus court donnerait une force plus grande."
+  },
+  "methode_flash": "Même Δp : choc long = force faible.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Airbag et crash test : la durée du choc change tout",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-airbag/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p2-0082",
+  "matiere": "physique",
+  "chapitre": "P2",
+  "notions": [
+   "conservation de la quantité de mouvement",
+   "énergie cinétique",
+   "chocs"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Deux chariots de même masse roulent sans frottement sur un rail. Le premier, lancé, heurte le second, immobile, et ils restent accrochés. On considère :<br>I. La quantité de mouvement totale est la même avant et après le choc.<br>II. L’énergie cinétique totale est la même avant et après le choc.<br>III. Après le choc, l’ensemble roule à la moitié de la vitesse initiale.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I, II et III",
+   "I et II seulement",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai (système isolé horizontalement).",
+   "III : m·v = 2m·v′, donc v′ = v/2 : vrai.",
+   "II : Ec passe de ½·m·v² à ½·2m·(v/2)² = ¼·m·v² : faux."
+  ],
+  "pourquoi": {
+   "1": "Ec n’est pas conservée : avec v/2 et une masse double, Ec vaut la moitié de sa valeur initiale.",
+   "2": "II est faux ; III est vrai : m·v = 2m·v′ donne v′ = v/2.",
+   "3": "I est vrai : sans force extérieure horizontale, p se conserve dans tout choc."
+  },
+  "methode_flash": "Choc mou : p conservée, Ec perdue.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux chariots sur un rail : p se conserve, pas toujours Ec",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/5e/p5-c04-chocs/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

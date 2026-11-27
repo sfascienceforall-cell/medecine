@@ -1,0 +1,1367 @@
+[
+ {
+  "id": "p2-r1-0001",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "contraposée",
+   "implication"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "On admet la règle suivante : « Si une plante est arrosée chaque jour, alors sa terre est humide. »<br>Quelle phrase est logiquement <b>équivalente</b> à cette règle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Si la terre d'une plante n'est pas humide, elle n'est pas arrosée chaque jour.",
+   "Une plante peut être arrosée chaque jour et avoir une terre sèche.",
+   "Si une plante n'est pas arrosée chaque jour, sa terre n'est pas humide.",
+   "Si la terre d'une plante est humide, elle est arrosée chaque jour."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La règle a la forme « si P alors Q » avec P = arrosée chaque jour et Q = terre humide.",
+   "Une implication est toujours équivalente à sa contraposée : « si non Q alors non P ».",
+   "Donc : si la terre n'est pas humide, la plante n'est pas arrosée chaque jour."
+  ],
+  "pourquoi": {
+   "1": "C'est la négation de la règle : elle dit le contraire de ce qu'on admet.",
+   "2": "Tu as nié les deux parties sans les inverser (si non P alors non Q) : ce n'est pas équivalent.",
+   "3": "C'est la réciproque (si Q alors P) : la terre peut être humide pour une autre raison, la pluie par exemple."
+  },
+  "methode_flash": "Si P alors Q ⇔ si non Q alors non P : on inverse ET on nie.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0002",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "négation",
+   "quantificateur « tous »"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelle est la <b>négation</b> de la phrase : « Tous les patients de la salle d'attente sont vaccinés » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aucun patient de la salle d'attente n'est vacciné.",
+   "Au moins un patient de la salle d'attente n'est pas vacciné.",
+   "Certains patients de la salle d'attente sont vaccinés.",
+   "La plupart des patients de la salle d'attente ne sont pas vaccinés."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour que « tous sont vaccinés » soit faux, il suffit d'un contre-exemple.",
+   "La négation de « tous sont P » est donc « au moins un n'est pas P ».",
+   "Réponse : au moins un patient de la salle n'est pas vacciné."
+  ],
+  "pourquoi": {
+   "0": "C'est le contraire extrême, pas la négation : il suffit d'un seul patient non vacciné pour que la phrase soit fausse.",
+   "2": "Cette phrase est compatible avec la phrase de départ (si tous le sont, certains le sont) : ce n'est donc pas sa négation.",
+   "3": "« La plupart » est trop fort : un seul patient non vacciné suffit à rendre la phrase de départ fausse."
+  },
+  "methode_flash": "Non (tous sont P) = au moins un n'est pas P.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0003",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "négation",
+   "quantificateur « certains »"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelle est la <b>négation</b> de la phrase : « Certains fruits de ce panier sont abîmés » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Tous les fruits de ce panier sont abîmés.",
+   "La plupart des fruits de ce panier sont intacts.",
+   "Certains fruits de ce panier ne sont pas abîmés.",
+   "Aucun fruit de ce panier n'est abîmé."
+  ],
+  "bonne": 3,
+  "correction": [
+   "En logique, « certains » veut dire « au moins un ».",
+   "Nier « au moins un fruit est abîmé », c'est dire qu'il n'y en a aucun.",
+   "Réponse : aucun fruit de ce panier n'est abîmé."
+  ],
+  "pourquoi": {
+   "0": "Si tous sont abîmés, alors certains le sont : cette phrase confirme la phrase de départ au lieu de la nier.",
+   "1": "Il peut y avoir une majorité de fruits intacts et quelques fruits abîmés : la phrase de départ resterait vraie.",
+   "2": "Cette phrase peut être vraie en même temps que la phrase de départ (quelques fruits abîmés, d'autres non) : ce n'est pas une négation."
+  },
+  "methode_flash": "Non (certains sont P) = aucun n'est P.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0004",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "syllogisme",
+   "inclusion"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "On admet que :<br>– tous les grolons sont des pirvas ;<br>– tous les pirvas sont des tazes.<br>Quelle conclusion est <b>certaine</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Certains tazes ne sont pas des pirvas.",
+   "Tous les tazes sont des grolons.",
+   "Aucun taze n'est un grolon.",
+   "Tous les grolons sont des tazes."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Dessine trois cercles emboîtés : grolons dans pirvas, pirvas dans tazes.",
+   "Le cercle des grolons est donc entièrement dans celui des tazes.",
+   "Conclusion certaine : tous les grolons sont des tazes."
+  ],
+  "pourquoi": {
+   "0": "Rien ne l'impose : les tazes et les pirvas pourraient être exactement les mêmes.",
+   "1": "Tu as inversé l'inclusion : les grolons sont dans les tazes, mais il peut exister des tazes qui ne sont pas des grolons.",
+   "2": "C'est l'inverse : chaque grolon est un pirva, donc un taze."
+  },
+  "methode_flash": "Inclusion : A ⊂ B et B ⊂ C donnent A ⊂ C, jamais C ⊂ A.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0005",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "affirmation du conséquent",
+   "implication"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On admet : « Si un médicament contient de la pénicilline, alors il n'est délivré que sur ordonnance. »<br>Le médicament M n'est délivré que sur ordonnance. Que peux-tu conclure <b>avec certitude</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "M ne contient pas de pénicilline.",
+   "Rien : M peut contenir de la pénicilline ou non.",
+   "M contient de la pénicilline.",
+   "Tout médicament sur ordonnance contient de la pénicilline."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La règle : pénicilline ⇒ ordonnance.",
+   "On sait seulement que M est sur ordonnance, c'est-à-dire la partie « alors ».",
+   "Savoir que Q est vrai ne dit rien sur P : on ne peut rien conclure."
+  ],
+  "pourquoi": {
+   "0": "Rien ne l'interdit non plus : un médicament à la pénicilline est justement sur ordonnance.",
+   "2": "C'est l'erreur classique d'« affirmation du conséquent » : bien d'autres médicaments sont aussi sur ordonnance.",
+   "3": "Tu as transformé la règle en sa réciproque, qui n'est pas donnée."
+  },
+  "methode_flash": "« Si P alors Q » et « Q » : on ne conclut rien sur P.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0006",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "négation de l'antécédent",
+   "implication"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On admet : « Si Inès révise toute la semaine, alors elle réussit son test. »<br>Inès n'a pas révisé toute la semaine. Que peux-tu conclure <b>avec certitude</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Inès réussit quand même son test.",
+   "Inès a révisé seulement une partie de la semaine.",
+   "On ne peut pas savoir si Inès réussit son test.",
+   "Inès rate son test."
+  ],
+  "bonne": 2,
+  "correction": [
+   "La règle : révision toute la semaine ⇒ réussite.",
+   "Ici la condition (P) est fausse.",
+   "Quand P est faux, l'implication ne dit rien de Q : on ne peut pas savoir."
+  ],
+  "pourquoi": {
+   "0": "Rien ne le garantit : la règle ne s'applique pas quand la condition n'est pas remplie.",
+   "1": "Elle n'a peut-être pas révisé du tout : « pas toute la semaine » ne dit pas combien elle a révisé.",
+   "3": "C'est l'erreur de « négation de l'antécédent » : la règle ne dit pas ce qui se passe quand Inès ne révise pas."
+  },
+  "methode_flash": "« Si P alors Q » et « non P » : on ne conclut rien sur Q.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0007",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "modus tollens",
+   "contraposée"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "On admet : « Si l'alarme de l'incubateur est branchée, elle sonne dès que la température dépasse 38 °C. »<br>Ce matin, la température a dépassé 38 °C et l'alarme n'a pas sonné. En t'appuyant uniquement sur ces informations, que peux-tu conclure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'alarme n'était pas branchée.",
+   "On ne peut rien conclure.",
+   "La température a été mal mesurée.",
+   "L'alarme était branchée mais en panne."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Règle : branchée ⇒ (température > 38 °C ⇒ sonnerie).",
+   "La température a dépassé 38 °C et il n'y a pas eu de sonnerie : la conséquence est fausse.",
+   "Par contraposée, la condition est fausse : l'alarme n'était pas branchée."
+  ],
+  "pourquoi": {
+   "1": "Ici on connaît la négation de la conséquence : la contraposée permet de conclure.",
+   "2": "L'énoncé donne le dépassement comme un fait : tu ne peux pas le remettre en cause.",
+   "3": "D'après la règle, une alarme branchée sonne forcément : ce cas est exclu par les informations données."
+  },
+  "methode_flash": "« Si P alors Q » et « non Q » donnent « non P ».",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0008",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "condition nécessaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Règle d'un centre de formation : « Pour s'inscrire à la formation avancée, il est <b>nécessaire</b> d'avoir un brevet de secouriste. »<br>Quelle affirmation est certaine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Toute personne inscrite à la formation avancée a un brevet de secouriste.",
+   "Toute personne qui a un brevet de secouriste est inscrite à la formation.",
+   "Avoir un brevet de secouriste suffit pour être accepté à la formation.",
+   "Une personne sans brevet peut s'inscrire si elle a de l'expérience."
+  ],
+  "bonne": 0,
+  "correction": [
+   "« B est nécessaire pour I » veut dire : pas de B ⇒ pas de I.",
+   "C'est équivalent à : I ⇒ B.",
+   "Donc toute personne inscrite a le brevet."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé la règle : avoir le brevet n'oblige personne à s'inscrire.",
+   "2": "Nécessaire ne veut pas dire suffisant : d'autres conditions peuvent exister.",
+   "3": "La condition est nécessaire : sans brevet, l'inscription est impossible."
+  },
+  "methode_flash": "Condition nécessaire = ce qu'on retrouve forcément quand la chose a lieu : I ⇒ B.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0009",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "condition suffisante",
+   "condition nécessaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour un nombre entier, « être un multiple de 4 » est une condition … pour « être pair ».",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "nécessaire mais pas suffisante",
+   "nécessaire et suffisante",
+   "ni nécessaire ni suffisante",
+   "suffisante mais pas nécessaire"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Suffisante ? Un multiple de 4 s'écrit 4k = 2 × 2k : il est toujours pair. Oui.",
+   "Nécessaire ? 6 est pair mais n'est pas multiple de 4. Non.",
+   "La condition est suffisante mais pas nécessaire."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé les rôles : 6 est pair sans être multiple de 4, donc ce n'est pas nécessaire.",
+   "1": "Elle n'est pas nécessaire : 2, 6, 10 sont pairs sans être multiples de 4.",
+   "2": "Elle est bien suffisante : un multiple de 4 vaut 2 × (2k), il est toujours pair."
+  },
+  "methode_flash": "Suffisante : P ⇒ Q. Nécessaire : Q ⇒ P. Teste chaque sens avec un contre-exemple.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0010",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "condition nécessaire",
+   "condition suffisante"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour un nombre entier, « être un multiple de 3 » est une condition … pour « être un multiple de 6 ».",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "nécessaire et suffisante",
+   "nécessaire mais pas suffisante",
+   "suffisante mais pas nécessaire",
+   "ni nécessaire ni suffisante"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Nécessaire ? Tout multiple de 6 s'écrit 6k = 3 × 2k : c'est un multiple de 3. Oui.",
+   "Suffisante ? 9 est multiple de 3 mais pas de 6. Non.",
+   "La condition est nécessaire mais pas suffisante."
+  ],
+  "pourquoi": {
+   "0": "Elle n'est pas suffisante : 3, 9 ou 15 ne sont pas des multiples de 6.",
+   "2": "Tu as inversé les rôles : 9 est multiple de 3 sans être multiple de 6, donc ce n'est pas suffisant.",
+   "3": "Elle est nécessaire : tout multiple de 6 (6k = 3 × 2k) est un multiple de 3."
+  },
+  "methode_flash": "Le « petit » ensemble (multiples de 6) est inclus dans le « grand » (multiples de 3) : le grand est nécessaire.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0011",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "condition nécessaire et suffisante",
+   "parité"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Soit n un nombre entier. Laquelle de ces conditions est à la fois <b>nécessaire et suffisante</b> pour que n soit pair ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "n est un multiple de 4.",
+   "n + 1 est pair.",
+   "n² est pair.",
+   "2n est pair."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Si n est pair, n² = n × n est pair : la condition est nécessaire.",
+   "Si n est impair, n² est impair (impair × impair) ; donc si n² est pair, n est pair : elle est suffisante.",
+   "« n² pair » est équivalent à « n pair »."
+  ],
+  "pourquoi": {
+   "0": "Suffisante seulement : 6 est pair sans être multiple de 4.",
+   "1": "n + 1 pair veut dire n impair : c'est la condition contraire.",
+   "3": "2n est pair pour tout entier n, même impair (2 × 3 = 6) : la condition est nécessaire mais pas suffisante."
+  },
+  "methode_flash": "CNS = « si et seulement si » : il faut vérifier les deux sens.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0012",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "diagramme de Venn",
+   "dénombrement"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une classe de 30 élèves, 18 font du sport en club, 12 jouent d'un instrument et 5 font les deux.<br>Combien d'élèves ne font <b>ni</b> sport en club <b>ni</b> instrument ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "5",
+   "10",
+   "25"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Au moins une activité : 18 + 12 − 5 = 25 (on retire les 5 comptés deux fois).",
+   "Aucune activité : 30 − 25 = 5.",
+   "Réponse : 5 élèves."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 30 − (18 + 12) : les 5 élèves qui font les deux ont été comptés deux fois.",
+   "2": "Tu as compté « sport seul » (13) et « instrument seul » (7) mais oublié les 5 qui font les deux.",
+   "3": "25 est le nombre d'élèves qui font au moins une des deux activités, pas ceux qui n'en font aucune."
+  },
+  "methode_flash": "|A ou B| = |A| + |B| − |A et B|.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0013",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "diagramme de Venn",
+   "proportion"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le diagramme répartit les 60 patients d'un service selon qu'ils toussent et qu'ils ont de la fièvre.<br>Parmi les patients qui <b>toussent</b>, quelle proportion a <b>aussi</b> de la fièvre ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='220' fill='#ffffff'/><rect x='8' y='8' width='344' height='204' fill='none' stroke='#666' stroke-width='1.5'/><circle cx='140' cy='118' r='72' fill='none' stroke='#1f5f99' stroke-width='2.5'/><circle cx='220' cy='118' r='72' fill='none' stroke='#c0392b' stroke-width='2.5'/><text x='100' y='36' font-size='14' text-anchor='middle' fill='#1f5f99' font-weight='bold'>Toux</text><text x='260' y='36' font-size='14' text-anchor='middle' fill='#c0392b' font-weight='bold'>Fièvre</text><text x='106' y='124' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>15</text><text x='180' y='124' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>10</text><text x='254' y='124' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>20</text><text x='340' y='202' font-size='13' text-anchor='end' fill='#222222' font-weight='bold'>Aucun des deux : 15</text><text x='20' y='202' font-size='12' text-anchor='start' fill='#888888'>60 patients</text></svg>",
+   "alt": "Diagramme de Venn : toux seule 15, toux et fièvre 10, fièvre seule 20, aucun des deux 15 ; 60 patients."
+  },
+  "texte_long": null,
+  "propositions": [
+   "environ 17 %",
+   "25 %",
+   "environ 33 %",
+   "40 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Patients qui toussent : 15 + 10 = 25.",
+   "Parmi eux, 10 ont aussi de la fièvre.",
+   "10 / 25 = 0,4 = 40 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 10 par l'ensemble des 60 patients au lieu des 25 qui toussent.",
+   "1": "15 sur 60 est la part des patients qui toussent sans fièvre, par rapport à tout le service.",
+   "2": "Tu as divisé 10 par les 30 patients qui ont de la fièvre : c'est l'autre question."
+  },
+  "methode_flash": "« Parmi les X » : le dénominateur est le cercle X entier, pas le total.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0014",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "diagramme de Venn à trois ensembles",
+   "dénombrement"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le diagramme indique combien d'élèves d'une école ont choisi chaque option scientifique (un élève peut en choisir plusieurs).<br>Combien d'élèves ont choisi <b>exactement deux</b> options ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 300' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='300' fill='#ffffff'/><rect x='6' y='6' width='348' height='288' fill='none' stroke='#666' stroke-width='1.5'/><circle cx='145' cy='122' r='68' fill='none' stroke='#1f5f99' stroke-width='2.5'/><circle cx='215' cy='122' r='68' fill='none' stroke='#c0392b' stroke-width='2.5'/><circle cx='180' cy='182' r='68' fill='none' stroke='#2e7d4f' stroke-width='2.5'/><text x='78' y='44' font-size='13' text-anchor='middle' fill='#1f5f99' font-weight='bold'>Biologie</text><text x='282' y='44' font-size='13' text-anchor='middle' fill='#c0392b' font-weight='bold'>Chimie</text><text x='290' y='262' font-size='13' text-anchor='middle' fill='#2e7d4f' font-weight='bold'>Physique</text><text x='108' y='114' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>8</text><text x='252' y='114' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>6</text><text x='180' y='236' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>5</text><text x='180' y='94' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>4</text><text x='134' y='182' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>3</text><text x='226' y='182' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>2</text><text x='180' y='152' font-size='16' text-anchor='middle' fill='#222222' font-weight='bold'>1</text><text x='20' y='284' font-size='13' text-anchor='start' fill='#222222' font-weight='bold'>Aucune : 7</text></svg>",
+   "alt": "Diagramme de Venn à trois cercles Biologie, Chimie, Physique : Biologie seule 8, Chimie seule 6, Physique seule 5, Biologie et Chimie 4, Biologie et Physique 3, Chimie et Physique 2, les trois 1, aucune 7."
+  },
+  "texte_long": null,
+  "propositions": [
+   "9",
+   "10",
+   "12",
+   "19"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les zones « exactement deux » sont les trois zones où deux cercles seulement se recouvrent.",
+   "Biologie-Chimie 4, Biologie-Physique 3, Chimie-Physique 2 ; on exclut le centre (trois options).",
+   "4 + 3 + 2 = 9 élèves."
+  ],
+  "pourquoi": {
+   "1": "Tu as ajouté l'élève du centre : il a choisi trois options, pas deux.",
+   "2": "Tu as compté l'élève du centre dans chacune des trois zones doubles (4 + 3 + 2 + 3 × 1).",
+   "3": "19 = 8 + 6 + 5 : ce sont les élèves qui ont choisi exactement une option."
+  },
+  "methode_flash": "« Exactement deux » : zones doubles sans le centre ; « au moins deux » : avec le centre.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0015",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "syllogisme",
+   "quantificateur « certains »"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On admet que :<br>– certains volbis sont des krats ;<br>– tous les krats sont des nuves.<br>Quelle conclusion est <b>certaine</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Tous les nuves sont des krats.",
+   "Certains volbis ne sont pas des nuves.",
+   "Certains volbis sont des nuves.",
+   "Tous les volbis sont des nuves."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Il existe au moins un volbi qui est un krat.",
+   "Ce krat est forcément un nuve, puisque tous les krats en sont.",
+   "Donc au moins un volbi est un nuve : certains volbis sont des nuves."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé l'inclusion : les krats sont dans les nuves, pas l'inverse.",
+   "1": "Rien ne l'impose : tous les volbis pourraient être des nuves.",
+   "3": "On sait seulement que <i>certains</i> volbis sont des krats : les autres volbis peuvent ne pas être des nuves."
+  },
+  "methode_flash": "Suis un individu : « au moins un » qui passe par une inclusion reste « au moins un ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0016",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "syllogisme non valide",
+   "quantificateur « certains »"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On admet que :<br>– tous les infirmiers de l'équipe sont vaccinés contre la grippe ;<br>– certaines personnes vaccinées contre la grippe ont eu de la fièvre cet hiver.<br>Que peux-tu conclure sur les infirmiers de l'équipe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aucun infirmier de l'équipe n'a eu de la fièvre.",
+   "On ne peut pas savoir si l'un d'eux a eu de la fièvre.",
+   "Certains infirmiers de l'équipe ont eu de la fièvre.",
+   "Tous les infirmiers de l'équipe ont eu de la fièvre."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les infirmiers forment un sous-groupe des vaccinés.",
+   "Les vaccinés fiévreux forment un autre sous-groupe des vaccinés, qui peut ou non croiser le premier.",
+   "Les deux dessins sont possibles : on ne peut rien conclure."
+  ],
+  "pourquoi": {
+   "0": "Rien ne l'interdit non plus : certains vaccinés fiévreux peuvent être des infirmiers de l'équipe.",
+   "2": "Les vaccinés fiévreux peuvent être tous en dehors de l'équipe : ce n'est pas certain.",
+   "3": "Seules « certaines » personnes vaccinées ont eu de la fièvre : rien ne vise les infirmiers en particulier."
+  },
+  "methode_flash": "Deux sous-groupes d'un même ensemble ne se croisent pas forcément.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0017",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "syllogisme",
+   "quantificateur « aucun »"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On admet que :<br>– aucun brindol n'est fazique ;<br>– tous les loumes sont faziques.<br>Quelle conclusion est <b>certaine</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aucun fazique n'est un loume.",
+   "Tous les faziques sont des loumes.",
+   "Certains loumes sont des brindols.",
+   "Aucun loume n'est un brindol."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les loumes sont entièrement dans le cercle des faziques.",
+   "Les brindols sont entièrement en dehors du cercle des faziques.",
+   "Les deux ne peuvent pas se toucher : aucun loume n'est un brindol."
+  ],
+  "pourquoi": {
+   "0": "C'est faux : tous les loumes sont justement faziques.",
+   "1": "Tu as inversé l'inclusion : les loumes sont dans les faziques, pas l'inverse.",
+   "2": "Un loume est fazique, et aucun brindol ne l'est : un loume ne peut donc pas être un brindol."
+  },
+  "methode_flash": "Si A est dans C et B hors de C, alors A et B sont disjoints.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0018",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "contraposée",
+   "quantificateur « tous »"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On admet : « Tous les chirurgiens de cet hôpital sont médecins. »<br>Quelle affirmation est <b>certaine</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une personne de l'hôpital qui n'est pas médecin n'est pas chirurgien.",
+   "Tous les médecins de cet hôpital sont chirurgiens.",
+   "Certains médecins de cet hôpital ne sont pas chirurgiens.",
+   "Une personne de l'hôpital qui n'est pas chirurgien n'est pas médecin."
+  ],
+  "bonne": 0,
+  "correction": [
+   "« Tous les C sont M » se lit : chirurgien ⇒ médecin.",
+   "Contraposée : non médecin ⇒ non chirurgien.",
+   "C'est la seule affirmation équivalente à la phrase donnée."
+  ],
+  "pourquoi": {
+   "1": "C'est la réciproque : un hôpital compte aussi des médecins non chirurgiens.",
+   "2": "Probable dans la réalité, mais pas certain d'après la seule phrase : tous les médecins pourraient être chirurgiens.",
+   "3": "Tu as nié sans inverser : un pédiatre n'est pas chirurgien mais il est médecin."
+  },
+  "methode_flash": "« Tous les A sont B » ⇔ « ce qui n'est pas B n'est pas A ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0019",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "négation d'une implication"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quelle est la <b>négation</b> de la phrase : « S'il pleut, Hugo prend le bus » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il ne pleut pas et Hugo prend le bus.",
+   "S'il pleut, Hugo ne prend pas le bus.",
+   "Il pleut et Hugo ne prend pas le bus.",
+   "S'il ne pleut pas, Hugo ne prend pas le bus."
+  ],
+  "bonne": 2,
+  "correction": [
+   "« Si P alors Q » n'est faux que dans un seul cas : P vrai et Q faux.",
+   "La négation est donc « P et non Q ».",
+   "Ici : il pleut et Hugo ne prend pas le bus."
+  ],
+  "pourquoi": {
+   "0": "Ce cas ne contredit pas la règle : elle ne dit rien des jours sans pluie.",
+   "1": "Une négation d'implication n'est pas une autre implication : elle décrit le seul cas qui rend la règle fausse.",
+   "3": "C'est l'inverse de la phrase, pas sa négation : les deux peuvent être vraies en même temps."
+  },
+  "methode_flash": "Non (si P alors Q) = P et non Q.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0020",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "négation",
+   "quantificateurs emboîtés"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quelle est la <b>négation</b> de la phrase : « Chaque jour de la semaine, au moins un patient est arrivé en retard » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Chaque jour de la semaine, aucun patient n'est arrivé en retard.",
+   "Il y a au moins un jour de la semaine où aucun patient n'est arrivé en retard.",
+   "Chaque jour de la semaine, au moins un patient est arrivé à l'heure.",
+   "Il y a au moins un jour où tous les patients sont arrivés en retard."
+  ],
+  "bonne": 1,
+  "correction": [
+   "On nie « chaque jour » : « il existe un jour où … ne se passe pas ».",
+   "On nie « au moins un patient en retard » : « aucun patient en retard ».",
+   "Négation : il y a au moins un jour où aucun patient n'est arrivé en retard."
+  ],
+  "pourquoi": {
+   "0": "Tu as nié seulement la deuxième partie : il suffit d'un seul jour sans retard pour contredire la phrase.",
+   "2": "Cette phrase peut être vraie en même temps que celle de départ (un retard et des patients à l'heure le même jour).",
+   "3": "Tu as échangé « chaque » et « au moins un » sans nier : cette phrase peut être vraie en même temps que celle de départ."
+  },
+  "methode_flash": "Pour nier, on change chaque quantificateur (chaque ↔ il existe) et on nie la fin.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r1-0021",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "négation de « et »",
+   "lois de De Morgan"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle est la <b>négation</b> de la phrase : « La salle de soins est propre et bien rangée » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La salle est propre ou elle est bien rangée.",
+   "La salle n'est ni propre ni bien rangée.",
+   "La salle est sale mais elle est bien rangée.",
+   "La salle n'est pas propre ou pas bien rangée."
+  ],
+  "bonne": 3,
+  "correction": [
+   "« P et Q » est faux dès qu'au moins une des deux parties est fausse.",
+   "Non (P et Q) = (non P) ou (non Q).",
+   "Ici : la salle n'est pas propre ou elle n'est pas bien rangée (ou les deux)."
+  ],
+  "pourquoi": {
+   "0": "Tu as changé « et » en « ou » sans nier les deux parties.",
+   "1": "Trop fort : si la salle est propre mais en désordre, la phrase de départ est déjà fausse.",
+   "2": "Ce n'est qu'un des cas possibles : la salle peut aussi être propre et en désordre."
+  },
+  "methode_flash": "Non (P et Q) = non P ou non Q ; non (P ou Q) = non P et non Q.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0022",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "négation",
+   "quantificateur « aucun »"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelle est la <b>négation</b> de la phrase : « Aucun élève n'a utilisé de calculatrice pendant l'épreuve » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Au moins un élève a utilisé une calculatrice pendant l'épreuve.",
+   "Certains élèves n'ont pas utilisé de calculatrice.",
+   "La plupart des élèves ont utilisé une calculatrice.",
+   "Tous les élèves ont utilisé une calculatrice pendant l'épreuve."
+  ],
+  "bonne": 0,
+  "correction": [
+   "« Aucun n'a fait X » est faux dès qu'un élève a fait X.",
+   "Non (aucun) = au moins un.",
+   "Négation : au moins un élève a utilisé une calculatrice."
+  ],
+  "pourquoi": {
+   "1": "Compatible avec la phrase de départ : si aucun n'en a utilisé, certains n'en ont pas utilisé.",
+   "2": "« La plupart » est trop fort : un seul élève suffit.",
+   "3": "C'est l'extrême opposé, pas la négation : un seul tricheur suffit à rendre la phrase fausse."
+  },
+  "methode_flash": "Non (aucun n'est P) = au moins un est P.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0023",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "énigme logique",
+   "raisonnement par cas"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un flacon a été cassé au laboratoire, par une seule personne.<br>Ana dit : « C'est Bruno. »<br>Bruno dit : « Ce n'est pas moi. »<br>Chloé dit : « Ce n'est pas moi. »<br>On sait qu'<b>une seule</b> de ces trois phrases est vraie. Qui a cassé le flacon ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ana",
+   "Bruno",
+   "Chloé",
+   "On ne peut pas le savoir"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Teste chaque coupable et compte les phrases vraies.",
+   "Ana coupable : Bruno et Chloé disent vrai (2). Bruno coupable : Ana et Chloé disent vrai (2).",
+   "Chloé coupable : seul Bruno dit vrai (1). C'est Chloé."
+  ],
+  "pourquoi": {
+   "0": "Si c'est Ana, les phrases de Bruno et de Chloé sont vraies : deux phrases vraies, c'est exclu.",
+   "1": "Si c'est Bruno, les phrases d'Ana et de Chloé sont vraies : deux phrases vraies, c'est exclu.",
+   "3": "En testant les trois cas, un seul respecte la condition : la réponse est unique."
+  },
+  "methode_flash": "Énigme « une seule phrase vraie » : teste chaque hypothèse et compte.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0024",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "relation d'ordre",
+   "transitivité"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Marc est plus grand que Paul. Paul est plus grand que Jean. Lucas est plus petit que Marc.<br>Quelle affirmation est <b>certaine</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Marc est plus grand que Jean.",
+   "Lucas est plus grand que Jean.",
+   "Paul est plus grand que Lucas.",
+   "Lucas est le plus petit des quatre."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Marc > Paul > Jean : par transitivité, Marc > Jean.",
+   "Lucas < Marc ne permet pas de le comparer à Paul ou à Jean.",
+   "Seule affirmation certaine : Marc est plus grand que Jean."
+  ],
+  "pourquoi": {
+   "1": "On sait seulement que Lucas est plus petit que Marc : il peut être plus petit que Jean.",
+   "2": "Lucas peut se placer n'importe où sous Marc, donc aussi au-dessus de Paul.",
+   "3": "Rien ne place Lucas par rapport à Paul ni à Jean."
+  },
+  "methode_flash": "Place les personnes sur une ligne ; ce qui n'est relié par aucune chaîne reste inconnu.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0025",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "diagramme de Venn",
+   "lecture de zone"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Dans le diagramme, le cercle F représente les fumeurs d'un groupe et le cercle T les personnes qui ont une toux chronique. Quelles personnes la zone <b>colorée</b> représente-t-elle ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='220' fill='#ffffff'/><rect x='8' y='8' width='344' height='204' fill='none' stroke='#666' stroke-width='1.5'/><circle cx='220' cy='118' r='72' fill='#9db8d6' stroke='none' stroke-width='0'/><circle cx='140' cy='118' r='72' fill='#ffffff' stroke='none' stroke-width='0'/><circle cx='140' cy='118' r='72' fill='none' stroke='#1f5f99' stroke-width='2.5'/><circle cx='220' cy='118' r='72' fill='none' stroke='#c0392b' stroke-width='2.5'/><text x='100' y='36' font-size='14' text-anchor='middle' fill='#1f5f99' font-weight='bold'>F</text><text x='260' y='36' font-size='14' text-anchor='middle' fill='#c0392b' font-weight='bold'>T</text></svg>",
+   "alt": "Deux cercles qui se chevauchent, F à gauche et T à droite ; seule la partie de T qui n'est pas dans F est colorée."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Les fumeurs qui ont une toux chronique.",
+   "Les fumeurs qui n'ont pas de toux chronique.",
+   "Les personnes qui ne fument pas et ne toussent pas.",
+   "Les personnes qui ont une toux chronique et qui ne fument pas."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La zone colorée est dans le cercle T : ces personnes toussent.",
+   "Elle est en dehors du cercle F : ces personnes ne fument pas.",
+   "Ce sont les personnes qui toussent sans fumer."
+  ],
+  "pourquoi": {
+   "0": "C'est la zone commune aux deux cercles, qui n'est pas colorée ici.",
+   "1": "C'est la partie du cercle F hors de T : la zone colorée est de l'autre côté.",
+   "2": "C'est la zone hors des deux cercles."
+  },
+  "methode_flash": "Pour lire une zone : « dans quel cercle ? » puis « hors de quel cercle ? ».",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0026",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "conditions nécessaires",
+   "contraposée"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un protocole :<br>(1) pour recevoir le traitement T, il faut avoir plus de 12 ans ;<br>(2) un patient allergique à la molécule ne reçoit jamais T.<br>Sam a reçu le traitement T. Quelle affirmation est certaine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Sam a plus de 12 ans, mais on ne sait pas s'il est allergique.",
+   "Tout patient de plus de 12 ans non allergique reçoit T.",
+   "Sam a plus de 12 ans et n'est pas allergique à la molécule.",
+   "Sam n'est pas allergique, mais on ne sait pas quel âge il a."
+  ],
+  "bonne": 2,
+  "correction": [
+   "(1) : recevoir T ⇒ plus de 12 ans.",
+   "(2) : allergique ⇒ pas de T ; contraposée : T ⇒ pas allergique.",
+   "Sam a reçu T : il a plus de 12 ans et n'est pas allergique."
+  ],
+  "pourquoi": {
+   "0": "La règle (2) donne aussi une information : par contraposée, recevoir T ⇒ ne pas être allergique.",
+   "1": "Les deux conditions sont nécessaires, pas suffisantes : d'autres critères peuvent exister.",
+   "3": "La règle (1) est une condition nécessaire : recevoir T ⇒ avoir plus de 12 ans."
+  },
+  "methode_flash": "Une interdiction « A ⇒ pas de T » se retourne en « T ⇒ pas A ».",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0027",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "validité d'un raisonnement",
+   "syllogisme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Lequel de ces raisonnements est <b>valide</b> (la conclusion découle forcément des prémisses) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Tous les nombres premiers plus grands que 2 sont impairs. Or 9 est impair. Donc 9 est premier.",
+   "Tous les nombres pairs sont divisibles par 2. Or 14 est pair. Donc 14 est divisible par 2.",
+   "Certains médecins sont sportifs. Or certains sportifs fument. Donc certains médecins fument.",
+   "Si un animal est un oiseau, il a des plumes. Or ce chat n'est pas un oiseau. Donc il n'a pas de plumes."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un raisonnement est valide si la conclusion est forcée par les prémisses, quel que soit le contenu.",
+   "« Tous les A sont B ; x est A ; donc x est B » est toujours valide.",
+   "Les trois autres ont une conclusion qui ne découle pas des prémisses (même si elle peut être vraie)."
+  ],
+  "pourquoi": {
+   "0": "Affirmation du conséquent : être impair ne suffit pas pour être premier (9 = 3 × 3).",
+   "2": "Les sportifs fumeurs peuvent tous être des non-médecins : deux « certains » ne donnent rien.",
+   "3": "La conclusion est vraie, mais elle ne découle pas des prémisses : c'est une négation de l'antécédent."
+  },
+  "methode_flash": "Valide ≠ vrai : on juge la forme, pas la conclusion.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0028",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "validité et vérité",
+   "syllogisme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Que penses-tu du raisonnement : « Tous les métaux sont liquides à 20 °C. Or le fer est un métal. Donc le fer est liquide à 20 °C » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il n'est pas valide, car il part d'un seul exemple.",
+   "Il n'est pas valide, puisque sa conclusion est fausse.",
+   "Il est valide, donc sa conclusion est vraie.",
+   "Il est valide, mais sa première prémisse est fausse."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La forme est correcte : si les prémisses étaient vraies, la conclusion le serait.",
+   "Mais « tous les métaux sont liquides à 20 °C » est faux (seul le mercure l'est).",
+   "Raisonnement valide, prémisse fausse : la conclusion n'est pas garantie (ici elle est fausse)."
+  ],
+  "pourquoi": {
+   "0": "Il ne généralise pas à partir d'un exemple : il applique une règle générale à un cas.",
+   "1": "La validité porte sur la forme : la forme « tous les A sont B, x est A, donc x est B » est valide.",
+   "2": "Un raisonnement valide ne garantit une conclusion vraie que si toutes les prémisses sont vraies."
+  },
+  "methode_flash": "Valide + prémisses vraies = conclusion vraie. Une prémisse fausse casse la garantie.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r1-0029",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "« seuls »",
+   "condition nécessaire"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un panneau indique : « <b>Seuls</b> les membres du personnel peuvent entrer dans la réserve. »<br>Quelle phrase dit la même chose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Tout membre du personnel peut entrer dans la réserve.",
+   "Un membre du personnel qui n'entre pas dans la réserve n'en a pas le droit.",
+   "Si quelqu'un a le droit d'entrer dans la réserve, c'est un membre du personnel.",
+   "Quelqu'un qui n'entre pas dans la réserve ne fait pas partie du personnel."
+  ],
+  "bonne": 2,
+  "correction": [
+   "« Seuls les M peuvent E » veut dire : être M est une condition nécessaire pour E.",
+   "Donc E ⇒ M : si quelqu'un a le droit d'entrer, c'est un membre du personnel.",
+   "Attention : « seuls » se traduit par une implication dans le sens inverse de « tous »."
+  ],
+  "pourquoi": {
+   "0": "« Seuls » ne donne pas un droit à tout le personnel : certains membres peuvent ne pas y avoir accès.",
+   "1": "Le panneau ne dit rien des membres qui n'entrent pas : ils ont peut-être le droit sans l'utiliser.",
+   "3": "C'est la contraposée de la réciproque : un membre du personnel peut très bien ne pas y entrer."
+  },
+  "methode_flash": "« Seuls les M font E » = « tous ceux qui font E sont des M ».",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r1-0030",
+  "matiere": "partie2",
+  "chapitre": "R1",
+  "notions": [
+   "diagramme de Venn",
+   "syllogisme",
+   "quantificateur « aucun »"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "On admet que :<br>– tous les A sont des B ;<br>– aucun B n'est un C.<br>Quel diagramme représente correctement ces deux affirmations ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 296' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='296' fill='#ffffff'/><rect x='4' y='4' width='172' height='142' fill='none' stroke='#bbb' stroke-width='1'/><text x='90' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Diagramme 1</text><rect x='184' y='4' width='172' height='142' fill='none' stroke='#bbb' stroke-width='1'/><text x='270' y='22' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Diagramme 2</text><rect x='4' y='150' width='172' height='142' fill='none' stroke='#bbb' stroke-width='1'/><text x='90' y='168' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Diagramme 3</text><rect x='184' y='150' width='172' height='142' fill='none' stroke='#bbb' stroke-width='1'/><text x='270' y='168' font-size='13' text-anchor='middle' fill='#222222' font-weight='bold'>Diagramme 4</text><circle cx='66' cy='88' r='44' fill='none' stroke='#c0392b' stroke-width='2.2'/><text x='54' y='62' font-size='13' text-anchor='middle' fill='#c0392b' font-weight='bold'>B</text><circle cx='52' cy='96' r='17' fill='none' stroke='#1f5f99' stroke-width='2.2'/><text x='52' y='101' font-size='13' text-anchor='middle' fill='#1f5f99' font-weight='bold'>A</text><circle cx='126' cy='88' r='30' fill='none' stroke='#2e7d4f' stroke-width='2.2'/><text x='136' y='93' font-size='13' text-anchor='middle' fill='#2e7d4f' font-weight='bold'>C</text><circle cx='236' cy='88' r='32' fill='none' stroke='#1f5f99' stroke-width='2.2'/><text x='224' y='93' font-size='13' text-anchor='middle' fill='#1f5f99' font-weight='bold'>A</text><circle cx='278' cy='88' r='32' fill='none' stroke='#c0392b' stroke-width='2.2'/><text x='290' y='93' font-size='13' text-anchor='middle' fill='#c0392b' font-weight='bold'>B</text><circle cx='332' cy='88' r='17' fill='none' stroke='#2e7d4f' stroke-width='2.2'/><text x='332' y='93' font-size='13' text-anchor='middle' fill='#2e7d4f' font-weight='bold'>C</text><circle cx='66' cy='234' r='44' fill='none' stroke='#c0392b' stroke-width='2.2'/><text x='66' y='208' font-size='13' text-anchor='middle' fill='#c0392b' font-weight='bold'>B</text><circle cx='62' cy='246' r='19' fill='none' stroke='#1f5f99' stroke-width='2.2'/><text x='62' y='251' font-size='13' text-anchor='middle' fill='#1f5f99' font-weight='bold'>A</text><circle cx='142' cy='234' r='25' fill='none' stroke='#2e7d4f' stroke-width='2.2'/><text x='142' y='239' font-size='13' text-anchor='middle' fill='#2e7d4f' font-weight='bold'>C</text><circle cx='270' cy='234' r='54' fill='none' stroke='#2e7d4f' stroke-width='2.2'/><text x='270' y='195' font-size='13' text-anchor='middle' fill='#2e7d4f' font-weight='bold'>C</text><circle cx='270' cy='244' r='36' fill='none' stroke='#c0392b' stroke-width='2.2'/><text x='270' y='222' font-size='13' text-anchor='middle' fill='#c0392b' font-weight='bold'>B</text><circle cx='270' cy='256' r='15' fill='none' stroke='#1f5f99' stroke-width='2.2'/><text x='270' y='261' font-size='13' text-anchor='middle' fill='#1f5f99' font-weight='bold'>A</text></svg>",
+   "alt": "Quatre diagrammes. 1 : A dans B, C chevauche B sans toucher A. 2 : A et B se chevauchent, C à part. 3 : A dans B, C à part, séparé de B. 4 : A dans B, lui-même dans C."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Diagramme 1",
+   "Diagramme 2",
+   "Diagramme 3",
+   "Diagramme 4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "« Tous les A sont des B » : le cercle A doit être entièrement dans B (élimine le diagramme 2).",
+   "« Aucun B n'est un C » : les cercles B et C ne se touchent pas (élimine 1 et 4).",
+   "Seul le diagramme 3 respecte les deux affirmations."
+  ],
+  "pourquoi": {
+   "0": "Le cercle C y recouvre une partie de B : certains B seraient des C, ce qui contredit la deuxième affirmation.",
+   "1": "A y déborde de B : certains A ne seraient pas des B, ce qui contredit la première affirmation.",
+   "3": "B y est entièrement dans C : tous les B seraient des C, l'inverse de la deuxième affirmation."
+  },
+  "methode_flash": "Tous = cercle dans le cercle ; aucun = cercles séparés ; certains = cercles qui se croisent.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

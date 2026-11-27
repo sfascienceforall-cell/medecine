@@ -1,0 +1,3143 @@
+[
+ {
+  "id": "bi-b7-0001",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle du carbone",
+   "respiration cellulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Par quel processus un chevreuil renvoie-t-il dans l'air une partie du carbone des feuilles qu'il a mangées ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La photosynthèse chlorophyllienne",
+   "La sédimentation des restes",
+   "La digestion intestinale",
+   "La respiration cellulaire"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le carbone des feuilles devient celui des molécules organiques du chevreuil (glucose…).",
+   "Ses cellules oxydent ces molécules par respiration et libèrent du CO₂, expiré dans l'air.",
+   "Réponse : la respiration cellulaire."
+  ],
+  "pourquoi": {
+   "0": "La photosynthèse retire le CO₂ de l'air, et le chevreuil n'en fait pas.",
+   "1": "La sédimentation stocke du carbone dans les roches ; elle ne le renvoie pas dans l'air.",
+   "2": "La digestion découpe les molécules des aliments mais ne rejette pas de CO₂ dans l'air ; c'est la respiration qui le fait."
+  },
+  "methode_flash": "Photosynthèse : CO₂ de l'air → matière organique ; respiration : matière organique → CO₂ de l'air.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-72e779d449"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0002",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle du carbone",
+   "photosynthèse"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel processus retire du CO₂ de l'atmosphère pour l'incorporer à la matière organique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La combustion du bois",
+   "La photosynthèse",
+   "La décomposition des feuilles mortes",
+   "La respiration"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les producteurs fixent le CO₂ de l'air pour fabriquer des glucides, grâce à la lumière.",
+   "Réponse : la photosynthèse."
+  ],
+  "pourquoi": {
+   "0": "Brûler du bois rejette du CO₂.",
+   "2": "Les décomposeurs respirent et rejettent du CO₂.",
+   "3": "La respiration fait l'inverse : elle rejette du CO₂ dans l'air."
+  },
+  "methode_flash": "Seule la photosynthèse fait entrer le carbone de l'air dans le vivant.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-72e779d449"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0003",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle du carbone",
+   "combustibles fossiles",
+   "carbone ancien"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel processus fait passer dans l'atmosphère du carbone qui était stocké depuis des millions d'années ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La combustion du charbon et du pétrole",
+   "La photosynthèse des algues marines",
+   "La dissolution du CO₂ dans les océans",
+   "La respiration des animaux et des plantes"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Charbon, pétrole et gaz sont des restes d'êtres vivants enfouis il y a des millions d'années.",
+   "Les brûler libère en quelques années ce carbone retiré du cycle rapide.",
+   "Réponse : la combustion des combustibles fossiles."
+  ],
+  "pourquoi": {
+   "1": "La photosynthèse retire du carbone de l'air, elle n'en rejette pas.",
+   "2": "La dissolution fait passer le carbone de l'air vers l'eau, pas l'inverse.",
+   "3": "Le carbone qu'ils rejettent vient d'aliments récents : il a été fixé il y a peu par des plantes."
+  },
+  "methode_flash": "Carbone fossile = stock lent ; le brûler l'injecte d'un coup dans le cycle rapide.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-72e779d449"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0004",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "producteur primaire",
+   "autotrophie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment appelle-t-on un être vivant qui fabrique sa propre matière organique à partir de matière minérale et d'énergie lumineuse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un consommateur secondaire",
+   "Un consommateur primaire",
+   "Un décomposeur",
+   "Un producteur primaire"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Fabriquer sa matière organique à partir de CO₂, d'eau et de sels minéraux = autotrophie.",
+   "Les autotrophes forment le premier niveau des chaînes alimentaires.",
+   "Réponse : un producteur primaire."
+  ],
+  "pourquoi": {
+   "0": "Il mange d'autres animaux : il est hétérotrophe.",
+   "1": "Un consommateur primaire mange des producteurs : il ne fabrique pas sa matière à partir de minéraux.",
+   "2": "Un décomposeur se nourrit de matière organique morte : il est hétérotrophe."
+  },
+  "methode_flash": "Producteur = autotrophe (minéral → organique) ; tous les autres sont hétérotrophes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4aa32d363b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0005",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "producteur primaire",
+   "plante parasite",
+   "chlorophylle"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Lequel de ces êtres vivants est un producteur primaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La lentille d'eau, petite plante verte flottante",
+   "La cuscute, plante sans chlorophylle qui puise la sève d'autres plantes",
+   "Le bolet, champignon des forêts",
+   "Le zooplancton"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un producteur primaire fait la photosynthèse : il lui faut de la chlorophylle.",
+   "Être une plante ne suffit pas (la cuscute n'en a pas).",
+   "Réponse : la lentille d'eau."
+  ],
+  "pourquoi": {
+   "1": "C'est une plante, mais sans chlorophylle : elle ne fait pas de photosynthèse et vit en parasite.",
+   "2": "Un champignon n'a pas de chlorophylle : il est hétérotrophe.",
+   "3": "Ce sont de petits animaux qui mangent le phytoplancton : des consommateurs."
+  },
+  "methode_flash": "Producteur = photosynthèse (ou chimiosynthèse), pas « être une plante ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4aa32d363b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0006",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "chimiosynthèse",
+   "producteur primaire",
+   "sources hydrothermales"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Autour des sources chaudes des grands fonds océaniques, où la lumière n'arrive jamais, vivent des vers, des crabes et des moules. Qui sont les producteurs primaires de cet écosystème ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Des algues vertes qui font la photosynthèse",
+   "Des bactéries qui tirent leur énergie de composés minéraux",
+   "Il n'y en a pas : tout vient de la matière morte tombée de la surface",
+   "Les crabes, qui sont au début de la chaîne"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les producteurs ne sont pas forcément photosynthétiques.",
+   "Ici, des bactéries chimiosynthétiques utilisent l'énergie de composés comme le sulfure d'hydrogène pour fixer le CO₂.",
+   "Réponse : bactéries chimiosynthétiques."
+  ],
+  "pourquoi": {
+   "0": "Sans lumière, aucune photosynthèse n'est possible.",
+   "2": "Ces écosystèmes sont très riches ; ils reposent sur une production locale, pas seulement sur ce qui tombe d'en haut.",
+   "3": "Les crabes sont des animaux : ils consomment de la matière organique."
+  },
+  "methode_flash": "Producteur = autotrophe ; l'énergie peut être lumineuse ou chimique.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4aa32d363b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0007",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "habitat",
+   "niche écologique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Dans une chênaie vivent le pic épeiche et le geai des chênes. Pour décrire la <b>niche écologique</b> du pic épeiche, et pas seulement son habitat, quelle information faut-il ajouter à « il vit dans les chênaies » ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le nom précis de la forêt où on l'a observé",
+   "Que le geai des chênes vit aussi dans les chênaies",
+   "La surface totale de cette chênaie, en hectares",
+   "Qu'il mange des larves extraites du bois des troncs"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Habitat = lieu de vie (ici, la chênaie).",
+   "Niche = mode de vie : ressources utilisées, conditions, rôle dans l'écosystème.",
+   "Il faut donc ajouter ce qu'il mange et comment : des larves extraites du bois."
+  ],
+  "pourquoi": {
+   "0": "Le nom du lieu précise l'habitat, pas le mode de vie.",
+   "1": "Partager un lieu avec une autre espèce ne dit rien des ressources du pic ni de son rôle.",
+   "2": "La taille de la forêt décrit le milieu, pas ce que le pic y utilise."
+  },
+  "methode_flash": "Habitat = adresse ; niche = métier.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-724ca4ff87"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b7-0008",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "niche écologique",
+   "vocabulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "La niche écologique d'une espèce correspond…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "à l'abri ou au nid qu'elle construit pour ses petits",
+   "au lieu précis où elle vit et se reproduit",
+   "à l'ensemble des espèces vivant dans le même milieu",
+   "à son mode de vie : ressources utilisées, conditions, rôle"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La niche décrit ce que l'espèce mange, quand, comment, dans quelles conditions, et ce qu'elle apporte au milieu.",
+   "Réponse : conditions, ressources et rôle."
+  ],
+  "pourquoi": {
+   "0": "Le mot « niche » n'a pas ici son sens courant d'abri.",
+   "1": "C'est la définition de l'habitat.",
+   "2": "C'est la biocénose (la communauté)."
+  },
+  "methode_flash": "Habitat = où ; niche = comment elle vit et ce qu'elle fait.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-724ca4ff87"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0009",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "partage des ressources",
+   "exclusion compétitive",
+   "niche écologique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Cinq espèces de petits oiseaux insectivores chassent dans les mêmes conifères, mais chacune surtout dans une zone différente de l'arbre (cime, branches externes, tronc…). Comment expliquer qu'elles coexistent durablement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elles se nourrissent les unes des autres.",
+   "Leurs niches diffèrent un peu, ce qui limite la compétition entre elles.",
+   "Deux espèces peuvent toujours partager exactement la même niche sans problème.",
+   "Elles n'ont pas besoin de nourriture au même moment de l'année."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Des espèces aux niches identiques ne coexistent pas durablement (exclusion compétitive).",
+   "En exploitant des zones différentes de l'arbre, ces espèces se partagent les ressources.",
+   "Leurs niches diffèrent : la compétition diminue et la coexistence est possible."
+  ],
+  "pourquoi": {
+   "0": "Ce sont toutes des insectivores : aucune ne mange les autres.",
+   "2": "Au contraire : deux espèces de niches identiques entrent en compétition et l'une finit par éliminer l'autre.",
+   "3": "L'énoncé décrit une répartition dans l'espace, pas dans le temps."
+  },
+  "methode_flash": "Coexister = se différencier un peu (partage des ressources).",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-724ca4ff87"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0010",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "réseau trophique",
+   "perturbation d'un réseau",
+   "relation prédateur-proie"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Dans la mare représentée par ce réseau trophique, une maladie fait disparaître tous les gardons. Quelle conséquence est la plus probable à court terme ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 310' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='310' fill='#ffffff'/><line x1='81.0' y1='254.0' x2='57.9' y2='213.0' stroke='#44525e' stroke-width='1.6'/><polygon points='54.0,206.0 61.1,211.2 54.8,214.7' fill='#44525e'/><line x1='102.0' y1='254.0' x2='133.2' y2='212.4' stroke='#44525e' stroke-width='1.6'/><polygon points='138.0,206.0 136.1,214.6 130.3,210.2' fill='#44525e'/><line x1='270.0' y1='254.0' x2='270.0' y2='214.0' stroke='#44525e' stroke-width='1.6'/><polygon points='270.0,206.0 273.6,214.0 266.4,214.0' fill='#44525e'/><line x1='55.3' y1='174.0' x2='80.4' y2='134.7' stroke='#44525e' stroke-width='1.6'/><polygon points='84.7,128.0 83.5,136.7 77.4,132.8' fill='#44525e'/><line x1='138.7' y1='174.0' x2='110.9' y2='134.5' stroke='#44525e' stroke-width='1.6'/><polygon points='106.3,128.0 113.8,132.5 108.0,136.6' fill='#44525e'/><line x1='87.8' y1='96.0' x2='70.5' y2='57.3' stroke='#44525e' stroke-width='1.6'/><polygon points='67.2,50.0 73.7,55.8 67.2,58.8' fill='#44525e'/><line x1='116.5' y1='96.0' x2='172.0' y2='54.8' stroke='#44525e' stroke-width='1.6'/><polygon points='178.5,50.0 174.2,57.7 169.9,51.9' fill='#44525e'/><rect x='59.4' y='257.0' width='61.2' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='90.0' y='274.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Algues</text><rect x='239.4' y='257.0' width='61.2' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='270.0' y='274.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Roseau</text><rect x='10.6' y='177.0' width='68.8' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='45.0' y='194.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Daphnie</text><rect x='119.4' y='177.0' width='61.2' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='150.0' y='194.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Têtard</text><rect x='231.8' y='177.0' width='76.3' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='270.0' y='194.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Ragondin</text><rect x='64.4' y='99.0' width='61.2' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='95.0' y='116.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Gardon</text><rect x='25.6' y='21.0' width='68.8' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='60.0' y='38.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Brochet</text><rect x='173.2' y='21.0' width='53.7' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='200.0' y='38.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Héron</text><text x='180.0' y='302.0' font-size='12' text-anchor='middle' fill='#44525e'>Flèche : « est mangé par »</text></svg>",
+   "alt": "Réseau trophique d'une mare. Algues mangées par daphnie et têtard ; roseau mangé par le ragondin ; daphnie et têtard mangés par le gardon ; gardon mangé par le brochet et par le héron."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Les algues deviennent plus abondantes, car elles sont moins mangées.",
+   "Le ragondin perd sa principale source de nourriture.",
+   "Les daphnies et les têtards deviennent plus nombreux.",
+   "Le héron n'est pas touché, car il mange surtout des têtards."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Dans ce réseau, le gardon est le seul prédateur des daphnies et des têtards.",
+   "Sans gardons, daphnies et têtards sont moins mangés : leurs effectifs augmentent (et brochet et héron manquent de proies).",
+   "Réponse : les daphnies et les têtards deviennent plus nombreux."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : plus de daphnies et de têtards mangent davantage d'algues, qui diminuent.",
+   "1": "Le ragondin mange du roseau ; il n'est relié ni au gardon ni à ses proies.",
+   "3": "Aucune flèche ne va du têtard au héron : il ne mange que des gardons ici, il est donc privé de nourriture."
+  },
+  "methode_flash": "Retirer une espèce : ses proies augmentent, ses prédateurs manquent de nourriture ; suis les flèches une à une.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-aef2c7e2a8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0011",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "réseau trophique",
+   "niveaux trophiques",
+   "omnivorie"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Dans ce réseau trophique forestier, quel animal occupe deux niveaux trophiques différents ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 300' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='300' fill='#ffffff'/><line x1='66.0' y1='246.0' x2='55.9' y2='205.8' stroke='#44525e' stroke-width='1.6'/><polygon points='54.0,198.0 59.4,204.9 52.4,206.6' fill='#44525e'/><line x1='92.0' y1='246.0' x2='151.5' y2='202.7' stroke='#44525e' stroke-width='1.6'/><polygon points='158.0,198.0 153.6,205.6 149.4,199.8' fill='#44525e'/><line x1='228.0' y1='246.0' x2='196.8' y2='204.4' stroke='#44525e' stroke-width='1.6'/><polygon points='192.0,198.0 199.7,202.2 193.9,206.6' fill='#44525e'/><line x1='253.0' y1='246.0' x2='287.0' y2='204.2' stroke='#44525e' stroke-width='1.6'/><polygon points='292.0,198.0 289.7,206.5 284.2,201.9' fill='#44525e'/><line x1='54.0' y1='166.0' x2='64.1' y2='125.8' stroke='#44525e' stroke-width='1.6'/><polygon points='66.0,118.0 67.6,126.6 60.6,124.9' fill='#44525e'/><line x1='90.0' y1='86.0' x2='133.8' y2='51.0' stroke='#44525e' stroke-width='1.6'/><polygon points='140.0,46.0 136.0,53.8 131.5,48.2' fill='#44525e'/><line x1='177.9' y1='166.0' x2='163.1' y2='53.9' stroke='#44525e' stroke-width='1.6'/><polygon points='162.1,46.0 166.7,53.5 159.6,54.4' fill='#44525e'/><line x1='201.0' y1='166.0' x2='257.6' y2='122.8' stroke='#44525e' stroke-width='1.6'/><polygon points='264.0,118.0 259.8,125.7 255.5,120.0' fill='#44525e'/><line x1='301.0' y1='166.0' x2='290.9' y2='125.8' stroke='#44525e' stroke-width='1.6'/><polygon points='289.0,118.0 294.4,124.9 287.4,126.6' fill='#44525e'/><rect x='43.2' y='249.0' width='53.7' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='70.0' y='266.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Chêne</text><rect x='213.2' y='249.0' width='53.7' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='240.0' y='266.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Herbe</text><rect x='11.8' y='169.0' width='76.3' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='50.0' y='186.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Chenille</text><rect x='138.1' y='169.0' width='83.9' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='180.0' y='186.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Campagnol</text><rect x='278.1' y='169.0' width='53.7' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='305.0' y='186.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Lapin</text><rect x='35.6' y='89.0' width='68.8' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='70.0' y='106.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Mésange</text><rect x='254.4' y='89.0' width='61.2' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='285.0' y='106.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Renard</text><rect x='121.8' y='17.0' width='76.3' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='160.0' y='34.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Chouette</text><text x='180.0' y='292.0' font-size='12' text-anchor='middle' fill='#44525e'>Flèche : « est mangé par »</text></svg>",
+   "alt": "Réseau trophique forestier. Chêne mangé par chenille et campagnol ; herbe mangée par campagnol et lapin ; chenille mangée par la mésange ; mésange et campagnol mangés par la chouette ; campagnol et lapin mangés par le renard."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La chouette",
+   "Le renard",
+   "La mésange",
+   "Le campagnol"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Mésange → chouette : la mésange est C2, donc la chouette est C3 dans cette chaîne.",
+   "Campagnol → chouette : le campagnol est C1, donc la chouette est C2 dans cette chaîne.",
+   "La chouette occupe donc deux niveaux (C2 et C3)."
+  ],
+  "pourquoi": {
+   "1": "Le renard mange le campagnol et le lapin, tous deux consommateurs primaires : il n'occupe que le niveau de consommateur secondaire.",
+   "2": "La mésange ne mange que des chenilles : consommateur secondaire uniquement.",
+   "3": "Le campagnol ne mange que des végétaux (glands, herbe) : consommateur primaire uniquement."
+  },
+  "methode_flash": "Un prédateur qui mange des proies de niveaux différents occupe plusieurs niveaux trophiques.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aef2c7e2a8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0012",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "chaîne alimentaire",
+   "réseau trophique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Combien de chaînes alimentaires différentes, chacune partant d'un producteur, aboutissent à la buse dans ce réseau ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 320' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='320' fill='#ffffff'/><line x1='95.3' y1='264.0' x2='143.5' y2='226.0' stroke='#44525e' stroke-width='1.6'/><polygon points='149.7,221.0 145.7,228.8 141.2,223.1' fill='#44525e'/><line x1='70.6' y1='264.0' x2='51.5' y2='193.7' stroke='#44525e' stroke-width='1.6'/><polygon points='49.4,186.0 54.9,192.8 48.0,194.7' fill='#44525e'/><line x1='236.9' y1='264.0' x2='194.1' y2='226.3' stroke='#44525e' stroke-width='1.6'/><polygon points='188.1,221.0 196.5,223.6 191.8,229.0' fill='#44525e'/><line x1='264.0' y1='264.0' x2='287.1' y2='223.0' stroke='#44525e' stroke-width='1.6'/><polygon points='291.0,216.0 290.2,224.7 283.9,221.2' fill='#44525e'/><line x1='168.0' y1='189.0' x2='163.0' y2='148.9' stroke='#44525e' stroke-width='1.6'/><polygon points='162.0,141.0 166.6,148.5 159.4,149.4' fill='#44525e'/><line x1='208.7' y1='114.6' x2='247.2' y2='106.3' stroke='#44525e' stroke-width='1.6'/><polygon points='255.1,104.6 248.0,109.8 246.5,102.8' fill='#44525e'/><line x1='300.0' y1='184.0' x2='300.0' y2='119.0' stroke='#44525e' stroke-width='1.6'/><polygon points='300.0,111.0 303.6,119.0 296.4,119.0' fill='#44525e'/><line x1='288.4' y1='184.0' x2='191.3' y2='50.5' stroke='#44525e' stroke-width='1.6'/><polygon points='186.6,44.0 194.2,48.4 188.4,52.6' fill='#44525e'/><line x1='270.1' y1='79.0' x2='208.1' y2='45.8' stroke='#44525e' stroke-width='1.6'/><polygon points='201.1,42.0 209.8,42.6 206.4,48.9' fill='#44525e'/><line x1='59.6' y1='154.0' x2='155.0' y2='49.9' stroke='#44525e' stroke-width='1.6'/><polygon points='160.4,44.0 157.6,52.3 152.3,47.5' fill='#44525e'/><rect x='44.4' y='267.0' width='61.2' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='75.0' y='284.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Trèfle</text><rect x='213.1' y='267.0' width='83.9' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='255.0' y='284.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Graminées</text><rect x='18.2' y='157.0' width='53.7' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='45.0' y='174.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Lapin</text><rect x='135.6' y='192.0' width='68.8' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='170.0' y='209.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Criquet</text><rect x='258.1' y='187.0' width='83.9' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='300.0' y='204.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Campagnol</text><rect x='114.3' y='112.0' width='91.4' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='160.0' y='129.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Grenouille</text><rect x='258.1' y='82.0' width='83.9' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='300.0' y='99.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Couleuvre</text><rect x='151.9' y='15.0' width='46.2' height='26' rx='6' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='175.0' y='32.7' font-size='13' text-anchor='middle' fill='#1f2a33'>Buse</text><text x='180.0' y='312.0' font-size='12' text-anchor='middle' fill='#44525e'>Flèche : « est mangé par »</text></svg>",
+   "alt": "Réseau trophique d'une prairie. Trèfle mangé par criquet et lapin ; graminées mangées par criquet et campagnol ; criquet mangé par la grenouille ; grenouille mangée par la couleuvre ; campagnol mangé par la couleuvre et la buse ; couleuvre et lapin mangés par la buse."
+  },
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Par le lapin : trèfle → lapin → buse (1).",
+   "Par le campagnol : graminées → campagnol → buse, et graminées → campagnol → couleuvre → buse (2).",
+   "Par le criquet : trèfle ou graminées → criquet → grenouille → couleuvre → buse (2). Total : 5."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté seulement les flèches qui arrivent à la buse ; chaque flèche peut correspondre à plusieurs chaînes.",
+   "1": "Tu as oublié une des deux origines du criquet (trèfle ou graminées).",
+   "3": "Tu as compté une chaîne en double ou une chaîne qui n'atteint pas la buse."
+  },
+  "methode_flash": "Remonte depuis le sommet et multiplie les embranchements.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aef2c7e2a8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0013",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "compétition interspécifique",
+   "relations entre espèces"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Dans une prairie, des lapins et des moutons broutent les mêmes herbes. Les années où les lapins sont très nombreux, les moutons trouvent moins à manger et grossissent moins. Quelle relation est mise en évidence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une compétition intraspécifique",
+   "Un commensalisme",
+   "Un mutualisme",
+   "Une compétition interspécifique"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Deux espèces différentes utilisent la même ressource limitée (l'herbe).",
+   "Chacune réduit la part disponible pour l'autre.",
+   "Réponse : compétition interspécifique."
+  ],
+  "pourquoi": {
+   "0": "Intra = au sein d'une même espèce ; ici, lapins et moutons sont deux espèces.",
+   "1": "Dans le commensalisme, une espèce n'est pas gênée ; ici les moutons le sont.",
+   "2": "Le mutualisme profite aux deux espèces ; ici, les moutons sont désavantagés."
+  },
+  "methode_flash": "Même ressource + espèces différentes = compétition interspécifique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-fa59f54d39"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0014",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "compétition intraspécifique",
+   "lumière"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Sous de grands hêtres, des centaines de jeunes hêtres poussent serrés ; la plupart meurent en quelques années, faute de lumière. Quelle relation est principalement en jeu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une compétition intraspécifique pour la lumière",
+   "Une compétition interspécifique pour la lumière",
+   "Un parasitisme des grands hêtres sur les jeunes",
+   "Une prédation"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les individus d'une même espèce se disputent une ressource limitée (la lumière).",
+   "C'est une compétition au sein de l'espèce.",
+   "Réponse : compétition intraspécifique."
+  ],
+  "pourquoi": {
+   "1": "Tous les arbres sont des hêtres : il s'agit d'une seule espèce.",
+   "2": "Les grands hêtres ne se nourrissent pas aux dépens des jeunes.",
+   "3": "Aucun être vivant n'en mange un autre ici."
+  },
+  "methode_flash": "Intra = dans la même espèce ; inter = entre espèces différentes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fa59f54d39"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0015",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "relations entre espèces",
+   "signes des interactions"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Dans une compétition, chacune des deux espèces est désavantagée par l'autre.<br>II. Dans un mutualisme, les deux espèces tirent un bénéfice de leur association.<br>III. Dans un commensalisme, une espèce profite et l'autre est lésée.<br>Lesquelles sont correctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I, II et III",
+   "I et II seulement",
+   "II et III seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : compétition (−, −), vrai.",
+   "II : mutualisme (+, +), vrai.",
+   "III : commensalisme (+, 0), donc faux. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "III décrit le parasitisme ; dans le commensalisme, l'autre espèce n'est ni aidée ni gênée.",
+   "1": "III est faux : le commensal profite sans nuire à son partenaire.",
+   "3": "III est faux : une espèce qui profite pendant que l'autre est lésée, c'est du parasitisme ou de la prédation."
+  },
+  "methode_flash": "Compétition (−,−) ; mutualisme (+,+) ; commensalisme (+,0) ; parasitisme et prédation (+,−).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fa59f54d39"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0016",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle du carbone",
+   "décomposeurs",
+   "schéma"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Sur ce schéma simplifié du cycle du carbone, quelle flèche représente l'action des décomposeurs ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 300' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='300' fill='#ffffff'/><line x1='75.0' y1='52.0' x2='75.0' y2='124.0' stroke='#44525e' stroke-width='2'/><polygon points='75.0,132.0 71.4,124.0 78.6,124.0' fill='#44525e'/><line x1='105.0' y1='132.0' x2='105.0' y2='60.0' stroke='#44525e' stroke-width='2'/><polygon points='105.0,52.0 108.6,60.0 101.4,60.0' fill='#44525e'/><line x1='142.0' y1='150.0' x2='190.0' y2='150.0' stroke='#44525e' stroke-width='2'/><polygon points='198.0,150.0 190.0,153.6 190.0,146.4' fill='#44525e'/><line x1='250.0' y1='132.0' x2='250.0' y2='60.0' stroke='#44525e' stroke-width='2'/><polygon points='250.0,52.0 253.6,60.0 246.4,60.0' fill='#44525e'/><line x1='90.0' y1='168.0' x2='90.0' y2='233.0' stroke='#44525e' stroke-width='2'/><polygon points='90.0,241.0 86.4,233.0 93.6,233.0' fill='#44525e'/><line x1='222.0' y1='168.0' x2='165.2' y2='234.9' stroke='#44525e' stroke-width='2'/><polygon points='160.0,241.0 162.4,232.6 167.9,237.2' fill='#44525e'/><line x1='32.0' y1='241.0' x2='32.0' y2='60.0' stroke='#44525e' stroke-width='2'/><polygon points='32.0,52.0 35.6,60.0 28.4,60.0' fill='#44525e'/><line x1='322.0' y1='240.0' x2='322.0' y2='60.0' stroke='#44525e' stroke-width='2'/><polygon points='322.0,52.0 325.6,60.0 318.4,60.0' fill='#44525e'/><rect x='20.0' y='12.0' width='320' height='38' rx='7' fill='#e8f0fa' stroke='#1E8A5A' stroke-width='1.5'/><text x='180.0' y='35.5' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Atmosphère (CO₂)</text><rect x='40.0' y='134.0' width='100' height='32' rx='7' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='90.0' y='154.5' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Végétaux</text><rect x='200.0' y='134.0' width='100' height='32' rx='7' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='250.0' y='154.5' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Animaux</text><rect x='25.0' y='243.0' width='150' height='38' rx='7' fill='#f4efe6' stroke='#1E8A5A' stroke-width='1.5'/><text x='100.0' y='259.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Matière morte</text><text x='100.0' y='274.0' font-size='13' text-anchor='middle' fill='#1f2a33'>(sol)</text><rect x='210.0' y='242.0' width='130' height='40' rx='7' fill='#f4efe6' stroke='#1E8A5A' stroke-width='1.5'/><text x='275.0' y='259.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Combustibles</text><text x='275.0' y='274.0' font-size='13' text-anchor='middle' fill='#1f2a33'>fossiles</text><circle cx='75.0' cy='92.0' r='10' fill='#c0392b'/><text x='75.0' y='96.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>1</text><circle cx='105.0' cy='92.0' r='10' fill='#c0392b'/><text x='105.0' y='96.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>2</text><circle cx='170.0' cy='150.0' r='10' fill='#c0392b'/><text x='170.0' y='154.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>3</text><circle cx='250.0' cy='92.0' r='10' fill='#c0392b'/><text x='250.0' y='96.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>4</text><circle cx='90.0' cy='204.5' r='10' fill='#c0392b'/><text x='90.0' y='209.0' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>5</text><circle cx='191.0' cy='204.5' r='10' fill='#c0392b'/><text x='191.0' y='209.0' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>5</text><circle cx='32.0' cy='146.5' r='10' fill='#c0392b'/><text x='32.0' y='151.0' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>6</text><circle cx='322.0' cy='146.0' r='10' fill='#c0392b'/><text x='322.0' y='150.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>7</text></svg>",
+   "alt": "Schéma du cycle du carbone avec cinq réservoirs (atmosphère, végétaux, animaux, matière morte du sol, combustibles fossiles) et des flèches numérotées : 1 atmosphère vers végétaux, 2 végétaux vers atmosphère, 3 végétaux vers animaux, 4 animaux vers atmosphère, 5 végétaux et animaux vers matière morte, 6 matière morte vers atmosphère, 7 combustibles fossiles vers atmosphère."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La flèche 2",
+   "La flèche 4",
+   "La flèche 6",
+   "La flèche 7"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les décomposeurs (bactéries, champignons) se nourrissent de matière morte.",
+   "En respirant, ils renvoient ce carbone dans l'atmosphère sous forme de CO₂.",
+   "Flèche matière morte → atmosphère : la flèche 6."
+  ],
+  "pourquoi": {
+   "0": "La flèche 2 part des végétaux vivants : c'est leur respiration.",
+   "1": "La flèche 4 part des animaux vivants : c'est leur respiration.",
+   "3": "La flèche 7 part des combustibles fossiles : c'est la combustion."
+  },
+  "methode_flash": "Repère le réservoir de départ : matière morte → air = décomposeurs.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1572194049"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0017",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle du carbone",
+   "calcaire",
+   "stockage à long terme"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans les océans, sous quelle forme une partie du carbone peut-elle être stockée pendant des millions d'années ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans les nitrates dissous des eaux profondes",
+   "Dans des roches calcaires issues de coquilles",
+   "Dans le dioxygène dissous dans l'eau",
+   "Dans l'eau de mer elle-même, sous forme de molécules H₂O"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le CO₂ dissous donne des ions hydrogénocarbonate, utilisés par les organismes pour fabriquer du carbonate de calcium (coquilles).",
+   "Après leur mort, ces restes s'accumulent au fond et forment des roches calcaires.",
+   "Réponse : roches calcaires (CaCO₃)."
+  ],
+  "pourquoi": {
+   "0": "Les nitrates contiennent de l'azote, pas du carbone.",
+   "2": "Le dioxygène ne contient pas de carbone.",
+   "3": "L'eau ne contient pas de carbone."
+  },
+  "methode_flash": "Carbone à long terme : roches calcaires et combustibles fossiles.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1572194049"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0018",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle du carbone",
+   "bilan de flux",
+   "activités humaines"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Flux annuels de carbone, en milliards de tonnes (valeurs simplifiées) :<br>• photosynthèse : 120 retirés de l'air ;<br>• respiration des êtres vivants et décomposition : 119 rejetés ;<br>• océans : 93 absorbés et 90 rejetés ;<br>• combustibles fossiles et déforestation : 9 rejetés.<br>De combien la quantité de carbone de l'atmosphère augmente-t-elle chaque année ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5",
+   "8",
+   "9",
+   "13"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Entrées dans l'air : 119 + 90 + 9 = 218.",
+   "Sorties de l'air : 120 + 93 = 213.",
+   "Bilan : 218 − 213 = + 5 milliards de tonnes par an."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié les échanges avec les océans, qui absorbent 3 de plus qu'ils ne rejettent.",
+   "2": "Tu n'as compté que les rejets humains, en oubliant que la végétation et les océans en absorbent une partie.",
+   "3": "Tu as additionné les écarts sans tenir compte du signe : la végétation et les océans retirent du carbone."
+  },
+  "methode_flash": "Bilan = somme des entrées − somme des sorties.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1572194049"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0019",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "photosynthèse",
+   "respiration des végétaux",
+   "échanges gazeux"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Sur une journée de 24 heures, que fait une plante verte en matière de CO₂ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle en rejette le jour et en absorbe la nuit.",
+   "Elle en absorbe le jour et en rejette jour et nuit.",
+   "Elle n'en rejette jamais, puisqu'elle produit du dioxygène.",
+   "Elle en absorbe le jour et ne respire que la nuit."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La photosynthèse n'a lieu qu'à la lumière : absorption de CO₂ le jour.",
+   "La respiration a lieu dans toutes les cellules, en permanence : rejet de CO₂ jour et nuit.",
+   "Le jour, l'absorption domine ; la nuit, seul le rejet subsiste."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : la photosynthèse, qui absorbe le CO₂, a besoin de lumière.",
+   "2": "Comme toute cellule vivante, une cellule végétale respire et rejette du CO₂.",
+   "3": "La respiration a lieu en permanence ; la nuit, elle n'est simplement plus masquée par la photosynthèse."
+  },
+  "methode_flash": "La plante respire tout le temps ; elle fait la photosynthèse seulement à la lumière.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-cf3e09f57c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0020",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "photosynthèse",
+   "respiration des végétaux",
+   "bilan des échanges"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique montre le CO₂ absorbé par une plante au cours d'une journée (valeur négative = CO₂ rejeté). Pourquoi la courbe est-elle négative la nuit ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='210.0' font-size='12' text-anchor='end' fill='#333'>-2</text><line x1='52.0' y1='160.0' x2='346.0' y2='160.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='164.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='52.0' y1='114.0' x2='346.0' y2='114.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='118.0' font-size='12' text-anchor='end' fill='#333'>2</text><line x1='52.0' y1='68.0' x2='346.0' y2='68.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='72.0' font-size='12' text-anchor='end' fill='#333'>4</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>6</text><text x='52.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>0</text><text x='101.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>4</text><text x='150.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>8</text><text x='199.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>12</text><text x='248.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>16</text><text x='297.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>20</text><text x='346.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>24</text><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='244.0' font-size='12' text-anchor='middle' fill='#333'>Heure de la journée</text><text x='14' y='114.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 114.0)'>CO₂ absorbé (u. a.)</text><polyline points='52.0,194.5 58.1,194.5 64.2,194.5 70.4,194.5 76.5,194.5 82.6,194.5 88.8,194.5 94.9,194.5 101.0,194.5 107.1,194.5 113.2,194.5 119.4,194.5 125.5,194.5 131.6,177.8 137.8,161.2 143.9,145.1 150.0,129.6 156.1,115.0 162.2,101.3 168.4,88.8 174.5,77.6 180.6,67.9 186.8,59.8 192.9,53.4 199.0,48.7 205.1,45.9 211.2,45.0 217.4,45.9 223.5,48.7 229.6,53.4 235.8,59.8 241.9,67.9 248.0,77.6 254.1,88.8 260.2,101.3 266.4,115.0 272.5,129.6 278.6,145.1 284.8,161.2 290.9,177.8 297.0,194.5 303.1,194.5 309.2,194.5 315.4,194.5 321.5,194.5 327.6,194.5 333.8,194.5 339.9,194.5 346.0,194.5' fill='none' stroke='#1E8A5A' stroke-width='2.6' stroke-linejoin='round'/><text x='58.1' y='183.0' font-size='12' text-anchor='start' fill='#44525e' font-weight='bold'>nuit</text><text x='303.1' y='183.0' font-size='12' text-anchor='start' fill='#44525e' font-weight='bold'>nuit</text></svg>",
+   "alt": "Courbe du CO₂ absorbé par une plante de 0 h à 24 h : valeur négative constante (−1,5) la nuit, avant 6 h et après 20 h ; la journée, la courbe monte jusqu'à environ 5 vers 13 h puis redescend."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La photosynthèse s'arrête, mais la respiration continue.",
+   "La plante ne respire que la nuit.",
+   "La nuit, la plante fait la photosynthèse à l'envers.",
+   "La nuit, la plante respire plus vite parce qu'il fait plus froid."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le jour : photosynthèse > respiration, bilan positif (absorption).",
+   "La nuit : photosynthèse nulle, il ne reste que la respiration : bilan négatif.",
+   "La valeur de nuit (− 1,5) mesure la respiration seule."
+  ],
+  "pourquoi": {
+   "1": "Elle respire aussi le jour ; ce rejet est alors masqué par une photosynthèse plus forte.",
+   "2": "La photosynthèse ne fonctionne pas « à l'envers » ; c'est la respiration qui rejette le CO₂.",
+   "3": "Le froid ralentit plutôt la respiration ; la courbe baisse parce que la photosynthèse s'arrête."
+  },
+  "methode_flash": "Bilan mesuré = photosynthèse − respiration.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf3e09f57c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0021",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "point de compensation",
+   "photosynthèse",
+   "respiration des végétaux"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Sous un certain éclairage faible, une plante n'échange plus aucun CO₂ avec l'air. Qu'est-ce que cela signifie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle a cessé à la fois de respirer et de faire la photosynthèse.",
+   "Elle ne fait plus que respirer, sans photosynthèse.",
+   "Elle stocke tout son CO₂ dans ses feuilles sans l'utiliser.",
+   "Sa photosynthèse absorbe autant de CO₂ que sa respiration en rejette."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Échange net = absorption par photosynthèse − rejet par respiration.",
+   "Échange nul : les deux flux sont égaux.",
+   "C'est le point de compensation : la plante ne gagne alors aucune matière."
+  ],
+  "pourquoi": {
+   "0": "Une plante vivante respire toujours ; les deux processus continuent mais s'équilibrent.",
+   "1": "Si elle ne faisait que respirer, elle rejetterait du CO₂.",
+   "2": "Le CO₂ n'est pas stocké tel quel : il est transformé par la photosynthèse."
+  },
+  "methode_flash": "Échange nul ≠ activité nulle : deux flux égaux s'annulent.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf3e09f57c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0022",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "eutrophisation",
+   "étapes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Remets dans l'ordre les étapes de l'eutrophisation d'un lac.<br>1. Les algues mortes sont décomposées par des bactéries.<br>2. Les eaux reçoivent un excès de nitrates et de phosphates.<br>3. Le dioxygène dissous manque et les poissons meurent.<br>4. Les algues prolifèrent.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 → 4 → 1 → 3",
+   "4 → 2 → 1 → 3",
+   "2 → 4 → 3 → 1",
+   "2 → 1 → 4 → 3"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Excès de nutriments (2) → prolifération d'algues (4).",
+   "Les algues meurent et sont décomposées par des bactéries qui respirent beaucoup (1).",
+   "Le dioxygène s'épuise et les poissons meurent (3). Ordre : 2, 4, 1, 3."
+  ],
+  "pourquoi": {
+   "1": "La prolifération des algues est une conséquence de l'apport de nutriments : elle vient après.",
+   "2": "Le manque de dioxygène est causé par les bactéries décomposeuses : leur action vient d'abord.",
+   "3": "Les bactéries décomposent les algues mortes : il faut d'abord que les algues prolifèrent."
+  },
+  "methode_flash": "Nutriments → algues → décomposeurs → asphyxie.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-50f92f0300"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0023",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "eutrophisation",
+   "décomposeurs",
+   "dioxygène dissous"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Lors de l'eutrophisation d'un étang, pourquoi la teneur en dioxygène dissous chute-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les nitrates réagissent avec le dioxygène de l'eau et le font disparaître.",
+   "Les algues vivantes absorbent le dioxygène pour faire leur photosynthèse.",
+   "Les bactéries qui décomposent les algues mortes consomment beaucoup de dioxygène.",
+   "Les poissons, mieux nourris, respirent beaucoup plus qu'avant."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les algues en excès finissent par mourir.",
+   "Leur décomposition par des bactéries aérobies consomme du dioxygène.",
+   "Réponse : la respiration des décomposeurs."
+  ],
+  "pourquoi": {
+   "0": "Les nitrates nourrissent les algues ; ils ne détruisent pas directement le dioxygène.",
+   "1": "La photosynthèse produit du dioxygène, elle n'en consomme pas.",
+   "3": "Les poissons ne sont pas la cause : ils sont les victimes du manque de dioxygène."
+  },
+  "methode_flash": "Beaucoup de matière morte = beaucoup de décomposeurs = beaucoup de dioxygène consommé.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-50f92f0300"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0024",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "pollution organique",
+   "dioxygène dissous",
+   "rivière"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique montre le dioxygène dissous le long d'une rivière, en amont et en aval d'un rejet d'égout. Les truites ont besoin d'au moins 6 mg/L. Sur quelle portion de la rivière ne peuvent-elles <b>pas</b> vivre ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='210.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='52.0' y1='169.2' x2='346.0' y2='169.2' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='173.2' font-size='12' text-anchor='end' fill='#333'>2</text><line x1='52.0' y1='132.4' x2='346.0' y2='132.4' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='136.4' font-size='12' text-anchor='end' fill='#333'>4</text><line x1='52.0' y1='95.6' x2='346.0' y2='95.6' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='99.6' font-size='12' text-anchor='end' fill='#333'>6</text><line x1='52.0' y1='58.8' x2='346.0' y2='58.8' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='62.8' font-size='12' text-anchor='end' fill='#333'>8</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>10</text><text x='52.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>-4</text><text x='101.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>0</text><text x='150.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>4</text><text x='199.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>8</text><text x='248.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>12</text><text x='297.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>16</text><text x='346.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>20</text><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='244.0' font-size='12' text-anchor='middle' fill='#333'>Distance au rejet d'égout (km)</text><text x='14' y='114.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 114.0)'>O₂ dissous (mg/L)</text><polyline points='52.0,40.4 101.0,40.4 125.5,86.4 150.0,123.2 174.5,141.6 199.0,132.4 223.5,114.0 248.0,91.9 297.0,66.2 346.0,49.6' fill='none' stroke='#2c6fbb' stroke-width='2.6' stroke-linejoin='round'/><text x='103.5' y='29.4' font-size='12' text-anchor='start' fill='#c0392b' font-weight='bold'>↓ rejet</text><line x1='52.0' y1='95.6' x2='346.0' y2='95.6' stroke='#c0392b' stroke-width='1.5' stroke-dasharray='4 4'/><text x='342.0' y='111.6' font-size='12' text-anchor='end' fill='#c0392b'>seuil : 6 mg/L</text></svg>",
+   "alt": "Courbe du dioxygène dissous en fonction de la distance au rejet d'égout : 9 mg/L en amont, chute après le rejet jusqu'à 3,5 mg/L vers 6 km, remonte à 6,2 mg/L vers 12 km puis 8,5 mg/L à 20 km. Une ligne pointillée marque le seuil de 6 mg/L."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Sur toute la rivière en aval du rejet",
+   "Seulement entre 5 et 7 km en aval, autour du minimum",
+   "Entre environ 2,5 et 12 km en aval du rejet",
+   "Nulle part, car la teneur reste au-dessus de 3 mg/L"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Repère où la courbe passe sous la ligne pointillée du seuil (6 mg/L).",
+   "En amont (9 mg/L) et juste après le rejet, la teneur reste au-dessus de 6 mg/L ; elle passe dessous vers 2,5 km, descend à 3,5 mg/L vers 6 km, puis repasse au-dessus vers 12 km (auto-épuration).",
+   "Réponse : les truites ne peuvent pas vivre entre environ 2,5 et 12 km en aval du rejet."
+  ],
+  "pourquoi": {
+   "0": "La teneur reste au-dessus de 6 mg/L sur les 2 premiers kilomètres et repasse au-dessus vers 12 km : la rivière se rétablit en aval.",
+   "1": "Tu n'as regardé que le creux de la courbe : la teneur est sous 6 mg/L bien avant 5 km et bien après 7 km.",
+   "3": "Le seuil des truites est 6 mg/L, pas 3 : compare la courbe à la ligne pointillée."
+  },
+  "methode_flash": "Trace la ligne du seuil et lis où la courbe passe au-dessus.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-50f92f0300"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0025",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "eutrophisation",
+   "prévention"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Laquelle de ces mesures réduit le risque d'eutrophisation d'un lac ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Épandre davantage d'engrais sur les champs voisins",
+   "Traiter les eaux usées pour en retirer phosphates et nitrates",
+   "Supprimer les haies et les bandes d'herbe au bord des cours d'eau",
+   "Utiliser des lessives riches en phosphates"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'eutrophisation est causée par un excès de nutriments (N, P) dans l'eau.",
+   "Toute mesure qui réduit ces apports la limite.",
+   "Réponse : la station d'épuration."
+  ],
+  "pourquoi": {
+   "0": "Plus d'engrais, c'est plus de nitrates et de phosphates lessivés vers le lac.",
+   "2": "Ces bandes de végétation retiennent les nutriments ; les supprimer aggrave le problème.",
+   "3": "Les phosphates des lessives rejoignent les eaux et nourrissent les algues."
+  },
+  "methode_flash": "Moins de N et de P dans l'eau = moins d'eutrophisation.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-afd8e004a4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0026",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "eutrophisation",
+   "nutriments",
+   "pollution thermique"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Lesquels de ces rejets apportent à l'eau des nutriments qui favorisent l'eutrophisation ?<br>I. Du lisier épandu juste avant une forte pluie.<br>II. Des eaux usées contenant des lessives phosphatées.<br>III. De l'eau chaude rejetée par une centrale électrique.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I, II et III",
+   "II et III seulement",
+   "I et II seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : le lisier, lessivé par la pluie, apporte nitrates et phosphates.",
+   "II : les lessives apportent des phosphates.",
+   "III : l'eau chaude réduit la solubilité du dioxygène mais n'apporte pas de nutriments. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "Les lessives phosphatées (II) apportent du phosphore, nutriment clé des algues.",
+   "1": "L'eau chaude est une pollution thermique : elle n'apporte ni azote ni phosphore.",
+   "2": "L'eau chaude n'apporte aucun nutriment, et le lisier (I) est riche en azote et en phosphore."
+  },
+  "methode_flash": "Eutrophisation = excès de nutriments (N, P), pas n'importe quelle pollution.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-afd8e004a4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0027",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "eutrophisation",
+   "bande enherbée",
+   "agriculture"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi une bande d'herbe et une haie le long d'une rivière limitent-elles l'eutrophisation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Leurs racines retiennent la terre et absorbent une partie des nitrates.",
+   "Elles produisent du dioxygène directement dans l'eau de la rivière.",
+   "Elles empêchent les poissons de quitter la rivière lors des crues.",
+   "Elles font de l'ombre et empêchent toute photosynthèse dans la rivière."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le ruissellement entraîne terre et engrais des champs vers la rivière.",
+   "La végétation ralentit l'eau, retient la terre et absorbe les nutriments.",
+   "Moins de nutriments arrivent dans l'eau : moins d'eutrophisation."
+  ],
+  "pourquoi": {
+   "1": "Les plantes terrestres libèrent leur dioxygène dans l'air, pas dans la rivière.",
+   "2": "Cela n'a aucun lien avec l'apport de nutriments.",
+   "3": "L'ombre ne supprime pas la photosynthèse, et le problème de départ est l'excès de nutriments."
+  },
+  "methode_flash": "Végétation des berges = filtre à nutriments.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-afd8e004a4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0028",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "compétition interspécifique",
+   "dynamique des populations"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Deux espèces de lentilles d'eau, A et B, poussent dans des bacs identiques, soit seules, soit ensemble. Le diagramme donne le nombre de frondes de chaque espèce après trois semaines. Quelle conclusion est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 270' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='270' fill='#ffffff'/><line x1='56' y1='210.0' x2='346' y2='210.0' stroke='#e3e7ea' stroke-width='1'/><text x='50' y='214.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='56' y1='163.0' x2='346' y2='163.0' stroke='#e3e7ea' stroke-width='1'/><text x='50' y='167.0' font-size='12' text-anchor='end' fill='#333'>80</text><line x1='56' y1='116.0' x2='346' y2='116.0' stroke='#e3e7ea' stroke-width='1'/><text x='50' y='120.0' font-size='12' text-anchor='end' fill='#333'>160</text><line x1='56' y1='69.0' x2='346' y2='69.0' stroke='#e3e7ea' stroke-width='1'/><text x='50' y='73.0' font-size='12' text-anchor='end' fill='#333'>240</text><line x1='56' y1='22.0' x2='346' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='50' y='26.0' font-size='12' text-anchor='end' fill='#333'>320</text><line x1='56' y1='210' x2='346' y2='210' stroke='#1f2a33' stroke-width='1.5'/><line x1='56' y1='22' x2='56' y2='210' stroke='#1f2a33' stroke-width='1.5'/><text x='14' y='116.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 116.0)'>Frondes après 3 semaines</text><rect x='74.0' y='33.8' width='44' height='176.2' fill='#1E8A5A' stroke='#1E8A5A' stroke-width='2.4'/><text x='96.0' y='27.8' font-size='12' text-anchor='middle' fill='#1f2a33' font-weight='bold'>300</text><text x='96.0' y='227' font-size='12' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>A seule</text><rect x='140.0' y='92.5' width='44' height='117.5' fill='#ffffff' stroke='#1E8A5A' stroke-width='2.4' stroke-dasharray='6 4'/><text x='162.0' y='86.5' font-size='12' text-anchor='middle' fill='#1f2a33' font-weight='bold'>200</text><text x='162.0' y='227' font-size='12' text-anchor='middle' fill='#1E8A5A' font-weight='bold'>A avec B</text><rect x='220.0' y='63.1' width='44' height='146.9' fill='#c0392b' stroke='#c0392b' stroke-width='2.4'/><text x='242.0' y='57.1' font-size='12' text-anchor='middle' fill='#1f2a33' font-weight='bold'>250</text><text x='242.0' y='227' font-size='12' text-anchor='middle' fill='#c0392b' font-weight='bold'>B seule</text><rect x='286.0' y='151.2' width='44' height='58.8' fill='#ffffff' stroke='#c0392b' stroke-width='2.4' stroke-dasharray='6 4'/><text x='308.0' y='145.2' font-size='12' text-anchor='middle' fill='#1f2a33' font-weight='bold'>100</text><text x='308.0' y='227' font-size='12' text-anchor='middle' fill='#c0392b' font-weight='bold'>B avec A</text><text x='56' y='254' font-size='12' text-anchor='start' fill='#44525e'>Plein : seule · tirets : avec l'autre espèce</text></svg>",
+   "alt": "Diagramme en bâtons du nombre de frondes après trois semaines : A seule 300, A avec B 200, B seule 250, B avec A 100."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Seule B est gênée ; A atteint le même effectif avec ou sans B.",
+   "Les deux sont gênées, mais A davantage : elle perd un tiers de ses frondes.",
+   "Les deux sont gênées, B davantage : son effectif est divisé par 2,5.",
+   "B est gênée parce que A se nourrit de ses frondes."
+  ],
+  "bonne": 2,
+  "correction": [
+   "A : 300 frondes seule, 200 avec B, soit un tiers de moins.",
+   "B : 250 frondes seule, 100 avec A : 250 / 100 = 2,5, soit 60 % de moins.",
+   "Les deux sont gênées (compétition interspécifique), B bien plus que A."
+  ],
+  "pourquoi": {
+   "0": "A est gênée aussi : 200 frondes avec B au lieu de 300 seule.",
+   "1": "A perd un tiers (33 %), mais B perd 60 % : c'est B la plus gênée.",
+   "3": "Ce sont deux plantes : aucune ne mange l'autre ; elles se disputent lumière et nutriments."
+  },
+  "methode_flash": "Compare chaque espèce à elle-même, seule et avec l'autre, en proportion : moins ensemble pour les deux = compétition.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-89db6de823"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0029",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "prédation",
+   "cycles proies-prédateurs"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique montre l'évolution des effectifs de lièvres (trait plein) et de lynx (tirets) dans une forêt. Pourquoi le pic des lynx survient-il après celui des lièvres ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='210.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='52.0' y1='169.2' x2='346.0' y2='169.2' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='173.2' font-size='12' text-anchor='end' fill='#333'>20</text><line x1='52.0' y1='132.4' x2='346.0' y2='132.4' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='136.4' font-size='12' text-anchor='end' fill='#333'>40</text><line x1='52.0' y1='95.6' x2='346.0' y2='95.6' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='99.6' font-size='12' text-anchor='end' fill='#333'>60</text><line x1='52.0' y1='58.8' x2='346.0' y2='58.8' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='62.8' font-size='12' text-anchor='end' fill='#333'>80</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>100</text><text x='52.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>0</text><text x='125.5' y='223.0' font-size='12' text-anchor='middle' fill='#333'>5</text><text x='199.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>10</text><text x='272.5' y='223.0' font-size='12' text-anchor='middle' fill='#333'>15</text><text x='346.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>20</text><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='244.0' font-size='12' text-anchor='middle' fill='#333'>Temps (années)</text><text x='14' y='114.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 114.0)'>Effectif (indice)</text><polyline points='52.0,95.6 59.4,72.9 66.7,52.3 74.0,36.1 81.4,25.6 88.8,22.0 96.1,25.6 103.4,36.1 110.8,52.3 118.2,72.9 125.5,95.6 132.9,118.3 140.2,138.9 147.6,155.1 154.9,165.6 162.2,169.2 169.6,165.6 176.9,155.1 184.3,138.9 191.7,118.3 199.0,95.6 206.3,72.9 213.7,52.3 221.0,36.1 228.4,25.6 235.8,22.0 243.1,25.6 250.5,36.1 257.8,52.3 265.1,72.9 272.5,95.6 279.9,118.3 287.2,138.9 294.5,155.1 301.9,165.6 309.2,169.2 316.6,165.6 323.9,155.1 331.3,138.9 338.6,118.3 346.0,95.6' fill='none' stroke='#1E8A5A' stroke-width='2.6' stroke-linejoin='round'/><polyline points='52.0,178.4 59.4,176.6 66.7,171.4 74.0,163.2 81.4,153.0 88.8,141.6 96.1,130.2 103.4,120.0 110.8,111.8 118.2,106.6 125.5,104.8 132.9,106.6 140.2,111.8 147.6,120.0 154.9,130.2 162.2,141.6 169.6,153.0 176.9,163.2 184.3,171.4 191.7,176.6 199.0,178.4 206.3,176.6 213.7,171.4 221.0,163.2 228.4,153.0 235.8,141.6 243.1,130.2 250.5,120.0 257.8,111.8 265.1,106.6 272.5,104.8 279.9,106.6 287.2,111.8 294.5,120.0 301.9,130.2 309.2,141.6 316.6,153.0 323.9,163.2 331.3,171.4 338.6,176.6 346.0,178.4' fill='none' stroke='#c0392b' stroke-width='2.6' stroke-dasharray='6 4' stroke-linejoin='round'/><text x='125.5' y='34.9' font-size='12' text-anchor='start' fill='#1E8A5A' font-weight='bold'>lièvres</text><text x='134.3' y='95.6' font-size='12' text-anchor='start' fill='#c0392b' font-weight='bold'>lynx</text></svg>",
+   "alt": "Deux courbes en oscillation sur 20 ans : les lièvres (trait plein) oscillent entre 20 et 100 avec une période de 10 ans ; les lynx (tirets) oscillent entre 15 et 55 avec un décalage d'environ 2,5 ans après les lièvres."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Les lièvres, devenus très nombreux, mangent les jeunes lynx.",
+   "Les deux populations varient au hasard, sans aucun lien entre elles.",
+   "Les lynx attendent que les lièvres soient au maximum pour commencer à chasser.",
+   "Plus de lièvres nourrissent plus de jeunes lynx, qui font ensuite chuter les lièvres."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Beaucoup de proies → plus de nourriture → plus de jeunes lynx, avec un délai.",
+   "Beaucoup de lynx → plus de lièvres mangés → les lièvres diminuent.",
+   "Moins de proies → les lynx diminuent à leur tour : cycles décalés."
+  ],
+  "pourquoi": {
+   "0": "Les lièvres sont herbivores.",
+   "1": "Le décalage régulier entre les deux courbes montre un lien : la relation prédateur-proie.",
+   "2": "Les lynx chassent en permanence ; c'est leur reproduction qui suit la nourriture disponible."
+  },
+  "methode_flash": "Le prédateur suit la proie avec un temps de retard.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-89db6de823"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0030",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "capacité de charge",
+   "croissance d'une population"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Quelques cerfs sont introduits sur une île sans prédateurs. D'après le graphique, quelle est la capacité de charge de l'île pour cette population ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='210.0' font-size='12' text-anchor='end' fill='#333'>0</text><line x1='52.0' y1='160.0' x2='346.0' y2='160.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='164.0' font-size='12' text-anchor='end' fill='#333'>200</text><line x1='52.0' y1='114.0' x2='346.0' y2='114.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='118.0' font-size='12' text-anchor='end' fill='#333'>400</text><line x1='52.0' y1='68.0' x2='346.0' y2='68.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='72.0' font-size='12' text-anchor='end' fill='#333'>600</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>800</text><text x='52.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>0</text><text x='125.5' y='223.0' font-size='12' text-anchor='middle' fill='#333'>10</text><text x='199.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>20</text><text x='272.5' y='223.0' font-size='12' text-anchor='middle' fill='#333'>30</text><text x='346.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>40</text><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='244.0' font-size='12' text-anchor='middle' fill='#333'>Années après l'introduction</text><text x='14' y='114.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 114.0)'>Nombre de cerfs</text><polyline points='52.0,196.8 59.4,194.4 66.7,191.5 74.0,187.9 81.4,183.6 88.8,178.5 96.1,172.5 103.4,165.8 110.8,158.3 118.2,150.3 125.5,141.8 132.9,133.2 140.2,124.7 147.6,116.6 154.9,109.0 162.2,102.2 169.6,96.2 176.9,91.0 184.3,86.6 191.7,82.9 199.0,79.9 206.3,77.4 213.7,75.5 221.0,73.9 228.4,72.6 235.8,71.6 243.1,70.8 250.5,70.2 257.8,69.7 265.1,69.4 272.5,69.1 279.9,68.8 287.2,68.6 294.5,68.5 301.9,68.4 309.2,68.3 316.6,68.2 323.9,68.2 331.3,68.1 338.6,68.1 346.0,68.1' fill='none' stroke='#1E8A5A' stroke-width='2.6' stroke-linejoin='round'/></svg>",
+   "alt": "Courbe en S du nombre de cerfs en fonction du temps : environ 40 au départ, croissance rapide entre 5 et 20 ans, puis plateau à environ 600 après 30 ans."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Environ 600 cerfs",
+   "Environ 300 cerfs",
+   "Environ 40 cerfs",
+   "Environ 800 cerfs"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La population croît d'abord vite puis se stabilise.",
+   "Le plateau (environ 600) est l'effectif maximal que les ressources de l'île peuvent nourrir durablement.",
+   "Réponse : environ 600 cerfs."
+  ],
+  "pourquoi": {
+   "1": "C'est la moitié du plateau : le moment où la croissance est la plus rapide.",
+   "2": "C'est l'effectif de départ, pas l'effectif maximal que le milieu peut supporter.",
+   "3": "C'est le haut de l'axe : la courbe n'atteint jamais cette valeur."
+  },
+  "methode_flash": "Capacité de charge = niveau du plateau d'une croissance en S.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-89db6de823"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0031",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cascade trophique",
+   "prédateur",
+   "régulation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Dans un parc naturel d'Amérique du Nord, après la réintroduction des loups, on a observé que les wapitis (grands cerfs) étaient moins nombreux et broutaient moins le bord des rivières. Les saules y ont repoussé, et les castors, qui en dépendent, sont revenus. Selon l'explication classique, comment expliquer le retour des castors ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les loups ont éliminé la plupart des prédateurs naturels des castors.",
+   "Les loups, en limitant les wapitis, ont permis aux saules de repousser.",
+   "Les wapitis mangeaient les jeunes castors, et les loups les en ont empêchés.",
+   "Les castors se nourrissent des restes des wapitis tués par les loups."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Loups → moins de wapitis, et des wapitis qui évitent les berges (prédation et peur du prédateur).",
+   "Moins de saules broutés → les saules repoussent → les castors retrouvent leur nourriture.",
+   "L'effet du prédateur se propage vers le bas du réseau, via ses proies : c'est une cascade trophique. Réponse : en limitant les wapitis, les loups ont laissé repousser les saules.",
+   "Cet exemple est classique mais discuté : la chasse, les ours, la sécheresse ou des castors réintroduits à proximité ont aussi joué, et l'importance exacte du rôle des loups reste débattue."
+  ],
+  "pourquoi": {
+   "0": "Le texte ne cite aucun prédateur des castors : l'effet passe par les wapitis et la végétation.",
+   "2": "Les wapitis sont herbivores : ils ne mangent pas de castors.",
+   "3": "Les castors sont herbivores : ils mangent écorce et rameaux, pas de viande."
+  },
+  "methode_flash": "Cascade trophique : un prédateur agit sur la végétation de façon indirecte, à travers les herbivores qu'il limite.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8831b02c8d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b7-0032",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cascade trophique",
+   "chaîne alimentaire",
+   "lac"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un lac, la chaîne alimentaire est : phytoplancton → zooplancton → petits poissons → brochets. Si l'on pêche presque tous les brochets, comment évoluera probablement le phytoplancton ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il diminuera, car les brochets n'en mangeront plus.",
+   "Il diminuera, car les petits poissons le mangeront davantage.",
+   "Il ne changera pas, car les brochets sont trop loin dans la chaîne.",
+   "Il augmentera, et l'eau deviendra plus trouble."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Moins de brochets → plus de petits poissons.",
+   "Plus de petits poissons → moins de zooplancton.",
+   "Moins de zooplancton → plus de phytoplancton : l'eau se trouble."
+  ],
+  "pourquoi": {
+   "0": "Les brochets ne mangent pas de phytoplancton ; l'effet passe par les niveaux intermédiaires.",
+   "1": "Les petits poissons mangent du zooplancton, pas du phytoplancton.",
+   "2": "Les effets se transmettent de niveau en niveau : c'est une cascade."
+  },
+  "methode_flash": "Suis la chaîne niveau par niveau : les effets alternent (+, −, +).",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8831b02c8d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0033",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "espèce clé de voûte",
+   "biodiversité"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment appelle-t-on une espèce, parfois peu abondante, dont la disparition modifie profondément tout l'écosystème ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une espèce pionnière",
+   "Une espèce invasive",
+   "Une espèce clé de voûte",
+   "Une espèce endémique"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Certaines espèces ont un effet très supérieur à leur abondance (grand prédateur, castor…).",
+   "Leur disparition entraîne des changements en cascade.",
+   "Réponse : espèce clé de voûte."
+  ],
+  "pourquoi": {
+   "0": "Une espèce pionnière colonise en premier un milieu nu.",
+   "1": "Une espèce invasive est introduite et prolifère ; elle n'est pas définie par l'effet de sa disparition.",
+   "3": "Une espèce endémique ne vit que dans une région précise."
+  },
+  "methode_flash": "Clé de voûte : on l'enlève et tout l'édifice change.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8831b02c8d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0034",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "décomposeurs",
+   "détritivores",
+   "litière"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Dans la litière d'une forêt, des vers de terre et des cloportes se nourrissent de feuilles mortes. Quel rôle jouent-ils dans l'écosystème ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ce sont des prédateurs des insectes de la litière.",
+   "Ils participent à la décomposition de la matière morte.",
+   "Ce sont des herbivores qui consomment des plantes vivantes.",
+   "Ils transforment les sels minéraux du sol en matière organique."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Ils fragmentent et digèrent la matière organique morte (détritivores).",
+   "Avec les champignons et les bactéries, ils permettent son retour au sol sous forme minérale.",
+   "Réponse : décomposition (recyclage) de la matière morte."
+  ],
+  "pourquoi": {
+   "0": "Ils mangent des feuilles mortes, pas des animaux vivants.",
+   "2": "Les feuilles qu'ils mangent sont mortes : ils sont détritivores, pas herbivores.",
+   "3": "C'est l'inverse : ils contribuent à transformer la matière organique morte en matière minérale ; fabriquer de la matière organique à partir de minéraux, c'est le rôle des producteurs."
+  },
+  "methode_flash": "Se nourrir de matière morte = décomposeur ou détritivore.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0832bd6985"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0035",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "décomposeurs",
+   "recyclage de la matière",
+   "sels minéraux"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Que se passerait-il dans une forêt si tous les décomposeurs disparaissaient ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La matière morte s'accumulerait et les sels minéraux ne seraient plus recyclés.",
+   "L'énergie lumineuse ne pourrait plus entrer dans l'écosystème.",
+   "Les plantes pousseraient mieux, car moins d'êtres vivants les mangeraient.",
+   "Il n'y aurait aucun effet, car les décomposeurs sont au bout des chaînes alimentaires."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les décomposeurs minéralisent la matière organique morte.",
+   "Ils rendent au sol les sels minéraux (nitrates, phosphates) utilisés par les plantes.",
+   "Sans eux, la matière ne serait plus recyclée."
+  ],
+  "pourquoi": {
+   "1": "L'énergie entre par la photosynthèse des producteurs, pas par les décomposeurs.",
+   "2": "Les décomposeurs ne mangent pas les plantes vivantes ; sans eux, les plantes manqueraient de sels minéraux.",
+   "3": "Ils ferment le cycle de la matière : leur rôle est indispensable."
+  },
+  "methode_flash": "Décomposeurs = recycleurs : ils ferment le cycle de la matière.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0832bd6985"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0036",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "décomposeurs",
+   "réseau trophique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "D'où provient la matière organique utilisée par les décomposeurs d'un écosystème ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De la photosynthèse qu'ils réalisent eux-mêmes",
+   "Uniquement des superprédateurs, au sommet du réseau",
+   "Des restes et déchets de tous les niveaux trophiques",
+   "Uniquement des producteurs vivants"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Feuilles mortes, cadavres d'animaux, excréments : tous les niveaux produisent de la matière morte.",
+   "Les décomposeurs la transforment en matière minérale.",
+   "Réponse : matière morte de tous les niveaux."
+  ],
+  "pourquoi": {
+   "0": "Les décomposeurs sont hétérotrophes : ils ne font pas de photosynthèse.",
+   "1": "Ils reçoivent la matière morte de tous les niveaux, pas seulement du sommet.",
+   "3": "Les décomposeurs utilisent de la matière morte, et pas seulement d'origine végétale."
+  },
+  "methode_flash": "Les décomposeurs sont reliés à tous les niveaux trophiques.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0832bd6985"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0037",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "niveaux d'organisation",
+   "écologie"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quel classement va du niveau d'organisation le plus petit au plus grand ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "individu → population → écosystème → communauté → biosphère",
+   "individu → population → communauté → écosystème → biosphère",
+   "individu → communauté → population → écosystème → biosphère",
+   "population → individu → communauté → écosystème → biosphère"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Population : individus d'une même espèce au même endroit.",
+   "Communauté : toutes les populations d'un lieu ; écosystème : communauté + milieu.",
+   "Biosphère : l'ensemble des écosystèmes de la Terre."
+  ],
+  "pourquoi": {
+   "0": "Un écosystème contient la communauté et son milieu : il est plus grand qu'elle.",
+   "2": "Une communauté rassemble plusieurs populations : la population vient avant.",
+   "3": "Une population est formée de plusieurs individus : l'individu vient d'abord."
+  },
+  "methode_flash": "Individu < population < communauté < écosystème < biosphère.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5a7cf3cdc7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0038",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "écosystème",
+   "biotope",
+   "biocénose"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "De quoi un écosystème est-il constitué ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Du climat, du sol et de l'eau, sans les êtres vivants",
+   "De toutes les espèces d'une région, sans tenir compte du milieu",
+   "D'une seule population animale et de son milieu de vie",
+   "D'un biotope et de la biocénose qui y vit, en interaction"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Biotope : sol, eau, climat, lumière…",
+   "Biocénose : tous les êtres vivants du lieu.",
+   "Écosystème = biotope + biocénose + leurs interactions."
+  ],
+  "pourquoi": {
+   "0": "Ce serait le biotope seul ; il manque les êtres vivants.",
+   "1": "Ce serait la biocénose seule ; il manque le biotope.",
+   "2": "Un écosystème contient toutes les populations d'un lieu, pas une seule."
+  },
+  "methode_flash": "Écosystème = biotope + biocénose.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5a7cf3cdc7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0039",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "parasitisme",
+   "plante parasite"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Le gui pousse sur les branches d'un pommier. Il possède de la chlorophylle et fabrique ses sucres, mais ses suçoirs puisent l'eau et les sels minéraux dans la sève de l'arbre, qui s'affaiblit lorsque les touffes sont nombreuses. Pourquoi le classe-t-on quand même parmi les parasites ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il puise des ressources chez un hôte vivant qu'il affaiblit.",
+   "Il tue rapidement le pommier pour en consommer le bois.",
+   "Il fait sa photosynthèse uniquement la nuit, dans l'obscurité.",
+   "Il protège le pommier des insectes en échange de sève."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le gui prélève eau et sels minéraux sur un hôte vivant (+ pour le gui).",
+   "Le pommier est affaibli (− pour l'hôte), sans être tué rapidement.",
+   "Faire de la photosynthèse n'y change rien : c'est un parasitisme (le gui est un hémiparasite)."
+  ],
+  "pourquoi": {
+   "1": "Un parasite vit aux dépens de son hôte sans le tuer vite ; tuer pour consommer, c'est la prédation.",
+   "2": "La photosynthèse a besoin de lumière : elle se fait le jour ; et elle ne définit pas le parasitisme.",
+   "3": "Ce serait un échange à bénéfice réciproque (mutualisme) ; or le pommier est affaibli."
+  },
+  "methode_flash": "Vivre aux dépens d'un hôte vivant sans le tuer rapidement = parasitisme.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ee425fd93c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b7-0040",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "parasitisme",
+   "prédation"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Un parasite tue généralement son hôte très rapidement.<br>II. Un prédateur tue sa proie pour la consommer.<br>III. Un parasite vit aux dépens d'un hôte, souvent sans le tuer tout de suite.<br>Lesquelles sont correctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I, II et III",
+   "II et III seulement",
+   "I et II seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : faux, le parasite exploite un hôte vivant.",
+   "II : vrai, c'est la prédation.",
+   "III : vrai. Réponse : II et III."
+  ],
+  "pourquoi": {
+   "0": "I et III se contredisent ; seul III décrit le parasitisme.",
+   "1": "I est faux : tuer rapidement son hôte caractérise plutôt la prédation.",
+   "3": "I est faux : un parasite a intérêt à garder son hôte en vie le plus longtemps possible."
+  },
+  "methode_flash": "Prédateur : tue puis mange ; parasite : exploite un hôte vivant.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ee425fd93c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0041",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "relations entre espèces",
+   "commensalisme"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle relation entre deux espèces est notée (+ ; 0), c'est-à-dire bénéfique pour l'une et sans effet pour l'autre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le mutualisme",
+   "Le parasitisme",
+   "La compétition",
+   "Le commensalisme"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On note l'effet de la relation sur chaque espèce : + bénéfique, − nuisible, 0 neutre.",
+   "(+ ; 0) : une espèce profite, l'autre n'est ni aidée ni gênée.",
+   "Réponse : le commensalisme."
+  ],
+  "pourquoi": {
+   "0": "Le mutualisme est noté (+ ; +) : les deux espèces y gagnent.",
+   "1": "Le parasitisme est noté (+ ; −) : l'hôte est lésé.",
+   "2": "La compétition est notée (− ; −) : les deux espèces sont gênées."
+  },
+  "methode_flash": "Commensal = « qui mange à la même table » sans gêner son hôte.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ee425fd93c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0042",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "empreinte écologique",
+   "biocapacité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La Terre peut fournir durablement environ 1,6 hectare biologiquement productif par habitant. Un habitant d'un pays riche utilise en moyenne 6,4 hectares. Combien de planètes faudrait-il si toute l'humanité vivait comme lui ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,25",
+   "4",
+   "4,8",
+   "8"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Nombre de planètes = surface utilisée / surface disponible par habitant.",
+   "6,4 / 1,6 = 4.",
+   "Réponse : 4 planètes."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 1,6 / 6,4 au lieu de 6,4 / 1,6.",
+   "2": "Tu as soustrait (6,4 − 1,6 = 4,8) au lieu de diviser : on cherche combien de fois 1,6 est contenu dans 6,4.",
+   "3": "Tu as additionné (6,4 + 1,6 = 8) au lieu de diviser."
+  },
+  "methode_flash": "Empreinte / biocapacité = nombre de planètes nécessaires.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ef11f20eac"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0043",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "jour du dépassement",
+   "empreinte écologique"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Que représente le « jour du dépassement » publié chaque année ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La date où l'humanité a consommé ce que la Terre régénère en un an",
+   "La date où la température moyenne dépasse un record",
+   "Le jour où les réserves de pétrole seront épuisées",
+   "Le jour où la population mondiale dépasse un nouveau milliard d'habitants"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On compare ce que l'humanité consomme à ce que la nature peut renouveler en un an (biocapacité).",
+   "Quand la consommation dépasse la biocapacité, la date tombe avant le 31 décembre.",
+   "Réponse : date où les ressources renouvelables de l'année sont consommées."
+  ],
+  "pourquoi": {
+   "1": "Ce n'est pas un indicateur climatique.",
+   "2": "Il concerne les ressources renouvelables, et revient chaque année.",
+   "3": "C'est un indicateur de consommation des ressources, pas de population."
+  },
+  "methode_flash": "Plus le jour du dépassement est tôt, plus on vit « à crédit » sur la planète.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ef11f20eac"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0044",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "empreinte écologique",
+   "alimentation",
+   "flux d'énergie"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pourquoi réduire sa consommation de viande diminue-t-il fortement l'empreinte écologique liée à l'alimentation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que la viande contient plus d'énergie que les végétaux",
+   "Parce que produire de la viande demande bien plus de surface cultivée",
+   "Parce que les animaux d'élevage font de la photosynthèse",
+   "Parce que les végétaux cultivés ne rejettent jamais de CO₂"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À chaque niveau trophique, environ 90 % de l'énergie est perdue.",
+   "Produire de la viande demande donc environ 10 fois plus de végétaux, donc de surface.",
+   "Manger plus bas dans la chaîne réduit la surface nécessaire."
+  ],
+  "pourquoi": {
+   "0": "Ce n'est pas le contenu de la viande qui compte, mais la surface nécessaire pour la produire.",
+   "2": "Les animaux sont hétérotrophes.",
+   "3": "Les végétaux respirent aussi ; l'argument principal est la perte d'énergie entre niveaux trophiques."
+  },
+  "methode_flash": "Manger un niveau trophique plus bas ≈ diviser la surface nécessaire par 10.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ef11f20eac"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0045",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "mutualisme",
+   "parasitisme",
+   "commensalisme",
+   "prédation"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Laquelle de ces situations décrit un mutualisme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Des bactéries intestinales, nourries par l'hôte, fabriquent sa vitamine K.",
+   "Une lionne capture un jeune zèbre, puis le partage avec ses petits.",
+   "Un rémora se nourrit des restes de repas d'un requin sans le gêner.",
+   "Un ténia absorbe une partie des nutriments dans l'intestin d'un humain."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Mutualisme : les deux partenaires y gagnent (+ ; +).",
+   "Les bactéries reçoivent nourriture et abri ; l'humain reçoit de la vitamine K.",
+   "Réponse : les bactéries de l'intestin."
+  ],
+  "pourquoi": {
+   "1": "La lionne tue sa proie : c'est de la prédation.",
+   "2": "Le rémora profite, le requin n'y gagne rien : c'est du commensalisme.",
+   "3": "Le ténia profite et l'humain est lésé : c'est du parasitisme."
+  },
+  "methode_flash": "Pour classer une relation, donne un signe (+, 0, −) à chaque partenaire.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-385dedeb27"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0046",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "commensalisme",
+   "relations entre espèces"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Laquelle de ces situations est un exemple de commensalisme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'abeille butine le nectar d'une fleur qu'elle pollinise.",
+   "Le héron garde-bœufs mange les insectes que le bétail fait fuir en marchant.",
+   "La puce se nourrit du sang du chien qu'elle irrite.",
+   "L'algue et le champignon d'un lichen échangent sucres, eau et sels minéraux."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le héron profite des insectes que le bétail fait fuir (+).",
+   "Le bétail n'en tire ni bénéfice ni dommage (0).",
+   "Réponse : commensalisme (+ ; 0)."
+  ],
+  "pourquoi": {
+   "0": "L'abeille reçoit du nectar et la fleur est pollinisée : mutualisme.",
+   "2": "Le chien est lésé : c'est du parasitisme.",
+   "3": "Les deux partenaires y gagnent : c'est un mutualisme."
+  },
+  "methode_flash": "Commensalisme : un gagnant, un partenaire indifférent.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-385dedeb27"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0047",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "mutualisme",
+   "lichen",
+   "symbiose"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Un lichen associe une algue et un champignon. Quelle description de cette association est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le champignon parasite l'algue et ne lui apporte rien en retour.",
+   "Les deux organismes vivent côte à côte sans aucun échange.",
+   "L'algue décompose le champignon mort pour se nourrir.",
+   "L'algue fournit des sucres ; le champignon fournit eau et sels minéraux."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaque partenaire apporte ce que l'autre ne sait pas produire.",
+   "Cette association durable et bénéfique pour les deux est une symbiose mutualiste.",
+   "Réponse : sucres contre eau, sels et protection."
+  ],
+  "pourquoi": {
+   "0": "Le champignon apporte eau, sels minéraux et protection : l'algue y gagne aussi.",
+   "1": "Il y a des échanges permanents de matière entre eux.",
+   "2": "L'algue est autotrophe et le champignon est vivant."
+  },
+  "methode_flash": "Lichen = algue (photosynthèse) + champignon (eau, sels, abri).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-385dedeb27"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0048",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "compétition interspécifique",
+   "espèce introduite"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "L'écureuil gris, introduit d'Amérique en Grande-Bretagne, a remplacé l'écureuil roux dans de nombreuses forêts. Il consomme les mêmes graines, mais digère mieux les glands. Quelle relation entre les deux espèces est mise en évidence par l'utilisation des mêmes graines ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une prédation",
+   "Une compétition intraspécifique",
+   "Une compétition interspécifique",
+   "Un mutualisme"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Deux espèces exploitent la même ressource : les graines.",
+   "La plus efficace (l'écureuil gris) l'emporte et l'autre recule.",
+   "Réponse : compétition interspécifique."
+  ],
+  "pourquoi": {
+   "0": "Aucun des deux écureuils ne mange l'autre.",
+   "1": "Gris et roux sont deux espèces différentes d'écureuils : la compétition est interspécifique.",
+   "3": "L'écureuil roux est désavantagé : aucun bénéfice mutuel."
+  },
+  "methode_flash": "Même nom commun (« écureuil ») ne veut pas dire même espèce : vérifie avant de dire « intra ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-34c88dbe93"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0049",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "espèce invasive",
+   "espèce introduite"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la définition d'une espèce invasive ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une espèce introduite qui prolifère et perturbe son nouveau milieu",
+   "Une espèce menacée de disparition dans son milieu d'origine",
+   "Une espèce locale devenue très abondante après un hiver doux",
+   "Toute espèce venue d'un autre continent, quelle qu'elle soit"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Espèce introduite (par l'être humain) hors de son aire naturelle.",
+   "Elle se répand et cause des dommages à l'écosystème.",
+   "Réponse : introduite, proliférante et perturbatrice."
+  ],
+  "pourquoi": {
+   "1": "C'est le contraire : une espèce invasive est en expansion.",
+   "2": "Une espèce invasive est introduite ; une espèce locale abondante ne l'est pas.",
+   "3": "Beaucoup d'espèces introduites restent discrètes : seules celles qui prolifèrent et perturbent sont invasives."
+  },
+  "methode_flash": "Invasive = introduite + prolifère + perturbe.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-34c88dbe93"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0050",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "espèce invasive",
+   "régulation",
+   "prédateurs naturels"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi une espèce introduite dans un nouveau milieu devient-elle souvent envahissante ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que les espèces locales l'aident à s'installer",
+   "Parce qu'elle est toujours plus grande que les espèces locales",
+   "Parce qu'elle n'y rencontre plus ses ennemis naturels",
+   "Parce qu'elle mute pour s'adapter immédiatement au nouveau milieu"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Dans son milieu d'origine, ses effectifs sont limités par prédateurs, parasites et compétiteurs.",
+   "Dans le nouveau milieu, ces freins sont absents.",
+   "Ses effectifs peuvent alors exploser."
+  ],
+  "pourquoi": {
+   "0": "Les espèces locales subissent plutôt la concurrence de l'espèce introduite.",
+   "1": "La taille n'est pas en cause : beaucoup d'invasives sont petites (insectes, plantes).",
+   "3": "Les mutations ne surviennent pas en réponse au milieu ; c'est l'absence de régulation qui compte."
+  },
+  "methode_flash": "Sans ennemis naturels, plus de frein à la croissance.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-34c88dbe93"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0051",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "flux d'énergie",
+   "règle des 10 %",
+   "niveaux trophiques"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un écosystème, les producteurs fixent 50 000 kJ d'énergie. En admettant qu'environ 10 % de l'énergie passe d'un niveau trophique au suivant, combien en reçoivent les consommateurs tertiaires ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 kJ",
+   "50 kJ",
+   "500 kJ",
+   "5 000 kJ"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Consommateurs primaires : 50 000 × 0,1 = 5 000 kJ.",
+   "Consommateurs secondaires : 500 kJ.",
+   "Consommateurs tertiaires : 50 kJ."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait une division de trop : producteurs → C1 → C2 → C3, cela fait trois passages.",
+   "2": "Tu t'es arrêté aux consommateurs secondaires (deux passages).",
+   "3": "C'est l'énergie des consommateurs primaires (un seul passage)."
+  },
+  "methode_flash": "Chaque niveau : ÷ 10. Compte les passages, pas les niveaux.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0052",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "rendement écologique",
+   "flux d'énergie"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un lapin consomme des végétaux contenant 4 000 kJ. Il en incorpore 200 kJ dans sa propre biomasse, le reste étant perdu (excréments, chaleur de la respiration). Quel est le rendement de cette production ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,05 %",
+   "5 %",
+   "10 %",
+   "20 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Rendement = énergie incorporée / énergie consommée.",
+   "200 / 4 000 = 1 / 20 = 0,05.",
+   "Réponse : 5 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé 200 / 4 000 = 0,05 mais oublié de multiplier par 100 pour obtenir un pourcentage.",
+   "2": "Tu as appliqué la règle des 10 % au lieu de faire le calcul avec les données.",
+   "3": "Tu as calculé 4 000 / 200 = 20 et l'as pris pour un pourcentage."
+  },
+  "methode_flash": "Rendement = ce qui est stocké / ce qui est entré.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0053",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "flux d'énergie",
+   "pertes",
+   "respiration"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi l'énergie disponible diminue-t-elle fortement d'un niveau trophique au suivant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que l'énergie est stockée définitivement dans le sol.",
+   "Parce que l'énergie retourne aux producteurs, qui la réutilisent.",
+   "Parce que l'énergie est détruite pendant la digestion.",
+   "Une grande partie est perdue en chaleur par la respiration."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Tout ce qui est produit n'est pas mangé, et tout ce qui est mangé n'est pas assimilé (excréments).",
+   "De ce qui est assimilé, une grande partie sert à la respiration et finit en chaleur.",
+   "Seule une petite part (environ 10 %) devient de la biomasse du niveau suivant."
+  ],
+  "pourquoi": {
+   "0": "Le sol ne stocke qu'une faible partie, sous forme de matière morte utilisée par les décomposeurs.",
+   "1": "L'énergie ne se recycle pas : seule la matière est recyclée.",
+   "2": "L'énergie n'est jamais détruite : elle est transformée, surtout en chaleur."
+  },
+  "methode_flash": "Énergie : non consommée, non assimilée, respirée → il en reste environ 10 %.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0054",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "flux d'énergie",
+   "cycle de la matière"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quelle affirmation sur la matière et l'énergie dans un écosystème est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La matière et l'énergie sortent toutes deux de l'écosystème sans retour.",
+   "La matière est recyclée ; l'énergie traverse l'écosystème et s'en échappe en chaleur.",
+   "L'énergie est recyclée, mais la matière doit sans cesse être apportée de l'extérieur.",
+   "L'énergie est recyclée par les décomposeurs, comme la matière."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le carbone, l'azote ou le phosphore passent sans cesse du minéral à l'organique : cycles.",
+   "L'énergie entre par la lumière et sort sous forme de chaleur : flux à sens unique.",
+   "Réponse : matière recyclée, énergie non recyclée."
+  ],
+  "pourquoi": {
+   "0": "La matière (C, N, P…) est recyclée en permanence par les cycles biogéochimiques.",
+   "2": "C'est l'inverse : l'énergie doit être sans cesse apportée (par la lumière).",
+   "3": "Les décomposeurs recyclent la matière ; l'énergie qu'ils utilisent finit en chaleur."
+  },
+  "methode_flash": "La matière tourne, l'énergie passe.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0055",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "pyramide des nombres",
+   "pyramide inversée"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Cette pyramide des nombres décrit une chaîne alimentaire dans un arbre. Pourquoi est-elle plus étroite à la base qu'au premier étage ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 150' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='150' fill='#ffffff'/><rect x='117.0' y='110' width='26' height='34' fill='#9bcfb2' stroke='#1E8A5A' stroke-width='1.2'/><text x='173.0' y='132.0' font-size='12' text-anchor='start' fill='#1f2a33'>1 chêne</text><rect x='15.0' y='68' width='230' height='34' fill='#9bcfb2' stroke='#1E8A5A' stroke-width='1.2'/><text x='130.0' y='90.0' font-size='12' text-anchor='middle' fill='#1f2a33'>≈ 5 000 chenilles</text><rect x='105.0' y='26' width='50' height='34' fill='#9bcfb2' stroke='#1E8A5A' stroke-width='1.2'/><text x='173.0' y='48.0' font-size='12' text-anchor='start' fill='#1f2a33'>≈ 10 mésanges</text></svg>",
+   "alt": "Pyramide des nombres à trois étages : en bas un seul chêne (rectangle étroit), au milieu environ 5 000 chenilles (rectangle très large), en haut environ 10 mésanges (un couple et sa nichée, rectangle moyen)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Parce que le comptage des chenilles est forcément faux",
+   "Parce que l'énergie augmente du chêne vers les chenilles",
+   "Parce que les chenilles fabriquent leur propre matière organique",
+   "Parce qu'un seul arbre géant nourrit de nombreuses chenilles"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une pyramide des nombres compte des individus, quelle que soit leur taille.",
+   "Un chêne énorme compte pour 1 alors qu'il nourrit des milliers de chenilles.",
+   "La pyramide des énergies, elle, ne serait jamais inversée."
+  ],
+  "pourquoi": {
+   "0": "Rien n'indique une erreur : ce cas est courant quand le producteur est très grand.",
+   "1": "L'énergie diminue toujours d'un niveau à l'autre ; c'est le nombre d'individus qui est trompeur.",
+   "2": "Les chenilles sont des consommateurs : elles mangent les feuilles."
+  },
+  "methode_flash": "Pyramide des nombres inversée = un producteur géant (ou des parasites nombreux).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0056",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "pyramide des énergies",
+   "pyramides écologiques"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel type de pyramide écologique a toujours une base plus large que les étages supérieurs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aucune : toutes peuvent être inversées",
+   "La pyramide des biomasses",
+   "La pyramide des énergies",
+   "La pyramide des nombres"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'énergie transmise d'un niveau au suivant est toujours inférieure à celle reçue.",
+   "Chaque étage de la pyramide des énergies est donc plus petit que celui du dessous.",
+   "Réponse : la pyramide des énergies."
+  ],
+  "pourquoi": {
+   "0": "La pyramide des énergies ne peut pas l'être, car l'énergie se perd à chaque niveau.",
+   "1": "Elle peut être inversée à un instant donné (phytoplancton peu abondant mais renouvelé très vite).",
+   "3": "Elle peut être inversée (un arbre nourrit des milliers d'insectes)."
+  },
+  "methode_flash": "Nombres et biomasses peuvent s'inverser ; énergie, jamais.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0057",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "bioamplification",
+   "polluants"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un insecticide peu dégradable est mesuré le long d'une chaîne alimentaire : 0,04 ppm dans le plancton, 0,4 ppm dans les petits poissons, 2 ppm dans les gros poissons et 20 ppm dans les oiseaux pêcheurs. Par combien la concentration est-elle multipliée entre le plancton et les oiseaux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "50",
+   "80",
+   "500",
+   "5 000"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Facteur = concentration chez l'oiseau / concentration dans le plancton.",
+   "20 / 0,04 = 2 000 / 4 = 500.",
+   "Réponse : × 500."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 20 / 0,4 : c'est le facteur entre les petits poissons et les oiseaux.",
+   "1": "Tu as multiplié 20 par 4, en oubliant la virgule de 0,04.",
+   "3": "Tu as divisé par 0,004 au lieu de 0,04."
+  },
+  "methode_flash": "Diviser par 0,04, c'est multiplier par 25.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0058",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "bioamplification",
+   "mercure",
+   "superprédateurs"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi un polluant non dégradable comme le mercure est-il plus concentré chez les grands prédateurs (thon, espadon) que chez leurs proies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il s'accumule et chaque prédateur mange beaucoup de proies contaminées",
+   "Le mercure se dégrade plus vite dans le corps des proies",
+   "Les prédateurs fabriquent eux-mêmes du mercure dans leur foie",
+   "Les prédateurs boivent beaucoup plus d'eau polluée que leurs proies"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un polluant non dégradable et peu éliminé reste dans les tissus.",
+   "Un prédateur mange au cours de sa vie une grande quantité de proies et cumule leur polluant.",
+   "La concentration augmente à chaque niveau : bioamplification."
+  ],
+  "pourquoi": {
+   "1": "Le mercure ne se dégrade pas ; c'est justement pourquoi il s'accumule.",
+   "2": "Le mercure vient du milieu ; les animaux ne le produisent pas.",
+   "3": "L'essentiel du mercure arrive par la nourriture, pas par l'eau."
+  },
+  "methode_flash": "Non dégradable + mangé en grande quantité = concentré en haut de la chaîne.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0059",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle de l'azote",
+   "fixation du diazote",
+   "Rhizobium"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quels êtres vivants peuvent transformer le diazote (N₂) de l'air en composés azotés utilisables par les autres êtres vivants ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les champignons décomposeurs du sol",
+   "Certaines bactéries du sol et des nodosités",
+   "Les animaux, grâce à leur respiration",
+   "Toutes les plantes vertes, par leurs feuilles"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le N₂ est très abondant dans l'air mais inutilisable par la plupart des êtres vivants.",
+   "Seules certaines bactéries (libres ou associées aux racines) le fixent.",
+   "Réponse : des bactéries fixatrices."
+  ],
+  "pourquoi": {
+   "0": "Les décomposeurs libèrent de l'ammonium à partir de matière morte ; ils ne fixent pas le N₂.",
+   "2": "Les animaux obtiennent leur azote en mangeant ; ils ne fixent pas le N₂.",
+   "3": "Les plantes ne savent pas utiliser le N₂ de l'air ; elles absorbent des nitrates par leurs racines."
+  },
+  "methode_flash": "Fixer le N₂ : un privilège bactérien.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0060",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle de l'azote",
+   "nitrification"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment s'appelle la transformation de l'ammonium (NH₄⁺) en nitrates (NO₃⁻) par des bactéries du sol ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La nitrification",
+   "La dénitrification",
+   "L'ammonification",
+   "La fixation"
+  ],
+  "bonne": 0,
+  "correction": [
+   "NH₄⁺ → NO₂⁻ → NO₃⁻ : oxydation par des bactéries nitrifiantes.",
+   "Réponse : la nitrification."
+  ],
+  "pourquoi": {
+   "1": "La dénitrification transforme les nitrates en diazote N₂ qui retourne dans l'air.",
+   "2": "L'ammonification produit de l'ammonium à partir de matière organique morte.",
+   "3": "La fixation transforme le N₂ de l'air en composés azotés."
+  },
+  "methode_flash": "Fixation : N₂ → NH₄⁺ ; ammonification : organique → NH₄⁺ ; nitrification : NH₄⁺ → NO₃⁻ ; dénitrification : NO₃⁻ → N₂.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0061",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle de l'azote",
+   "dénitrification",
+   "schéma"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Sur ce schéma simplifié du cycle de l'azote, quelle flèche représente la dénitrification ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='290' fill='#ffffff'/><line x1='161.3' y1='47.0' x2='98.2' y2='111.3' stroke='#44525e' stroke-width='2'/><polygon points='92.6,117.0 95.6,108.8 100.8,113.8' fill='#44525e'/><circle cx='113.0' cy='78.0' r='10' fill='#c0392b'/><text x='113.0' y='82.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>1</text><line x1='77.5' y1='163.0' x2='101.3' y2='235.4' stroke='#44525e' stroke-width='2'/><polygon points='103.8,243.0 97.9,236.5 104.7,234.3' fill='#44525e'/><circle cx='76.7' cy='203.0' r='10' fill='#c0392b'/><text x='76.7' y='207.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>2</text><line x1='162.1' y1='243.0' x2='220.4' y2='221.7' stroke='#44525e' stroke-width='2'/><polygon points='227.9,219.0 221.6,225.1 219.2,218.4' fill='#44525e'/><circle cx='201.0' cy='245.0' r='10' fill='#c0392b'/><text x='201.0' y='249.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>3</text><line x1='217.0' y1='182.0' x2='140.7' y2='160.2' stroke='#44525e' stroke-width='2'/><polygon points='133.0,158.0 141.7,156.7 139.7,163.7' fill='#44525e'/><circle cx='175.0' cy='156.0' r='10' fill='#c0392b'/><text x='175.0' y='160.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>4</text><line x1='269.0' y1='181.0' x2='195.1' y2='53.9' stroke='#44525e' stroke-width='2'/><polygon points='191.0,47.0 198.2,52.1 192.0,55.7' fill='#44525e'/><circle cx='244.0' cy='114.0' r='10' fill='#c0392b'/><text x='244.0' y='118.5' font-size='12' text-anchor='middle' fill='#ffffff' font-weight='bold'>5</text><rect x='80.0' y='12.0' width='200' height='32' rx='7' fill='#e8f0fa' stroke='#1E8A5A' stroke-width='1.5'/><text x='180.0' y='32.5' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Diazote N₂ (air)</text><rect x='10.0' y='120.0' width='120' height='40' rx='7' fill='#eef5f1' stroke='#1E8A5A' stroke-width='1.5'/><text x='70.0' y='137.0' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Azote organique</text><text x='70.0' y='152.0' font-size='13' text-anchor='middle' fill='#1f2a33'>(êtres vivants)</text><rect x='50.0' y='246.0' width='120' height='32' rx='7' fill='#f4efe6' stroke='#1E8A5A' stroke-width='1.5'/><text x='110.0' y='266.5' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Ammonium NH₄⁺</text><rect x='220.0' y='184.0' width='120' height='32' rx='7' fill='#f4efe6' stroke='#1E8A5A' stroke-width='1.5'/><text x='280.0' y='204.5' font-size='13' text-anchor='middle' fill='#1f2a33' font-weight='bold'>Nitrates NO₃⁻</text></svg>",
+   "alt": "Schéma du cycle de l'azote : diazote de l'air, azote organique des êtres vivants, ammonium et nitrates du sol. Flèches : 1 diazote vers azote organique, 2 azote organique vers ammonium, 3 ammonium vers nitrates, 4 nitrates vers azote organique, 5 nitrates vers diazote."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La flèche 1",
+   "La flèche 3",
+   "La flèche 4",
+   "La flèche 5"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La dénitrification renvoie l'azote dans l'air sous forme de N₂.",
+   "Elle part des nitrates du sol.",
+   "Flèche nitrates → N₂ : la flèche 5."
+  ],
+  "pourquoi": {
+   "0": "La flèche 1 va de l'air vers le vivant : c'est la fixation du N₂.",
+   "1": "La flèche 3 va de l'ammonium aux nitrates : c'est la nitrification.",
+   "2": "La flèche 4 va des nitrates vers les êtres vivants : c'est l'absorption par les plantes."
+  },
+  "methode_flash": "Dénitrification = retour du N₂ dans l'air, à partir des nitrates.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0062",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "légumineuses",
+   "fixation du diazote",
+   "rotation des cultures"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un agriculteur cultive du trèfle une année avant de semer du blé sur la même parcelle. Quel est l'intérêt de cette pratique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le trèfle produit du dioxygène qui sert d'engrais au blé.",
+   "Le trèfle tue les bactéries du sol, qui seraient nuisibles au blé.",
+   "Le trèfle absorbe tous les nitrates du sol, ce qui protège le blé.",
+   "Des bactéries de ses racines fixent le N₂ et enrichissent le sol en azote."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les légumineuses (trèfle, luzerne, pois) vivent en symbiose avec des bactéries fixatrices de N₂.",
+   "Quand le trèfle se décompose, son azote rejoint le sol (ammonium puis nitrates).",
+   "Le blé suivant profite de cet engrais naturel."
+  ],
+  "pourquoi": {
+   "0": "Le dioxygène n'est pas un engrais ; c'est l'azote qui manque souvent.",
+   "1": "Les bactéries du sol sont en grande partie utiles (décomposeurs, fixatrices, nitrifiantes).",
+   "2": "Le blé a besoin de nitrates ; le but est au contraire d'en avoir plus."
+  },
+  "methode_flash": "Légumineuse = engrais vert azoté.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0063",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "biodiversité",
+   "niveaux de biodiversité"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "À quels trois niveaux la biodiversité se mesure-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Animaux, végétaux et bactéries",
+   "Commune, pays et continent",
+   "Gènes, espèces et écosystèmes",
+   "Cellules, tissus et organes"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Diversité génétique : variété des allèles au sein d'une espèce.",
+   "Diversité spécifique : nombre et abondance des espèces ; diversité des écosystèmes : variété des milieux.",
+   "Réponse : génétique, spécifique, écosystémique."
+  ],
+  "pourquoi": {
+   "0": "Ce sont des groupes d'êtres vivants, pas des niveaux de diversité.",
+   "1": "Ce sont des échelles géographiques, utiles mais pas les trois niveaux définis.",
+   "3": "Ce sont des niveaux d'organisation d'un individu, pas de la biodiversité."
+  },
+  "methode_flash": "Biodiversité = gènes, espèces, écosystèmes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0064",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "érosion de la biodiversité",
+   "destruction des habitats"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle est aujourd'hui la principale cause de disparition d'espèces sur les continents ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La prédation naturelle entre espèces",
+   "La destruction des habitats naturels",
+   "Les grandes éruptions volcaniques",
+   "L'arrivée d'espèces invasives"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les principales causes humaines : changement d'usage des terres, surexploitation, changement climatique, pollutions, espèces invasives.",
+   "Sur les continents, la transformation des milieux (agriculture, urbanisation, déforestation) arrive en tête.",
+   "Réponse : destruction et fragmentation des habitats."
+  ],
+  "pourquoi": {
+   "0": "La prédation fait partie du fonctionnement normal des écosystèmes.",
+   "2": "Ce sont des événements naturels ponctuels, sans rapport avec le déclin actuel.",
+   "3": "Elles jouent un rôle important, surtout sur les îles, mais ne sont pas la première cause sur les continents."
+  },
+  "methode_flash": "Sans habitat, pas d'espèce : c'est la première menace.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0065",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "facteurs abiotiques",
+   "facteurs biotiques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces éléments est un facteur abiotique d'un écosystème d'eau douce ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les parasites des grenouilles",
+   "Les poissons prédateurs",
+   "La température de l'eau",
+   "La concurrence entre les plantes aquatiques"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Abiotique = lié au milieu physique ou chimique (température, lumière, pH, O₂ dissous).",
+   "Biotique = lié aux êtres vivants et à leurs interactions.",
+   "Réponse : la température de l'eau."
+  ],
+  "pourquoi": {
+   "0": "Ce sont des êtres vivants : facteur biotique.",
+   "1": "Ce sont des êtres vivants : facteur biotique.",
+   "3": "Une interaction entre êtres vivants est un facteur biotique."
+  },
+  "methode_flash": "A-biotique = « sans vie » : physique ou chimique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0066",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "succession écologique",
+   "espèces pionnières",
+   "climax"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Après un grand incendie, une forêt se reconstitue peu à peu. Dans quel ordre la végétation se succède-t-elle généralement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "arbustes → herbes et mousses → forêt mature → arbres de lumière",
+   "arbres de lumière → herbes et mousses → arbustes → forêt mature",
+   "forêt mature → arbres de lumière → arbustes → herbes et mousses",
+   "herbes et mousses → arbustes → arbres de lumière → forêt mature"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les espèces pionnières, peu exigeantes, colonisent le sol nu.",
+   "Elles enrichissent le sol, ce qui permet l'installation d'arbustes puis d'arbres.",
+   "Le stade final, stable, est la forêt mature (climax)."
+  ],
+  "pourquoi": {
+   "0": "Les arbres de lumière précèdent la forêt mature, faite d'espèces qui supportent l'ombre.",
+   "1": "Les herbes et mousses, peu exigeantes, s'installent avant les arbres.",
+   "2": "C'est l'ordre inverse : la forêt mature est l'aboutissement, pas le début."
+  },
+  "methode_flash": "Succession : pionnières → buissons → arbres → climax.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b7-0067",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "cycle du carbone",
+   "variations saisonnières",
+   "CO₂ atmosphérique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique montre la teneur en CO₂ de l'air mesurée chaque mois depuis 1990 dans une station de l'hémisphère Nord. À quoi est due la petite oscillation annuelle de la courbe ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='210.0' font-size='12' text-anchor='end' fill='#333'>340</text><line x1='52.0' y1='160.0' x2='346.0' y2='160.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='164.0' font-size='12' text-anchor='end' fill='#333'>360</text><line x1='52.0' y1='114.0' x2='346.0' y2='114.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='118.0' font-size='12' text-anchor='end' fill='#333'>380</text><line x1='52.0' y1='68.0' x2='346.0' y2='68.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='72.0' font-size='12' text-anchor='end' fill='#333'>400</text><line x1='52.0' y1='22.0' x2='346.0' y2='22.0' stroke='#e3e7ea' stroke-width='1'/><text x='46.0' y='26.0' font-size='12' text-anchor='end' fill='#333'>420</text><text x='52.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>1990</text><text x='150.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>2000</text><text x='248.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>2010</text><text x='346.0' y='223.0' font-size='12' text-anchor='middle' fill='#333'>2020</text><line x1='52.0' y1='206.0' x2='346.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><line x1='52.0' y1='22.0' x2='52.0' y2='206.0' stroke='#1f2a33' stroke-width='1.5'/><text x='199.0' y='244.0' font-size='12' text-anchor='middle' fill='#333'>Année</text><text x='14' y='114.0' font-size='12' text-anchor='middle' fill='#333' transform='rotate(-90 14 114.0)'>CO₂ atmosphérique (ppm)</text><polyline points='52.0,178.8 52.8,175.2 53.6,171.1 54.5,167.5 55.3,165.4 56.1,165.2 56.9,166.9 57.7,170.0 58.5,173.5 59.4,176.4 60.2,177.9 61.0,177.4 61.8,175.1 62.6,171.5 63.4,167.3 64.2,163.8 65.1,161.7 65.9,161.5 66.7,163.2 67.5,166.2 68.3,169.7 69.2,172.6 70.0,174.1 70.8,173.7 71.6,171.4 72.4,167.7 73.2,163.6 74.0,160.0 74.9,157.9 75.7,157.7 76.5,159.4 77.3,162.4 78.1,165.9 79.0,168.8 79.8,170.3 80.6,169.9 81.4,167.5 82.2,163.9 83.0,159.7 83.8,156.2 84.7,154.1 85.5,153.9 86.3,155.5 87.1,158.6 87.9,162.1 88.8,165.0 89.6,166.5 90.4,166.0 91.2,163.7 92.0,160.0 92.8,155.9 93.7,152.3 94.5,150.2 95.3,150.0 96.1,151.6 96.9,154.7 97.7,158.2 98.5,161.1 99.4,162.5 100.2,162.1 101.0,159.7 101.8,156.1 102.6,151.9 103.4,148.4 104.3,146.2 105.1,146.0 105.9,147.7 106.7,150.7 107.5,154.2 108.3,157.1 109.2,158.6 110.0,158.1 110.8,155.8 111.6,152.1 112.4,147.9 113.2,144.4 114.1,142.2 114.9,142.0 115.7,143.7 116.5,146.7 117.3,150.2 118.2,153.1 119.0,154.5 119.8,154.1 120.6,151.7 121.4,148.0 122.2,143.9 123.0,140.3 123.9,138.2 124.7,137.9 125.5,139.6 126.3,142.6 127.1,146.1 128.0,149.0 128.8,150.4 129.6,150.0 130.4,147.6 131.2,143.9 132.0,139.8 132.9,136.2 133.7,134.1 134.5,133.8 135.3,135.5 136.1,138.5 136.9,142.0 137.8,144.9 138.6,146.3 139.4,145.8 140.2,143.5 141.0,139.8 141.8,135.6 142.7,132.0 143.5,129.9 144.3,129.7 145.1,131.3 145.9,134.3 146.7,137.8 147.6,140.7 148.4,142.1 149.2,141.6 150.0,139.3 150.8,135.6 151.6,131.4 152.4,127.8 153.3,125.7 154.1,125.4 154.9,127.1 155.7,130.1 156.5,133.5 157.3,136.4 158.2,137.9 159.0,137.4 159.8,135.0 160.6,131.3 161.4,127.1 162.2,123.5 163.1,121.4 163.9,121.1 164.7,122.8 165.5,125.8 166.3,129.2 167.2,132.1 168.0,133.6 168.8,133.1 169.6,130.7 170.4,127.0 171.2,122.8 172.1,119.2 172.9,117.0 173.7,116.8 174.5,118.4 175.3,121.4 176.1,124.9 176.9,127.8 177.8,129.2 178.6,128.7 179.4,126.3 180.2,122.6 181.0,118.4 181.8,114.8 182.7,112.7 183.5,112.4 184.3,114.1 185.1,117.0 185.9,120.5 186.8,123.3 187.6,124.8 188.4,124.3 189.2,121.9 190.0,118.2 190.8,114.0 191.7,110.4 192.5,108.2 193.3,108.0 194.1,109.6 194.9,112.6 195.7,116.0 196.5,118.9 197.4,120.3 198.2,119.8 199.0,117.4 199.8,113.7 200.6,109.5 201.4,105.9 202.3,103.7 203.1,103.5 203.9,105.1 204.7,108.1 205.5,111.5 206.3,114.4 207.2,115.8 208.0,115.3 208.8,112.9 209.6,109.2 210.4,105.0 211.2,101.3 212.1,99.2 212.9,98.9 213.7,100.5 214.5,103.5 215.3,106.9 216.2,109.8 217.0,111.2 217.8,110.7 218.6,108.3 219.4,104.6 220.2,100.4 221.0,96.7 221.9,94.6 222.7,94.3 223.5,95.9 224.3,98.9 225.1,102.3 225.9,105.1 226.8,106.6 227.6,106.1 228.4,103.7 229.2,99.9 230.0,95.7 230.8,92.1 231.7,89.9 232.5,89.6 233.3,91.2 234.1,94.2 234.9,97.6 235.8,100.5 236.6,101.9 237.4,101.4 238.2,99.0 239.0,95.2 239.8,91.0 240.7,87.4 241.5,85.2 242.3,84.9 243.1,86.5 243.9,89.5 244.7,92.9 245.6,95.7 246.4,97.1 247.2,96.6 248.0,94.2 248.8,90.4 249.6,86.2 250.5,82.6 251.3,80.4 252.1,80.1 252.9,81.7 253.7,84.7 254.5,88.1 255.3,90.9 256.2,92.3 257.0,91.8 257.8,89.4 258.6,85.6 259.4,81.4 260.2,77.8 261.1,75.6 261.9,75.3 262.7,76.9 263.5,79.8 264.3,83.2 265.1,86.1 266.0,87.5 266.8,86.9 267.6,84.5 268.4,80.8 269.2,76.5 270.1,72.9 270.9,70.7 271.7,70.4 272.5,72.0 273.3,74.9 274.1,78.3 274.9,81.2 275.8,82.5 276.6,82.0 277.4,79.6 278.2,75.8 279.0,71.6 279.9,68.0 280.7,65.7 281.5,65.4 282.3,67.0 283.1,70.0 283.9,73.4 284.8,76.2 285.6,77.6 286.4,77.0 287.2,74.6 288.0,70.8 288.8,66.6 289.6,63.0 290.5,60.7 291.3,60.4 292.1,62.0 292.9,65.0 293.7,68.4 294.5,71.2 295.4,72.6 296.2,72.0 297.0,69.6 297.8,65.8 298.6,61.6 299.4,57.9 300.3,55.7 301.1,55.4 301.9,57.0 302.7,59.9 303.5,63.3 304.4,66.1 305.2,67.5 306.0,66.9 306.8,64.5 307.6,60.7 308.4,56.5 309.2,52.8 310.1,50.6 310.9,50.3 311.7,51.9 312.5,54.8 313.3,58.2 314.2,61.0 315.0,62.3 315.8,61.8 316.6,59.4 317.4,55.6 318.2,51.3 319.1,47.7 319.9,45.4 320.7,45.1 321.5,46.7 322.3,49.6 323.1,53.0 323.9,55.8 324.8,57.2 325.6,56.6 326.4,54.2 327.2,50.4 328.0,46.1 328.9,42.4 329.7,40.2 330.5,39.9 331.3,41.5 332.1,44.4 332.9,47.8 333.8,50.6 334.6,51.9 335.4,51.4 336.2,48.9 337.0,45.1 337.8,40.9 338.6,37.2 339.5,34.9 340.3,34.6 341.1,36.2 341.9,39.1 342.7,42.5 343.6,45.3 344.4,46.6 345.2,46.1 346.0,43.6' fill='none' stroke='#2c6fbb' stroke-width='2.6' stroke-linejoin='round'/></svg>",
+   "alt": "Courbe de la teneur en CO₂ atmosphérique de 1990 à 2020 : hausse régulière d'environ 354 à 413 ppm, avec une petite oscillation annuelle en dents de scie d'environ 6 ppm."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Les combustions humaines, plus fortes en été qu'en hiver",
+   "La photosynthèse des plantes de l'hémisphère Nord, plus forte en été",
+   "Un dégazage des océans qui a lieu une fois par an, en hiver",
+   "Des éruptions volcaniques qui reviennent à la même saison"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La teneur augmente d'une année à l'autre (combustibles fossiles) : environ 354 ppm en 1990, plus de 410 ppm en 2020.",
+   "Chaque année, elle baisse pendant la saison de croissance des plantes et remonte en hiver (décomposition, respiration).",
+   "L'hémisphère Nord porte la plus grande partie des terres et de la végétation."
+  ],
+  "pourquoi": {
+   "0": "On chauffe plus en hiver ; et ce ne serait pas une baisse estivale.",
+   "2": "Les échanges avec l'océan sont continus ; l'oscillation suit la saison de végétation.",
+   "3": "Les éruptions ne sont pas saisonnières et leur effet est faible."
+  },
+  "methode_flash": "Tendance = combustibles fossiles ; oscillation = photosynthèse saisonnière.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b7-0068",
+  "matiere": "biologie",
+  "chapitre": "B7",
+  "notions": [
+   "acidification des océans",
+   "CO₂",
+   "récifs coralliens"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pourquoi l'augmentation du CO₂ atmosphérique menace-t-elle les coraux et les animaux à coquille ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le CO₂ dissous acidifie l'eau, ce qui gêne la fabrication du calcaire.",
+   "Le CO₂ empêche la photosynthèse de toutes les algues marines.",
+   "Le CO₂ fait baisser le niveau de la mer et assèche les récifs.",
+   "Le CO₂ dissous est un poison qui tue directement les coraux en quelques heures."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une partie du CO₂ de l'air se dissout dans l'océan et forme de l'acide carbonique.",
+   "Le pH de l'eau de mer baisse (acidification).",
+   "Le calcaire (CaCO₃) se forme plus difficilement et peut même se dissoudre."
+  ],
+  "pourquoi": {
+   "1": "Le CO₂ est au contraire utilisé par la photosynthèse.",
+   "2": "Le réchauffement fait plutôt monter le niveau de la mer.",
+   "3": "L'effet est progressif : il passe par la baisse du pH et ses conséquences sur le calcaire."
+  },
+  "methode_flash": "Plus de CO₂ → eau plus acide → calcaire plus difficile à fabriquer.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

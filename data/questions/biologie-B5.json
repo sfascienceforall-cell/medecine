@@ -1,0 +1,4500 @@
+[
+ {
+  "id": "bi-b5-0001",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes indépendants",
+   "gènes liés",
+   "fréquence de recombinaison"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Chez une plante, on suit deux gènes. Le croisement test d'un double hétérozygote donne à peu près 50 % de descendants recombinés, exactement comme pour deux gènes indépendants. Que peux-tu en déduire sur la position de ces deux gènes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Soit sur deux paires distinctes, soit très loin l'un de l'autre sur une même paire.",
+   "Sur une même paire, si proches qu'aucun crossing-over ne se fait entre eux.",
+   "Sur une même paire, à 50 cM exactement l'un de l'autre, et nulle part ailleurs.",
+   "Forcément sur une même paire, à moins de 10 cM l'un de l'autre."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Deux paires distinctes : brassage interchromosomique, 4 types de gamètes à 25 % chacun, donc 50 % de recombinés.",
+   "Deux gènes liés mais très éloignés : un crossing-over se produit entre eux presque à chaque méiose, la fréquence de recombinaison tend vers 50 %.",
+   "Les deux situations donnent le même résultat : on ne peut pas trancher entre elles."
+  ],
+  "pourquoi": {
+   "1": "Sans aucun crossing-over entre eux, deux gènes liés ne donneraient presque aucun recombiné, pas 50 %.",
+   "2": "Tu lis 50 % comme une distance exacte ; or 50 % de recombinés s'observe aussi pour deux gènes sur des paires distinctes, ou très éloignés.",
+   "3": "À moins de 10 cM, on obtiendrait moins de 10 % de recombinés, pas 50 %."
+  },
+  "methode_flash": "50 % de recombinés : gènes indépendants OU très éloignés sur le même chromosome ; nettement moins de 50 % : gènes liés.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8717128687"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0002",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "fréquence de recombinaison",
+   "crossing-over",
+   "centimorgan"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Pour deux gènes situés sur un même chromosome, quelle est, au maximum, la proportion de gamètes recombinés qu'on peut observer ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Environ 25 %",
+   "Environ 50 %",
+   "Environ 75 %",
+   "Jusqu'à 100 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un crossing-over entre deux gènes n'échange des segments qu'entre deux des quatre chromatides de la paire d'homologues.",
+   "Même s'il a lieu à chaque méiose, la moitié des gamètes garde une combinaison parentale.",
+   "Le maximum est donc d'environ 50 %, la valeur observée pour des gènes indépendants."
+  ],
+  "pourquoi": {
+   "0": "25 % est la part d'un seul des deux types recombinés quand les gènes sont indépendants ; le total des recombinés est le double.",
+   "2": "Plus de 50 % de recombinés est impossible : un crossing-over n'implique que deux des quatre chromatides de la paire.",
+   "3": "Même avec un crossing-over à chaque méiose, deux chromatides sur quatre restent parentales : la moitié des gamètes ne sont pas recombinés."
+  },
+  "methode_flash": "Fréquence de recombinaison entre 0 et 50 % ; 1 % de recombinés = 1 cM.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8717128687"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0003",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "brassage interchromosomique",
+   "gènes liés",
+   "méiose"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Voici trois affirmations sur la transmission de deux gènes.<br>I. Deux gènes portés par deux paires de chromosomes distinctes se transmettent indépendamment l'un de l'autre.<br>II. Plus deux gènes liés sont proches, plus la fréquence de leurs recombinés est élevée.<br>III. Le brassage interchromosomique vient de l'orientation au hasard des paires d'homologues en métaphase I.<br>Laquelle ou lesquelles sont correctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II",
+   "I et III",
+   "II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vraie, c'est la ségrégation indépendante.",
+   "II : fausse, la fréquence de recombinaison augmente avec la distance entre les gènes.",
+   "III : vraie, chaque paire s'oriente au hasard sur le plan équatorial en métaphase I.",
+   "Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "III est juste aussi : c'est bien la disposition aléatoire des bivalents en métaphase I qui crée le brassage interchromosomique.",
+   "1": "II est fausse : plus deux gènes sont proches, moins un crossing-over a de chances de tomber entre eux.",
+   "3": "I est juste (c'est la 2e loi de Mendel) et II est fausse (proximité = peu de recombinés)."
+  },
+  "methode_flash": "Gènes proches = peu de recombinés ; gènes sur des paires distinctes = brassage en métaphase I.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8717128687"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0004",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "hérédité liée à l'X",
+   "gènes liés",
+   "phase cis/trans",
+   "arbre généalogique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Dans cette famille, on suit deux maladies récessives dont les gènes sont sur le chromosome X, à 10 cM l'un de l'autre : le daltonisme (allèle d) et le déficit en G6PD (allèle g) ; d⁺ et g⁺ sont les allèles normaux, dominants. Comment les allèles sont-ils disposés sur les deux chromosomes X de Léa ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 309.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='360' height='309.0' fill='#ffffff'/><line x1='133.0' y1='30' x2='187.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='160.0' y1='30' x2='160.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='90' y1='78.0' x2='170' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='90' y1='78.0' x2='90' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='170' y1='78.0' x2='170' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='183.0' y1='122' x2='247.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='215.0' y1='122' x2='215.0' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='155' y1='170.0' x2='275' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='155' y1='170.0' x2='155' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='215' y1='170.0' x2='215' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='275' y1='170.0' x2='275' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='107.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><rect x='107.0' y='17.0' width='13.0' height='26' fill='#1E8A5A'/><rect x='120' y='17.0' width='13.0' height='26' fill='#B4551F'/><rect x='107.0' y='17.0' width='26' height='26' fill='none' stroke='#1f2a30' stroke-width='2'/><text x='120' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Henri</text><circle cx='200' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='200' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Rose</text><rect x='77.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='90' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Tom</text><circle cx='170' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='170' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Léa</text><rect x='247.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='260' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Marc</text><rect x='142.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><rect x='142.0' y='201.0' width='13.0' height='26' fill='#1E8A5A'/><rect x='155' y='201.0' width='13.0' height='26' fill='#B4551F'/><rect x='142.0' y='201.0' width='26' height='26' fill='none' stroke='#1f2a30' stroke-width='2'/><text x='155' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Noah</text><rect x='202.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='215' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Elio</text><rect x='262.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><rect x='262.0' y='201.0' width='13.0' height='26' fill='#1E8A5A'/><rect x='262.0' y='201.0' width='26' height='26' fill='none' stroke='#1f2a30' stroke-width='2'/><text x='275' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Jules</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><rect x='18.0' y='259.0' width='8.0' height='16' fill='#1E8A5A'/><rect x='18.0' y='259.0' width='16' height='16' fill='none' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>daltonisme</text><rect x='114.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><rect x='122.0' y='259.0' width='8.0' height='16' fill='#B4551F'/><rect x='114.0' y='259.0' width='16' height='16' fill='none' stroke='#1f2a30' stroke-width='2'/><text x='136.0' y='271.0' font-size='12' fill='#1f2a30'>déficit G6PD</text><rect x='223.2' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><rect x='223.2' y='259.0' width='8.0' height='16' fill='#1E8A5A'/><rect x='231.2' y='259.0' width='8.0' height='16' fill='#B4551F'/><rect x='223.2' y='259.0' width='16' height='16' fill='none' stroke='#1f2a30' stroke-width='2'/><text x='245.2' y='271.0' font-size='12' fill='#1f2a30'>les deux</text><rect x='18.0' y='283.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='295.0' font-size='12' fill='#1f2a30'>sain</text></svg>",
+   "alt": "Arbre sur trois générations : Henri, atteint des deux maladies, et Rose, saine, ont Tom (sain) et Léa (saine). Léa et Marc (sain) ont trois fils : Noah atteint des deux maladies, Elio sain, Jules daltonien seulement."
+  },
+  "texte_long": null,
+  "propositions": [
+   "X<sup>d g</sup> et X<sup>d⁺ g⁺</sup>",
+   "X<sup>d g⁺</sup> et X<sup>d⁺ g</sup>",
+   "X<sup>d g⁺</sup> et X<sup>d⁺ g⁺</sup>",
+   "X<sup>d g</sup> et X<sup>d g</sup>"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Henri n'a qu'un X, X<sup>d g</sup>, qu'il transmet intact à sa fille (pas de recombinaison de l'X chez l'homme).",
+   "Léa est saine : son autre X, reçu de Rose, porte d⁺ et g⁺.",
+   "Léa est donc X<sup>d g</sup> X<sup>d⁺ g⁺</sup> (allèles en cis) ; Jules, daltonien seul, vient d'un gamète recombiné X<sup>d g⁺</sup>."
+  ],
+  "pourquoi": {
+   "1": "C'est la disposition en trans. Or Léa a reçu le X entier de son père Henri, qui porte d et g ensemble.",
+   "2": "Henri est atteint des deux maladies : le X qu'il a donné à Léa porte forcément g, pas g⁺.",
+   "3": "Avec deux X portant d et g, Léa serait elle-même daltonienne et déficitaire en G6PD."
+  },
+  "methode_flash": "Le X d'un homme passe intact à toutes ses filles : il fixe la phase (cis ou trans) chez elles.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-93b0c5d7ff"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0005",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "hérédité liée à l'X",
+   "gènes liés",
+   "centimorgan",
+   "probabilité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une femme saine porte, sur ses deux chromosomes X, les allèles récessifs a et b de deux gènes distants de 20 cM, en position trans : X<sup>Ab</sup> X<sup>aB</sup>. Son conjoint est sain. Quelle est la probabilité qu'un de ses fils soit atteint des deux maladies à la fois ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 %",
+   "10 %",
+   "20 %",
+   "25 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un fils reçoit un seul X, celui de sa mère ; il est atteint des deux maladies s'il reçoit X<sup>ab</sup>.",
+   "X<sup>ab</sup> est un gamète recombiné : 20 cM donnent 20 % de recombinés, partagés en X<sup>AB</sup> et X<sup>ab</sup>.",
+   "P = 20 % / 2 = 10 %."
+  ],
+  "pourquoi": {
+   "0": "Tu oublies les crossing-over : chez la mère, un gamète recombiné X<sup>ab</sup> peut se former.",
+   "2": "20 % est la fréquence de tous les gamètes recombinés ; le type X<sup>ab</sup> n'en représente que la moitié.",
+   "3": "C'est le résultat pour deux gènes indépendants (1/2 × 1/2) ; ici les gènes sont liés."
+  },
+  "methode_flash": "Un type recombiné = (fréquence de recombinaison) / 2.",
+  "temps_cible": 100,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-93b0c5d7ff"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0006",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "hérédité liée à l'X",
+   "gènes liés",
+   "probabilité"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une femme est conductrice de deux maladies récessives liées à l'X, avec les allèles en trans sur des gènes distants de 12 cM. Elle a un enfant avec un homme sain. Quelle est la probabilité qu'une fille de ce couple soit atteinte d'au moins une des deux maladies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 %",
+   "6 %",
+   "12 %",
+   "50 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une fille reçoit un X de sa mère et un X de son père.",
+   "Le père est sain : son X porte les deux allèles normaux, dominants.",
+   "Quelle que soit la recombinaison chez la mère, la fille est au pire conductrice : risque 0 %."
+  ],
+  "pourquoi": {
+   "1": "6 % est la part des gamètes maternels recombinés portant les deux allèles mutés ; mais une fille reçoit aussi le X normal de son père.",
+   "2": "12 % est la fréquence de recombinaison chez la mère ; elle ne dit rien du phénotype d'une fille, qui reçoit un X normal du père.",
+   "3": "50 % est le risque d'un fils pour chacune des maladies, pas celui d'une fille."
+  },
+  "methode_flash": "Récessif lié à l'X et père sain : aucune fille atteinte, quelle que soit la mère.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-93b0c5d7ff"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0007",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "autosomique récessif",
+   "hérédité liée à l'X"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Dans cette famille, les personnes en vert sont atteintes d'une maladie héréditaire due à un seul gène. Quel mode de transmission est le seul compatible avec l'arbre ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 285.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='360' height='285.0' fill='#ffffff'/><line x1='153.0' y1='30' x2='207.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='180.0' y1='30' x2='180.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='78.0' x2='245' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='78.0' x2='50' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='115' y1='78.0' x2='115' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='180' y1='78.0' x2='180' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='245' y1='78.0' x2='245' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='258.0' y1='122' x2='302.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='280.0' y1='122' x2='280.0' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='250' y1='170.0' x2='310' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='250' y1='170.0' x2='250' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='310' y1='170.0' x2='310' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='127.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='140' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='220' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='220' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><circle cx='50' cy='122' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='50' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><rect x='102.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='115' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><rect x='167.0' y='109.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='180' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><circle cx='245' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='245' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><rect x='302.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='315' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-5</text><rect x='237.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='250' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><circle cx='310' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='310' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text><circle cx='221.6' cy='267.0' r='8.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='235.6' y='271.0' font-size='12' fill='#1f2a30'>atteinte</text></svg>",
+   "alt": "Arbre sur trois générations : I-1 et I-2, sains, ont quatre enfants : II-1 fille atteinte, II-2 fils sain, II-3 fils atteint, II-4 fille saine. II-4 et son conjoint sain II-5 ont un fils sain III-1 et une fille saine III-2."
+  },
+  "texte_long": null,
+  "propositions": [
+   "autosomique dominant",
+   "lié au chromosome Y",
+   "récessif lié à l'X",
+   "autosomique récessif"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Parents sains (I-1, I-2) avec des enfants atteints : l'allèle est récessif.",
+   "La fille atteinte II-1 a un père sain : le lien à l'X est exclu.",
+   "Conclusion : autosomique récessif."
+  ],
+  "pourquoi": {
+   "0": "I-1 et I-2 sont sains et ont des enfants atteints : un allèle dominant aurait rendu malade au moins l'un des parents.",
+   "1": "Un gène du chromosome Y ne touche que des garçons, transmis de père en fils ; ici II-1, une fille, est atteinte et le père I-1 est sain.",
+   "2": "II-1 est une fille atteinte : elle aurait reçu un X muté de son père I-1, qui serait alors atteint. Or il est sain."
+  },
+  "methode_flash": "Parents sains → enfant atteint : récessif. Fille atteinte de père sain : pas sur l'X.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-e232a24841"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0008",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "hérédité liée à l'X",
+   "exclusion d'un mode de transmission"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Cet arbre suit une maladie rare (vert = atteint). Quel individu permet, à lui seul, d'exclure une transmission récessive liée au chromosome X ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 309.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='340' height='309.0' fill='#ffffff'/><line x1='143.0' y1='30' x2='197.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='170.0' y1='30' x2='170.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='60' y1='78.0' x2='200' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='60' y1='78.0' x2='60' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='125' y1='78.0' x2='125' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='200' y1='78.0' x2='200' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='213.0' y1='122' x2='272.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='242.5' y1='122' x2='242.5' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='210' y1='170.0' x2='275' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='210' y1='170.0' x2='210' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='275' y1='170.0' x2='275' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='117.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='130' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='210' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='210' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><rect x='47.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='60' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><rect x='112.0' y='109.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='125' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><circle cx='200' cy='122' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='200' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><rect x='272.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='285' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><circle cx='210' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='210' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><circle cx='275' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='275' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text><circle cx='221.6' cy='267.0' r='8.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='235.6' y='271.0' font-size='12' fill='#1f2a30'>atteinte</text></svg>",
+   "alt": "Arbre : I-1 et I-2, sains, ont II-1 fils sain, II-2 fils atteint et II-3 fille atteinte. II-3 et son conjoint sain II-4 ont deux filles saines, III-1 et III-2."
+  },
+  "texte_long": null,
+  "propositions": [
+   "II-2",
+   "II-3",
+   "III-1",
+   "I-2"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Récessif lié à l'X : une fille atteinte est X<sup>a</sup>X<sup>a</sup> et a reçu un X<sup>a</sup> de son père.",
+   "Son père, qui n'a qu'un X, serait donc atteint.",
+   "II-3 est atteinte et son père I-1 est sain : c'est elle qui exclut ce mode."
+  ],
+  "pourquoi": {
+   "0": "Un fils atteint né de parents sains est compatible avec une mère conductrice : il n'exclut rien.",
+   "2": "Une fille saine d'une mère atteinte et d'un père sain serait simplement conductrice : c'est compatible.",
+   "3": "Une mère saine d'enfants atteints peut être conductrice : c'est compatible."
+  },
+  "methode_flash": "Pour exclure le récessif lié à l'X, cherche une fille atteinte de père sain (ou un fils sain de mère atteinte).",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-e232a24841"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0009",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique récessif",
+   "probabilité conditionnelle",
+   "porteur sain"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Paul et Emma, tous deux sains, ont deux enfants : Lucie, atteinte d'amyotrophie spinale (maladie autosomique récessive), et Hugo, sain. Quelle est la probabilité que Hugo soit porteur de l'allèle de la maladie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "1/2",
+   "2/3",
+   "3/4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Lucie est aa : Paul et Emma sont tous deux Aa.",
+   "Aa × Aa : 1/4 AA, 1/2 Aa, 1/4 aa.",
+   "Hugo est sain : on garde AA et Aa, soit 3/4. P(Aa) = (1/2) / (3/4) = 2/3."
+  ],
+  "pourquoi": {
+   "0": "1/4 est le risque d'être atteint pour un enfant de deux porteurs, pas celui d'être porteur.",
+   "1": "1/2 est la part des hétérozygotes parmi tous les enfants ; Hugo est sain, il faut donc retirer le cas aa.",
+   "3": "3/4 est la proportion d'enfants sains, pas de porteurs parmi les sains."
+  },
+  "methode_flash": "Frère ou sœur sain d'un atteint récessif, parents sains : porteur avec 2/3.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Mucoviscidose : parents porteurs, fratrie, population",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c04-risque/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-e232a24841"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0010",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "génotype et phénotype",
+   "codominance"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une personne est de groupe sanguin B. Quel(s) génotype(s) peut-elle avoir pour le gène du système ABO ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "B/B ou B/O",
+   "B/B seulement",
+   "B/O seulement",
+   "B/B, B/O ou A/B"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Groupe B : antigène B présent sur les hématies, antigène A absent.",
+   "A et B sont codominants, O est récessif : B/B et B/O donnent tous deux le groupe B ; A/B donne le groupe AB.",
+   "Réponse : B/B ou B/O."
+  ],
+  "pourquoi": {
+   "1": "Tu oublies que O est récessif : une personne B/O exprime seulement l'antigène B, elle est aussi de groupe B.",
+   "2": "Tu oublies l'homozygote B/B, lui aussi de groupe B.",
+   "3": "A/B donne le groupe AB : A et B sont codominants, les deux antigènes s'expriment."
+  },
+  "methode_flash": "Groupe A ou B : homozygote, ou hétérozygote avec O ; groupes O et AB : un seul génotype.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4b172beb52"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0011",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "polyallélisme",
+   "génotype et phénotype"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le gène du système ABO possède trois allèles (A, B et O). Combien de génotypes et combien de phénotypes différents existe-t-il dans la population ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 génotypes et 4 phénotypes",
+   "4 génotypes et 4 phénotypes",
+   "9 génotypes et 4 phénotypes",
+   "6 génotypes et 3 phénotypes"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Génotypes : A/A, A/O, B/B, B/O, A/B, O/O, soit 6.",
+   "Phénotypes : A, B, AB et O, soit 4.",
+   "Réponse : 6 génotypes et 4 phénotypes."
+  ],
+  "pourquoi": {
+   "1": "Tu as fait correspondre un seul génotype à chaque groupe ; or A et B en ont deux chacun.",
+   "2": "Tu as compté A/O et O/A comme deux génotypes : c'est le même génotype.",
+   "3": "Tu as oublié le groupe AB, issu de la codominance de A et B."
+  },
+  "methode_flash": "n allèles → n(n + 1)/2 génotypes ; pour ABO : 3 × 4 / 2 = 6.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4b172beb52"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0012",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "facteur Rhésus",
+   "génotype et phénotype"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On tient compte à la fois du système ABO et du facteur Rhésus (allèle D dominant, Rh+ ; allèle d récessif, Rh−). Lequel de ces groupes complets ne correspond qu'à un seul génotype ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "O+",
+   "A−",
+   "AB+",
+   "O−"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un seul génotype pour ABO : O (O/O) ou AB (A/B).",
+   "Un seul génotype pour le Rhésus : Rh− (d/d), car Rh+ peut être D/D ou D/d.",
+   "Seul O− combine les deux : O/O d/d."
+  ],
+  "pourquoi": {
+   "0": "O+ peut être O/O D/D ou O/O D/d : deux génotypes.",
+   "1": "A− peut être A/A d/d ou A/O d/d : deux génotypes.",
+   "2": "AB+ peut être A/B D/D ou A/B D/d : deux génotypes."
+  },
+  "methode_flash": "Récessif ou codominant (O, AB, Rh−) : un génotype ; dominant (A, B, Rh+) : deux génotypes.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4b172beb52"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0013",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "autosomique récessif",
+   "probabilité",
+   "hétérozygote obligatoire"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "La phénylcétonurie se transmet sur le mode autosomique récessif (vert = atteint). On admet que II-1, venue d'une autre famille, ne porte pas l'allèle de la maladie. Avec quelle probabilité l'enfant IV-1 sera-t-il atteint ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 400 377.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='400' height='377.0' fill='#ffffff'/><line x1='73.0' y1='30' x2='117.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='95.0' y1='30' x2='95.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='95.0' y1='78.0' x2='115' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='115' y1='78.0' x2='115' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='53.0' y1='122' x2='102.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='77.5' y1='122' x2='77.5' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='77.5' y1='170.0' x2='78' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='78' y1='170.0' x2='78' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='283.0' y1='122' x2='332.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='307.5' y1='122' x2='307.5' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='260' y1='170.0' x2='335' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='260' y1='170.0' x2='260' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='335' y1='170.0' x2='335' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='91.0' y1='214' x2='247.0' y2='214' stroke='#1f2a30' stroke-width='2'/><line x1='169.0' y1='214' x2='169.0' y2='262.0' stroke='#1f2a30' stroke-width='2'/><line x1='169' y1='262.0' x2='169' y2='262.0' stroke='#1f2a30' stroke-width='2'/><line x1='169' y1='262.0' x2='169' y2='291.0' stroke='#1f2a30' stroke-width='2'/><rect x='47.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='60' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='130' cy='30' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='130' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><circle cx='40' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><rect x='102.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='115' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><rect x='257.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='270' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><circle cx='345' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='345' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><rect x='65.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='78' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><circle cx='260' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='260' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><rect x='322.0' y='201.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='335' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-3</text><polygon points='169,291.0 184.0,306 169,321.0 154.0,306' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='169' y='311' text-anchor='middle' font-size='15' font-weight='bold' fill='#1f2a30'>?</text><text x='169' y='335.0' text-anchor='middle' font-size='12' fill='#1f2a30'>IV-1</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><text x='6' y='311' font-size='13' font-weight='bold' fill='#5b6870'>IV</text><rect x='18.0' y='351.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='363.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='359.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='363.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='351.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='363.0' font-size='12' fill='#1f2a30'>atteint</text><circle cx='221.6' cy='359.0' r='8.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='235.6' y='363.0' font-size='12' fill='#1f2a30'>atteinte</text></svg>",
+   "alt": "Arbre sur quatre générations. À gauche, I-1 (sain) et I-2 (femme atteinte) ont un fils sain, II-2, qui a avec II-1 (saine, autre famille) un fils sain, III-1. À droite, II-3 et II-4, sains, ont une fille saine, III-2, et un fils atteint, III-3. III-1 et III-2 attendent l'enfant IV-1 (losange, point d'interrogation)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1/9",
+   "1/16",
+   "1/12",
+   "1/6"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I-2 est atteinte (aa) : son fils II-2, sain, est Aa à coup sûr ; avec II-1 (AA), il a III-1, Aa avec la probabilité 1/2.",
+   "II-3 et II-4, sains, ont un fils atteint : tous deux sont Aa. III-2, saine, est Aa avec la probabilité 2/3.",
+   "P = 1/2 × 2/3 × 1/4 = 1/12."
+  ],
+  "pourquoi": {
+   "0": "Tu as donné 2/3 à III-1 aussi ; mais III-1 est né d'un Aa et d'un AA : il est Aa avec la probabilité 1/2.",
+   "1": "Tu as pris 1/2 pour III-2 ; saine et née de deux Aa, elle est Aa avec 2/3 (on écarte le cas aa).",
+   "3": "Tu as pris III-1 pour un hétérozygote certain ; c'est son père II-2 qui l'est, lui ne l'est qu'avec 1/2."
+  },
+  "methode_flash": "Enfant de Aa × AA : Aa avec 1/2 ; enfant sain de Aa × Aa : Aa avec 2/3. Puis multiplie par 1/4.",
+  "temps_cible": 120,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Mucoviscidose : parents porteurs, fratrie, population",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c04-risque/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1722828bf6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0014",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique récessif",
+   "probabilité conditionnelle",
+   "hétérozygote obligatoire"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "L'albinisme se transmet sur le mode autosomique récessif. Martin est sain ; ses parents sont sains et sa sœur est albinos. Il a un enfant avec Clara, saine, dont le père est albinos. Quelle est la probabilité que leur premier enfant soit albinos ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "1/6",
+   "1/8",
+   "1/12"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Martin : parents Aa (sa sœur est aa) et il est sain, donc Aa avec 2/3.",
+   "Clara : son père aa lui a donné a, et elle est saine, donc Aa à coup sûr.",
+   "P = 2/3 × 1 × 1/4 = 1/6."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris Martin pour un porteur certain ; frère sain d'une albinos, il n'est porteur qu'avec 2/3.",
+   "2": "Tu as pris 1/2 pour Martin ; frère sain d'une atteinte de parents sains, il est porteur avec 2/3.",
+   "3": "Tu as aussi mis 1/2 pour Clara ; fille d'un père aa et saine, elle est Aa à coup sûr."
+  },
+  "methode_flash": "Repère pour chaque parent : porteur certain (1), 2/3 (frère/sœur sain d'un atteint) ou 1/2 (enfant d'un porteur et d'un non-porteur).",
+  "temps_cible": 110,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Mucoviscidose : parents porteurs, fratrie, population",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c04-risque/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1722828bf6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0015",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique récessif",
+   "probabilité",
+   "naissances indépendantes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Deux parents hétérozygotes pour une maladie autosomique récessive ont deux enfants. Quelle est la probabilité qu'exactement un des deux enfants soit atteint ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "3/8",
+   "1/2",
+   "9/16"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour chaque enfant : atteint 1/4, sain 3/4, indépendamment.",
+   "Deux ordres possibles : (atteint, sain) ou (sain, atteint), chacun 1/4 × 3/4 = 3/16.",
+   "P = 2 × 3/16 = 3/8."
+  ],
+  "pourquoi": {
+   "0": "1/4 est le risque pour un seul enfant ; il faut combiner les deux naissances.",
+   "2": "Tu as additionné 1/4 + 1/4 sans exiger que l'autre enfant soit sain.",
+   "3": "9/16 = 3/4 × 3/4 est la probabilité qu'aucun des deux ne soit atteint."
+  },
+  "methode_flash": "« Exactement un » : multiplie dans chaque ordre, puis additionne les ordres.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1722828bf6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0016",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "phénotype sauvage",
+   "mutant"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez la drosophile, les yeux rouges et les ailes longues sont, de loin, les caractères les plus répandus dans les populations naturelles. Comment qualifie-t-on ce phénotype ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "phénotype mutant",
+   "phénotype sauvage",
+   "phénotype récessif",
+   "phénotype homozygote"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le phénotype le plus fréquent dans la nature sert de référence : c'est le phénotype sauvage (noté +).",
+   "Les variantes rares, dues à des allèles mutés, sont les phénotypes mutants.",
+   "Réponse : phénotype sauvage."
+  ],
+  "pourquoi": {
+   "0": "Un phénotype mutant est au contraire rare dans les populations naturelles (yeux blancs, ailes vestigiales…).",
+   "2": "Les yeux rouges sont dominants sur les yeux blancs ; et la fréquence d'un phénotype ne dit rien de sa dominance.",
+   "3": "« Homozygote » décrit un génotype, pas un phénotype ; une mouche aux yeux rouges peut être hétérozygote."
+  },
+  "methode_flash": "Sauvage = phénotype de référence, le plus fréquent dans la nature ; mutant = variante rare.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-49d30fd544"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0017",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "allèle sauvage",
+   "allèle mutant",
+   "dominance"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle affirmation sur les allèles sauvages et mutants est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un allèle mutant est toujours récessif sur l'allèle sauvage.",
+   "Un phénotype mutant n'apparaît que chez des homozygotes.",
+   "Un allèle mutant peut être dominant sur l'allèle sauvage.",
+   "Un allèle sauvage ne peut pas subir de mutation."
+  ],
+  "bonne": 2,
+  "correction": [
+   "« Sauvage » et « mutant » parlent de fréquence et d'origine ; « dominant » et « récessif » parlent d'expression chez l'hétérozygote.",
+   "Les deux notions sont indépendantes : beaucoup de mutants sont récessifs, mais certains sont dominants (Huntington, achondroplasie).",
+   "Réponse : un allèle mutant peut être dominant."
+  ],
+  "pourquoi": {
+   "0": "Contre-exemple : l'allèle responsable de la maladie de Huntington est mutant et dominant.",
+   "1": "Faux si l'allèle mutant est dominant : un hétérozygote exprime alors le phénotype mutant.",
+   "3": "Tout allèle peut muter ; l'allèle sauvage est seulement le plus fréquent dans la population."
+  },
+  "methode_flash": "Ne confonds pas sauvage/mutant (fréquence) et dominant/récessif (expression).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-49d30fd544"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0018",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "autosomique récessif",
+   "probabilité",
+   "hétérozygote obligatoire"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Une forme de surdité héréditaire se transmet ici sur le mode autosomique récessif (vert = atteint). Quel est le risque que l'enfant à naître III-3 soit une fille atteinte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 309.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='320' height='309.0' fill='#ffffff'/><line x1='73.0' y1='30' x2='117.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='95.0' y1='30' x2='95.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='40' y1='78.0' x2='125' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='40' y1='78.0' x2='40' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='125' y1='78.0' x2='125' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='138.0' y1='122' x2='202.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='170.0' y1='122' x2='170.0' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='110' y1='170.0' x2='230' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='110' y1='170.0' x2='110' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='170' y1='170.0' x2='170' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='230' y1='170.0' x2='230' y2='199.0' stroke='#1f2a30' stroke-width='2'/><rect x='47.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='60' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='130' cy='30' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='130' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><rect x='27.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><circle cx='125' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='125' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><rect x='202.0' y='109.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='215' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><rect x='97.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='110' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><circle cx='170' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='170' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><polygon points='230,199.0 245.0,214 230,229.0 215.0,214' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='230' y='219' text-anchor='middle' font-size='15' font-weight='bold' fill='#1f2a30'>?</text><text x='230' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-3</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text><circle cx='221.6' cy='267.0' r='8.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='235.6' y='271.0' font-size='12' fill='#1f2a30'>atteinte</text></svg>",
+   "alt": "Arbre sur trois générations. I-1 (sain) et I-2 (femme atteinte) ont II-1 (fils sain) et II-2 (fille saine). II-2 et son conjoint atteint II-3 ont III-1 (fils sain), III-2 (fille saine) et attendent III-3 (losange, point d'interrogation)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "1/4",
+   "1/2",
+   "1/6"
+  ],
+  "bonne": 1,
+  "correction": [
+   "II-3 est atteint : aa.",
+   "II-2 est saine mais sa mère I-2 est atteinte : elle a reçu un allèle a, elle est Aa à coup sûr.",
+   "aa × Aa : 1/2 des enfants atteints ; une fille : 1/2.",
+   "P = 1/2 × 1/2 = 1/4."
+  ],
+  "pourquoi": {
+   "0": "Tu as utilisé 1/4 comme risque d'être atteint ; mais II-3 est aa et II-2 est Aa : le risque est 1/2.",
+   "2": "1/2 est le risque d'être atteint ; il faut encore multiplier par 1/2 pour que ce soit une fille.",
+   "3": "Tu as donné à II-2 la probabilité 2/3 d'être porteuse ; or sa mère atteinte lui a forcément transmis un allèle a."
+  },
+  "methode_flash": "Un individu sain dont un parent est atteint est Aa à coup sûr.",
+  "temps_cible": 100,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Mucoviscidose : parents porteurs, fratrie, population",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c04-risque/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2c0d697ab3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0019",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique récessif",
+   "probabilité conditionnelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Gaspard est sain ; ses parents sont sains et son frère est atteint d'une maladie autosomique récessive. Il a un enfant avec Inès, atteinte de la même maladie. Quelle est la probabilité que leur premier enfant soit atteint ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "1/3",
+   "1/4",
+   "1/6"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Gaspard, frère sain d'un atteint, parents sains : Aa avec 2/3.",
+   "Inès est aa : elle transmet toujours a.",
+   "Si Gaspard est Aa, l'enfant est aa avec 1/2 : P = 2/3 × 1/2 = 1/3."
+  ],
+  "pourquoi": {
+   "0": "Tu as considéré Gaspard comme porteur certain ; il ne l'est qu'avec la probabilité 2/3.",
+   "2": "Tu as raisonné comme si les deux parents étaient hétérozygotes ; Inès est aa.",
+   "3": "Tu as multiplié 2/3 par 1/4 ; avec une mère aa, l'enfant d'un père Aa est atteint avec 1/2."
+  },
+  "methode_flash": "Un parent aa : le risque = P(l'autre parent porteur) × 1/2.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Mucoviscidose : parents porteurs, fratrie, population",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c04-risque/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2c0d697ab3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0020",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique récessif",
+   "probabilité",
+   "naissances indépendantes"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Une mère atteinte d'une maladie autosomique récessive et un père hétérozygote ont déjà trois enfants atteints. Quelle est la probabilité que leur quatrième enfant soit atteint ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "1/16",
+   "1/2",
+   "3/4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "aa × Aa : chaque enfant reçoit a de sa mère et a ou A de son père (1/2 chacun).",
+   "Chaque naissance est indépendante des précédentes.",
+   "P = 1/2 pour le quatrième, comme pour chacun des autres."
+  ],
+  "pourquoi": {
+   "0": "Le hasard n'a pas de mémoire : trois enfants atteints ne « protègent » pas le quatrième.",
+   "1": "1/16 = (1/2)<sup>4</sup> est la probabilité, avant toute naissance, d'avoir quatre enfants atteints d'affilée.",
+   "3": "3/4 est la part d'enfants sains d'un couple Aa × Aa ; ici le couple est aa × Aa."
+  },
+  "methode_flash": "Chaque grossesse repart de zéro : même risque à chaque enfant.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2c0d697ab3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0021",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "échiquier de croisement",
+   "génotype déduit d'un enfant"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un homme de groupe B et une femme de groupe AB ont un premier enfant de groupe A. Quel groupe sanguin leur deuxième enfant a-t-il le plus de chances d'avoir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "B",
+   "A",
+   "AB",
+   "O"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'enfant A a reçu A de sa mère et O de son père : le père est B/O.",
+   "B/O × A/B : A/B (AB), B/B (B), A/O (A), B/O (B).",
+   "B : 1/2 ; A : 1/4 ; AB : 1/4 ; O : 0. Le groupe le plus probable est B."
+  ],
+  "pourquoi": {
+   "1": "Le premier enfant ne fixe pas le groupe des suivants : chaque naissance est indépendante, et A n'a que 1/4.",
+   "2": "AB n'a que 1/4 : il faut que la mère donne A et le père B ; le groupe B, lui, sort dans deux cases sur quatre.",
+   "3": "La mère AB transmet toujours A ou B : aucun enfant ne peut être O."
+  },
+  "methode_flash": "Révèle d'abord l'allèle caché grâce à l'enfant, puis fais l'échiquier 2 × 2 et compte les cases.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a197957aa2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0022",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "probabilité",
+   "naissances indépendantes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une femme de groupe A, dont la mère est de groupe O, attend des enfants d'un homme de groupe B dont le père est de groupe O. Quelle est la probabilité que leurs deux premiers enfants soient tous deux de groupe O ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "1/8",
+   "1/16",
+   "0"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La femme a reçu O de sa mère : elle est A/O. L'homme a reçu O de son père : il est B/O.",
+   "A/O × B/O : O/O avec 1/2 × 1/2 = 1/4.",
+   "Deux enfants indépendants : 1/4 × 1/4 = 1/16."
+  ],
+  "pourquoi": {
+   "0": "1/4 est la probabilité pour un seul enfant ; pour deux naissances, multiplie.",
+   "1": "Tu as multiplié 1/4 par 1/2 ; chaque enfant a la même probabilité 1/4.",
+   "3": "Un O est possible : les deux parents portent un allèle O, reçu de leur parent O."
+  },
+  "methode_flash": "Probabilités de naissances indépendantes : on multiplie.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a197957aa2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0023",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "facteur Rhésus",
+   "gènes indépendants",
+   "probabilité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une femme A/O ; D/d (groupe A, Rh+) et un homme B/O ; d/d (groupe B, Rh−) attendent un enfant. Les deux gènes sont sur des chromosomes différents. Quel est le risque que leur enfant soit AB Rh− ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "1/16",
+   "1/4",
+   "1/2"
+  ],
+  "bonne": 0,
+  "correction": [
+   "ABO : A/O × B/O donne A/B avec 1/4.",
+   "Rhésus : D/d × d/d donne d/d (Rh−) avec 1/2.",
+   "Gènes indépendants : P = 1/4 × 1/2 = 1/8."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris 1/4 pour le Rhésus ; d/d × D/d donne 1/2 de d/d.",
+   "2": "1/4 est la probabilité du groupe AB seul ; il faut multiplier par celle d'être Rh−.",
+   "3": "1/2 est la probabilité d'être Rh− seul ; il faut la multiplier par celle d'être AB."
+  },
+  "methode_flash": "Deux gènes indépendants : calcule chaque gène à part, puis multiplie.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a197957aa2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0024",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "autosomique récessif",
+   "hétérozygote obligatoire"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La bêta-thalassémie se transmet sur le mode autosomique récessif (vert = atteint). Combien de personnes de cet arbre sont hétérozygotes à coup sûr ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 309.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='340' height='309.0' fill='#ffffff'/><line x1='143.0' y1='30' x2='197.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='170.0' y1='30' x2='170.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='78.0' x2='200' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='78.0' x2='50' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='120' y1='78.0' x2='120' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='200' y1='78.0' x2='200' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='213.0' y1='122' x2='272.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='242.5' y1='122' x2='242.5' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='180' y1='170.0' x2='304' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='180' y1='170.0' x2='180' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='242' y1='170.0' x2='242' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='304' y1='170.0' x2='304' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='117.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='130' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='210' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='210' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><rect x='37.0' y='109.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='50' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><circle cx='120' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='120' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><circle cx='200' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='200' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><rect x='272.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='285' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><circle cx='180' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='180' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><rect x='229.0' y='201.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='242' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><rect x='291.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='304' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-3</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text><circle cx='221.6' cy='267.0' r='8.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='235.6' y='271.0' font-size='12' fill='#1f2a30'>atteinte</text></svg>",
+   "alt": "Arbre sur trois générations. I-1 et I-2, sains, ont II-1 (fils atteint), II-2 (fille saine) et II-3 (fille saine). II-3 et son conjoint sain II-4 ont III-1 (fille saine), III-2 (fils atteint) et III-3 (fils sain)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "3",
+   "4",
+   "7"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I-1 et I-2, sains, ont un fils atteint (II-1) : tous deux sont hétérozygotes.",
+   "II-3 et II-4, sains, ont un fils atteint (III-2) : tous deux sont hétérozygotes.",
+   "II-2, III-1 et III-3, sains et nés de deux hétérozygotes, ne sont porteurs qu'avec 2/3. Réponse : 4."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté que I-1 et I-2 ; les parents sains de III-2 (II-3 et II-4) sont eux aussi hétérozygotes obligatoires.",
+   "1": "Tu as oublié II-4 : venu d'une autre famille, il a pourtant un fils atteint, il lui a donc transmis un allèle muté.",
+   "3": "Tu as compté toutes les personnes saines ; II-2, III-1 et III-3 ne sont porteurs qu'avec la probabilité 2/3."
+  },
+  "methode_flash": "Hétérozygote obligatoire : individu sain qui a un parent atteint ou un enfant atteint.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-30704a6b6e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0025",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique récessif",
+   "hétérozygote obligatoire",
+   "génotype"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une femme saine a un père atteint d'une maladie autosomique récessive. Que peux-tu dire de son génotype ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle est hétérozygote (Aa) à coup sûr.",
+   "Elle est hétérozygote avec la probabilité 2/3.",
+   "Elle est homozygote normale (AA) à coup sûr.",
+   "Elle est hétérozygote avec la probabilité 1/2."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Son père est aa : il lui a transmis a.",
+   "Elle est saine : elle a aussi un A.",
+   "Elle est donc Aa, sans aucun doute."
+  ],
+  "pourquoi": {
+   "1": "2/3 vaut pour une sœur saine d'un atteint dont les parents sont sains, pas pour l'enfant d'un atteint.",
+   "2": "Son père aa n'a que des allèles a à transmettre : elle en a forcément un.",
+   "3": "1/2 vaut pour l'enfant d'un hétérozygote et d'un AA ; ici le père est aa, il transmet a à coup sûr."
+  },
+  "methode_flash": "Enfant sain d'un parent atteint (récessif autosomique) : hétérozygote obligatoire.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-30704a6b6e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0026",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "codominance",
+   "drépanocytose",
+   "niveaux d'expression"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Chez une personne porteuse saine de l'allèle de la drépanocytose (génotype Hb<sup>A</sup>/Hb<sup>S</sup>), les globules rouges contiennent à la fois de l'hémoglobine A et de l'hémoglobine S. Au niveau des protéines produites, quelle est la relation entre ces deux allèles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "dominance complète de Hb<sup>S</sup>",
+   "hérédité liée à l'X",
+   "épistasie",
+   "codominance"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chez l'hétérozygote, chaque allèle produit sa propre protéine : on trouve Hb A et Hb S.",
+   "Les deux allèles s'expriment côte à côte : c'est la codominance.",
+   "Au niveau clinique en revanche, la maladie se comporte comme récessive : le porteur est sain."
+  ],
+  "pourquoi": {
+   "0": "Si Hb<sup>S</sup> dominait, la personne aurait la maladie comme un homozygote S/S, et pas d'hémoglobine A.",
+   "1": "Ce n'est pas une relation entre allèles ; et le gène de la bêta-globine est porté par un autosome.",
+   "2": "L'épistasie est une interaction entre deux gènes différents ; ici il s'agit de deux allèles du même gène."
+  },
+  "methode_flash": "Codominance : l'hétérozygote montre les deux produits ou les deux caractères parentaux à la fois.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-30704a6b6e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0027",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "codominance",
+   "génotype déduit d'un enfant"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une femme de groupe A et un homme de groupe AB ont un premier enfant de groupe B. Pour chacun de leurs enfants suivants, quelle est la probabilité d'avoir un groupe sanguin différent de celui de ses deux parents ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "0",
+   "1/2",
+   "1"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'enfant B a reçu B de son père et O de sa mère : la mère est A/O.",
+   "A/O × A/B : A/A (A), A/B (AB), A/O (A), B/O (B).",
+   "Seul le groupe B diffère à la fois de A et de AB : P = 1/4."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris la mère pour A/A ; l'enfant B prouve qu'elle porte O, d'où des enfants B/O possibles.",
+   "2": "1/2 est la probabilité du groupe A, celui de la mère : ce n'est pas un groupe différent des deux parents.",
+   "3": "Tu as compté les enfants différents d'au moins un parent ; il faut un groupe différent des deux à la fois."
+  },
+  "methode_flash": "Commence par l'enfant : son groupe révèle l'allèle caché (O) d'un parent ; puis compte les cases de l'échiquier.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7d26b1da8b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0028",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "allèle récessif O"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Lequel de ces couples ne peut en aucun cas avoir un enfant de groupe O ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un parent A et un parent B",
+   "un parent A et un parent O",
+   "deux parents B",
+   "un parent AB et un parent O"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un enfant O est O/O : il a reçu un O de chacun de ses parents.",
+   "Un parent AB (A/B) ne porte pas d'allèle O.",
+   "Le couple AB × O ne peut donc pas avoir d'enfant O."
+  ],
+  "pourquoi": {
+   "0": "C'est possible si les deux sont hétérozygotes : A/O × B/O donne O/O avec 1/4.",
+   "1": "C'est possible si le parent A est A/O.",
+   "2": "C'est possible si les deux sont B/O."
+  },
+  "methode_flash": "Un parent AB exclut tout enfant O ; un parent O exclut tout enfant AB.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7d26b1da8b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0029",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "exclusion de paternité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une mère de groupe O a un enfant de groupe B. Lequel de ces hommes est exclu comme père biologique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un homme de groupe B",
+   "un homme de groupe AB",
+   "un homme de groupe A",
+   "un homme de groupe B dont la mère est O"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La mère O/O n'a donné que O : l'allèle B de l'enfant vient du père.",
+   "Le père doit donc porter B : il est B ou AB.",
+   "Un homme de groupe A (A/A ou A/O) n'a pas d'allèle B : il est exclu."
+  ],
+  "pourquoi": {
+   "0": "Un homme B (B/B ou B/O) peut donner l'allèle B : il n'est pas exclu.",
+   "1": "Un homme AB donne B une fois sur deux : il n'est pas exclu.",
+   "3": "Il est B/O et peut donner B : il n'est pas exclu."
+  },
+  "methode_flash": "Exclusion de paternité : l'allèle que la mère n'a pas pu donner doit se trouver chez le père.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7d26b1da8b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0030",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "codominance",
+   "dominance incomplète",
+   "lignée pure"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces croisements entre lignées pures illustre la codominance ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Taureau roux × vache blanche : veaux à robe faite de poils roux et de poils blancs mêlés.",
+   "Belle-de-nuit rouge × belle-de-nuit blanche : toutes les fleurs de la F1 sont roses.",
+   "Pois à graines jaunes × pois à graines vertes : toutes les graines de la F1 sont jaunes.",
+   "Lapin à pelage gris × lapin à pelage blanc : tous les lapereaux de la F1 sont gris."
+  ],
+  "bonne": 0,
+  "correction": [
+   "En codominance, l'hétérozygote exprime les deux caractères parentaux, côte à côte.",
+   "Les veaux rouans portent à la fois des poils roux et des poils blancs : les deux allèles s'expriment.",
+   "Les fleurs roses montrent un intermédiaire (dominance incomplète) ; graines jaunes et lapereaux gris, une dominance complète."
+  ],
+  "pourquoi": {
+   "1": "Le rose est une teinte intermédiaire unique : c'est la dominance incomplète, pas la codominance.",
+   "2": "Un seul phénotype parental apparaît en F1 : le jaune domine complètement le vert.",
+   "3": "Un seul phénotype parental apparaît : le gris domine le blanc, c'est une dominance complète."
+  },
+  "methode_flash": "Codominance : les deux caractères côte à côte ; dominance incomplète : un intermédiaire ; dominance : un seul.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-54727ca48a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0031",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "codominance",
+   "proportions en F2",
+   "échiquier de croisement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Chez les bovins, les allèles « robe rousse » et « robe blanche » sont codominants : les hétérozygotes sont rouans (poils roux et blancs mêlés). On croise entre eux des animaux rouans. Quelles proportions de veaux roux : rouans : blancs attends-tu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 : 0 : 1",
+   "0 : 1 : 0",
+   "1 : 1 : 1",
+   "1 : 2 : 1"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Rouan × rouan : chaque parent donne l'allèle roux ou blanc avec 1/2.",
+   "Échiquier : 1/4 homozygotes roux, 1/2 hétérozygotes, 1/4 homozygotes blancs.",
+   "Avec la codominance, chaque génotype a son phénotype : 1 : 2 : 1."
+  ],
+  "pourquoi": {
+   "0": "C'est le résultat si le roux dominait ; avec la codominance, les hétérozygotes sont visibles (rouans).",
+   "1": "Tu as appliqué l'uniformité de la F1 à la F2 ; deux hétérozygotes donnent trois génotypes.",
+   "2": "Tu as compté chaque génotype une fois ; or l'hétérozygote occupe deux cases sur quatre dans l'échiquier."
+  },
+  "methode_flash": "Codominance ou dominance incomplète : les proportions phénotypiques = les proportions génotypiques (1 : 2 : 1).",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échiquier de croisement et descendants tirés au sort",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-echiquier/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-54727ca48a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0032",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "dominance incomplète",
+   "croisement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Chez la belle-de-nuit, le croisement de lignées pures à fleurs rouges et à fleurs blanches donne des plantes à fleurs roses. On croise une plante à fleurs roses avec une plante à fleurs blanches. Quelle descendance attends-tu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3/4 roses et 1/4 blanches",
+   "1/4 rouges, 1/2 roses, 1/4 blanches",
+   "1/2 roses et 1/2 blanches",
+   "toutes roses"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Rose = hétérozygote (dominance incomplète) ; blanche = homozygote.",
+   "Rose × blanche : 1/2 hétérozygotes (roses), 1/2 homozygotes blancs.",
+   "Réponse : 1/2 roses et 1/2 blanches."
+  ],
+  "pourquoi": {
+   "0": "3 : 1 est le résultat d'un croisement de deux hétérozygotes avec dominance complète.",
+   "1": "C'est le résultat du croisement rose × rose.",
+   "3": "Tu as appliqué l'uniformité de la F1 ; mais la plante rose est hétérozygote, elle donne deux sortes de gamètes."
+  },
+  "methode_flash": "Dominance incomplète : l'hétérozygote a un phénotype intermédiaire, reconnaissable.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échiquier de croisement et descendants tirés au sort",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-echiquier/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-54727ca48a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0033",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "échiquier de croisement",
+   "génotype déduit d'un enfant"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une femme de groupe B a déjà eu, d'une précédente union, un enfant de groupe O. Elle attend maintenant des enfants d'un homme de groupe AB. Quelle est la probabilité que leurs deux premiers enfants soient tous deux de groupe B ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "1/16",
+   "9/16",
+   "1/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'enfant O a reçu un O de sa mère : la femme est B/O.",
+   "B/O × A/B : A/B (AB), B/B (B), A/O (A), B/O (B), soit B avec 1/2.",
+   "Deux naissances indépendantes : P = 1/2 × 1/2 = 1/4."
+  ],
+  "pourquoi": {
+   "0": "1/2 est la probabilité pour un seul enfant ; pour deux enfants, on multiplie : 1/2 × 1/2.",
+   "1": "Tu n'as gardé que la case B/B ; B/O donne aussi le groupe B, d'où 1/2 par enfant.",
+   "2": "Tu as compté tout enfant qui porte l'allèle B (3/4), y compris A/B ; or A/B est de groupe AB."
+  },
+  "methode_flash": "Une probabilité par enfant, puis multiplie pour des naissances indépendantes.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-aacc8e9397"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0034",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "codominance",
+   "piège"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un homme de groupe AB et une femme de groupe O ont un enfant. Quelle est la probabilité que cet enfant ait le même groupe sanguin que l'un de ses parents ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "0",
+   "1/2",
+   "1"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le père A/B donne A ou B ; la mère O/O donne O.",
+   "Enfants possibles : A/O (groupe A) ou B/O (groupe B), 1/2 chacun.",
+   "Aucun n'est AB ni O : probabilité 0."
+  ],
+  "pourquoi": {
+   "0": "Tu as admis un enfant O ou AB possible ; le père donne toujours A ou B, la mère toujours O.",
+   "2": "Tu as pensé que la moitié des enfants serait AB comme le père ; mais la mère ne donne que O.",
+   "3": "Les enfants ne peuvent être ni AB (il faudrait A et B) ni O (il faudrait deux O)."
+  },
+  "methode_flash": "AB × O : enfants toujours A ou B, jamais comme l'un des parents.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aacc8e9397"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0035",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "génotype et phénotype"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un homme A/O et une femme B/O ont des enfants. Combien de génotypes et combien de groupes sanguins différents ces enfants peuvent-ils avoir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 génotypes et 4 groupes",
+   "3 génotypes et 3 groupes",
+   "4 génotypes et 4 groupes",
+   "2 génotypes et 2 groupes"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Gamètes du père : A ou O ; de la mère : B ou O.",
+   "Génotypes : A/B, A/O, B/O, O/O, soit 4.",
+   "Groupes : AB, A, B, O, soit 4 (un groupe par génotype)."
+  ],
+  "pourquoi": {
+   "0": "6 génotypes existent dans la population, mais ce couple ne peut en produire que 4.",
+   "1": "Tu as oublié O/O : chacun des deux parents peut donner O.",
+   "3": "Tu as supposé que chaque enfant ressemble à l'un de ses parents."
+  },
+  "methode_flash": "A/O × B/O : le seul croisement qui peut donner les quatre groupes.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-aacc8e9397"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0036",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes liés",
+   "dihybridisme",
+   "crossing-over"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez une plante, le gène de la taille (H, grande, domine h, naine) et celui de la couleur des fleurs (R, rouge, domine r, blanche) sont si proches sur le même chromosome qu'aucun crossing-over ne les sépare. On croise une lignée pure grande à fleurs rouges avec une lignée pure naine à fleurs blanches, puis les F1 entre elles. Quelle proportion de plantes F2 sera grande à fleurs blanches ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 %",
+   "6,25 %",
+   "18,75 %",
+   "25 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F1 : chromosomes HR et hr ; sans crossing-over, seulement deux gamètes, HR et hr (1/2 chacun).",
+   "F2 : HR/HR, HR/hr (grandes rouges, 3/4) et hr/hr (naines blanches, 1/4).",
+   "Une plante grande à fleurs blanches demanderait un chromosome Hr : 0 %."
+  ],
+  "pourquoi": {
+   "1": "6,25 % = 1/16 serait la part des doubles récessifs avec des gènes indépendants.",
+   "2": "18,75 % = 3/16 serait obtenu avec des gènes indépendants ; ici aucun gamète portant H et r ne se forme.",
+   "3": "25 % est la proportion de plantes naines à fleurs blanches, pas de grandes à fleurs blanches."
+  },
+  "methode_flash": "Gènes liés sans crossing-over : seules les combinaisons parentales réapparaissent.",
+  "temps_cible": 110,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b6bdb03899"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0037",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes liés",
+   "phase cis/trans",
+   "dihybridisme"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez une plante, deux gènes sont si proches sur le même chromosome qu'aucun crossing-over ne les sépare : H (grande) domine h (naine) ; R (rouge) domine r (blanche). On croise une lignée pure grande à fleurs blanches avec une lignée pure naine à fleurs rouges, puis les F1 entre elles. Quelle proportion de la F2 sera grande à fleurs rouges ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25 %",
+   "50 %",
+   "56,25 %",
+   "75 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "F1 : chromosomes Hr et hR (allèles en trans) ; gamètes Hr et hR, 1/2 chacun.",
+   "F2 : Hr/Hr (grandes blanches) 1/4 ; Hr/hR (grandes rouges) 1/2 ; hR/hR (naines rouges) 1/4.",
+   "Grandes à fleurs rouges : 50 %."
+  ],
+  "pourquoi": {
+   "0": "25 % est la part de chacune des deux classes homozygotes (grandes blanches ou naines rouges).",
+   "2": "56,25 % = 9/16 est le résultat pour deux gènes indépendants.",
+   "3": "75 % serait obtenu si H et R étaient sur le même chromosome (cis) ; ici ils sont en trans."
+  },
+  "methode_flash": "Écris les chromosomes des parents avant tout : la phase (cis ou trans) change tout pour des gènes liés.",
+  "temps_cible": 120,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b6bdb03899"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0038",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes liés",
+   "croisement test",
+   "centimorgan"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Chez une plante, H (grande) domine h (naine) et R (fleurs rouges) domine r (fleurs blanches) ; les deux gènes sont sur le même chromosome, à 20 cM l'un de l'autre. Une plante de chromosomes HR et hr est croisée avec une plante naine à fleurs blanches (hr/hr). Quelle proportion des descendants sera grande à fleurs blanches ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 %",
+   "20 %",
+   "25 %",
+   "40 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "20 cM : 20 % de gamètes recombinés chez la F1, partagés en Hr (10 %) et hR (10 %).",
+   "Le parent hr/hr ne donne que hr : le phénotype des descendants reflète le gamète de la F1.",
+   "Grandes à fleurs blanches = gamète Hr : 10 %."
+  ],
+  "pourquoi": {
+   "1": "20 % est le total des recombinés (grandes blanches et naines rouges ensemble).",
+   "2": "25 % serait obtenu avec des gènes indépendants.",
+   "3": "40 % est la part de chacune des deux classes parentales."
+  },
+  "methode_flash": "Croisement test : chaque classe de descendants = un type de gamète du parent hétérozygote.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b6bdb03899"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0039",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "récessif lié à l'X",
+   "autosomique récessif",
+   "modes compatibles"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans cette famille, seuls des garçons sont atteints (en vert). Sans autre information sur la maladie, quels modes de transmission restent compatibles avec l'arbre ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 285.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='340' height='285.0' fill='#ffffff'/><line x1='143.0' y1='30' x2='197.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='170.0' y1='30' x2='170.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='78.0' x2='190' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='78.0' x2='50' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='120' y1='78.0' x2='120' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='190' y1='78.0' x2='190' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='203.0' y1='122' x2='257.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='230.0' y1='122' x2='230.0' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='170' y1='170.0' x2='290' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='170' y1='170.0' x2='170' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='230' y1='170.0' x2='230' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='290' y1='170.0' x2='290' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='117.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='130' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='210' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='210' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><rect x='37.0' y='109.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='50' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><rect x='107.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='120' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><circle cx='190' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='190' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><rect x='257.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='270' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><rect x='157.0' y='201.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='170' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><circle cx='230' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='230' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><rect x='277.0' y='201.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='290' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-3</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text></svg>",
+   "alt": "Arbre sur trois générations. I-1 et I-2, sains, ont II-1 (fils atteint), II-2 (fils sain) et II-3 (fille saine). II-3 et son conjoint sain II-4 ont III-1 (fils atteint), III-2 (fille saine) et III-3 (fils sain)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "récessif lié à l'X, et aucun autre mode",
+   "dominant, autosomique ou lié à l'X",
+   "lié au chromosome Y, et aucun autre mode",
+   "récessif, autosomique ou lié à l'X"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I-1 et I-2, sains, ont un fils atteint : l'allèle est récessif (dominant exclu). Le père I-1 est sain : le Y est exclu.",
+   "Récessif lié à l'X : I-2 et II-3 conductrices, tout s'explique.",
+   "Autosomique récessif : possible aussi si I-1, I-2, II-3 et II-4 sont hétérozygotes ; l'arbre seul ne permet pas de l'exclure."
+  ],
+  "pourquoi": {
+   "0": "C'est le mode le plus probable (seuls des garçons atteints), mais l'arbre n'exclut pas un mode autosomique récessif si II-4 est porteur.",
+   "1": "Des parents sains (I-1 et I-2) ont un fils atteint : un allèle dominant est exclu.",
+   "2": "II-1 est atteint alors que son père I-1 est sain : un gène du Y passe toujours de père en fils."
+  },
+  "methode_flash": "Un arbre peut rendre un mode très probable sans exclure les autres : vérifie chaque mode un par un.",
+  "temps_cible": 110,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-add48f1ed4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0040",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "conductrice",
+   "probabilité"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "La myopathie de Duchenne est récessive et liée à l'X. Une femme saine a un frère atteint ; leurs parents sont sains. Elle attend un enfant d'un homme sain et ne connaît pas encore son sexe. Quel est le risque que cet enfant soit atteint ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "1/4",
+   "1/8",
+   "1/16"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le frère atteint a reçu son X muté de leur mère : celle-ci est conductrice.",
+   "La femme a reçu un des deux X de sa mère : conductrice avec 1/2.",
+   "Si elle l'est : enfant atteint seulement si c'est un garçon (1/2) qui reçoit le X muté (1/2).",
+   "P = 1/2 × 1/2 × 1/2 = 1/8."
+  ],
+  "pourquoi": {
+   "0": "1/2 est le risque d'un fils de conductrice certaine ; ni la conductrice ni le sexe ne sont certains ici.",
+   "1": "1/4 est le risque pour un garçon ; le sexe étant inconnu, il faut encore multiplier par 1/2.",
+   "3": "Tu as multiplié par un 1/2 de trop : la mère de cette femme est conductrice à coup sûr."
+  },
+  "methode_flash": "Récessif lié à l'X : risque d'un enfant de sexe inconnu = P(mère conductrice) × 1/4.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-add48f1ed4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0041",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "conductrice",
+   "transmission père-enfants"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un homme atteint d'une maladie récessive liée à l'X a des enfants avec une femme non conductrice. Que peux-tu prévoir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Fils tous sains, filles toutes conductrices.",
+   "La moitié des fils atteints, filles saines.",
+   "Fils tous atteints, filles non conductrices.",
+   "Filles toutes atteintes, fils tous sains."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le père donne son X muté à toutes ses filles et son Y à tous ses fils.",
+   "La mère, non conductrice, donne toujours un X normal.",
+   "Filles : X<sup>A</sup>X<sup>a</sup>, conductrices saines ; fils : X<sup>A</sup>Y, sains."
+  ],
+  "pourquoi": {
+   "1": "Les fils reçoivent le Y de leur père, jamais son X : ils ne peuvent pas hériter de l'allèle paternel.",
+   "2": "Les fils reçoivent le Y de leur père et un X normal de leur mère : ils sont sains ; et chaque fille reçoit le X muté du père.",
+   "3": "Les filles reçoivent aussi un X normal de leur mère : l'allèle récessif est masqué, elles sont seulement conductrices."
+  },
+  "methode_flash": "Jamais de transmission père → fils pour un gène de l'X.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-add48f1ed4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0042",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "raisonnement inverse sur les génotypes",
+   "probabilité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un couple a déjà deux enfants : Zoé, de groupe O, et Malo, de groupe AB. Le père est de groupe B. Quelle est la probabilité que leur troisième enfant soit de groupe A ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "0",
+   "1/8",
+   "1/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Zoé (O/O) a reçu O de chaque parent : le père est B/O et la mère porte O.",
+   "Malo (AB) a reçu B de son père, donc A de sa mère : la mère est A/O.",
+   "Groupe A = A de la mère (1/2) et O du père (1/2) : P = 1/4."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté que la mère ; le père doit aussi donner O, ce qui n'arrive qu'une fois sur deux.",
+   "1": "Un père B/O peut donner O : avec l'allèle A de la mère, l'enfant est A/O, donc de groupe A.",
+   "2": "Tu as multiplié par 1/2 pour le sexe ; la question ne porte pas sur le sexe de l'enfant."
+  },
+  "methode_flash": "Chaque enfant révèle un allèle d'un parent : reconstitue les deux génotypes, puis calcule.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c475c9b7f3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0043",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins ABO",
+   "raisonnement inverse sur les génotypes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un enfant de groupe AB a une mère de groupe A. Quel(s) groupe(s) sanguin(s) son père biologique peut-il avoir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "B ou AB",
+   "B seulement",
+   "AB seulement",
+   "B, AB ou O"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La mère A (A/A ou A/O) a donné A.",
+   "L'allèle B vient donc du père : il porte B.",
+   "Père B (B/B ou B/O) ou AB."
+  ],
+  "pourquoi": {
+   "1": "Un père AB donne l'allèle B une fois sur deux : il est possible aussi.",
+   "2": "Un père B (B/B ou B/O) peut tout à fait donner B.",
+   "3": "La mère A n'a pas d'allèle B : c'est le père qui l'a donné. Un homme O n'en a pas."
+  },
+  "methode_flash": "Trouve l'allèle que la mère ne pouvait pas donner : le père le porte forcément.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c475c9b7f3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0044",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "facteur Rhésus",
+   "génotype déduit d'un enfant"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Deux parents Rh+ ont un enfant Rh−. Quels sont les génotypes des parents (D dominant, Rh+ ; d récessif, Rh−) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'un homozygote D/D, l'autre hétérozygote D/d",
+   "les deux homozygotes D/D",
+   "l'un homozygote récessif d/d, l'autre D/d",
+   "les deux hétérozygotes D/d"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'enfant Rh− est d/d : il a reçu d de chaque parent.",
+   "Chaque parent, Rh+, porte aussi un D.",
+   "Les deux parents sont D/d."
+  ],
+  "pourquoi": {
+   "0": "Un parent D/D ne donne que D : l'enfant aurait au moins un D, il serait Rh+.",
+   "1": "Deux D/D ne peuvent avoir que des enfants D/D, Rh+.",
+   "2": "Un parent d/d serait Rh− ; or les deux parents sont Rh+."
+  },
+  "methode_flash": "Enfant récessif né de deux parents dominants : les deux parents sont hétérozygotes.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c475c9b7f3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0045",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "épistasie",
+   "dihybridisme",
+   "génotype déduit de la descendance"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Chez la souris, un gène fixe la couleur du pigment : b⁺ (noir) domine b (brun). Un autre gène, sur un autre chromosome, permet la synthèse du pigment : c⁺ domine c, et toute souris c/c est albinos. Une femelle albinos croisée avec un mâle brun de lignée pure (b/b c⁺/c⁺) donne une nombreuse portée uniquement composée de souriceaux noirs. Quel est le génotype de la femelle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "b⁺/b⁺ c/c",
+   "b/b c/c",
+   "b⁺/b c/c",
+   "b⁺/b⁺ c⁺/c"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Albinos : la femelle est c/c ; le mâle c⁺/c⁺ rend tous les petits c⁺/c, donc pigmentés.",
+   "Le mâle donne b : un petit noir a reçu b⁺ de sa mère.",
+   "Tous noirs, sur une nombreuse portée : la mère ne donne jamais b, elle est b⁺/b⁺ c/c."
+  ],
+  "pourquoi": {
+   "1": "Une femelle b/b ne donnerait que b : avec le b du mâle, tous les petits seraient bruns.",
+   "2": "Une femelle b⁺/b donnerait b une fois sur deux : environ la moitié des petits seraient bruns.",
+   "3": "Avec un allèle c⁺, la femelle fabriquerait du pigment : elle ne serait pas albinos."
+  },
+  "methode_flash": "Épistasie : l'albinos cache son gène de couleur ; c'est sa descendance qui le révèle.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d396c56a17"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0046",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "épistasie",
+   "dihybridisme",
+   "proportions"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Chez la souris, b⁺ (noir) domine b (brun) ; un second gène, indépendant, est nécessaire à la pigmentation : c⁺ domine c, et les souris c/c sont albinos. On croise deux souris noires de génotype b⁺/b c⁺/c. Quelle proportion de souriceaux albinos attends-tu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/16",
+   "3/16",
+   "9/16",
+   "1/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Albinos = c/c, quel que soit le gène de couleur.",
+   "c⁺/c × c⁺/c : c/c avec 1/4.",
+   "Proportions : 9/16 noirs, 3/16 bruns, 4/16 = 1/4 albinos (rapport 9 : 3 : 4)."
+  ],
+  "pourquoi": {
+   "0": "1/16 = b/b c/c seulement ; or toutes les souris c/c sont albinos, quel que soit le gène de couleur.",
+   "1": "3/16 est la proportion de souriceaux bruns (b/b avec au moins un c⁺).",
+   "2": "9/16 est la proportion de souriceaux noirs."
+  },
+  "methode_flash": "Épistasie récessive : 9 : 3 : 4 au lieu de 9 : 3 : 3 : 1.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Croisement dihybride : l'échiquier 4 × 4",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-dihybride/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d396c56a17"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0047",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "épistasie",
+   "interactions entre gènes"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez certains animaux, un gène dont les allèles récessifs, à l'état homozygote, empêchent toute pigmentation masque l'effet d'un autre gène, situé ailleurs, qui fixe la couleur du pigment. Comment appelle-t-on cette interaction ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "épistasie",
+   "codominance",
+   "dominance incomplète",
+   "liaison génétique"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Il s'agit de deux gènes différents (non allèles).",
+   "L'un empêche l'expression de l'autre : c'est l'épistasie.",
+   "Dominance, codominance et dominance incomplète décrivent les allèles d'un seul gène."
+  ],
+  "pourquoi": {
+   "1": "La codominance concerne deux allèles d'un même gène, exprimés ensemble.",
+   "2": "Elle concerne aussi deux allèles d'un même gène (phénotype intermédiaire).",
+   "3": "La liaison décrit deux gènes proches sur un même chromosome ; elle ne masque aucun phénotype."
+  },
+  "methode_flash": "Épistasie : un gène en masque un autre ; dominance : un allèle en masque un autre.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d396c56a17"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0048",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gamètes",
+   "gènes indépendants",
+   "brassage interchromosomique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour six gènes situés chacun sur une paire de chromosomes différente, un individu diploïde peut former 16 types de gamètes différents. Combien de ces six gènes sont à l'état homozygote chez lui ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "8",
+   "0",
+   "2"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaque gène hétérozygote double le nombre de types de gamètes ; un gène homozygote ne le change pas.",
+   "16 = 2<sup>4</sup> : quatre gènes sont hétérozygotes.",
+   "Homozygotes : 6 − 4 = 2."
+  ],
+  "pourquoi": {
+   "0": "4 est le nombre de gènes hétérozygotes ; la question porte sur les homozygotes.",
+   "1": "Tu as divisé 16 par 2 ; le nombre de types est une puissance de 2 : cherche l'exposant.",
+   "2": "Six gènes hétérozygotes donneraient 2<sup>6</sup> = 64 types, pas 16."
+  },
+  "methode_flash": "Types de gamètes = 2<sup>n</sup>, avec n = nombre de gènes hétérozygotes indépendants.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La règle du produit : calculer sans échiquier",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-produit/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-76d7c4026e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0049",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "dihybridisme",
+   "génotypes",
+   "échiquier de croisement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On croise deux individus A/a B/b, les deux gènes étant indépendants. Combien de génotypes différents peut-on trouver chez les descendants ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "6",
+   "9",
+   "16"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Gène A : A/a × A/a donne 3 génotypes (A/A, A/a, a/a).",
+   "Gène B : de même, 3 génotypes.",
+   "Gènes indépendants : 3 × 3 = 9 génotypes."
+  ],
+  "pourquoi": {
+   "0": "4 est le nombre de phénotypes (avec dominance complète), pas de génotypes.",
+   "1": "Tu as additionné 3 + 3 ; pour des gènes indépendants, on multiplie 3 × 3.",
+   "3": "16 est le nombre de cases de l'échiquier ; plusieurs cases portent le même génotype."
+  },
+  "methode_flash": "Monohybride hétérozygote : 3 génotypes ; avec n gènes : 3<sup>n</sup>.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Croisement dihybride : l'échiquier 4 × 4",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-dihybride/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-76d7c4026e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0050",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gamètes",
+   "gènes indépendants",
+   "probabilité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un individu a le génotype M/m N/N P/p, les trois gènes étant indépendants. Quelle proportion de ses gamètes porte la combinaison m N p ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "1/2",
+   "1/4",
+   "1/6"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Gène M : m avec 1/2 ; gène N : N avec 1 ; gène P : p avec 1/2.",
+   "Gènes indépendants : on multiplie.",
+   "P = 1/2 × 1 × 1/2 = 1/4."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté 1/2 pour le gène N ; N/N ne donne que N (probabilité 1).",
+   "1": "Tu n'as tenu compte que d'un seul gène hétérozygote.",
+   "3": "Il n'y a pas 6 types de gamètes : 2 × 1 × 2 = 4 types, équiprobables."
+  },
+  "methode_flash": "Proportion d'un gamète = produit des probabilités, gène par gène.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La règle du produit : calculer sans échiquier",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-produit/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-76d7c4026e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0051",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "allèles",
+   "diploïdie",
+   "polyallélisme",
+   "transmission parents-enfants"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un gène autosomique présente 35 allèles différents dans la population humaine. Combien d'allèles différents de ce gène peut-on trouver, au maximum, chez l'ensemble des enfants d'un même couple ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "4",
+   "35",
+   "70"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Chaque parent est diploïde : il porte au plus deux allèles différents de ce gène.",
+   "Un enfant reçoit un allèle de son père et un de sa mère : il n'a que des allèles de ses parents.",
+   "Au maximum 2 + 2 = 4 allèles différents chez l'ensemble des enfants."
+  ],
+  "pourquoi": {
+   "0": "C'est le maximum pour une seule personne ; les enfants réunis peuvent porter les quatre allèles des deux parents.",
+   "2": "35 allèles existent dans la population, mais les enfants ne reçoivent que ceux de leurs deux parents.",
+   "3": "Tu as doublé le nombre d'allèles de la population ; les enfants ne disposent que des allèles des deux parents."
+  },
+  "methode_flash": "Sans mutation nouvelle, les enfants d'un couple ne portent que les (au plus 4) allèles des parents.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d81eed7617"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0052",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "allèles",
+   "hérédité liée à l'X",
+   "hémizygotie"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un gène porté par le chromosome X, sans équivalent sur le Y, possède 12 allèles connus. Combien d'allèles différents de ce gène une cellule du foie d'un homme peut-elle porter au maximum ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "2",
+   "12",
+   "24"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une cellule d'homme contient un seul chromosome X (et un Y).",
+   "Le gène, absent du Y, n'existe qu'en un exemplaire : l'homme est hémizygote.",
+   "Au maximum un seul allèle."
+  ],
+  "pourquoi": {
+   "1": "Ce serait vrai chez une femme (deux X) ; l'homme n'a qu'un X, donc un seul exemplaire du gène.",
+   "2": "12 allèles existent dans la population, mais une cellule n'en porte qu'un nombre limité par son nombre de chromosomes X.",
+   "3": "Tu as doublé le nombre d'allèles de la population ; c'est le nombre de X de la cellule qui compte."
+  },
+  "methode_flash": "Gène de l'X chez l'homme : un seul exemplaire (hémizygote).",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d81eed7617"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0053",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "polyallélisme",
+   "génotypes",
+   "population"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un gène autosomique possède 4 allèles différents dans une population. Combien de génotypes différents peut-on y rencontrer ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4",
+   "8",
+   "16",
+   "10"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Homozygotes : 4 (A1/A1, A2/A2, A3/A3, A4/A4).",
+   "Hétérozygotes : paires de deux allèles différents, 4 × 3 / 2 = 6.",
+   "Total : 4 + 6 = 10 génotypes."
+  ],
+  "pourquoi": {
+   "0": "4 est le nombre d'allèles ; un génotype associe deux allèles.",
+   "1": "Tu as compté 2 × 4 ; il faut compter toutes les paires d'allèles possibles.",
+   "2": "4 × 4 compte deux fois chaque hétérozygote (A1/A2 et A2/A1 sont le même génotype)."
+  },
+  "methode_flash": "n allèles : n(n + 1)/2 génotypes (n homozygotes + n(n − 1)/2 hétérozygotes).",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d81eed7617"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0054",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "conductrice obligatoire",
+   "test génétique",
+   "arbre généalogique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La myopathie de Becker, forme modérée compatible avec une vie d'adulte, est récessive et liée à l'X (vert = atteint). Un test ADN compte les copies de l'allèle normal et de l'allèle muté du gène. Chez laquelle de ces personnes est-on sûr, avant le test, qu'il trouvera une copie normale et une copie mutée ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 285.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='300' height='285.0' fill='#ffffff'/><line x1='133.0' y1='30' x2='187.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='160.0' y1='30' x2='160.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='70' y1='78.0' x2='160' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='70' y1='78.0' x2='70' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='160' y1='78.0' x2='160' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='173.0' y1='122' x2='232.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='202.5' y1='122' x2='202.5' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='170' y1='170.0' x2='235' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='170' y1='170.0' x2='170' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='235' y1='170.0' x2='235' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='107.0' y='17.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='120' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Paul</text><circle cx='200' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='200' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Anne</text><rect x='57.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='70' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Hugo</text><circle cx='160' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='160' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Inès</text><rect x='232.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='245' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Marc</text><rect x='157.0' y='201.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='170' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Noé</text><circle cx='235' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='235' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>Léna</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text></svg>",
+   "alt": "Arbre sur trois générations : Paul (atteint) et Anne (saine) ont Hugo (sain) et Inès (saine). Inès et Marc (sain) ont Noé (atteint) et Léna (saine)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Anne",
+   "Léna",
+   "Inès",
+   "Hugo"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Inès, saine, a forcément reçu le X muté de son père Paul : elle a une copie normale et une copie mutée (son fils Noé atteint le confirme).",
+   "Léna a reçu un X normal de Marc et l'un des deux X d'Inès : conductrice avec 1/2 seulement.",
+   "Anne n'a pas forcément d'allèle muté, et Hugo, un homme, n'a qu'une copie du gène. Réponse : Inès."
+  ],
+  "pourquoi": {
+   "0": "Rien n'oblige Anne à porter l'allèle muté : sa fille Inès l'a reçu de Paul, et son fils Hugo est sain.",
+   "1": "Léna peut avoir reçu le X normal d'Inès : elle n'est conductrice qu'avec la probabilité 1/2.",
+   "3": "Un homme n'a qu'un X : il ne peut pas avoir deux copies du gène ; Hugo, sain, n'a qu'une copie normale."
+  },
+  "methode_flash": "Gène de l'X : 1 copie chez l'homme, 2 chez la femme ; la fille d'un homme atteint est conductrice obligatoire.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-535a16a1e1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0055",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "conductrice",
+   "probabilité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un test ADN montre qu'une femme possède une copie normale et une copie mutée d'un gène récessif porté par le chromosome X. Son conjoint est sain. Quelle proportion de leurs enfants, garçons et filles confondus, devrait être atteinte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "1/2",
+   "3/4",
+   "1/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Fils : X maternel muté avec 1/2, donc atteint avec 1/2.",
+   "Filles : toujours un X normal du père, jamais atteintes.",
+   "Sur l'ensemble : 1/2 × 1/2 + 1/2 × 0 = 1/4."
+  ],
+  "pourquoi": {
+   "0": "Les fils ne reçoivent qu'un X, celui de leur mère : la moitié d'entre eux sont atteints.",
+   "1": "1/2 est la proportion parmi les fils seulement ; les filles, qui reçoivent le X normal du père, ne sont jamais atteintes ici.",
+   "2": "Tu as pensé au rapport 3 : 1 d'un croisement autosomique ; ici, 3/4 des enfants sont sains."
+  },
+  "methode_flash": "Conductrice × homme sain : 1/2 des fils atteints, 1/2 des filles conductrices.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-535a16a1e1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0056",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "hérédité liée à l'X",
+   "hémizygotie",
+   "conductrice"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez lequel de ces individus un test ADN peut-il trouver à la fois une copie normale et une copie mutée d'un gène porté uniquement par le chromosome X ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un homme sain",
+   "une femme conductrice",
+   "un homme atteint",
+   "un homme dont la mère est conductrice"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les hommes (XY) sont hémizygotes : une copie des gènes de l'X.",
+   "Seules les femmes (XX) peuvent avoir deux copies différentes.",
+   "Réponse : une femme conductrice."
+  ],
+  "pourquoi": {
+   "0": "Un homme n'a qu'un X : une seule copie du gène.",
+   "2": "Un homme atteint n'a qu'une copie, mutée.",
+   "3": "Il a reçu un seul des deux X de sa mère : copie normale ou mutée, jamais les deux."
+  },
+  "methode_flash": "Deux copies différentes d'un gène de l'X : seulement chez une femme.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-535a16a1e1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0057",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique dominant",
+   "révélation tardive",
+   "probabilité conditionnelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "La polykystose rénale de l'adulte est autosomique dominante ; les signes n'apparaissent en général qu'après 30 ans. Camille, 22 ans, n'a aucun signe ; sa mère est atteinte (hétérozygote) et son père est sain. Elle a deux enfants avec un homme sans antécédent familial. Quelle est la probabilité que ses deux enfants portent tous les deux l'allèle de la maladie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/16",
+   "1/4",
+   "1/8",
+   "1/2"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Camille, trop jeune pour avoir des signes, est porteuse avec 1/2 (mère Aa, père aa).",
+   "Si elle est porteuse, chaque enfant reçoit l'allèle avec 1/2 : les deux le reçoivent avec 1/4.",
+   "Si elle ne l'est pas, aucun enfant ne peut l'avoir : P = 1/2 × 1/4 = 1/8."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié 1/4 × 1/4 comme si les deux risques étaient indépendants ; ils dépendent tous deux du même fait : Camille est-elle porteuse ?",
+   "1": "1/4 est le risque pour un seul enfant.",
+   "3": "1/2 est seulement la probabilité que Camille soit porteuse."
+  },
+  "methode_flash": "Quand plusieurs enfants dépendent d'un même parent incertain, conditionne d'abord sur ce parent.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-941a033039"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0058",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique dominant",
+   "révélation tardive",
+   "probabilité conditionnelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Théo, 20 ans, n'a aucun symptôme ; son père est atteint d'une maladie autosomique dominante qui ne se déclare qu'après 40 ans (père hétérozygote, mère saine). Avec une femme non porteuse, il a deux enfants. Un test montre que le premier enfant porte l'allèle. Quelle est la probabilité que le second le porte aussi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "1/8",
+   "1/2",
+   "1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le premier enfant porte l'allèle ; sa mère n'est pas porteuse : il le tient de Théo.",
+   "Théo est donc porteur (hétérozygote) à coup sûr.",
+   "Le second enfant reçoit l'allèle de Théo avec 1/2."
+  ],
+  "pourquoi": {
+   "0": "1/4 était le risque avant le test ; le test prouve que Théo est porteur.",
+   "1": "1/8 est la probabilité, avant tout test, que les deux enfants soient porteurs.",
+   "3": "Théo est hétérozygote : il ne transmet l'allèle qu'à un enfant sur deux en moyenne."
+  },
+  "methode_flash": "Un résultat chez un enfant peut lever le doute sur un parent : recalcule à partir de ce que tu sais.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-941a033039"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0059",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique dominant",
+   "allèle létal",
+   "probabilité conditionnelle"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "L'achondroplasie est autosomique dominante ; à l'état homozygote, l'allèle est létal avant la naissance. Deux parents achondroplases (hétérozygotes) ont un enfant né vivant. Quelle est la probabilité qu'il soit achondroplase ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "2/3",
+   "3/4",
+   "1/4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Aa × Aa : 1/4 AA (non viables), 1/2 Aa (atteints), 1/4 aa (sains).",
+   "Enfants nés vivants : 1/2 + 1/4 = 3/4 des conceptions.",
+   "P(atteint | vivant) = (1/2) / (3/4) = 2/3."
+  ],
+  "pourquoi": {
+   "0": "1/2 est la part des hétérozygotes parmi toutes les conceptions ; il faut se limiter aux enfants nés vivants.",
+   "2": "3/4 compterait aussi les homozygotes, qui ne survivent pas.",
+   "3": "1/4 est la part des conceptions homozygotes (non viables), pas celle des enfants atteints."
+  },
+  "methode_flash": "Allèle létal homozygote : rapport 2 : 1 chez les nés vivants au lieu de 3 : 1.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-941a033039"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0060",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes indépendants",
+   "règle du produit",
+   "phénotype"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On croise deux individus P/p Q/q R/r et P/p q/q R/r ; les trois gènes sont indépendants et les majuscules désignent les allèles dominants. Quelle proportion des descendants présente le phénotype dominant pour les trois caractères ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "27/64",
+   "9/16",
+   "3/16",
+   "9/32"
+  ],
+  "bonne": 3,
+  "correction": [
+   "[P] : P/p × P/p → 3/4 ; [Q] : Q/q × q/q → 1/2 ; [R] : R/r × R/r → 3/4.",
+   "Gènes indépendants : on multiplie.",
+   "P = 3/4 × 1/2 × 3/4 = 9/32."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté 3/4 pour [Q] ; Q/q × q/q est un croisement test, qui donne [Q] avec 1/2.",
+   "1": "Tu as oublié le facteur 1/2 du gène Q.",
+   "2": "Tu as pris 1/2 pour [R] ; R/r × R/r donne [R] avec 3/4."
+  },
+  "methode_flash": "Gènes indépendants : un mini-croisement par gène, puis multiplie.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La règle du produit : calculer sans échiquier",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-produit/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3cfd0255a6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0061",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes indépendants",
+   "règle du produit",
+   "génotype"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On croise deux individus A/a B/b C/c (gènes indépendants). Quelle proportion des descendants sera homozygote récessive pour les trois gènes (a/a b/b c/c) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "1/64",
+   "1/16",
+   "1/27"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour chaque gène : hétérozygote × hétérozygote → homozygote récessif avec 1/4.",
+   "Trois gènes indépendants : on multiplie.",
+   "P = 1/4 × 1/4 × 1/4 = 1/64."
+  ],
+  "pourquoi": {
+   "0": "1/8 = (1/2)<sup>3</sup> est la proportion de gamètes a b c chez un seul parent ; il faut aussi celle de l'autre parent.",
+   "2": "Tu as raisonné sur deux gènes seulement.",
+   "3": "Tu as compté 3 génotypes équiprobables par gène ; or a/a n'a qu'une probabilité 1/4."
+  },
+  "methode_flash": "Homozygote récessif pour n gènes (parents hétérozygotes) : (1/4)<sup>n</sup>.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La règle du produit : calculer sans échiquier",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-produit/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3cfd0255a6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0062",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes indépendants",
+   "règle du produit",
+   "génotype"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On croise A/a B/b C/c avec A/a b/b c/c (gènes indépendants). Quelle est la fréquence du génotype A/a b/b C/c chez les descendants ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/16",
+   "3/16",
+   "1/4",
+   "1/8"
+  ],
+  "bonne": 3,
+  "correction": [
+   "A/a × A/a → A/a avec 1/2 ; B/b × b/b → b/b avec 1/2.",
+   "C/c × c/c → C/c avec 1/2.",
+   "P = 1/2 × 1/2 × 1/2 = 1/8."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris 1/4 pour A/a ; A/a × A/a donne 1/2 d'hétérozygotes.",
+   "1": "Tu as utilisé la proportion du phénotype [A] (3/4) au lieu de celle du génotype A/a (1/2).",
+   "2": "Tu as oublié un des trois facteurs 1/2."
+  },
+  "methode_flash": "Génotype ≠ phénotype : A/a vaut 1/2, [A] vaut 3/4 dans A/a × A/a.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La règle du produit : calculer sans échiquier",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-produit/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3cfd0255a6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0063",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "autosomique dominant",
+   "dominant lié à l'X",
+   "modes de transmission"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "En l'absence de mutation nouvelle, on compare une transmission autosomique dominante et une transmission dominante liée à l'X.<br>I. Toute personne atteinte a au moins un parent atteint.<br>II. Un homme atteint transmet la maladie à toutes ses filles.<br>III. Une femme atteinte hétérozygote transmet l'allèle à la moitié de ses enfants, en moyenne.<br>Laquelle ou lesquelles valent pour les deux modes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et III",
+   "I et II",
+   "II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : allèle dominant, une copie suffit ; elle vient d'un parent qui la porte et qui est donc atteint. Vrai dans les deux modes.",
+   "II : vrai si le gène est sur l'X (le père donne son X à toutes ses filles) ; en autosomique, un père hétérozygote ne transmet qu'à la moitié de ses filles.",
+   "III : une femme hétérozygote donne l'allèle muté une fois sur deux, que le gène soit autosomique ou sur l'X. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "Tu as écarté III ; or une femme hétérozygote transmet l'allèle à la moitié de ses enfants dans les deux modes.",
+   "2": "II n'est vrai que pour l'X : en autosomique dominant, un père hétérozygote ne transmet qu'à la moitié de ses filles.",
+   "3": "II ne vaut que pour l'X, et tu as écarté I, qui est vrai dans les deux modes dominants."
+  },
+  "methode_flash": "Dominant (autosomique ou X) : tout atteint a un parent atteint ; seul l'X fait passer le père à toutes ses filles.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b3636f4d31"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0064",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "exclusion d'un mode de transmission"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle observation, dans un arbre généalogique, exclut à elle seule une transmission récessive liée à l'X ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un fils atteint né d'un père sain",
+   "une fille saine née d'un père atteint",
+   "un fils atteint né de deux parents sains",
+   "une fille atteinte née d'un père sain"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une fille atteinte est X<sup>a</sup>X<sup>a</sup> : un X<sup>a</sup> vient de son père.",
+   "Le père, qui n'a qu'un X, serait alors atteint.",
+   "Une fille atteinte de père sain exclut donc le récessif lié à l'X."
+  ],
+  "pourquoi": {
+   "0": "Compatible : le fils a reçu son X muté de sa mère conductrice.",
+   "1": "Compatible : elle a reçu le X muté de son père et un X normal de sa mère ; elle est conductrice.",
+   "2": "Compatible : c'est même la situation typique d'une mère conductrice."
+  },
+  "methode_flash": "Récessif lié à l'X exclu par : fille atteinte de père sain, ou fils sain de mère atteinte.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b3636f4d31"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0065",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "dominant lié à l'X",
+   "exclusion d'un mode de transmission"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle observation, dans un arbre généalogique, exclut à elle seule une transmission dominante liée à l'X ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un père atteint qui a un fils sain",
+   "une mère atteinte qui a un fils sain",
+   "un père atteint qui a une fille saine",
+   "une mère atteinte qui a une fille atteinte"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un père transmet son unique X à toutes ses filles.",
+   "Si l'allèle dominant était sur l'X, toutes les filles d'un père atteint seraient atteintes.",
+   "Une fille saine d'un père atteint exclut donc ce mode."
+  ],
+  "pourquoi": {
+   "0": "Compatible : le fils reçoit le Y de son père, pas son X.",
+   "1": "Compatible : une mère hétérozygote donne son X normal à la moitié de ses fils.",
+   "3": "Compatible : la mère a transmis son X muté."
+  },
+  "methode_flash": "Dominant lié à l'X : père atteint → toutes ses filles atteintes, aucun fils.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b3636f4d31"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0066",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "chromosome Y",
+   "chromosomes sexuels",
+   "transmission paternelle"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un caractère se retrouve, génération après génération, chez tous les fils d'un homme qui le présente et chez aucune de ses filles. Quelle localisation du gène explique ce mode de transmission ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le chromosome X",
+   "un autosome",
+   "le chromosome Y",
+   "l'ADN mitochondrial"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un père donne son Y à tous ses fils et à aucune fille.",
+   "Un caractère qui suit exactement ce chemin est porté par le Y.",
+   "Réponse : chromosome Y (transmission « holandrique »)."
+  ],
+  "pourquoi": {
+   "0": "Un père donne son X à ses filles, jamais à ses fils.",
+   "1": "Un gène autosomique passerait aussi bien aux fils qu'aux filles.",
+   "3": "Les mitochondries de l'enfant viennent de l'ovule : un père ne transmet pas son ADN mitochondrial."
+  },
+  "methode_flash": "De père en fils uniquement, à tous les fils : chromosome Y.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-36c0a85f3d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0067",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "ADN mitochondrial",
+   "transmission maternelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une maladie est transmise par une mère atteinte à tous ses enfants, filles et garçons, mais jamais par un père atteint. Où se trouve probablement le gène en cause ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "sur le chromosome Y",
+   "sur le chromosome X, allèle récessif",
+   "sur un autosome, allèle dominant",
+   "dans l'ADN mitochondrial"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les mitochondries de l'embryon viennent du cytoplasme de l'ovule.",
+   "Une mère transmet donc son ADN mitochondrial à tous ses enfants ; un père, à aucun.",
+   "Réponse : ADN mitochondrial."
+  ],
+  "pourquoi": {
+   "0": "Un gène du Y passerait du père à ses fils, jamais de la mère.",
+   "1": "Une mère atteinte transmettrait à tous ses fils, mais ses filles ne seraient atteintes que si le père l'était aussi.",
+   "2": "Un père atteint transmettrait lui aussi la maladie à environ la moitié de ses enfants."
+  },
+  "methode_flash": "Transmission par la mère à tous ses enfants, jamais par le père : ADN mitochondrial.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-36c0a85f3d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0068",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "conductrice obligatoire",
+   "transmission grand-père – petit-fils"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un homme atteint d'une maladie récessive liée à l'X et une femme non conductrice ont une fille saine. Cette fille a des enfants avec un homme sain. Quelle proportion de ses fils sera atteinte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "0",
+   "1/4",
+   "1"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le père atteint donne son X muté à sa fille : elle est X<sup>A</sup>X<sup>a</sup>.",
+   "Chacun de ses fils reçoit l'un de ses deux X : X<sup>a</sup> avec 1/2.",
+   "La moitié de ses fils sera atteinte."
+  ],
+  "pourquoi": {
+   "1": "La fille est conductrice obligatoire : elle a reçu le X muté de son père.",
+   "2": "1/4 est le risque pour un enfant de sexe inconnu ; on te demande la part des fils.",
+   "3": "La fille est hétérozygote : elle ne transmet le X muté qu'à la moitié de ses fils."
+  },
+  "methode_flash": "Récessif lié à l'X : la maladie « saute » une génération, du grand-père maternel au petit-fils.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-36c0a85f3d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0069",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "dominant lié à l'X",
+   "hétérozygote",
+   "transmission sur deux générations"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le rachitisme hypophosphatémique se transmet sur le mode dominant lié à l'X. Léon est atteint ; sa femme est saine. Leur fils et leur fille ont chacun un enfant avec un conjoint sain. Quelles sont les probabilités que l'enfant du fils, puis l'enfant de la fille, soient atteints ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2 et 1/2",
+   "0 et 1",
+   "0 et 1/2",
+   "1/2 et 0"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Léon donne son Y à son fils : le fils, X<sup>m</sup>Y, est sain et ne peut pas transmettre la maladie (0).",
+   "Léon donne son X muté à sa fille : elle est X<sup>M</sup>X<sup>m</sup>, atteinte.",
+   "Elle transmet X<sup>M</sup> une fois sur deux, quel que soit le sexe de l'enfant : 0 et 1/2."
+  ],
+  "pourquoi": {
+   "0": "Tu as raisonné comme pour un gène autosomique ; le fils de Léon a reçu son Y, pas son X muté.",
+   "1": "C'est la règle pour un père atteint, qui donne son X à toutes ses filles ; la fille, hétérozygote, ne transmet qu'une fois sur deux.",
+   "3": "Tu as inversé : un père donne son X à ses filles et son Y à ses fils."
+  },
+  "methode_flash": "Lié à l'X : père → X à ses filles, Y à ses fils ; mère hétérozygote → un enfant sur deux.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4d9a4c8880"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0070",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "dominant lié à l'X",
+   "récessif lié à l'X",
+   "exclusion d'un mode de transmission"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Voici l'arbre d'une famille touchée par une maladie héréditaire (vert = atteint). Parmi ces modes de transmission, lequel est exclu par l'arbre ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 309.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='340' height='309.0' fill='#ffffff'/><line x1='143.0' y1='30' x2='197.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='170.0' y1='30' x2='170.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='115' y1='78.0' x2='305' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='115' y1='78.0' x2='115' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='185' y1='78.0' x2='185' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='245' y1='78.0' x2='245' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='305' y1='78.0' x2='305' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='58.0' y1='122' x2='102.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='80.0' y1='122' x2='80.0' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='40' y1='170.0' x2='150' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='40' y1='170.0' x2='40' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='95' y1='170.0' x2='95' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='150' y1='170.0' x2='150' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='117.0' y='17.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='130' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='210' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='210' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><rect x='32.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='45' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><circle cx='115' cy='122' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='115' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><rect x='172.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='185' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><circle cx='245' cy='122' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='245' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><rect x='292.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='305' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-5</text><rect x='27.0' y='201.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='40' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><circle cx='95' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='95' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><circle cx='150' cy='214' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='150' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-3</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text><circle cx='221.6' cy='267.0' r='8.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='235.6' y='271.0' font-size='12' fill='#1f2a30'>atteinte</text></svg>",
+   "alt": "Arbre sur trois générations. I-1 (homme atteint) et I-2 (saine) ont II-2 (fille atteinte), II-3 (fils sain), II-4 (fille atteinte) et II-5 (fils sain). II-2 et son conjoint sain II-1 ont III-1 (fils atteint), III-2 (fille saine) et III-3 (fille atteinte)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "autosomique dominant",
+   "dominant lié à l'X",
+   "autosomique récessif",
+   "récessif lié à l'X"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Récessif lié à l'X : une fille atteinte doit avoir un père atteint.",
+   "III-3 est une fille atteinte dont le père, II-1, est sain.",
+   "Ce mode est donc exclu ; les trois autres restent possibles, même si le dominant lié à l'X est le plus probable."
+  ],
+  "pourquoi": {
+   "0": "Compatible : I-1 et II-2, hétérozygotes, auraient transmis l'allèle à une partie de leurs enfants.",
+   "1": "Compatible, et même très évocateur : I-1 a transmis la maladie à toutes ses filles et à aucun de ses fils.",
+   "2": "Peu probable mais compatible si I-2 et II-1 sont porteurs sains."
+  },
+  "methode_flash": "Pour exclure un mode, cherche un seul individu incompatible ; pour l'affirmer, il faut exclure tous les autres.",
+  "temps_cible": 110,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4d9a4c8880"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0071",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "dominant lié à l'X",
+   "transmission père-enfants"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un homme atteint d'une maladie dominante liée à l'X a quatre filles et trois fils avec une femme saine. Combien de ses enfants sont atteints ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "7",
+   "2",
+   "4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le père donne son X muté à chacune de ses filles et son Y à chacun de ses fils.",
+   "L'allèle étant dominant, toutes les filles sont atteintes ; les fils (X normal de la mère) sont sains.",
+   "4 enfants atteints : les 4 filles."
+  ],
+  "pourquoi": {
+   "0": "Les fils reçoivent le Y de leur père, pas son X : ils sont sains.",
+   "1": "Les fils ne reçoivent pas le X de leur père : ils ne peuvent pas hériter de l'allèle.",
+   "2": "Tu as appliqué la règle « une chance sur deux » ; un père donne son unique X à toutes ses filles."
+  },
+  "methode_flash": "Dominant lié à l'X : un père atteint a 100 % de filles atteintes et 0 % de fils atteints.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4d9a4c8880"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0072",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins",
+   "donneur universel",
+   "antigènes et anticorps"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Aux urgences, un blessé doit recevoir des globules rouges avant qu'on ait pu déterminer son groupe sanguin. Quel groupe de globules rouges choisit-on, et pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "AB+, car son plasma ne contient aucun anticorps anti-A ni anti-B.",
+   "O+, car c'est le groupe le plus répandu dans la population.",
+   "AB−, car ses globules rouges ne portent pas l'antigène D.",
+   "O−, car ses globules rouges ne portent ni antigène A, ni B, ni D."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ce sont les anticorps du receveur qui attaquent les antigènes des globules rouges reçus.",
+   "Des hématies sans antigène A, B ni D ne peuvent être reconnues par aucun receveur.",
+   "On choisit donc O−, donneur universel de globules rouges."
+  ],
+  "pourquoi": {
+   "0": "Tu confonds avec le receveur universel : ce qui compte ici, ce sont les antigènes des globules donnés, et AB+ en porte trois.",
+   "1": "La fréquence ne protège pas : un receveur Rh− déjà immunisé peut réagir contre l'antigène D des globules O+.",
+   "2": "Sans antigène D, mais avec A et B : un receveur O, A ou B a des anticorps contre au moins l'un des deux."
+  },
+  "methode_flash": "Donneur universel de globules rouges : O− (aucun antigène) ; receveur universel : AB+.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d93255e25f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0073",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "groupes sanguins",
+   "antigènes et anticorps"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Que trouve-t-on chez une personne de groupe sanguin B ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'antigène A sur les hématies et des anti-B dans le plasma",
+   "l'antigène B sur les hématies et des anti-A dans le plasma",
+   "l'antigène B sur les hématies et des anti-B dans le plasma",
+   "aucun antigène sur les hématies, des anti-A et des anti-B"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le groupe est défini par l'antigène présent sur les hématies : B.",
+   "Le plasma contient les anticorps dirigés contre l'antigène absent : anti-A.",
+   "Réponse : antigène B, anticorps anti-A."
+  ],
+  "pourquoi": {
+   "0": "C'est la description du groupe A.",
+   "2": "Ses anti-B détruiraient ses propres globules rouges.",
+   "3": "C'est la description du groupe O."
+  },
+  "methode_flash": "Plasma : anticorps contre l'antigène qu'on n'a pas.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Groupes sanguins ABO : codominance et exclusion de paternité",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-abo/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d93255e25f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0074",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "facteur Rhésus",
+   "incompatibilité fœto-maternelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une femme a eu un premier enfant Rh+, sans aucune prévention à l'accouchement. Elle attend un deuxième enfant. Dans quelle situation ce deuxième enfant risque-t-il une maladie hémolytique du nouveau-né liée au facteur Rhésus ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Mère Rh+ et fœtus Rh−.",
+   "Mère Rh− et fœtus Rh+.",
+   "Mère Rh− et fœtus Rh−.",
+   "Mère Rh+ et fœtus Rh+."
+  ],
+  "bonne": 1,
+  "correction": [
+   "À l'accouchement du premier enfant Rh+, des hématies fœtales passent dans le sang de la mère ; si elle est Rh−, elle fabrique des anti-D.",
+   "Lors de la grossesse suivante, ces anticorps traversent le placenta.",
+   "Ils détruisent les hématies d'un fœtus Rh+ : mère Rh− et fœtus Rh+."
+  ],
+  "pourquoi": {
+   "0": "Une mère Rh+ porte l'antigène D : elle ne fabrique pas d'anti-D. Et le fœtus ne fabrique pas d'anticorps contre sa mère.",
+   "2": "Les hématies d'un fœtus Rh− ne portent pas l'antigène D : les anti-D de la mère n'ont rien à attaquer.",
+   "3": "Une mère Rh+ ne fabrique pas d'anti-D, même exposée aux hématies Rh+ de ses enfants : il n'y a pas de conflit."
+  },
+  "methode_flash": "Risque Rhésus : mère Rh− immunisée + fœtus Rh+.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d93255e25f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0075",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "monohybridisme",
+   "proportions en F2",
+   "homozygote / hétérozygote"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On croise des pois de lignée pure à fleurs violettes avec des pois de lignée pure à fleurs blanches : toute la F1 a des fleurs violettes. Parmi les plantes F2 à fleurs violettes, quelle proportion est hétérozygote ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/4",
+   "1/2",
+   "3/4",
+   "2/3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "F1 : V/v (violet dominant). F2 : 1/4 V/V, 1/2 V/v, 1/4 v/v.",
+   "Violettes : V/V et V/v, soit 3/4 de la F2.",
+   "Parmi elles, hétérozygotes : (1/2) / (3/4) = 2/3."
+  ],
+  "pourquoi": {
+   "0": "1/4 est la part des homozygotes violets parmi toute la F2.",
+   "1": "1/2 est la part des hétérozygotes parmi toute la F2 ; on te demande parmi les violettes seulement.",
+   "2": "3/4 est la proportion de plantes violettes dans la F2."
+  },
+  "methode_flash": "F2 monohybride : parmi les dominants, 1/3 homozygotes et 2/3 hétérozygotes.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échiquier de croisement et descendants tirés au sort",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-echiquier/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0076",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "croisement test",
+   "génotype"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez le cobaye, le pelage noir (N) domine le pelage blanc (n). Pour savoir si un cobaye noir est N/N ou N/n, on réalise un croisement test. Avec quel animal le croise-t-on ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un cobaye noir homozygote",
+   "un cobaye blanc, homozygote récessif",
+   "un cobaye noir hétérozygote",
+   "un autre cobaye noir de génotype inconnu"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le croisement test se fait avec un homozygote récessif, qui ne donne que n.",
+   "Le phénotype de chaque petit révèle alors l'allèle donné par le cobaye testé.",
+   "Petits tous noirs : N/N probable ; au moins un petit blanc : N/n."
+  ],
+  "pourquoi": {
+   "0": "Tous les petits seraient noirs, que le cobaye testé soit N/N ou N/n : le test ne dirait rien.",
+   "2": "Ce n'est pas un croisement test : avec un N/n, un petit blanc n'apparaîtrait qu'une fois sur quatre même si le cobaye testé est N/n, et le phénotype des petits ne dirait pas quel allèle il a donné.",
+   "3": "Avec deux génotypes inconnus, on ne peut rien conclure."
+  },
+  "methode_flash": "Croisement test = croisement avec l'homozygote récessif.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Test-cross : AA ou Aa ? Combien de descendants faut-il ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-testcross/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0077",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "croisement test",
+   "génotype",
+   "lecture de résultats"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Un cobaye noir (noir N dominant sur blanc n) est croisé avec un cobaye blanc. Ils ont 7 petits noirs et 6 petits blancs. Quel est le génotype du parent noir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "hétérozygote (N/n)",
+   "homozygote dominant (N/N)",
+   "homozygote récessif (n/n)",
+   "On ne peut pas le savoir avec ce croisement."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le parent blanc est n/n : il donne toujours n.",
+   "Les petits blancs (n/n) ont donc reçu n du parent noir aussi.",
+   "Le parent noir est N/n (résultat proche de 1 : 1, comme attendu)."
+  ],
+  "pourquoi": {
+   "1": "Un N/N ne donne que N : tous les petits seraient noirs.",
+   "2": "Un n/n serait blanc.",
+   "3": "Un seul petit blanc suffit : il a reçu n de chacun de ses parents."
+  },
+  "methode_flash": "Croisement test : 1 : 1 → hétérozygote ; 100 % dominants → homozygote (probable).",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Test-cross : AA ou Aa ? Combien de descendants faut-il ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-testcross/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0078",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "dihybridisme",
+   "échiquier de croisement",
+   "gènes indépendants"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Cet échiquier (à compléter) sert à prévoir la descendance du croisement R/r J/j × r/r J/j chez le pois (gènes indépendants). Quelle proportion des graines sera ridée et jaune ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 232' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='360' height='232' fill='#ffffff'/><text x='218' y='22' text-anchor='middle' font-size='13' fill='#1f2a30'>gamètes du parent R/r J/j</text><text x='16' y='110' font-size='13' fill='#1f2a30' transform='rotate(-90 16 110)' text-anchor='middle'>parent r/r J/j</text><rect x='90' y='34' width='64' height='30' fill='#e6f2ec' stroke='#1f2a30' stroke-width='1'/><text x='122.0' y='54' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2a30'>R J</text><rect x='154' y='34' width='64' height='30' fill='#e6f2ec' stroke='#1f2a30' stroke-width='1'/><text x='186.0' y='54' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2a30'>R j</text><rect x='218' y='34' width='64' height='30' fill='#e6f2ec' stroke='#1f2a30' stroke-width='1'/><text x='250.0' y='54' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2a30'>r J</text><rect x='282' y='34' width='64' height='30' fill='#e6f2ec' stroke='#1f2a30' stroke-width='1'/><text x='314.0' y='54' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2a30'>r j</text><rect x='40' y='64' width='50' height='46' fill='#e6f2ec' stroke='#1f2a30' stroke-width='1'/><text x='65' y='92.0' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2a30'>r J</text><rect x='90' y='64' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><rect x='154' y='64' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><rect x='218' y='64' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><rect x='282' y='64' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><rect x='40' y='110' width='50' height='46' fill='#e6f2ec' stroke='#1f2a30' stroke-width='1'/><text x='65' y='138.0' text-anchor='middle' font-size='14' font-weight='bold' fill='#1f2a30'>r j</text><rect x='90' y='110' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><rect x='154' y='110' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><rect x='218' y='110' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><rect x='282' y='110' width='64' height='46' fill='#ffffff' stroke='#1f2a30' stroke-width='1'/><text x='90' y='182' font-size='12' fill='#1f2a30'>R : graine ronde (domine r, ridée)</text><text x='90' y='200' font-size='12' fill='#1f2a30'>J : graine jaune (domine j, verte)</text></svg>",
+   "alt": "Échiquier de croisement vide de 2 lignes et 4 colonnes. Colonnes : gamètes RJ, Rj, rJ, rj du parent R/r J/j. Lignes : gamètes rJ et rj du parent r/r J/j. Légende : R rond domine r ridé ; J jaune domine j vert."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "3/16",
+   "3/8",
+   "1/2"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'échiquier a 4 × 2 = 8 cases équiprobables (1/8 chacune).",
+   "Ridée et jaune : r/r avec au moins un J. Cases : r J × r J, r J × r j, r j × r J, soit 3 cases.",
+   "P = 3/8 (ou, sans échiquier : 1/2 × 3/4 = 3/8)."
+  ],
+  "pourquoi": {
+   "0": "1/8 est la valeur d'une seule case ; plusieurs cases donnent des graines ridées et jaunes.",
+   "1": "3/16 est le résultat du croisement R/r J/j × R/r J/j ; ici l'un des parents est r/r.",
+   "3": "1/2 est la part des graines ridées, toutes couleurs confondues."
+  },
+  "methode_flash": "Gènes indépendants : P = P(gène 1) × P(gène 2), l'échiquier sert à vérifier.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Croisement dihybride : l'échiquier 4 × 4",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c02-dihybride/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0079",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes liés",
+   "croisement test",
+   "centimorgan",
+   "fréquence de recombinaison"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Chez la drosophile, une femelle F1 double hétérozygote (b⁺ vg⁺ / b vg) est croisée avec un mâle b vg / b vg (corps noir, ailes vestigiales). Le graphique donne les phénotypes des 1 000 descendants. Quelle est la distance entre les deux gènes ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='60' y1='200.0' x2='350' y2='200.0' stroke='#d9d9d9' stroke-width='1'/><text x='54' y='204.0' text-anchor='end' font-size='12' fill='#333'>0</text><line x1='60' y1='168.0' x2='350' y2='168.0' stroke='#d9d9d9' stroke-width='1'/><text x='54' y='172.0' text-anchor='end' font-size='12' fill='#333'>100</text><line x1='60' y1='136.0' x2='350' y2='136.0' stroke='#d9d9d9' stroke-width='1'/><text x='54' y='140.0' text-anchor='end' font-size='12' fill='#333'>200</text><line x1='60' y1='104.0' x2='350' y2='104.0' stroke='#d9d9d9' stroke-width='1'/><text x='54' y='108.0' text-anchor='end' font-size='12' fill='#333'>300</text><line x1='60' y1='72.0' x2='350' y2='72.0' stroke='#d9d9d9' stroke-width='1'/><text x='54' y='76.0' text-anchor='end' font-size='12' fill='#333'>400</text><line x1='60' y1='40.0' x2='350' y2='40.0' stroke='#d9d9d9' stroke-width='1'/><text x='54' y='44.0' text-anchor='end' font-size='12' fill='#333'>500</text><rect x='76' y='67.20000000000002' width='44' height='132.79999999999998' fill='#1E8A5A'/><text x='98' y='62.20000000000002' text-anchor='middle' font-size='12' fill='#1f2a30'>415</text><text x='98' y='218' text-anchor='middle' font-size='12' fill='#1f2a30'>[b⁺ vg⁺]</text><rect x='148' y='60.80000000000001' width='44' height='139.2' fill='#1E8A5A'/><text x='170' y='55.80000000000001' text-anchor='middle' font-size='12' fill='#1f2a30'>435</text><text x='170' y='218' text-anchor='middle' font-size='12' fill='#1f2a30'>[b vg]</text><rect x='220' y='176.96' width='44' height='23.04' fill='#B4551F'/><text x='242' y='171.96' text-anchor='middle' font-size='12' fill='#1f2a30'>72</text><text x='242' y='218' text-anchor='middle' font-size='12' fill='#1f2a30'>[b⁺ vg]</text><rect x='292' y='175.04' width='44' height='24.96' fill='#B4551F'/><text x='314' y='170.04' text-anchor='middle' font-size='12' fill='#1f2a30'>78</text><text x='314' y='218' text-anchor='middle' font-size='12' fill='#1f2a30'>[b vg⁺]</text><line x1='60' y1='200' x2='350' y2='200' stroke='#1f2a30' stroke-width='1.5'/><text x='14' y='120.0' font-size='12' fill='#1f2a30' transform='rotate(-90 14 120.0)' text-anchor='middle'>nombre de mouches</text><text x='205' y='242' text-anchor='middle' font-size='12' fill='#1f2a30'>phénotypes des descendants</text></svg>",
+   "alt": "Histogramme des 1 000 descendants : [b⁺ vg⁺] 415, [b vg] 435, [b⁺ vg] 72, [b vg⁺] 78."
+  },
+  "texte_long": null,
+  "propositions": [
+   "7,5 cM",
+   "15 cM",
+   "50 cM",
+   "85 cM"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Classes parentales (les plus nombreuses) : [b⁺ vg⁺] et [b vg] ; recombinées : [b⁺ vg] et [b vg⁺].",
+   "Recombinés : 72 + 78 = 150 sur 1 000, soit 15 %.",
+   "1 % de recombinés = 1 cM : distance = 15 cM."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté qu'une des deux classes recombinées.",
+   "2": "50 cM correspondrait à quatre classes à peu près égales (gènes indépendants).",
+   "3": "85 % est la part des phénotypes parentaux, pas des recombinés."
+  },
+  "methode_flash": "Distance (cM) = % de recombinés dans un croisement test ; les recombinés sont les classes minoritaires.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0080",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "arbre généalogique",
+   "autosomique dominant",
+   "exclusion d'un mode de transmission"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Voici l'arbre d'une famille touchée par une maladie héréditaire monogénique (vert = atteint). Quel est son mode de transmission ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 309.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='340' height='309.0' fill='#ffffff'/><line x1='163.0' y1='30' x2='217.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='190.0' y1='30' x2='190.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='130' y1='78.0' x2='280' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='130' y1='78.0' x2='130' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='210' y1='78.0' x2='210' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='280' y1='78.0' x2='280' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='73.0' y1='122' x2='117.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='95.0' y1='122' x2='95.0' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='170.0' x2='160' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='50' y1='170.0' x2='50' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='105' y1='170.0' x2='105' y2='201.0' stroke='#1f2a30' stroke-width='2'/><line x1='160' y1='170.0' x2='160' y2='201.0' stroke='#1f2a30' stroke-width='2'/><circle cx='150' cy='30' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='150' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><rect x='217.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='230' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><circle cx='60' cy='122' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='60' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><rect x='117.0' y='109.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='130' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><circle cx='210' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='210' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><rect x='267.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='280' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><circle cx='50' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='50' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><rect x='92.0' y='201.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='105' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-2</text><circle cx='160' cy='214' r='13.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='160' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-3</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text><circle cx='221.6' cy='267.0' r='8.0' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='235.6' y='271.0' font-size='12' fill='#1f2a30'>atteinte</text></svg>",
+   "alt": "Arbre sur trois générations. I-1 (femme atteinte) et I-2 (sain) ont II-2 (fils atteint), II-3 (fille saine) et II-4 (fils sain). II-2 et sa conjointe atteinte II-1 ont III-1 (fille saine), III-2 (fils atteint) et III-3 (fille atteinte)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "autosomique récessif",
+   "autosomique dominant",
+   "dominant lié à l'X",
+   "récessif lié à l'X"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Deux parents atteints (II-1, II-2) ont une fille saine : l'allèle est dominant.",
+   "Le père atteint II-2 a une fille saine : le dominant lié à l'X est exclu.",
+   "Reste : autosomique dominant."
+  ],
+  "pourquoi": {
+   "0": "II-1 et II-2, tous deux atteints, ont une fille saine (III-1) : impossible si l'allèle est récessif (a/a × a/a ne donne que a/a).",
+   "2": "II-2, père atteint, a une fille saine (III-1) : il lui aurait donné son X muté.",
+   "3": "Deux parents atteints auraient des enfants tous atteints ; or III-1 est saine."
+  },
+  "methode_flash": "Deux atteints → un enfant sain : dominant. Père atteint → fille saine : pas sur l'X.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Arbre généalogique : quel mode de transmission ?",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-arbre/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0081",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "facteur Rhésus",
+   "probabilité",
+   "génotype déduit d'un ascendant"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une femme Rh− attend un enfant d'un homme Rh+ dont la mère est Rh− (D dominant, Rh+ ; d récessif, Rh−). Quelle est la probabilité que le fœtus soit Rh+ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "1/2",
+   "3/4",
+   "1"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La mère du père est d/d : le père, Rh+, est D/d.",
+   "La femme Rh− est d/d.",
+   "D/d × d/d : D/d (Rh+) avec 1/2."
+  ],
+  "pourquoi": {
+   "0": "Le père porte au moins un D : il peut le transmettre.",
+   "2": "3/4 suppose une mère D/d ; or une femme Rh− est d/d.",
+   "3": "Le père n'est pas D/D : sa mère d/d lui a donné d."
+  },
+  "methode_flash": "Un parent Rh− donne toujours d : le Rhésus de l'enfant dépend de l'autre parent.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0082",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "hémizygotie",
+   "hérédité liée à l'X",
+   "vocabulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pour un gène porté par le chromosome X, sans équivalent sur le Y, comment qualifie-t-on un homme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "homozygote",
+   "hétérozygote",
+   "hémizygote",
+   "haploïde"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un homme (XY) n'a qu'un X.",
+   "Pour les gènes propres à l'X, il possède une seule copie.",
+   "On le dit hémizygote : l'unique allèle s'exprime toujours, même récessif."
+  ],
+  "pourquoi": {
+   "0": "Il faudrait deux copies identiques ; l'homme n'en a qu'une.",
+   "1": "Il faudrait deux copies différentes ; l'homme n'en a qu'une.",
+   "3": "Haploïde qualifie une cellule qui n'a qu'un lot de chromosomes (un gamète), pas un homme diploïde."
+  },
+  "methode_flash": "Hémizygote : une seule copie du gène ; l'allèle s'exprime qu'il soit dominant ou récessif.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0083",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "probabilité",
+   "déterminisme du sexe",
+   "naissances indépendantes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle est la probabilité qu'un couple qui a trois enfants ait trois enfants du même sexe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "1/3",
+   "1/2",
+   "1/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaque naissance : fille ou garçon avec 1/2, indépendamment.",
+   "Trois filles : (1/2)<sup>3</sup> = 1/8 ; trois garçons : 1/8.",
+   "P = 1/8 + 1/8 = 1/4."
+  ],
+  "pourquoi": {
+   "0": "1/8 est la probabilité de trois filles (ou de trois garçons) ; il faut additionner les deux cas.",
+   "1": "Il n'y a pas trois cas équiprobables : il y a 2<sup>3</sup> = 8 suites possibles de sexes.",
+   "2": "Tu as raisonné sur un seul enfant."
+  },
+  "methode_flash": "« Tous pareils » : additionne les cas « tous filles » et « tous garçons ».",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0084",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "monohybridisme",
+   "loi d'uniformité",
+   "lignée pure"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "On croise deux lignées pures qui ne diffèrent que par un caractère, contrôlé par un gène à dominance complète. Que donne la première génération (F1) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3/4 de phénotype dominant et 1/4 de phénotype récessif",
+   "moitié de chacun des deux phénotypes parentaux",
+   "un phénotype intermédiaire entre les deux parents",
+   "des individus tous hétérozygotes, au phénotype dominant"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaque parent de lignée pure est homozygote : il ne donne qu'un type de gamète.",
+   "Tous les F1 reçoivent un allèle de chaque parent : ils sont hétérozygotes.",
+   "Avec une dominance complète, ils ont tous le phénotype dominant (F1 homogène)."
+  ],
+  "pourquoi": {
+   "0": "C'est la F2, obtenue en croisant deux F1 entre elles.",
+   "1": "C'est le résultat d'un croisement test d'un hétérozygote.",
+   "2": "Ce serait une dominance incomplète, exclue ici."
+  },
+  "methode_flash": "Deux lignées pures → F1 homogène hétérozygote ; F1 × F1 → F2 3 : 1.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Échiquier de croisement et descendants tirés au sort",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c01-echiquier/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0085",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "gènes liés",
+   "croisement test",
+   "phase cis/trans",
+   "centimorgan"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Le croisement test d'un double hétérozygote A/a B/b (avec a/a b/b) donne : [A B] 45 %, [a b] 45 %, [A b] 5 %, [a B] 5 %. Que peux-tu conclure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Gènes indépendants.",
+   "Gènes liés, à environ 5 cM l'un de l'autre.",
+   "Gènes liés, à environ 10 cM, les deux allèles dominants étant sur un même chromosome.",
+   "Gènes liés, à environ 10 cM, chaque chromosome portant un allèle dominant et un récessif."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Deux classes majoritaires et deux minoritaires : les gènes sont liés.",
+   "Classes parentales [A B] et [a b] : le parent avait les chromosomes AB et ab (cis).",
+   "Recombinés : 5 + 5 = 10 % : environ 10 cM."
+  ],
+  "pourquoi": {
+   "0": "Des gènes indépendants donneraient quatre classes à 25 % chacune.",
+   "1": "Tu n'as compté qu'une des deux classes recombinées : 5 % + 5 % = 10 %.",
+   "3": "Les classes majoritaires (parentales) sont [A B] et [a b] : A et B étaient sur le même chromosome."
+  },
+  "methode_flash": "Croisement test : les classes majoritaires donnent la phase, les minoritaires donnent la distance.",
+  "temps_cible": 90,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Gènes liés : crossing-over et fréquence de recombinants",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-recombinaison/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0086",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "consanguinité",
+   "autosomique récessif"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pourquoi les unions entre apparentés (cousins germains par exemple) augmentent-elles le risque d'avoir un enfant atteint d'une maladie récessive rare ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les conjoints portent plus souvent le même allèle rare, hérité d'un ancêtre commun.",
+   "La consanguinité provoque de nouvelles mutations dans les gamètes des deux parents.",
+   "Les allèles récessifs deviennent dominants chez les enfants de parents apparentés.",
+   "Les enfants reçoivent plus de chromosomes d'un des deux parents que de l'autre."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une maladie récessive exige deux copies de l'allèle muté (a/a).",
+   "Un allèle rare est peu fréquent chez deux conjoints sans lien de parenté.",
+   "Des apparentés peuvent avoir hérité tous deux du même allèle d'un ancêtre commun : le risque d'enfant a/a augmente."
+  ],
+  "pourquoi": {
+   "1": "La consanguinité ne crée pas de mutation ; elle augmente la probabilité de réunir deux copies d'un allèle déjà présent.",
+   "2": "La relation de dominance entre allèles ne dépend pas de la parenté des parents.",
+   "3": "Chaque parent transmet toujours un lot haploïde complet de 23 chromosomes."
+  },
+  "methode_flash": "Consanguinité : pas de nouvelle mutation, mais plus de chances de réunir deux copies du même allèle rare.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b5-0087",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "conductrice",
+   "probabilité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une femme conductrice d'une maladie récessive liée à l'X a des enfants avec un homme atteint de la même maladie. Quelle proportion de leurs filles sera atteinte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "1/4",
+   "1/2",
+   "1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chaque fille reçoit X<sup>a</sup> de son père, à coup sûr.",
+   "De sa mère, elle reçoit X<sup>A</sup> ou X<sup>a</sup> avec 1/2.",
+   "Filles X<sup>a</sup>X<sup>a</sup> (atteintes) : 1/2."
+  ],
+  "pourquoi": {
+   "0": "Le père atteint donne son X muté à toutes ses filles : elles peuvent être atteintes.",
+   "1": "1/4 est la proportion de filles atteintes parmi tous les enfants ; on te demande parmi les filles.",
+   "3": "La mère est hétérozygote : elle ne donne son X muté qu'à la moitié de ses filles."
+  },
+  "methode_flash": "Fille atteinte d'une maladie récessive liée à l'X : il faut un père atteint ET un X muté de la mère.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0088",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "conductrice",
+   "arbre généalogique",
+   "probabilité"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Cette famille est touchée par une maladie récessive liée à l'X (vert = atteint). III-1 est saine. Quelle est la probabilité qu'elle soit conductrice ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 330 285.0' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' role='img'><rect x='0' y='0' width='330' height='285.0' fill='#ffffff'/><line x1='133.0' y1='30' x2='187.0' y2='30' stroke='#1f2a30' stroke-width='2'/><line x1='160.0' y1='30' x2='160.0' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='60' y1='78.0' x2='205' y2='78.0' stroke='#1f2a30' stroke-width='2'/><line x1='60' y1='78.0' x2='60' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='130' y1='78.0' x2='130' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='205' y1='78.0' x2='205' y2='109.0' stroke='#1f2a30' stroke-width='2'/><line x1='218.0' y1='122' x2='272.0' y2='122' stroke='#1f2a30' stroke-width='2'/><line x1='245.0' y1='122' x2='245.0' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='245' y1='170.0' x2='245' y2='170.0' stroke='#1f2a30' stroke-width='2'/><line x1='245' y1='170.0' x2='245' y2='201.0' stroke='#1f2a30' stroke-width='2'/><rect x='107.0' y='17.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='120' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-1</text><circle cx='200' cy='30' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='200' y='59.0' text-anchor='middle' font-size='12' fill='#1f2a30'>I-2</text><rect x='47.0' y='109.0' width='26' height='26' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='60' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-1</text><rect x='117.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='130' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-2</text><circle cx='205' cy='122' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='205' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-3</text><rect x='272.0' y='109.0' width='26' height='26' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='285' y='151.0' text-anchor='middle' font-size='12' fill='#1f2a30'>II-4</text><circle cx='245' cy='214' r='13.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='245' y='219' text-anchor='middle' font-size='15' font-weight='bold' fill='#1f2a30'>?</text><text x='245' y='243.0' text-anchor='middle' font-size='12' fill='#1f2a30'>III-1</text><text x='6' y='35' font-size='13' font-weight='bold' fill='#5b6870'>I</text><text x='6' y='127' font-size='13' font-weight='bold' fill='#5b6870'>II</text><text x='6' y='219' font-size='13' font-weight='bold' fill='#5b6870'>III</text><rect x='18.0' y='259.0' width='16' height='16' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='40' y='271.0' font-size='12' fill='#1f2a30'>sain</text><circle cx='82.4' cy='267.0' r='8.0' fill='#ffffff' stroke='#1f2a30' stroke-width='2'/><text x='96.4' y='271.0' font-size='12' fill='#1f2a30'>saine</text><rect x='137.4' y='259.0' width='16' height='16' fill='#1E8A5A' stroke='#1f2a30' stroke-width='2'/><text x='159.4' y='271.0' font-size='12' fill='#1f2a30'>atteint</text></svg>",
+   "alt": "Arbre sur trois générations. I-1 (sain) et I-2 (saine) ont II-1 (fils atteint), II-2 (fils sain) et II-3 (fille saine). II-3 et son conjoint sain II-4 ont une fille, III-1, marquée d'un point d'interrogation."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1/8",
+   "1/2",
+   "2/3",
+   "1/4"
+  ],
+  "bonne": 3,
+  "correction": [
+   "II-1, atteint, a reçu son X muté de I-2 : I-2 est conductrice.",
+   "II-3 a reçu l'un des deux X de I-2 : conductrice avec 1/2.",
+   "III-1 reçoit un X normal de son père et un des deux X de II-3 : P = 1/2 × 1/2 = 1/4."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par un 1/2 de trop : le père de III-1 est sain, il lui donne un X normal sans intervenir dans le calcul.",
+   "1": "Tu as pris II-3 pour une conductrice certaine ; sœur d'un atteint, elle ne l'est qu'avec 1/2.",
+   "2": "2/3 vaut pour un gène autosomique (frère ou sœur sain d'un atteint), pas pour un gène de l'X."
+  },
+  "methode_flash": "Lié à l'X : remonte la chaîne des femmes, chaque transmission mère → enfant vaut 1/2.",
+  "temps_cible": 100,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b5-0089",
+  "matiere": "biologie",
+  "chapitre": "B5",
+  "notions": [
+   "récessif lié à l'X",
+   "transmission",
+   "conductrice"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Pour une maladie récessive liée à l'X, voici trois affirmations.<br>I. Un fils atteint a toujours reçu l'allèle muté de sa mère.<br>II. Une fille atteinte a forcément un père atteint.<br>III. Un homme atteint transmet l'allèle muté à la moitié de ses fils.<br>Laquelle ou lesquelles sont correctes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III",
+   "I, II et III",
+   "I et II"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : vraie, le seul X d'un fils vient de sa mère.",
+   "II : vraie, une fille X<sup>a</sup>X<sup>a</sup> a reçu X<sup>a</sup> de son père, qui est donc atteint.",
+   "III : fausse, les fils reçoivent le Y paternel. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "II est juste aussi : une fille atteinte a reçu un X muté de chacun de ses parents.",
+   "1": "III est fausse : un père donne son Y à ses fils, jamais son X.",
+   "2": "III est fausse : il n'y a jamais de transmission d'un gène de l'X du père au fils."
+  },
+  "methode_flash": "Gène de l'X : le fils hérite de sa mère seule, la fille de ses deux parents.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Daltonisme : filles, garçons et chromosome X",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/biologie/6e/b6-c03-daltonisme/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

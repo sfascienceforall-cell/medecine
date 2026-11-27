@@ -1,0 +1,1387 @@
+[
+ {
+  "id": "ch-c9-0001",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "alcynes",
+   "formule générale"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle formule brute peut être celle d'un alcyne non cyclique possédant une seule triple liaison ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C₄H₆",
+   "C₄H₈",
+   "C₄H₁₀",
+   "C₄H₄"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Alcanes : CₙH₂ₙ₊₂ ; alcènes : CₙH₂ₙ ; alcynes : CₙH₂ₙ₋₂.",
+   "Pour n = 4 : 2n − 2 = 6.",
+   "Réponse : C₄H₆."
+  ],
+  "pourquoi": {
+   "1": "C₄H₈ suit CₙH₂ₙ : c'est la formule d'un alcène (une double liaison).",
+   "2": "C₄H₁₀ suit CₙH₂ₙ₊₂ : c'est un alcane, sans liaison multiple.",
+   "3": "Une triple liaison retire 4 H à l'alcane (C₄H₁₀ → C₄H₆), pas 6."
+  },
+  "methode_flash": "Chaque liaison multiple « en plus » enlève 2 H : double → −2 H, triple → −4 H.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0002",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "nomenclature",
+   "alcanes ramifiés"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Quel est le nom de cet alcane ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 130' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='300' height='130' fill='#ffffff'/><line x1='40.0' y1='40.0' x2='115.0' y2='40.0' stroke='#222' stroke-width='1.6'/><line x1='115.0' y1='40.0' x2='190.0' y2='40.0' stroke='#222' stroke-width='1.6'/><line x1='190.0' y1='40.0' x2='262.0' y2='40.0' stroke='#222' stroke-width='1.6'/><line x1='115.0' y1='40.0' x2='115.0' y2='100.0' stroke='#222' stroke-width='1.6'/><rect x='24.0' y='29.5' width='31.9' height='21.0' fill='#ffffff'/><text x='40' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='103.7' y='29.5' width='22.6' height='21.0' fill='#ffffff'/><text x='115' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH</text><rect x='174.1' y='29.5' width='31.9' height='21.0' fill='#ffffff'/><text x='190' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH₂</text><rect x='246.1' y='29.5' width='31.9' height='21.0' fill='#ffffff'/><text x='262' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='99.0' y='89.5' width='31.9' height='21.0' fill='#ffffff'/><text x='115' y='105.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text></svg>",
+   "alt": "Formule semi-développée : chaîne CH3–CH–CH2–CH3 avec un groupe CH3 attaché sous le deuxième carbone."
+  },
+  "texte_long": null,
+  "propositions": [
+   "3-méthylbutane",
+   "2-méthylbutane",
+   "2-éthylpropane",
+   "pentane"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Chaîne la plus longue : 4 carbones → butane.",
+   "Ramification CH₃ (méthyl) ; on numérote pour lui donner le plus petit numéro : carbone 2.",
+   "Réponse : 2-méthylbutane."
+  ],
+  "pourquoi": {
+   "0": "On numérote la chaîne principale du côté le plus proche de la ramification : 2, pas 3.",
+   "2": "La chaîne principale doit être la plus longue : elle compte 4 carbones (en passant par la ramification CH₃ ou par CH₂–CH₃).",
+   "3": "La molécule a bien 5 carbones, mais « pentane » désigne la chaîne linéaire sans ramification."
+  },
+  "methode_flash": "Chaîne la plus longue, puis plus petits numéros pour les ramifications.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0003",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "nomenclature",
+   "alcènes"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel est le nom de CH₃–CH=CH–CH₂–CH₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "pent-2-ène",
+   "pent-3-ène",
+   "pent-2-yne",
+   "pentane"
+  ],
+  "bonne": 0,
+  "correction": [
+   "5 carbones → préfixe « pent » ; une double liaison → suffixe « -ène ».",
+   "Numérotation par la gauche : la double liaison est entre C₂ et C₃, on garde le plus petit numéro, 2.",
+   "Réponse : pent-2-ène."
+  ],
+  "pourquoi": {
+   "1": "On numérote du côté le plus proche de la double liaison : elle commence au carbone 2.",
+   "2": "Le suffixe « -yne » désigne une triple liaison ; ici la liaison est double.",
+   "3": "« -ane » désigne une chaîne sans liaison multiple ; il y a ici une double liaison C=C."
+  },
+  "methode_flash": "Le numéro de la liaison multiple doit être le plus petit possible.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0004",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "nomenclature",
+   "alcanes ramifiés",
+   "préfixes multiplicatifs"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Quel est le nom de cet alcane ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 150' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='150' fill='#ffffff'/><line x1='36.0' y1='75.0' x2='108.0' y2='75.0' stroke='#222' stroke-width='1.6'/><line x1='108.0' y1='75.0' x2='180.0' y2='75.0' stroke='#222' stroke-width='1.6'/><line x1='180.0' y1='75.0' x2='252.0' y2='75.0' stroke='#222' stroke-width='1.6'/><line x1='252.0' y1='75.0' x2='324.0' y2='75.0' stroke='#222' stroke-width='1.6'/><line x1='180.0' y1='75.0' x2='180.0' y2='22.0' stroke='#222' stroke-width='1.6'/><line x1='180.0' y1='75.0' x2='180.0' y2='128.0' stroke='#222' stroke-width='1.6'/><rect x='20.0' y='64.5' width='31.9' height='21.0' fill='#ffffff'/><text x='36' y='80.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='92.0' y='64.5' width='31.9' height='21.0' fill='#ffffff'/><text x='108' y='80.4' font-size='15' text-anchor='middle' fill='#111'>CH₂</text><rect x='173.3' y='64.5' width='13.3' height='21.0' fill='#ffffff'/><text x='180' y='80.4' font-size='15' text-anchor='middle' fill='#111'>C</text><rect x='236.1' y='64.5' width='31.9' height='21.0' fill='#ffffff'/><text x='252' y='80.4' font-size='15' text-anchor='middle' fill='#111'>CH₂</text><rect x='308.1' y='64.5' width='31.9' height='21.0' fill='#ffffff'/><text x='324' y='80.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='164.1' y='11.5' width='31.9' height='21.0' fill='#ffffff'/><text x='180' y='27.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='164.1' y='117.5' width='31.9' height='21.0' fill='#ffffff'/><text x='180' y='133.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text></svg>",
+   "alt": "Formule semi-développée : chaîne CH3–CH2–C–CH2–CH3 dont le carbone central porte deux groupes CH3, un au-dessus et un en dessous."
+  },
+  "texte_long": null,
+  "propositions": [
+   "3-diméthylpentane",
+   "3,3-diméthylpentane",
+   "2-éthyl-2-méthylbutane",
+   "heptane"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Chaîne la plus longue : 5 carbones (horizontale) → pentane.",
+   "Deux groupes méthyl, tous deux sur le carbone 3 → « 3,3-diméthyl ».",
+   "Réponse : 3,3-diméthylpentane."
+  ],
+  "pourquoi": {
+   "0": "Chaque ramification reçoit son numéro, même si elles sont sur le même carbone : 3,3-.",
+   "2": "La chaîne choisie n'est pas la plus longue : CH₃–CH₂–C–CH₂–CH₃ compte 5 carbones.",
+   "3": "Il y a bien 7 carbones en tout, mais la molécule est ramifiée : « heptane » est la chaîne linéaire."
+  },
+  "methode_flash": "Autant de numéros que de ramifications ; « di », « tri » indiquent leur nombre.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0005",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "nomenclature",
+   "acides carboxyliques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel est le nom de CH₃–CH₂–COOH ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "acide éthanoïque",
+   "acide butanoïque",
+   "propanal",
+   "acide propanoïque"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le carbone du groupe COOH fait partie de la chaîne : 3 carbones → « propan ».",
+   "Fonction acide carboxylique → « acide …oïque ».",
+   "Réponse : acide propanoïque."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as pas compté le carbone du groupe COOH : la chaîne compte 3 carbones.",
+   "1": "La chaîne a 3 carbones, celui du COOH compris, pas 4.",
+   "2": "« -al » désigne un aldéhyde (CHO) ; ici le groupe est COOH, un acide carboxylique."
+  },
+  "methode_flash": "Le carbone fonctionnel (COOH, CHO) compte toujours dans la chaîne.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0006",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "isomérie de constitution",
+   "isomères de chaîne"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Combien d'alcanes différents (isomères de constitution) ont pour formule brute C₅H₁₂ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "4",
+   "5",
+   "3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaîne de 5 : pentane.",
+   "Chaîne de 4 + un méthyl : 2-méthylbutane (le « 3-méthylbutane » est la même molécule).",
+   "Chaîne de 3 + deux méthyl : 2,2-diméthylpropane. Réponse : 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le 2,2-diméthylpropane (un carbone central lié à quatre CH₃).",
+   "1": "Tu as compté le 3-méthylbutane à part : c'est la même molécule que le 2-méthylbutane, lue dans l'autre sens.",
+   "2": "Déplacer une ramification d'un bout à l'autre ou plier la chaîne ne crée pas une nouvelle molécule."
+  },
+  "methode_flash": "Pour compter des isomères, raccourcis la chaîne d'un carbone à la fois et vérifie les doublons.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0007",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "isomérie de constitution",
+   "isomères de fonction"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle paire est formée de deux isomères ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le butane et le but-1-ène",
+   "le butan-1-ol et l'éthoxyéthane",
+   "le propanal et le propan-1-ol",
+   "le méthanol et l'éthanol"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Des isomères ont la même formule brute mais des formules développées différentes.",
+   "Butan-1-ol : CH₃–CH₂–CH₂–CH₂–OH = C₄H₁₀O ; éthoxyéthane : CH₃–CH₂–O–CH₂–CH₃ = C₄H₁₀O.",
+   "Réponse : le butan-1-ol et l'éthoxyéthane (isomères de fonction)."
+  ],
+  "pourquoi": {
+   "0": "Le butane est C₄H₁₀ et le but-1-ène C₄H₈ : leurs formules brutes diffèrent.",
+   "2": "Le propanal est C₃H₆O et le propan-1-ol C₃H₈O : deux H de différence.",
+   "3": "Ils ont la même fonction mais pas le même nombre de carbones (CH₄O et C₂H₆O)."
+  },
+  "methode_flash": "Isomères : compte les C, H, O de chacun ; tout doit être identique.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0008",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "fonctions organiques",
+   "cétone"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "À quelle famille appartient la molécule représentée ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 280 115' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='280' height='115' fill='#ffffff'/><line x1='50.0' y1='85.0' x2='140.0' y2='85.0' stroke='#222' stroke-width='1.6'/><line x1='140.0' y1='85.0' x2='230.0' y2='85.0' stroke='#222' stroke-width='1.6'/><line x1='137.0' y1='85.0' x2='137.0' y2='28.0' stroke='#222' stroke-width='1.6'/><line x1='143.0' y1='85.0' x2='143.0' y2='28.0' stroke='#222' stroke-width='1.6'/><rect x='34.0' y='74.5' width='31.9' height='21.0' fill='#ffffff'/><text x='50' y='90.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='133.3' y='74.5' width='13.3' height='21.0' fill='#ffffff'/><text x='140' y='90.4' font-size='15' text-anchor='middle' fill='#111'>C</text><rect x='214.1' y='74.5' width='31.9' height='21.0' fill='#ffffff'/><text x='230' y='90.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='133.3' y='17.5' width='13.3' height='21.0' fill='#ffffff'/><text x='140' y='33.4' font-size='15' text-anchor='middle' fill='#111'>O</text></svg>",
+   "alt": "Formule semi-développée : un carbone central lié à deux groupes CH3 et, par une double liaison, à un atome d'oxygène."
+  },
+  "texte_long": null,
+  "propositions": [
+   "les cétones",
+   "les aldéhydes",
+   "les acides carboxyliques",
+   "les esters"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le groupe C=O (carbonyle) est lié à deux atomes de carbone.",
+   "Carbonyle entre deux carbones : cétone (ici la propanone, ou acétone).",
+   "Réponse : les cétones."
+  ],
+  "pourquoi": {
+   "1": "Dans un aldéhyde, le C=O est en bout de chaîne et porte un H ; ici il est entouré de deux carbones.",
+   "2": "Un acide possède un groupe COOH (C=O et OH sur le même carbone) ; ici il n'y a pas de OH.",
+   "3": "Un ester contient un O supplémentaire entre le C=O et une chaîne (–COO–) ; ici il n'y a qu'un O."
+  },
+  "methode_flash": "C=O au bout (avec H) : aldéhyde ; C=O au milieu : cétone.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0009",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "nomenclature",
+   "esters"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Quel est le nom de cet ester ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 115' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='115' fill='#ffffff'/><line x1='36.0' y1='85.0' x2='110.0' y2='85.0' stroke='#222' stroke-width='1.6'/><line x1='107.0' y1='85.0' x2='107.0' y2='28.0' stroke='#222' stroke-width='1.6'/><line x1='113.0' y1='85.0' x2='113.0' y2='28.0' stroke='#222' stroke-width='1.6'/><line x1='110.0' y1='85.0' x2='180.0' y2='85.0' stroke='#222' stroke-width='1.6'/><line x1='180.0' y1='85.0' x2='250.0' y2='85.0' stroke='#222' stroke-width='1.6'/><line x1='250.0' y1='85.0' x2='322.0' y2='85.0' stroke='#222' stroke-width='1.6'/><rect x='20.0' y='74.5' width='31.9' height='21.0' fill='#ffffff'/><text x='36' y='90.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='103.3' y='74.5' width='13.3' height='21.0' fill='#ffffff'/><text x='110' y='90.4' font-size='15' text-anchor='middle' fill='#111'>C</text><rect x='103.3' y='17.5' width='13.3' height='21.0' fill='#ffffff'/><text x='110' y='33.4' font-size='15' text-anchor='middle' fill='#111'>O</text><rect x='173.3' y='74.5' width='13.3' height='21.0' fill='#ffffff'/><text x='180' y='90.4' font-size='15' text-anchor='middle' fill='#111'>O</text><rect x='234.1' y='74.5' width='31.9' height='21.0' fill='#ffffff'/><text x='250' y='90.4' font-size='15' text-anchor='middle' fill='#111'>CH₂</text><rect x='306.1' y='74.5' width='31.9' height='21.0' fill='#ffffff'/><text x='322' y='90.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text></svg>",
+   "alt": "Formule semi-développée : CH3 lié à un carbone qui porte un O par double liaison et un O par simple liaison ; ce second O est lié à CH2–CH3."
+  },
+  "texte_long": null,
+  "propositions": [
+   "propanoate de méthyle",
+   "méthanoate de propyle",
+   "acide butanoïque",
+   "éthanoate d'éthyle"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Partie liée au C=O : CH₃–C(=O)– → 2 carbones → « éthanoate ».",
+   "Partie liée au O simple : –CH₂–CH₃ → « éthyle ».",
+   "Réponse : éthanoate d'éthyle."
+  ],
+  "pourquoi": {
+   "0": "Tu as coupé l'ester au mauvais endroit : la partie « -oate » est celle qui contient le C=O (2 carbones ici).",
+   "1": "La partie acide (avec C=O) compte 2 carbones, pas 1 ; la partie alcool, après le O, en compte 2, pas 3.",
+   "2": "C'est un isomère (C₄H₈O₂), mais il n'y a pas de groupe OH : la molécule est un ester, pas un acide."
+  },
+  "methode_flash": "Ester R–COO–R' : « …oate » pour le côté C=O, « de …yle » pour le côté O.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0010",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "fonctions organiques",
+   "acide aminé"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Voici la glycine, le plus simple des acides aminés. Quelles fonctions possède-t-elle ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 115' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='300' height='115' fill='#ffffff'/><line x1='40.0' y1='85.0' x2='115.0' y2='85.0' stroke='#222' stroke-width='1.6'/><line x1='115.0' y1='85.0' x2='190.0' y2='85.0' stroke='#222' stroke-width='1.6'/><line x1='187.0' y1='85.0' x2='187.0' y2='28.0' stroke='#222' stroke-width='1.6'/><line x1='193.0' y1='85.0' x2='193.0' y2='28.0' stroke='#222' stroke-width='1.6'/><line x1='190.0' y1='85.0' x2='262.0' y2='85.0' stroke='#222' stroke-width='1.6'/><rect x='24.0' y='74.5' width='31.9' height='21.0' fill='#ffffff'/><text x='40' y='90.4' font-size='15' text-anchor='middle' fill='#111'>H₂N</text><rect x='99.0' y='74.5' width='31.9' height='21.0' fill='#ffffff'/><text x='115' y='90.4' font-size='15' text-anchor='middle' fill='#111'>CH₂</text><rect x='183.3' y='74.5' width='13.3' height='21.0' fill='#ffffff'/><text x='190' y='90.4' font-size='15' text-anchor='middle' fill='#111'>C</text><rect x='183.3' y='17.5' width='13.3' height='21.0' fill='#ffffff'/><text x='190' y='33.4' font-size='15' text-anchor='middle' fill='#111'>O</text><rect x='250.7' y='74.5' width='22.6' height='21.0' fill='#ffffff'/><text x='262' y='90.4' font-size='15' text-anchor='middle' fill='#111'>OH</text></svg>",
+   "alt": "Formule semi-développée de la glycine : H2N–CH2– lié à un carbone qui porte un O par double liaison et un groupe OH."
+  },
+  "texte_long": null,
+  "propositions": [
+   "un amide et un alcool",
+   "une amine et un acide carboxylique",
+   "une amine, une cétone et un alcool",
+   "une amine et un ester"
+  ],
+  "bonne": 1,
+  "correction": [
+   "H₂N– lié à un carbone ordinaire : fonction amine.",
+   "C=O et OH sur le même carbone : –COOH, fonction acide carboxylique.",
+   "Réponse : une amine et un acide carboxylique."
+  ],
+  "pourquoi": {
+   "0": "Un amide a son N lié directement au C=O ; ici, N est séparé du C=O par un CH₂. Et le OH appartient au COOH.",
+   "2": "C=O et OH portés par le même carbone forment un seul groupe : l'acide carboxylique.",
+   "3": "Un ester a un O entre le C=O et une chaîne carbonée ; ici, le O porte un H."
+  },
+  "methode_flash": "Regarde ce qui est attaché au même carbone : C=O + OH = acide ; C=O + N = amide.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0011",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "alcools",
+   "classe d'un alcool"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "À quelle classe appartient cet alcool ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 130' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='300' height='130' fill='#ffffff'/><line x1='40.0' y1='40.0' x2='115.0' y2='40.0' stroke='#222' stroke-width='1.6'/><line x1='115.0' y1='40.0' x2='190.0' y2='40.0' stroke='#222' stroke-width='1.6'/><line x1='190.0' y1='40.0' x2='262.0' y2='40.0' stroke='#222' stroke-width='1.6'/><line x1='115.0' y1='40.0' x2='115.0' y2='100.0' stroke='#222' stroke-width='1.6'/><rect x='24.0' y='29.5' width='31.9' height='21.0' fill='#ffffff'/><text x='40' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='103.7' y='29.5' width='22.6' height='21.0' fill='#ffffff'/><text x='115' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH</text><rect x='174.1' y='29.5' width='31.9' height='21.0' fill='#ffffff'/><text x='190' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH₂</text><rect x='246.1' y='29.5' width='31.9' height='21.0' fill='#ffffff'/><text x='262' y='45.4' font-size='15' text-anchor='middle' fill='#111'>CH₃</text><rect x='103.7' y='89.5' width='22.6' height='21.0' fill='#ffffff'/><text x='115' y='105.4' font-size='15' text-anchor='middle' fill='#111'>OH</text></svg>",
+   "alt": "Formule semi-développée : chaîne CH3–CH–CH2–CH3 avec un groupe OH attaché sous le deuxième carbone."
+  },
+  "texte_long": null,
+  "propositions": [
+   "secondaire",
+   "primaire",
+   "tertiaire",
+   "on ne peut pas le savoir sans la formule brute"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On regarde le carbone qui porte OH : c'est le C₂.",
+   "Il est lié à deux carbones (le CH₃ et le CH₂).",
+   "Réponse : alcool secondaire (butan-2-ol)."
+  ],
+  "pourquoi": {
+   "1": "Le OH est dessiné en bout de trait, mais ce qui compte est son carbone : il est lié à deux autres carbones.",
+   "2": "Un alcool tertiaire a son OH sur un carbone lié à trois carbones ; ici, ce carbone n'en a que deux.",
+   "3": "La formule brute ne suffit justement pas : c'est la formule développée qui donne la classe."
+  },
+  "methode_flash": "Classe d'un alcool = nombre de carbones liés au carbone qui porte OH.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0012",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "oxydation ménagée",
+   "alcools",
+   "cétones"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quel produit obtient-on par oxydation ménagée du propan-2-ol ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le propanal",
+   "l'acide propanoïque",
+   "la propanone",
+   "aucun : cet alcool ne s'oxyde pas"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le propan-2-ol (CH₃–CHOH–CH₃) est un alcool secondaire.",
+   "Oxydation ménagée d'un alcool secondaire → cétone (le C–OH devient C=O).",
+   "Réponse : la propanone."
+  ],
+  "pourquoi": {
+   "0": "Le propanal vient de l'oxydation du propan-1-ol, un alcool primaire.",
+   "1": "Un acide s'obtient en poussant l'oxydation d'un alcool primaire ; un alcool secondaire s'arrête à la cétone.",
+   "3": "Ce sont les alcools tertiaires qui résistent à l'oxydation ménagée ; le propan-2-ol est secondaire."
+  },
+  "methode_flash": "Primaire → aldéhyde → acide ; secondaire → cétone ; tertiaire → rien.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0013",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "polymères",
+   "polyaddition",
+   "masse molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le polyéthylène des sacs plastiques est obtenu par polyaddition de l'éthène CH<sub>2</sub>=CH<sub>2</sub>. Une chaîne de polyéthylène a une masse molaire de 42 000 g/mol. Combien de motifs contient-elle ? (M : C = 12 ; H = 1,0 g/mol ; on néglige les bouts de chaîne)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 500",
+   "3 000",
+   "1 400",
+   "1 750"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le motif répété vient d'une molécule d'éthène dont la double liaison s'est ouverte : –CH₂–CH₂–, de formule C₂H₄.",
+   "M(motif) = 2 × 12 + 4 × 1,0 = 28 g/mol.",
+   "Nombre de motifs = 42 000 / 28. Réponse : 1 500."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris le motif –CH₂– (14 g/mol) : le motif répété est une molécule d'éthène entière, –CH₂–CH₂– (28 g/mol).",
+   "2": "Tu as utilisé la masse molaire de l'éthane C₂H₆ (30 g/mol) : la polyaddition ne fixe aucun H, le motif garde la formule C₂H₄.",
+   "3": "Tu as oublié les hydrogènes : le motif pèse 24 + 4 = 28 g/mol, pas 24 g/mol."
+  },
+  "methode_flash": "Polyaddition : motif = monomère dont la C=C s'est ouverte ; nombre de motifs = M(polymère) / M(monomère).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0014",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "combustion",
+   "alcools",
+   "pondération"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Combien de moles de dioxygène faut-il pour la combustion complète d'une mole d'éthanol C₂H₅OH ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,5",
+   "7",
+   "2",
+   "3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "C₂H₅OH → 2 CO₂ + 3 H₂O : il faut 4 + 3 = 7 atomes O à droite.",
+   "L'éthanol en apporte déjà 1 : il en manque 6, soit 3 O₂.",
+   "Réponse : 3 mol (C₂H₅OH + 3 O₂ → 2 CO₂ + 3 H₂O)."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié l'atome d'oxygène que contient déjà l'éthanol : il ne faut fournir que 6 O.",
+   "1": "7 est le nombre total d'atomes O dans les produits, pas le nombre de molécules O₂.",
+   "2": "Il faut de l'oxygène pour le CO₂ mais aussi pour l'eau."
+  },
+  "methode_flash": "N'oublie pas les O déjà présents dans le combustible.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0015",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "combustion",
+   "stœchiométrie",
+   "masse"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On brûle complètement 8,0 g de méthane CH₄ : CH₄ + 2 O₂ → CO₂ + 2 H₂O. Quelle masse d'eau se forme ? (M : C = 12 ; H = 1,0 ; O = 16 g/mol)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9,0 g",
+   "22 g",
+   "18 g",
+   "36 g"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(CH₄) = 8,0 / 16 = 0,50 mol.",
+   "n(H₂O) = 2 × 0,50 = 1,0 mol.",
+   "m = 1,0 × 18 = 18 g. Réponse : 18 g."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le coefficient 2 devant H₂O.",
+   "1": "22 g est la masse de CO₂ formé (0,50 × 44), pas celle de l'eau.",
+   "3": "Tu as pris 1 mol de méthane ; 8,0 g ne font que 8 / 16 = 0,50 mol."
+  },
+  "methode_flash": "Masse → moles → rapport des coefficients → masse.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0016",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "addition",
+   "alcènes",
+   "halogénure d'alkyle"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel produit se forme par addition de bromure d'hydrogène HBr sur l'éthène CH₂=CH₂ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le 1,2-dibromoéthane",
+   "le bromoéthène",
+   "le bromoéthane",
+   "l'éthane"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Addition : la double liaison s'ouvre et chaque carbone reçoit un des deux atomes de HBr.",
+   "CH₂=CH₂ + HBr → CH₃–CH₂Br.",
+   "Réponse : le bromoéthane."
+  ],
+  "pourquoi": {
+   "0": "C'est le produit de l'addition de Br₂ ; HBr n'apporte qu'un seul Br.",
+   "1": "Le bromoéthène garderait la double liaison ; une addition l'ouvre.",
+   "3": "L'éthane se forme par addition de H₂, pas de HBr."
+  },
+  "methode_flash": "Addition sur C=C : les deux morceaux du réactif se fixent de part et d'autre, la double liaison disparaît.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0017",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "addition",
+   "dibrome",
+   "alcènes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quel produit obtient-on par addition de dibrome Br₂ sur le propène CH₂=CH–CH₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le 1,3-dibromopropane",
+   "le 2-bromopropène",
+   "le 1,1-dibromopropane",
+   "le 1,2-dibromopropane"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La double liaison est entre C₁ et C₂.",
+   "Chaque carbone de la double liaison reçoit un Br : CH₂Br–CHBr–CH₃.",
+   "Réponse : le 1,2-dibromopropane."
+  ],
+  "pourquoi": {
+   "0": "Les deux Br se fixent sur les deux carbones de la double liaison, C₁ et C₂, pas sur les extrémités.",
+   "1": "Une addition fait disparaître la double liaison et fixe les deux atomes de brome.",
+   "2": "Chaque carbone de la double liaison reçoit un Br : ils ne vont pas tous les deux sur le même carbone."
+  },
+  "methode_flash": "Les atomes ajoutés se placent exactement sur les deux carbones de la liaison multiple.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0018",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "test à l'eau de brome",
+   "insaturation"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "L'eau de brome (orangée) se décolore au contact d'une liaison C=C. Laquelle de ces substances la décolore ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le butane",
+   "le butan-1-ol",
+   "le but-2-ène",
+   "l'acide butanoïque"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le dibrome s'additionne sur une liaison C=C et se consomme : la couleur disparaît.",
+   "Seul le but-2-ène possède une liaison C=C.",
+   "Réponse : le but-2-ène."
+  ],
+  "pourquoi": {
+   "0": "Le butane est un alcane : il n'a pas de double liaison et ne fait pas d'addition.",
+   "1": "Le butan-1-ol a une chaîne saturée : son groupe OH ne réagit pas avec le dibrome.",
+   "3": "La double liaison C=O de l'acide ne fait pas d'addition avec le dibrome ; seule une liaison C=C décolore l'eau de brome."
+  },
+  "methode_flash": "Décoloration de l'eau de brome = test d'une liaison C=C (ou C≡C).",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0019",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "hydrogénation",
+   "alcynes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On fait réagir le but-2-yne CH₃–C≡C–CH₃ avec un excès de dihydrogène (catalyseur). Quel produit obtient-on à la fin ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le butane",
+   "le but-2-ène",
+   "le butan-2-ol",
+   "le buta-1,3-diène"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une triple liaison peut fixer deux molécules de H₂.",
+   "CH₃–C≡C–CH₃ + 2 H₂ → CH₃–CH₂–CH₂–CH₃.",
+   "Réponse : le butane."
+  ],
+  "pourquoi": {
+   "1": "Le but-2-ène n'est qu'une étape : avec un excès de H₂, il fixe encore deux H.",
+   "2": "Un alcool se forme par addition d'eau, pas de dihydrogène.",
+   "3": "L'hydrogénation ajoute des H ; elle ne déplace pas les liaisons multiples."
+  },
+  "methode_flash": "Excès de H₂ : toutes les liaisons multiples C–C deviennent simples.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0020",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "estérification"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Que produit la réaction entre l'acide éthanoïque et le méthanol (catalyseur acide) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "du méthanoate d'éthyle et de l'eau",
+   "de l'éthanoate de méthyle et du dihydrogène",
+   "de l'éthanoate de méthyle et de l'eau",
+   "un éther-oxyde et du dioxyde de carbone"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Acide + alcool ⇌ ester + eau.",
+   "CH₃–COOH + CH₃–OH ⇌ CH₃–COO–CH₃ + H₂O.",
+   "Réponse : de l'éthanoate de méthyle et de l'eau."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé les deux parties : « éthanoate » vient de l'acide éthanoïque, « méthyle » du méthanol.",
+   "1": "L'estérification libère une molécule d'eau (OH de l'acide + H de l'alcool), pas du H₂.",
+   "3": "Aucune molécule ne perd de carbone ici : l'acide et l'alcool s'unissent en ester."
+  },
+  "methode_flash": "Le nom de l'ester : « acide …oïque » → « …oate », « …ol » → « de …yle ».",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0021",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "estérification",
+   "nomenclature des esters"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On veut préparer le propanoate d'éthyle CH₃–CH₂–COO–CH₂–CH₃. Quels réactifs faut-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'acide propanoïque et l'éthanol",
+   "l'acide éthanoïque et le propan-1-ol",
+   "l'acide propanoïque et le méthanol",
+   "l'acide éthanoïque et l'éthanol"
+  ],
+  "bonne": 0,
+  "correction": [
+   "« propanoate » ← acide propanoïque (3 carbones, côté C=O).",
+   "« d'éthyle » ← éthanol (2 carbones, côté O).",
+   "Réponse : l'acide propanoïque et l'éthanol."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé : « propanoate » désigne la partie acide, « éthyle » la partie alcool.",
+   "2": "« d'éthyle » vient de l'éthanol (2 carbones), pas du méthanol.",
+   "3": "Ce couple donne l'éthanoate d'éthyle, qui a un carbone de moins."
+  },
+  "methode_flash": "Lis le nom d'un ester à l'envers : le 1er mot donne l'acide, le 2e donne l'alcool.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0022",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "estérification",
+   "rendement",
+   "masse molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On mélange 1,0 mol d'acide éthanoïque et 1,0 mol d'éthanol. À l'équilibre, le rendement est de 50 %. Quelle masse d'éthanoate d'éthyle (C₄H₈O₂) a-t-on obtenue ? (M : C = 12 ; H = 1,0 ; O = 16 g/mol)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "88 g",
+   "44 g",
+   "30 g",
+   "23 g"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Réaction 1 : 1 → au plus 1,0 mol d'ester ; avec 50 % de rendement, 0,50 mol.",
+   "M(C₄H₈O₂) = 4 × 12 + 8 × 1 + 2 × 16 = 88 g/mol.",
+   "m = 0,50 × 88. Réponse : 44 g."
+  ],
+  "pourquoi": {
+   "0": "88 g correspond à un rendement de 100 % ; l'estérification est limitée.",
+   "2": "30 g est la masse de 0,50 mol d'acide éthanoïque (M = 60), pas de l'ester.",
+   "3": "23 g est la masse de 0,50 mol d'éthanol (M = 46), pas de l'ester."
+  },
+  "methode_flash": "Rendement : multiplie la quantité maximale par le pourcentage, puis par M.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0023",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "alcanes",
+   "masse molaire",
+   "formule brute"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un alcane non cyclique a une masse molaire de 72 g/mol. Quelle est sa formule brute ? (M : C = 12 ; H = 1,0 g/mol)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C₅H₁₂",
+   "C₆H₁₄",
+   "C₅H₁₀",
+   "C₅H₈"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Alcane CₙH₂ₙ₊₂ : M = 12n + 2n + 2 = 14n + 2.",
+   "14n + 2 = 72 → 14n = 70 → n = 5.",
+   "Réponse : C₅H₁₂."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé 72 par 12 comme si toute la masse venait du carbone, puis ajouté les H : M(C₆H₁₄) = 86.",
+   "2": "C₅H₁₀ suit CₙH₂ₙ (un alcène ou un cycle), et sa masse vaut 70 g/mol.",
+   "3": "C₅H₈ suit CₙH₂ₙ₋₂ (un alcyne) et pèse 68 g/mol."
+  },
+  "methode_flash": "Alcanes : M = 14n + 2 ; alcènes : 14n.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0024",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "isomérie de constitution",
+   "isomères de position"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Le but-1-ène et le but-2-ène sont :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "des isomères de fonction",
+   "des isomères de chaîne",
+   "des isomères de position",
+   "deux noms de la même molécule"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Même formule brute C₄H₈, même chaîne, même fonction.",
+   "Seule la position de la double liaison diffère.",
+   "Réponse : des isomères de position."
+  ],
+  "pourquoi": {
+   "0": "Les deux molécules ont la même fonction (alcène) : seule la place de la double liaison change.",
+   "1": "Les deux ont la même chaîne linéaire de 4 carbones, sans ramification.",
+   "3": "La double liaison n'est pas au même endroit (C₁–C₂ ou C₂–C₃) : ce sont deux molécules différentes."
+  },
+  "methode_flash": "Chaîne différente → chaîne ; groupe déplacé → position ; famille différente → fonction.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0025",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "isomérie de constitution",
+   "alcools et éthers"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Combien de molécules différentes ont pour formule brute C₃H₈O ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Alcools : propan-1-ol (OH en bout) et propan-2-ol (OH au milieu).",
+   "Éther-oxyde : CH₃–O–CH₂–CH₃ (méthoxyéthane).",
+   "Réponse : 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié l'éther-oxyde CH₃–O–CH₂–CH₃ (méthoxyéthane) : l'oxygène peut aussi être au milieu de la chaîne.",
+   "2": "Le groupe OH peut se placer sur un carbone du bout ou sur celui du milieu, et l'O peut aussi être dans la chaîne.",
+   "3": "Tu as compté le « propan-3-ol » à part : c'est le propan-1-ol numéroté de l'autre côté."
+  },
+  "methode_flash": "Une formule CₙH₂ₙ₊₂O cache des alcools ET des éthers-oxydes.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0026",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "amines",
+   "classe d'une amine"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "La molécule CH₃–NH–CH₃ (diméthylamine) est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "une amine primaire",
+   "une amine tertiaire",
+   "un amide",
+   "une amine secondaire"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On compte les carbones liés directement à l'azote.",
+   "Ici, N est lié à deux groupes CH₃.",
+   "Réponse : une amine secondaire."
+  ],
+  "pourquoi": {
+   "0": "Une amine primaire a un azote lié à un seul carbone (–NH₂) ; ici il est lié à deux.",
+   "1": "Une amine tertiaire a un azote lié à trois carbones, sans H ; ici N porte encore un H.",
+   "2": "Un amide a un N lié à un C=O ; il n'y a pas de C=O dans cette molécule."
+  },
+  "methode_flash": "Amine : classe = nombre de carbones liés à N (alcool : liés au carbone du OH).",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0027",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "alcanes, alcènes, alcynes",
+   "géométrie",
+   "réactivité"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Lis les trois affirmations.<br>I. Les alcanes donnent facilement des réactions d'addition.<br>II. Dans la molécule d'éthène, les six atomes sont dans un même plan.<br>III. L'éthyne possède une triple liaison entre ses deux atomes de carbone.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I, II et III",
+   "III seulement",
+   "II et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : les alcanes sont saturés, ils ne font pas d'addition : faux.",
+   "II : l'éthène est plan (angles d'environ 120°) : vrai. III : l'éthyne est H–C≡C–H : vrai.",
+   "Réponse : II et III seulement."
+  ],
+  "pourquoi": {
+   "0": "I est fausse : un alcane n'a pas de liaison multiple à ouvrir, il ne fait pas d'addition.",
+   "1": "I est fausse : les additions sont propres aux molécules insaturées (C=C, C≡C).",
+   "2": "II est vraie aussi : autour d'une double liaison C=C, la molécule est plane."
+  },
+  "methode_flash": "Saturé (alcane) : pas d'addition ; C=C : plan ; C≡C : linéaire.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0028",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "estérification",
+   "arômes",
+   "nomenclature des esters"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "L'odeur de banane des bonbons vient souvent de l'éthanoate de 3-méthylbutyle, un ester préparé à partir de l'acide éthanoïque. Avec quel autre réactif le fabrique-t-on ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'acide 3-méthylbutanoïque",
+   "le 3-méthylbutan-1-ol",
+   "le 3-méthylbutanal",
+   "l'éthanol"
+  ],
+  "bonne": 1,
+  "correction": [
+   "« éthanoate » ← acide éthanoïque (donné).",
+   "« de 3-méthylbutyle » ← l'alcool correspondant, le 3-méthylbutan-1-ol.",
+   "Réponse : le 3-méthylbutan-1-ol."
+  ],
+  "pourquoi": {
+   "0": "Un ester se fait avec un acide ET un alcool ; ici, l'acide est déjà l'acide éthanoïque.",
+   "2": "Un aldéhyde ne fait pas d'estérification ; il faut un alcool.",
+   "3": "L'éthanol donnerait l'éthanoate d'éthyle ; la partie « 3-méthylbutyle » vient d'un alcool à 5 carbones."
+  },
+  "methode_flash": "« …yle » dans le nom d'un ester → l'alcool « …an-1-ol » de même chaîne.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0029",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "isomérie de fonction",
+   "cétones et aldéhydes",
+   "corps cétoniques"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Lors d'un jeûne prolongé ou d'un diabète mal équilibré, l'haleine d'un patient peut sentir l'acétone, c'est-à-dire la propanone CH₃–CO–CH₃. Laquelle de ces molécules est un isomère de la propanone ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le propan-2-ol",
+   "le propanal",
+   "le propène",
+   "l'acide propanoïque"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Propanone : C₃H₆O.",
+   "Propanal CH₃–CH₂–CHO : C₃H₆O aussi, mais c'est un aldéhyde.",
+   "Réponse : le propanal (isomère de fonction)."
+  ],
+  "pourquoi": {
+   "0": "Le propan-2-ol est C₃H₈O : il a deux H de plus que la propanone (C₃H₆O).",
+   "2": "Le propène C₃H₆ n'a pas d'atome d'oxygène.",
+   "3": "L'acide propanoïque est C₃H₆O₂ : il a un oxygène de plus."
+  },
+  "methode_flash": "Aldéhyde et cétone de même nombre de carbones sont isomères de fonction.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c9-0030",
+  "matiere": "chimie",
+  "chapitre": "C9",
+  "notions": [
+   "amides",
+   "liaison peptidique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Dans les protéines, les acides aminés sont reliés par des liaisons peptidiques –CO–NH–. À quelle fonction organique correspond ce groupe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un ester",
+   "une amine",
+   "un amide",
+   "une cétone"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le groupe –CO–NH– associe un carbonyle C=O et un azote sur le même carbone.",
+   "C=O lié à N : fonction amide.",
+   "Réponse : un amide."
+  ],
+  "pourquoi": {
+   "0": "Un ester est –CO–O– ; ici, c'est un azote qui est lié au C=O.",
+   "1": "Dans une amine, l'azote n'est pas lié à un C=O ; ici il l'est.",
+   "3": "Une cétone a son C=O entre deux carbones ; ici, le C=O est lié à un azote."
+  },
+  "methode_flash": "C=O + N sur le même carbone = amide ; N seul = amine.",
+  "temps_cible": 25,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

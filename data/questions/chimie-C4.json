@@ -1,0 +1,1344 @@
+[
+ {
+  "id": "ch-c4-0001",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "mole",
+   "nombre d'Avogadro"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle affirmation sur la mole est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une mole de n'importe quelle substance a une masse de 12 g",
+   "Une mole de n'importe quelle substance contient le même nombre d'entités, environ 6,02·10²³",
+   "Une mole de n'importe quel gaz occupe 22,4 L, quelles que soient la température et la pression",
+   "Une mole d'eau contient 6,02·10²³ atomes au total"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La mole est une quantité de matière : un « paquet » de N<sub>A</sub> ≈ 6,02·10²³ entités.",
+   "Ce nombre est le même pour toutes les substances ; c'est la masse d'une mole (masse molaire) qui change.",
+   "Réponse : une mole contient toujours environ 6,02·10²³ entités."
+  ],
+  "pourquoi": {
+   "0": "12 g, c'est la masse d'une mole de carbone 12 seulement ; chaque substance a sa propre masse molaire.",
+   "2": "22,4 L/mol n'est valable qu'à 0 °C et 101,3 kPa ; le volume molaire d'un gaz dépend de T et de p.",
+   "3": "Une mole d'eau contient 6,02·10²³ molécules, donc 3 × 6,02·10²³ atomes (2 H et 1 O par molécule)."
+  },
+  "methode_flash": "Une mole = 6,02·10²³ entités ; précise toujours lesquelles (molécules, atomes, ions).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c4-0002",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "nombre d'Avogadro",
+   "nombre de molécules"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Combien de molécules contient un échantillon de 0,5 mol de dioxyde de carbone CO<sub>2</sub> ? (N<sub>A</sub> = 6,0·10<sup>23</sup> mol<sup>−1</sup>)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6,0·10²³",
+   "9,0·10²³",
+   "3,0·10²³",
+   "1,2·10²⁴"
+  ],
+  "bonne": 2,
+  "correction": [
+   "N = n × N<sub>A</sub>.",
+   "N = 0,5 × 6,0·10²³ = 3,0·10²³ molécules."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié de multiplier par la quantité de matière 0,5 mol.",
+   "1": "Tu as compté les atomes (3 par molécule) au lieu des molécules.",
+   "3": "Tu as divisé par 0,5 au lieu de multiplier : N = n × N<sub>A</sub>."
+  },
+  "methode_flash": "Nombre d'entités = n × N_A ; pour les atomes, multiplie encore par le nombre d'atomes par molécule.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0003",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "masse molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle est la masse molaire de l'acide sulfurique H<sub>2</sub>SO<sub>4</sub> ? (M en g/mol : H = 1 ; O = 16 ; S = 32)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "97 g/mol",
+   "66 g/mol",
+   "98 g/mol",
+   "49 g/mol"
+  ],
+  "bonne": 2,
+  "correction": [
+   "M = 2 × M(H) + M(S) + 4 × M(O).",
+   "M = 2 + 32 + 64 = 98 g/mol."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté qu'un seul atome d'hydrogène.",
+   "1": "Tu as compté 2 atomes d'oxygène au lieu de 4.",
+   "3": "Tu as additionné une fois chaque élément (1 + 32 + 16) sans tenir compte des indices."
+  },
+  "methode_flash": "Masse molaire = somme des masses molaires atomiques, chacune multipliée par son indice.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0004",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "quantité de matière",
+   "masse molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle quantité de matière contient 9 g d'eau H<sub>2</sub>O ? (M en g/mol : H = 1 ; O = 16)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 mol",
+   "0,53 mol",
+   "0,56 mol",
+   "0,5 mol"
+  ],
+  "bonne": 3,
+  "correction": [
+   "M(H<sub>2</sub>O) = 2 × 1 + 16 = 18 g/mol.",
+   "n = m / M = 9 / 18 = 0,5 mol."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé M / m au lieu de m / M.",
+   "1": "Tu as pris M(H<sub>2</sub>O) = 17 g/mol en ne comptant qu'un seul H.",
+   "2": "Tu as pris M = 16 g/mol en oubliant les hydrogènes."
+  },
+  "methode_flash": "n = m / M : la masse en haut, la masse molaire en bas.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0005",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "masse",
+   "quantité de matière"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle masse de carbonate de calcium CaCO<sub>3</sub> correspond à 0,2 mol ? (M en g/mol : C = 12 ; O = 16 ; Ca = 40)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "500 g",
+   "20 g",
+   "11,2 g",
+   "8 g"
+  ],
+  "bonne": 1,
+  "correction": [
+   "M(CaCO<sub>3</sub>) = 40 + 12 + 3 × 16 = 100 g/mol.",
+   "m = n × M = 0,2 × 100 = 20 g."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé M par n au lieu de multiplier : m = n × M.",
+   "2": "Tu as utilisé la masse molaire de CaO (56 g/mol) au lieu de celle de CaCO<sub>3</sub>.",
+   "3": "Tu n'as compté que le calcium (40 g/mol)."
+  },
+  "methode_flash": "m = n × M ; CaCO₃ a une masse molaire « ronde » de 100 g/mol, à retenir.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0006",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "nombre d'atomes",
+   "nombre d'Avogadro"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Combien d'atomes d'hydrogène contiennent 2 mol de méthane CH<sub>4</sub> ? (N<sub>A</sub> = 6,0·10<sup>23</sup> mol<sup>−1</sup>)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,2·10²⁴",
+   "2,4·10²⁴",
+   "6,0·10²⁴",
+   "4,8·10²⁴"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaque molécule CH<sub>4</sub> contient 4 atomes H : n(H) = 4 × 2 = 8 mol.",
+   "N(H) = 8 × 6,0·10²³ = 4,8·10²⁴ atomes."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté les molécules (2 × N<sub>A</sub>) et non les atomes d'hydrogène.",
+   "1": "Tu as compté 4 H par molécule mais pour une seule mole.",
+   "2": "Tu as compté tous les atomes (5 par molécule : 1 C et 4 H)."
+  },
+  "methode_flash": "Atomes d'un élément = n(molécules) × indice × N_A.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0007",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "volume molaire",
+   "gaz"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel volume occupent 11 g de dioxyde de carbone CO<sub>2</sub> à 0 °C et 101,3 kPa (V<sub>m</sub> = 22,4 L/mol) ? (M en g/mol : C = 12 ; O = 16)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5,6 L",
+   "6,0 L",
+   "89,6 L",
+   "8,8 L"
+  ],
+  "bonne": 0,
+  "correction": [
+   "M(CO<sub>2</sub>) = 12 + 32 = 44 g/mol, donc n = 11 / 44 = 0,25 mol.",
+   "V = n × V<sub>m</sub> = 0,25 × 22,4 = 5,6 L."
+  ],
+  "pourquoi": {
+   "1": "Tu as utilisé 24 L/mol, valeur de la température ambiante, alors que les conditions sont 0 °C.",
+   "2": "Tu as calculé n = M / m = 4 mol au lieu de m / M.",
+   "3": "Tu as pris la masse molaire de CO (28 g/mol) au lieu de celle de CO<sub>2</sub>."
+  },
+  "methode_flash": "Masse → mole (÷ M) → volume (× V_m) : passe toujours par la mole.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0008",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "quantité de matière",
+   "comparaison"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Lequel de ces échantillons contient le plus grand nombre de molécules ? (M en g/mol : H = 1 ; C = 12 ; O = 16)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "64 g de dioxygène O₂",
+   "88 g de dioxyde de carbone CO₂",
+   "36 g d'eau H₂O",
+   "6 g de dihydrogène H₂"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le nombre de molécules est proportionnel à n = m / M, pas à la masse.",
+   "H₂ : 6 / 2 = 3 mol ; O₂ : 2 mol ; CO₂ : 2 mol ; H₂O : 2 mol.",
+   "Réponse : 6 g de H₂ (3 mol), malgré la plus petite masse."
+  ],
+  "pourquoi": {
+   "0": "Piège : la plus grande masse ne donne pas le plus de molécules ; 64 / 32 = 2 mol seulement.",
+   "1": "88 g est la plus grande masse, mais 88 / 44 = 2 mol seulement.",
+   "2": "36 / 18 = 2 mol, moins que les 3 mol de H₂."
+  },
+  "methode_flash": "Pour comparer des nombres de particules, compare des moles, jamais des grammes.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0009",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "volume molaire",
+   "loi d'Avogadro"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "À même température et même pression, comment se comparent les volumes de 1 mol de dihydrogène H<sub>2</sub> et de 1 mol de dioxyde de carbone CO<sub>2</sub> (gaz supposés parfaits) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "CO₂ occupe un volume 22 fois plus grand",
+   "H₂ occupe un volume 22 fois plus grand",
+   "Ils occupent le même volume",
+   "Le gaz le plus lourd occupe le plus petit volume"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Loi d'Avogadro : à T et p fixées, des volumes égaux de gaz contiennent le même nombre de molécules.",
+   "Donc 1 mol de n'importe quel gaz parfait occupe le même volume V<sub>m</sub>.",
+   "Réponse : les deux volumes sont égaux."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait le rapport des masses molaires (44 / 2) : le volume d'un gaz ne dépend pas de sa masse molaire.",
+   "1": "Tu as inversé ce rapport, mais il n'intervient pas du tout.",
+   "3": "Le volume d'un gaz parfait ne dépend que de n, T et p, pas de la masse des molécules."
+  },
+  "methode_flash": "Gaz parfait : même n, même T, même p ⇒ même volume, quel que soit le gaz.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0010",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "pondération",
+   "conservation des atomes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quels plus petits coefficients entiers pondèrent l'équation ? <br>… Al + … O<sub>2</sub> → … Al<sub>2</sub>O<sub>3</sub>",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 ; 3 ; 1",
+   "4 ; 6 ; 2",
+   "2 ; 3 ; 2",
+   "4 ; 3 ; 2"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Oxygène : O<sub>2</sub> donne un nombre pair, Al<sub>2</sub>O<sub>3</sub> en donne 3 par unité → plus petit multiple commun 6 : 3 O<sub>2</sub> et 2 Al<sub>2</sub>O<sub>3</sub>.",
+   "Aluminium : 2 × 2 = 4 Al à droite, donc 4 Al à gauche.",
+   "Réponse : 4 Al + 3 O<sub>2</sub> → 2 Al<sub>2</sub>O<sub>3</sub>."
+  ],
+  "pourquoi": {
+   "0": "Al est bien équilibré (2 = 2), mais l'oxygène ne l'est pas : 6 atomes à gauche, 3 à droite.",
+   "1": "L'aluminium est équilibré, mais il y a 12 O à gauche pour 6 à droite.",
+   "2": "Il y a 2 Al à gauche pour 4 à droite."
+  },
+  "methode_flash": "Commence par l'élément qui apparaît dans le moins d'espèces, puis vérifie chaque élément à la fin.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0011",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "pondération",
+   "combustion"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On pondère la combustion complète du propane avec le coefficient 1 pour C<sub>3</sub>H<sub>8</sub> : <br>C<sub>3</sub>H<sub>8</sub> + … O<sub>2</sub> → 3 CO<sub>2</sub> + 4 H<sub>2</sub>O. <br>Quel est le coefficient de O<sub>2</sub> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7",
+   "5",
+   "10",
+   "4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À droite : 3 × 2 + 4 × 1 = 10 atomes d'oxygène.",
+   "Chaque O<sub>2</sub> apporte 2 atomes : 10 / 2 = 5.",
+   "Réponse : 5 O<sub>2</sub>."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné les coefficients des produits (3 + 4) au lieu de compter les atomes d'oxygène.",
+   "2": "Tu as bien compté 10 atomes O à droite, mais oublié que O<sub>2</sub> en apporte 2 par molécule.",
+   "3": "Tu as recopié le coefficient de l'eau."
+  },
+  "methode_flash": "Combustion d'un CₓHᵧ : pondère C, puis H, puis O en dernier (O₂ seul à gauche).",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0012",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "pondération",
+   "loi de Lavoisier"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Au cours d'une réaction chimique correctement pondérée, quelles affirmations sont toujours vraies ?<br>I. Le nombre d'atomes de chaque élément est conservé.<br>II. La masse totale est conservée.<br>III. Le nombre total de molécules est conservé.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I, II et III",
+   "I seulement",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les atomes ne sont ni créés ni détruits : I vrai, donc la masse totale est conservée : II vrai.",
+   "Les molécules, elles, sont réarrangées : leur nombre peut changer (2 H₂ + O₂ → 2 H₂O) : III faux.",
+   "Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "1": "III est faux : par exemple 2 H₂ + O₂ → 2 H₂O fait passer de 3 à 2 molécules.",
+   "2": "II est vrai aussi : si les atomes sont conservés, leur masse totale l'est (loi de Lavoisier).",
+   "3": "I est vrai (c'est la base de la pondération) et III est faux."
+  },
+  "methode_flash": "On conserve les atomes et la masse, pas les molécules ni les moles.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0013",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "stœchiométrie",
+   "masse de produit"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On brûle 4 g de dihydrogène dans un excès de dioxygène : 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O. Quelle masse d'eau se forme ? (M en g/mol : H = 1 ; O = 16)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "18 g",
+   "72 g",
+   "36 g",
+   "68 g"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(H₂) = 4 / 2 = 2 mol.",
+   "Rapport 2 H₂ → 2 H₂O : n(H₂O) = 2 mol.",
+   "m = 2 × 18 = 36 g."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris 1 mol d'eau au lieu de 2 : le rapport H₂ / H₂O vaut 2 / 2 = 1.",
+   "1": "Tu as doublé deux fois : 2 mol de H₂ donnent 2 mol d'eau, pas 4.",
+   "3": "Tu as ajouté 64 g de O₂ (2 mol) alors que 2 mol de H₂ n'en consomment que 1 mol (32 g)."
+  },
+  "methode_flash": "Grammes → moles → rapport des coefficients → grammes.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0014",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "stœchiométrie",
+   "rapport molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour la synthèse de l'ammoniac N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub>, quelle quantité de NH<sub>3</sub> peut-on obtenir au maximum à partir de 6 mol de H<sub>2</sub> (N<sub>2</sub> en excès) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 mol",
+   "4 mol",
+   "9 mol",
+   "12 mol"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Rapport : 3 mol de H₂ donnent 2 mol de NH₃.",
+   "n(NH₃) = 6 × 2 / 3 = 4 mol."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 6 par 3 sans multiplier ensuite par 2.",
+   "2": "Tu as inversé le rapport : 6 × 3 / 2 au lieu de 6 × 2 / 3.",
+   "3": "Tu as multiplié par 2 sans diviser par 3."
+  },
+  "methode_flash": "n(B) = n(A) × coef(B) / coef(A).",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0015",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "stœchiométrie des gaz",
+   "loi d'Avogadro"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel volume de dioxygène faut-il pour brûler complètement 10 L de méthane, les deux gaz étant mesurés dans les mêmes conditions de T et p ? <br>CH<sub>4</sub> + 2 O<sub>2</sub> → CO<sub>2</sub> + 2 H<sub>2</sub>O",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 L",
+   "10 L",
+   "5 L",
+   "44,8 L"
+  ],
+  "bonne": 0,
+  "correction": [
+   "À T et p égales, les volumes de gaz sont dans le rapport des coefficients.",
+   "V(O₂) = 2 × V(CH₄) = 2 × 10 = 20 L."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié le coefficient 2 de O<sub>2</sub>.",
+   "2": "Tu as divisé par 2 au lieu de multiplier.",
+   "3": "Tu as calculé 2 × 22,4 L : c'est le volume pour 1 mol de méthane à 0 °C, pas pour 10 L."
+  },
+  "methode_flash": "Entre gaz aux mêmes T et p, raisonne directement en litres avec les coefficients.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0016",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "réactif limitant"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On fait réagir 3 mol de H<sub>2</sub> avec 2 mol de O<sub>2</sub> : 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O. Quelle affirmation est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "O₂ est limitant, car il y en a moins que de H₂",
+   "H₂ est limitant et il reste 0,5 mol de O₂",
+   "H₂ est limitant et il se forme 6 mol d'eau",
+   "Les deux réactifs sont entièrement consommés"
+  ],
+  "bonne": 1,
+  "correction": [
+   "n / coef : H₂ : 3 / 2 = 1,5 ; O₂ : 2 / 1 = 2 → H₂ est limitant.",
+   "O₂ consommé = 3 / 2 = 1,5 mol, donc il reste 2 − 1,5 = 0,5 mol de O₂ ; il se forme 3 mol d'eau.",
+   "Réponse : H₂ limitant, 0,5 mol de O₂ en excès."
+  ],
+  "pourquoi": {
+   "0": "On compare n / coefficient, pas n seul : O₂ : 2 / 1 = 2, H₂ : 3 / 2 = 1,5.",
+   "2": "3 mol de H₂ donnent 3 mol d'eau (rapport 2 / 2), pas 6.",
+   "3": "Il faudrait 1,5 mol de O₂ pour 3 mol de H₂ : on en a 2, il en reste."
+  },
+  "methode_flash": "Limitant = le plus petit rapport n / coefficient.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0017",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "réactif limitant",
+   "masse de produit"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On chauffe 7 g de fer avec 8 g de soufre : Fe + S → FeS. Quelle masse de sulfure de fer se forme au maximum ? (M en g/mol : S = 32 ; Fe = 56)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15 g",
+   "22 g",
+   "4 g",
+   "11 g"
+  ],
+  "bonne": 3,
+  "correction": [
+   "n(Fe) = 7 / 56 = 0,125 mol ; n(S) = 8 / 32 = 0,25 mol : rapport 1 : 1, donc Fe est limitant.",
+   "n(FeS) = 0,125 mol ; M(FeS) = 56 + 32 = 88 g/mol.",
+   "m = 0,125 × 88 = 11 g (il reste 4 g de soufre)."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné les masses (7 + 8) comme si tout réagissait : le soufre est en excès.",
+   "1": "Tu as calculé avec le soufre (0,25 mol), qui n'est pas le réactif limitant.",
+   "2": "C'est la masse de soufre restante (0,125 mol × 32), pas la masse de FeS."
+  },
+  "methode_flash": "Avant tout calcul de produit, trouve le réactif limitant : c'est lui qui fixe la quantité formée.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0018",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "stœchiométrie",
+   "volume de gaz"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un comprimé effervescent contient 0,84 g d'hydrogénocarbonate de sodium NaHCO<sub>3</sub> (M = 84 g/mol). Dans l'eau, chaque NaHCO<sub>3</sub> libère une molécule de CO<sub>2</sub>. Quel volume de CO<sub>2</sub> se dégage au maximum à température ambiante (V<sub>m</sub> = 24 L/mol) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "24 mL",
+   "2,4 L",
+   "120 mL",
+   "240 mL"
+  ],
+  "bonne": 3,
+  "correction": [
+   "n(NaHCO₃) = 0,84 / 84 = 0,01 mol, donc n(CO₂) = 0,01 mol.",
+   "V = 0,01 × 24 = 0,24 L = 240 mL."
+  ],
+  "pourquoi": {
+   "0": "Erreur de puissance de 10 : 0,01 mol × 24 L/mol = 0,24 L, soit 240 mL.",
+   "1": "Tu as pris n = 0,1 mol (0,84 / 8,4) au lieu de 0,01 mol.",
+   "2": "Tu as divisé par 2 alors que le rapport NaHCO₃ / CO₂ est de 1 pour 1."
+  },
+  "methode_flash": "Vérifie l'ordre de grandeur : 1/100 de mole de gaz ≈ un quart de litre.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0019",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "rendement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une synthèse devrait donner 20 g de produit en théorie. On en récupère 15 g. Quel est le rendement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "133 %",
+   "25 %",
+   "75 %",
+   "15 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Rendement = masse obtenue / masse théorique × 100 %.",
+   "η = 15 / 20 × 100 % = 75 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait théorique / réel : un rendement ne peut pas dépasser 100 %.",
+   "1": "C'est la part perdue (5 / 20), pas le rendement.",
+   "3": "Tu as confondu la masse obtenue avec un pourcentage."
+  },
+  "methode_flash": "Rendement = réel / théorique, toujours ≤ 100 %.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0020",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "rendement",
+   "stœchiométrie"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On décompose 50 g de carbonate de calcium : CaCO<sub>3</sub> → CaO + CO<sub>2</sub>. On récupère 21 g d'oxyde de calcium CaO. Quel est le rendement ? (M en g/mol : C = 12 ; O = 16 ; Ca = 40)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "42 %",
+   "37,5 %",
+   "75 %",
+   "133 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n(CaCO₃) = 50 / 100 = 0,5 mol, donc 0,5 mol de CaO en théorie.",
+   "Masse théorique de CaO = 0,5 × 56 = 28 g.",
+   "η = 21 / 28 = 3/4 = 75 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as comparé la masse de CaO obtenue à la masse de CaCO₃ de départ (21 / 50) : il faut la masse théorique de CaO.",
+   "1": "Tu as pris 56 g (une mole de CaO) comme masse théorique, alors qu'on part de 0,5 mol seulement.",
+   "3": "Tu as fait théorique / réel."
+  },
+  "methode_flash": "Le rendement compare deux masses du MÊME produit : obtenue et théorique.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0021",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "rendement",
+   "réactif nécessaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On veut obtenir 3,4 g d'ammoniac par N<sub>2</sub> + 3 H<sub>2</sub> → 2 NH<sub>3</sub>, sachant que le rendement est de 50 %. Quelle masse de diazote faut-il introduire (H<sub>2</sub> en excès) ? (M en g/mol : H = 1 ; N = 14)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5,6 g",
+   "2,8 g",
+   "1,4 g",
+   "11,2 g"
+  ],
+  "bonne": 0,
+  "correction": [
+   "n(NH₃) voulue = 3,4 / 17 = 0,2 mol ; avec 50 % de rendement, il faut viser 0,4 mol en théorie.",
+   "n(N₂) = 0,4 / 2 = 0,2 mol.",
+   "m(N₂) = 0,2 × 28 = 5,6 g."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié le rendement : 2,8 g suffiraient seulement avec un rendement de 100 %.",
+   "2": "Tu as multiplié par 0,5 au lieu de diviser : avec un rendement plus faible, il faut PLUS de réactif.",
+   "3": "Tu as oublié le rapport 1 N₂ pour 2 NH₃."
+  },
+  "methode_flash": "Rendement < 100 % ⇒ on divise par le rendement pour trouver ce qu'il faut introduire.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0022",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "masse molaire",
+   "définition"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "La masse molaire du glucose vaut 180 g/mol. Qu'est-ce que cela signifie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une molécule de glucose a une masse de 180 g",
+   "180 g de glucose occupent 22,4 L",
+   "6,02·10²³ molécules de glucose ont une masse de 180 g",
+   "1 g de glucose contient 180 mol"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La masse molaire est la masse d'une mole d'entités.",
+   "Une mole = 6,02·10²³ molécules, donc ces molécules pèsent 180 g ensemble."
+  ],
+  "pourquoi": {
+   "0": "180 g est la masse d'une mole, pas d'une molécule (une molécule pèse environ 3·10⁻²² g).",
+   "1": "Le glucose est un solide : 22,4 L/mol ne concerne que les gaz, à 0 °C et 101,3 kPa.",
+   "3": "C'est l'inverse : 1 g contient 1/180 mol."
+  },
+  "methode_flash": "M (g/mol) = masse d'une mole, soit de N_A entités.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0023",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "masse d'une molécule",
+   "nombre d'Avogadro"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle est la masse d'une seule molécule d'eau ? (M(H<sub>2</sub>O) = 18 g/mol ; N<sub>A</sub> = 6,0·10<sup>23</sup> mol<sup>−1</sup>)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,1·10²⁵ g",
+   "3·10⁻²⁶ g",
+   "3,3·10²² g",
+   "3·10⁻²³ g"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une mole (6,0·10²³ molécules) pèse 18 g.",
+   "m = 18 / 6,0·10²³ = 3·10⁻²³ g."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié M par N<sub>A</sub> au lieu de diviser.",
+   "1": "Tu as converti en kilogrammes sans le dire : 3·10⁻²⁶ kg = 3·10⁻²³ g.",
+   "2": "Tu as fait N<sub>A</sub> / M : c'est le nombre de molécules dans 1 g."
+  },
+  "methode_flash": "Masse d'une entité = M / N_A : un résultat minuscule, sinon c'est faux.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0024",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "réactif limitant",
+   "loi de Lavoisier"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "On fait brûler des masses croissantes de magnésium dans un flacon qui contient toujours la même masse de dioxygène : 2 Mg + O<sub>2</sub> → 2 MgO. Le graphique donne la masse de MgO formée. Quelle masse de dioxygène contenait le flacon ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 245' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect x='0' y='0' width='340' height='245' fill='#ffffff'/><line x1='50' y1='200' x2='320' y2='200' stroke='#e3e3e3'/><text x='42' y='204' text-anchor='end'>0</text><line x1='50' y1='164' x2='320' y2='164' stroke='#e3e3e3'/><text x='42' y='168' text-anchor='end'>1</text><line x1='50' y1='128' x2='320' y2='128' stroke='#e3e3e3'/><text x='42' y='132' text-anchor='end'>2</text><line x1='50' y1='92' x2='320' y2='92' stroke='#e3e3e3'/><text x='42' y='96' text-anchor='end'>3</text><line x1='50' y1='56' x2='320' y2='56' stroke='#e3e3e3'/><text x='42' y='60' text-anchor='end'>4</text><line x1='50' y1='20' x2='320' y2='20' stroke='#e3e3e3'/><text x='42' y='24' text-anchor='end'>5</text><line x1='50.0' y1='20' x2='50.0' y2='200' stroke='#e3e3e3'/><text x='50.0' y='217' text-anchor='middle'>0</text><line x1='117.5' y1='20' x2='117.5' y2='200' stroke='#e3e3e3'/><text x='117.5' y='217' text-anchor='middle'>1</text><line x1='185.0' y1='20' x2='185.0' y2='200' stroke='#e3e3e3'/><text x='185.0' y='217' text-anchor='middle'>2</text><line x1='252.5' y1='20' x2='252.5' y2='200' stroke='#e3e3e3'/><text x='252.5' y='217' text-anchor='middle'>3</text><line x1='320.0' y1='20' x2='320.0' y2='200' stroke='#e3e3e3'/><text x='320.0' y='217' text-anchor='middle'>4</text><line x1='50' y1='200' x2='325' y2='200' stroke='#333'/><line x1='50' y1='200' x2='50' y2='15' stroke='#333'/><polyline points='50.0,200 212.0,56 320.0,56' fill='none' stroke='#B4551F' stroke-width='3'/><line x1='212.0' y1='56' x2='212.0' y2='200' stroke='#555' stroke-dasharray='4 3'/><line x1='50' y1='56' x2='212.0' y2='56' stroke='#555' stroke-dasharray='4 3'/><text x='217.0' y='193' font-size='12' fill='#555'>2,4</text><text x='185' y='238' text-anchor='middle'>masse de Mg introduite (g)</text><text x='56' y='14'>masse de MgO formée (g)</text></svg>",
+   "alt": "Graphique : la masse de MgO formée augmente en ligne droite de 0 à 4,0 g quand la masse de Mg passe de 0 à 2,4 g, puis reste constante à 4,0 g jusqu'à 4 g de Mg."
+  },
+  "texte_long": null,
+  "propositions": [
+   "4,0 g",
+   "2,4 g",
+   "0,8 g",
+   "1,6 g"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Au coude du graphe, Mg et O₂ sont tous deux entièrement consommés : 2,4 g de Mg donnent 4,0 g de MgO.",
+   "Conservation de la masse : m(O₂) = 4,0 − 2,4 = 1,6 g.",
+   "Vérification : 1,6 / 32 = 0,05 mol de O₂ pour 2,4 / 24 = 0,1 mol de Mg, rapport 1 : 2. Réponse : 1,6 g."
+  ],
+  "pourquoi": {
+   "0": "4,0 g est la masse maximale de MgO, pas celle de O₂.",
+   "1": "2,4 g est la masse de magnésium au point de cassure.",
+   "2": "Tu as divisé par 2 à cause du coefficient de Mg, mais la conservation de la masse se fait en grammes, sans coefficient."
+  },
+  "methode_flash": "Le coude d'un graphe produit/réactif = proportions stœchiométriques ; au-delà, l'autre réactif est limitant.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0025",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "formule empirique",
+   "pourcentage massique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un composé contient en masse 40 % de carbone, 6,7 % d'hydrogène et 53,3 % d'oxygène. Quelle est sa formule empirique ? (M en g/mol : H = 1 ; C = 12 ; O = 16)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C₆HO₈",
+   "CH₂O",
+   "CHO",
+   "C₂H₄O"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sur 100 g : C : 40 / 12 ≈ 3,33 mol ; H : 6,7 / 1 = 6,7 mol ; O : 53,3 / 16 ≈ 3,33 mol.",
+   "On divise par le plus petit (3,33) : C : 1 ; H : 2 ; O : 1.",
+   "Réponse : CH₂O."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris les pourcentages massiques comme nombres d'atomes, sans diviser par les masses molaires.",
+   "2": "Tu as divisé par les numéros atomiques (6 et 8) au lieu des masses molaires.",
+   "3": "Tu as divisé l'oxygène par 32 (masse de O₂) au lieu de 16."
+  },
+  "methode_flash": "Pourcentages → grammes sur 100 g → moles → divise par la plus petite valeur.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0026",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "volume molaire",
+   "état liquide"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quel volume occupe environ 1 mol d'eau liquide à 25 °C ? (M(H<sub>2</sub>O) = 18 g/mol ; masse volumique de l'eau : 1 g/mL)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "22,4 L",
+   "24 L",
+   "18 mL",
+   "1 L"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le volume molaire 22,4 ou 24 L/mol ne vaut que pour les gaz.",
+   "1 mol d'eau = 18 g ; avec 1 g/mL, V = 18 mL."
+  ],
+  "pourquoi": {
+   "0": "22,4 L/mol est un volume molaire de gaz à 0 °C, pas de liquide.",
+   "1": "24 L/mol est un volume molaire de gaz à température ambiante : l'eau ici est liquide.",
+   "3": "1 L d'eau pèse 1000 g, soit environ 56 mol, pas 1 mol."
+  },
+  "methode_flash": "Liquide ou solide : V = m / ρ. Le volume molaire « 22,4 L » est réservé aux gaz.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0027",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "mole",
+   "volume molaire",
+   "allotropes"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "On compare 1 mol de dioxygène O<sub>2</sub> et 1 mol d'ozone O<sub>3</sub>, gaz parfaits pris aux mêmes T et p.<br>I. Ils contiennent le même nombre de molécules.<br>II. Ils contiennent le même nombre d'atomes d'oxygène.<br>III. Ils occupent le même volume.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I, II et III",
+   "I seulement",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "1 mol = N<sub>A</sub> molécules dans les deux cas : I vrai.",
+   "Atomes O : 2 N<sub>A</sub> contre 3 N<sub>A</sub> : II faux. Même n de gaz aux mêmes T et p : même volume : III vrai.",
+   "Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "1": "II est faux : 2 mol d'atomes O pour O₂ contre 3 mol pour O₃.",
+   "2": "III est vrai aussi : même n, même T, même p donnent le même volume (loi d'Avogadro).",
+   "3": "I est vrai (1 mol = N_A molécules dans les deux cas) et II est faux."
+  },
+  "methode_flash": "Même nombre de moles ≠ même nombre d'atomes : regarde les indices.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0028",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "réactif limitant",
+   "modèle particulaire"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le récipient contient le mélange représenté. La réaction 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O est totale. Que contient le récipient à la fin ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 190' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect x='10' y='10' width='280' height='140' rx='8' fill='#f7f7f7' stroke='#333' stroke-width='2'/><circle cx='40' cy='40' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='53' cy='40' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='110' cy='35' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='123' cy='35' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='200' cy='45' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='213' cy='45' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='60' cy='110' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='73' cy='110' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='150' cy='120' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='163' cy='120' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='240' cy='105' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='253' cy='105' r='8' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='80' cy='75' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='98' cy='75' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='170' cy='80' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='188' cy='80' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='250' cy='70' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='268' cy='70' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='95' cy='130' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='113' cy='130' r='11' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='30' cy='172' r='7' fill='#ffffff' stroke='#555' stroke-width='1.5'/><circle cx='42' cy='172' r='7' fill='#ffffff' stroke='#555' stroke-width='1.5'/><text x='56' y='177'>H₂</text><circle cx='150' cy='172' r='9' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><circle cx='165' cy='172' r='9' fill='#d9534f' stroke='#8a2b28' stroke-width='1.5'/><text x='182' y='177'>O₂</text></svg>",
+   "alt": "Récipient contenant 6 molécules de dihydrogène H₂ (paires de petites sphères blanches) et 4 molécules de dioxygène O₂ (paires de sphères rouges)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "6 H₂O et 1 O₂",
+   "4 H₂O et 2 H₂",
+   "8 H₂O, sans reste",
+   "6 H₂O et 2 O₂"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On compte : 6 H₂ et 4 O₂. 6 H₂ demandent 3 O₂ ; on a 4 O₂ : H₂ est limitant.",
+   "Il se forme 6 H₂O et il reste 4 − 3 = 1 O₂.",
+   "Vérification des atomes : 12 H et 8 O au départ ; 6 H₂O + 1 O₂ = 12 H et 8 O. Réponse : 6 H₂O et 1 O₂."
+  ],
+  "pourquoi": {
+   "1": "Tu as fait réagir H₂ et O₂ molécule pour molécule (rapport 1 : 1) : il faut 2 H₂ pour 1 O₂.",
+   "2": "Tu as additionné toutes les molécules ou doublé O₂ (4 × 2) : il n'y a pas assez de H₂ pour 8 H₂O.",
+   "3": "Tu as soustrait 2 O₂ au lieu de 3 : 6 H₂ consomment 6 / 2 = 3 O₂."
+  },
+  "methode_flash": "Avec des petits dessins aussi : compare n / coefficient pour trouver le limitant, puis vérifie les atomes.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0029",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "stœchiométrie",
+   "respiration cellulaire"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Dans les cellules, le glucose est oxydé : C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6 O<sub>2</sub> → 6 CO<sub>2</sub> + 6 H<sub>2</sub>O. Quelle masse de CO<sub>2</sub> produit l'oxydation complète de 18 g de glucose ? (M en g/mol : glucose = 180 ; CO<sub>2</sub> = 44)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "26,4 g",
+   "4,4 g",
+   "18 g",
+   "16,8 g"
+  ],
+  "bonne": 0,
+  "correction": [
+   "n(glucose) = 18 / 180 = 0,1 mol.",
+   "n(CO₂) = 6 × 0,1 = 0,6 mol.",
+   "m = 0,6 × 44 = 26,4 g."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié le coefficient 6 de CO₂.",
+   "2": "La masse se conserve au total (réactifs = produits), pas entre le glucose seul et le CO₂.",
+   "3": "Tu as utilisé M = 28 g/mol (celle de CO) au lieu de 44 g/mol."
+  },
+  "methode_flash": "1 glucose → 6 CO₂ : la masse de CO₂ dépasse celle du glucose, l'oxygène vient de O₂.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c4-0030",
+  "matiere": "chimie",
+  "chapitre": "C4",
+  "notions": [
+   "volume molaire",
+   "nombre d'atomes"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Combien d'atomes d'azote contient un échantillon de 2,24 L de diazote N<sub>2</sub> à 0 °C et 101,3 kPa ? (V<sub>m</sub> = 22,4 L/mol ; N<sub>A</sub> = 6,0·10<sup>23</sup> mol<sup>−1</sup>)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,2·10²³",
+   "6,0·10²²",
+   "1,3·10²⁴",
+   "3,0·10²²"
+  ],
+  "bonne": 0,
+  "correction": [
+   "n(N₂) = 2,24 / 22,4 = 0,1 mol, soit 0,1 × 6,0·10²³ = 6,0·10²² molécules.",
+   "Chaque molécule contient 2 atomes N : 2 × 6,0·10²² = 1,2·10²³ atomes."
+  ],
+  "pourquoi": {
+   "1": "C'est le nombre de molécules N₂ ; chaque molécule contient 2 atomes.",
+   "2": "Tu as multiplié le volume (2,24) directement par N<sub>A</sub> sans passer par la mole.",
+   "3": "Tu as divisé par 2 au lieu de multiplier par 2."
+  },
+  "methode_flash": "Volume → mole → molécules → atomes : une étape à la fois.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

@@ -1,0 +1,2209 @@
+[
+ {
+  "id": "ph-p4-0001",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "masse",
+   "poids",
+   "intensité de pesanteur"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une astronaute a une masse de 75 kg. Sur la Lune, l'intensité de la pesanteur vaut 1,6 N/kg. Quelles sont sa masse et son poids sur la Lune ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "75 kg et 120 N",
+   "12,5 kg et 120 N",
+   "75 kg et 750 N",
+   "75 kg et ≈ 47 N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La masse est une propriété de l'objet : 75 kg partout.",
+   "Le poids dépend du lieu : P = m × g = 75 × 1,6.",
+   "P = 120 N."
+  ],
+  "pourquoi": {
+   "1": "La masse ne dépend pas du lieu : elle reste 75 kg ; seul le poids change.",
+   "2": "750 N est son poids sur Terre (g = 10 N/kg), pas sur la Lune.",
+   "3": "Tu as divisé la masse par g au lieu de la multiplier : P = m × g."
+  },
+  "methode_flash": "Masse (kg) : la même partout ; poids (N) : P = m·g, change avec g.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6ab9a0bd53"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0002",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "masse",
+   "poids",
+   "unités et mesure"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans quelle unité s'exprime le poids d'un objet, et avec quel appareil le mesure-t-on directement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En kilogrammes, avec une balance électronique.",
+   "En kilogrammes, avec un dynamomètre.",
+   "En newtons, avec une balance à plateaux.",
+   "En newtons, avec un dynamomètre."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le poids est une force : il s'exprime en newtons (N).",
+   "On mesure une force avec un dynamomètre (ressort étalonné)."
+  ],
+  "pourquoi": {
+   "0": "Le kilogramme est l'unité de masse ; le poids est une force.",
+   "1": "Un dynamomètre mesure une force, en newtons.",
+   "2": "Une balance à plateaux compare des objets entre eux et donne une masse, en kilogrammes."
+  },
+  "methode_flash": "Masse : kg, balance. Poids : N, dynamomètre.",
+  "temps_cible": 25,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6ab9a0bd53"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0003",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "intensité de pesanteur",
+   "gravitation",
+   "altitude"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une station spatiale tourne autour de la Terre à une altitude égale au rayon terrestre. Au sol, g = 10 N/kg. Que vaut l'intensité de la pesanteur à l'altitude de la station ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 N/kg, puisque les astronautes y flottent",
+   "2,5 N/kg",
+   "5 N/kg",
+   "10 N/kg, comme au sol"
+  ],
+  "bonne": 1,
+  "correction": [
+   "g = GM/d², où d est la distance au centre de la Terre.",
+   "Altitude = R ⇒ d = 2R : g est divisé par 4.",
+   "g = 10/4 = 2,5 N/kg."
+  ],
+  "pourquoi": {
+   "0": "Les astronautes flottent parce qu'ils sont en chute libre avec la station, pas parce que g est nul.",
+   "2": "Distance au centre doublée : g est divisé par 2², pas par 2.",
+   "3": "g diminue avec la distance au centre de la Terre : g ∝ 1/d²."
+  },
+  "methode_flash": "g ∝ 1/d² avec d mesurée depuis le centre de la planète, pas depuis le sol.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6ab9a0bd53"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0004",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "3e loi de Newton",
+   "gravitation",
+   "accélération"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "La masse de la Terre vaut environ 81 fois celle de la Lune. Comparée à l'accélération que la Terre communique à la Lune, l'accélération que la Lune communique à la Terre est…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "81 fois plus petite.",
+   "la même.",
+   "9 fois plus petite.",
+   "81 fois plus grande."
+  ],
+  "bonne": 0,
+  "correction": [
+   "3e loi de Newton : la Terre et la Lune s'attirent avec des forces de même norme F.",
+   "a = F/m : a_Terre = F/M_T et a_Lune = F/M_L.",
+   "a_Terre/a_Lune = M_L/M_T = 1/81 : 81 fois plus petite."
+  ],
+  "pourquoi": {
+   "1": "Les forces sont égales (3e loi de Newton), mais a = F/m : la Terre, plus massive, accélère moins.",
+   "2": "Tu as pris la racine de 81 : l'accélération est inversement proportionnelle à la masse, pas à sa racine.",
+   "3": "Tu as inversé le rapport : la Terre, 81 fois plus massive, accélère 81 fois moins."
+  },
+  "methode_flash": "Forces réciproques égales, accélérations inversement proportionnelles aux masses.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-129f3199da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p4-0005",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "gravitation",
+   "action-réaction",
+   "deuxième loi de Newton"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une élève de 50 kg saute d'un muret. Pendant sa chute, la Terre l'attire avec une force de 500 N. Pourquoi la Terre ne « monte »-t-elle pas visiblement vers elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La Terre ne subit aucune force de la part de l'élève.",
+   "L'élève attire la Terre avec une force beaucoup plus petite que 500 N.",
+   "Les deux forces s'annulent, car elles sont opposées.",
+   "La Terre subit aussi 500 N, mais sa masse énorme rend son accélération imperceptible."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Troisième loi : l'élève attire la Terre avec 500 N.",
+   "Deuxième loi : a = F/m. Pour la Terre (6·10²⁴ kg), a ≈ 10⁻²² m/s².",
+   "La force est la même, l'accélération est imperceptible."
+  ],
+  "pourquoi": {
+   "0": "L'élève attire la Terre : c'est la réaction de son poids.",
+   "1": "Action-réaction : l'élève attire la Terre avec exactement 500 N.",
+   "2": "Elles s'exercent sur deux corps différents : elles ne peuvent pas s'annuler."
+  },
+  "methode_flash": "Mêmes forces, masses différentes ⇒ accélérations très différentes (a = F/m).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-129f3199da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0006",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "loi de la gravitation",
+   "proportionnalité",
+   "inverse du carré"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Deux astéroïdes s'attirent avec une force F. On double la masse de l'un d'eux et on triple la distance entre leurs centres. La nouvelle force vaut…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2F/3",
+   "2F/9",
+   "6F",
+   "18F"
+  ],
+  "bonne": 1,
+  "correction": [
+   "F = G m₁ m₂ / d².",
+   "Masse × 2 → F × 2 ; distance × 3 → F ÷ 9.",
+   "Nouvelle force : 2F/9."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par la distance au lieu de son carré.",
+   "2": "La distance est au dénominateur : l'augmenter diminue la force.",
+   "3": "Tu as multiplié par 3² au lieu de diviser."
+  },
+  "methode_flash": "Gravitation : proportionnelle aux masses, inversement proportionnelle au carré de la distance.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-129f3199da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0007",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre",
+   "tension",
+   "décomposition des forces"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une lanterne de 4 kg est suspendue au milieu d'un câble tendu entre deux façades ; de chaque côté, le câble fait un angle de 45° avec la verticale. Prends g = 10 N/kg. Quelle est la tension du câble ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 N",
+   "40 N",
+   "20√2 N ≈ 28 N",
+   "40√2 N ≈ 57 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Équilibre vertical : 2T cos 45° = mg = 40 N.",
+   "cos 45° = √2/2, donc T√2 = 40.",
+   "T = 40/√2 = 20√2 N ≈ 28 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as partagé le poids en deux sans tenir compte de l'inclinaison : chaque brin ne porte verticalement que T cos 45°.",
+   "1": "40 N est le poids entier : chaque brin n'en porte qu'une partie, T cos 45° = 20 N.",
+   "3": "Tu as oublié qu'il y a deux brins : 2T cos 45° = 40 N."
+  },
+  "methode_flash": "Deux brins symétriques inclinés de α sur la verticale : 2T cos α = poids.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a31e247465"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p4-0008",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre",
+   "tension",
+   "influence de l'angle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un hamac, avec une personne couchée dedans, est accroché à deux arbres par deux cordes symétriques. On retend les cordes pour qu'elles soient plus proches de l'horizontale. Que devient la tension dans chaque corde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle augmente.",
+   "Elle diminue.",
+   "Elle reste égale à la moitié du poids du hamac chargé.",
+   "Elle devient nulle quand les cordes sont horizontales."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Équilibre : 2T cos α = mg, avec α l'angle avec la verticale.",
+   "Quand α augmente, cos α diminue, donc T = mg/(2 cos α) augmente."
+  ],
+  "pourquoi": {
+   "1": "Plus la corde est inclinée, plus sa composante verticale est faible par rapport à sa tension : il faut tirer plus fort.",
+   "2": "C'est vrai seulement pour des cordes verticales.",
+   "3": "Au contraire : des cordes horizontales n'ont aucune composante verticale, la tension devrait être infinie."
+  },
+  "methode_flash": "Plus les cordes s'écartent de la verticale, plus elles sont tendues.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a31e247465"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0009",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre",
+   "tension",
+   "décomposition des forces"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une veste de 2 kg est suspendue au milieu d'une corde à linge très tendue ; de chaque côté, la corde fait avec l'horizontale un petit angle dont le sinus vaut 0,1. Prends g = 10 N/kg. Quelle est la tension de la corde ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 N",
+   "20 N",
+   "100 N",
+   "200 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Équilibre vertical : 2T sin α = mg (α mesuré depuis l'horizontale).",
+   "2T × 0,1 = 20 N.",
+   "T = 100 N : cinq fois le poids de la veste."
+  ],
+  "pourquoi": {
+   "0": "Tu as partagé le poids entre les deux brins sans tenir compte de leur inclinaison.",
+   "1": "20 N est le poids de la veste ; une corde presque horizontale doit tirer beaucoup plus fort.",
+   "3": "Tu as oublié qu'il y a deux brins : 2T sin α = 20 N."
+  },
+  "methode_flash": "Plus une corde chargée est proche de l'horizontale, plus sa tension est grande.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a31e247465"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0010",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "moment d'une force",
+   "équilibre",
+   "bras de levier"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un plongeoir horizontal de 3 m est boulonné à son extrémité arrière et repose sur un appui situé à 1 m de ce boulon. Une plongeuse de 60 kg se tient au bout de la planche. On néglige le poids de la planche ; g = 10 N/kg. Quelle force l'appui exerce-t-il sur la planche ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "600 N",
+   "1200 N",
+   "1800 N",
+   "200 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Moments par rapport au boulon : l'appui (à 1 m) équilibre la plongeuse (à 3 m).",
+   "N × 1 = 600 × 3, donc N = 1800 N, vers le haut.",
+   "Le boulon retient la planche vers le bas avec 1800 − 600 = 1200 N."
+  ],
+  "pourquoi": {
+   "0": "600 N est le poids de la plongeuse : l'appui, plus proche du boulon, doit pousser plus fort pour équilibrer son moment.",
+   "1": "1200 N est la force du boulon (vers le bas), pas celle de l'appui.",
+   "3": "Tu as inversé le rapport des bras de levier (600 × 1/3)."
+  },
+  "methode_flash": "Prends les moments par rapport au point où agit la force inconnue que tu ne cherches pas.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1963c06133"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0011",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "moment d'une force",
+   "levier",
+   "balançoire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Sur une balançoire à bascule, un enfant de 30 kg est assis à 2 m de l'axe. Où son père, de 40 kg, doit-il s'asseoir de l'autre côté pour équilibrer la balançoire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À 1 m de l'axe",
+   "À 1,5 m de l'axe",
+   "À 2 m de l'axe",
+   "À ≈ 2,7 m de l'axe"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Équilibre des moments : 30 × 2 = 40 × d.",
+   "d = 60/40.",
+   "d = 1,5 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 2 m par 2 comme si le père était deux fois plus lourd ; il ne pèse que 4/3 de la masse de l'enfant : 30 × 2 = 40 × d donne d = 1,5 m.",
+   "2": "À la même distance, le père, plus lourd, ferait pencher la balançoire de son côté.",
+   "3": "Tu as fait 2 × 40/30 : le plus lourd doit se rapprocher de l'axe, pas s'en éloigner."
+  },
+  "methode_flash": "Levier à l'équilibre : F₁ d₁ = F₂ d₂ ; le plus lourd se met plus près de l'axe.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1963c06133"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0012",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "moment d'une force",
+   "bras de levier",
+   "unités"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour desserrer un écrou, tu tires perpendiculairement au manche d'une clé avec une force de 40 N, à 25 cm de l'axe de l'écrou. Quel est le moment de cette force par rapport à l'axe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,6 N·m",
+   "10 N·m",
+   "160 N·m",
+   "1000 N·m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Force perpendiculaire au bras : M = F × d.",
+   "M = 40 × 0,25.",
+   "M = 10 N·m."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé la force par la distance en cm : un moment est un produit.",
+   "2": "Tu as divisé 40 N par 0,25 m au lieu de multiplier.",
+   "3": "Tu as gardé les centimètres : 25 cm = 0,25 m."
+  },
+  "methode_flash": "Moment = force × bras de levier (en mètres) ; unité N·m.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1963c06133"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0013",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre d'un point",
+   "tensions",
+   "projection des forces"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une lampe de 3 kg est suspendue en un point d'où partent deux câbles : l'un, horizontal, est fixé à un mur ; l'autre est fixé au plafond et fait 45° avec la verticale. Prends g = 10 N/kg. Quelle est la tension du câble horizontal ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15 N",
+   "30 N",
+   "≈ 42 N",
+   "60 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vertical : seul le câble incliné a une composante verticale : T₂ cos 45° = 30 N.",
+   "Horizontal : T₁ = T₂ sin 45°.",
+   "À 45°, sin = cos : T₁ = 30 N (et T₂ = 30√2 ≈ 42 N)."
+  ],
+  "pourquoi": {
+   "0": "Tu as partagé le poids entre les deux câbles : seul le câble incliné porte le poids, l'horizontal équilibre sa composante horizontale.",
+   "2": "≈ 42 N (30√2 N) est la tension du câble incliné.",
+   "3": "Tu as doublé le poids : à 45°, les composantes horizontale et verticale du câble incliné sont égales."
+  },
+  "methode_flash": "Équilibre d'un point : projette séparément sur l'horizontale et sur la verticale.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c85f322899"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0014",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre",
+   "tension",
+   "projection des forces"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un sac de 5 kg pend au bout d'une corde. Tu le pousses horizontalement, lentement, jusqu'à ce que la corde fasse 45° avec la verticale, et tu le maintiens immobile. Prends g = 10 N/kg. Quelle force horizontale exerces-tu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25 N",
+   "50 N",
+   "≈ 71 N",
+   "100 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Équilibre du sac : poids (50 N), tension T de la corde, poussée F horizontale.",
+   "Vertical : T cos 45° = 50 N ; horizontal : T sin 45° = F.",
+   "F = mg tan 45° = 50 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé le poids par deux : à 45°, la force horizontale est égale au poids.",
+   "2": "≈ 71 N (50√2 N) est la tension de la corde, pas ta poussée.",
+   "3": "Tu as doublé le poids : tan 45° = 1, donc F = mg."
+  },
+  "methode_flash": "Objet suspendu écarté de la verticale d'un angle α par une force horizontale : F = mg tan α.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c85f322899"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0015",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre",
+   "tension",
+   "influence de l'angle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une charge pend à deux câbles symétriques fixés au même crochet. Pour quel angle entre les deux câbles la tension de chacun est-elle la plus faible ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0° : les câbles sont verticaux et chacun porte la moitié du poids.",
+   "90° : chaque câble est incliné de 45°.",
+   "120° : chaque câble porte exactement le poids.",
+   "180° : les câbles sont horizontaux."
+  ],
+  "bonne": 0,
+  "correction": [
+   "T = mg/(2 cos(α/2)), où α est l'angle entre les câbles.",
+   "T est minimale quand cos(α/2) est maximal, c'est-à-dire pour α = 0°.",
+   "Alors T = mg/2."
+  ],
+  "pourquoi": {
+   "1": "À 45° de la verticale, chaque câble porte mg/(2 cos 45°) ≈ 0,71 mg, plus que mg/2.",
+   "2": "À 120°, T = mg : c'est plus que mg/2.",
+   "3": "Des câbles horizontaux n'ont aucune composante verticale : ils ne pourraient pas porter la charge."
+  },
+  "methode_flash": "La tension minimale correspond à des câbles verticaux : T = mg/2.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c85f322899"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0016",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "levier",
+   "moment d'une force",
+   "somme des forces"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Une brouette chargée est maintenue immobile, roue au sol, poignées soulevées (schéma simplifié). Le poids de la charge, 600 N, s'applique à 0,5 m de l'axe de la roue ; les mains tirent verticalement à 1,5 m de cet axe. On néglige le poids de la brouette. Que valent la force F des mains et la force R du sol sur la roue ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 232' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='360' height='232' fill='#ffffff'/><line x1='20.0' y1='180.0' x2='340.0' y2='180.0' stroke='#5b6478' stroke-width='1.6'/><circle cx='50' cy='155' r='24' fill='#e6e9ef' stroke='#1f2a44' stroke-width='2.4'/><circle cx='50' cy='155' r='3' fill='#1f2a44'/><line x1='50.0' y1='155.0' x2='50.0' y2='120.0' stroke='#1f2a44' stroke-width='2'/><rect x='46' y='115' width='280' height='10' rx='3' fill='#d9b382' stroke='#B4551F' stroke-width='2'/><rect x='106.0' y='70' width='68' height='45' rx='4' fill='#c9d3e3' stroke='#1f2a44' stroke-width='2'/><text x='140.0' y='98.0' font-size='12' fill='#1f2a44' text-anchor='middle' font-weight='bold'>charge</text><line x1='140.0' y1='120.0' x2='140.0' y2='166.6' stroke='#c0392b' stroke-width='2.2'/><path d='M140.0,172.0 L135.8,164.1 L144.2,164.1 Z' fill='#c0392b'/><text x='148.0' y='170.0' font-size='13' fill='#c0392b' text-anchor='start' font-weight='bold'>600 N</text><line x1='320.0' y1='120.0' x2='320.0' y2='69.4' stroke='#1D6FD6' stroke-width='2.2'/><path d='M320.0,64.0 L324.2,71.9 L315.8,71.9 Z' fill='#1D6FD6'/><text x='314.0' y='60.0' font-size='13' fill='#1D6FD6' text-anchor='end' font-weight='bold'>F ?</text><line x1='14.0' y1='182.0' x2='14.0' y2='141.4' stroke='#1E8A5A' stroke-width='2.2'/><path d='M14.0,136.0 L18.2,143.9 L9.8,143.9 Z' fill='#1E8A5A'/><text x='4.0' y='130.0' font-size='13' fill='#1E8A5A' text-anchor='start' font-weight='bold'>R ?</text><line x1='50.0' y1='198.0' x2='140.0' y2='198.0' stroke='#5b6478' stroke-width='1.2'/><line x1='50.0' y1='194.0' x2='50.0' y2='202.0' stroke='#5b6478' stroke-width='1.2'/><line x1='140.0' y1='194.0' x2='140.0' y2='202.0' stroke='#5b6478' stroke-width='1.2'/><text x='95.0' y='193.0' font-size='12' fill='#5b6478' text-anchor='middle' font-weight='normal'>0,5 m</text><line x1='50.0' y1='222.0' x2='320.0' y2='222.0' stroke='#5b6478' stroke-width='1.2'/><line x1='50.0' y1='218.0' x2='50.0' y2='226.0' stroke='#5b6478' stroke-width='1.2'/><line x1='320.0' y1='218.0' x2='320.0' y2='226.0' stroke='#5b6478' stroke-width='1.2'/><text x='225.0' y='217.0' font-size='12' fill='#5b6478' text-anchor='middle' font-weight='normal'>1,5 m</text></svg>",
+   "alt": "Schéma d'une brouette : roue à gauche, bras horizontal ; charge à 0,5 m de l'axe de la roue avec une flèche de 600 N vers le bas ; force F des mains vers le haut à 1,5 m ; force R du sol sur la roue vers le haut."
+  },
+  "texte_long": null,
+  "propositions": [
+   "F = 200 N et R = 600 N",
+   "F = 1800 N et R = 1200 N",
+   "F = 300 N et R = 300 N",
+   "F = 200 N et R = 400 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Moments autour de l'axe de la roue : F × 1,5 = 600 × 0,5, donc F = 200 N.",
+   "Somme des forces verticales nulle : R + F = 600 N.",
+   "R = 400 N."
+  ],
+  "pourquoi": {
+   "0": "Si le sol portait 600 N et les mains 200 N, la somme des forces vers le haut dépasserait le poids.",
+   "1": "Tu as inversé les bras de levier : les mains, plus loin de l'axe, ont besoin de moins de force.",
+   "2": "Le partage n'est pas égal : il dépend des distances à l'axe."
+  },
+  "methode_flash": "Équilibre d'un levier : moments nuls ET somme des forces nulle.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-35639e56da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0017",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre",
+   "réactions des appuis",
+   "moment d'une force"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une planche repose sur deux tréteaux placés à ses extrémités. On pose un pot de peinture lourd plus près du tréteau de gauche que de celui de droite. Quel tréteau exerce la plus grande force sur la planche ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Celui de gauche.",
+   "Celui de droite.",
+   "Les deux exercent la même force.",
+   "Cela dépend de la longueur de la planche."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Moments autour du tréteau de droite : F_gauche × L = P × (distance de la charge au tréteau de droite).",
+   "La charge est plus loin du tréteau de droite que du gauche : cette distance dépasse L/2, donc F_gauche > P/2.",
+   "Le tréteau de gauche, le plus proche de la charge, exerce la plus grande force."
+  ],
+  "pourquoi": {
+   "1": "C'est l'inverse : l'appui le plus éloigné de la charge en porte la plus petite part.",
+   "2": "Ce serait le cas seulement si la charge était au milieu.",
+   "3": "Quelle que soit la longueur, l'appui le plus proche de la charge en porte la plus grande part."
+  },
+  "methode_flash": "Une charge sur deux appuis : le plus proche en porte la plus grande part.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-35639e56da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0018",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "levier",
+   "avantage mécanique",
+   "moment d'une force"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Avec un pied-de-biche, tu appuies avec une force de 50 N à 60 cm du point d'appui ; la tête du clou se trouve à 5 cm de ce point, de l'autre côté. Les forces sont perpendiculaires à la barre. Quelle force s'exerce sur le clou ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "≈ 4,2 N",
+   "50 N",
+   "600 N",
+   "3000 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Équilibre des moments autour du point d'appui : 50 × 60 = F × 5 (les cm se simplifient).",
+   "F = 3000/5.",
+   "F = 600 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé le rapport des distances : le levier multiplie la force, il ne la divise pas ici.",
+   "1": "Un levier ne transmet pas la force telle quelle : il conserve le moment F × d.",
+   "3": "Tu as multiplié la force par 60 sans diviser par 5."
+  },
+  "methode_flash": "Levier : F₂ = F₁ × d₁/d₂ ; le grand bras côté main multiplie la force.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-35639e56da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0019",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "intensité de pesanteur",
+   "loi de la gravitation",
+   "masse et rayon d'une planète"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une exoplanète a une masse 2 fois plus grande que celle de la Terre et un rayon 2 fois plus grand. Sachant qu'à la surface de la Terre g = 10 N/kg, que vaut g à la surface de cette planète ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2,5 N/kg",
+   "5 N/kg",
+   "10 N/kg",
+   "20 N/kg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À la surface : g = GM/R².",
+   "M × 2 → g × 2 ; R × 2 → g ÷ 4.",
+   "g = 10 × 2/4 = 5 N/kg."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 4 pour le rayon mais oublié de multiplier par 2 pour la masse.",
+   "2": "Les deux effets ne se compensent pas : le rayon intervient au carré.",
+   "3": "Tu as multiplié par 2 pour la masse en oubliant que g diminue avec le carré du rayon."
+  },
+  "methode_flash": "g = GM/R² : masse au numérateur, rayon au carré au dénominateur.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0020",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "gravitation",
+   "satellite",
+   "force centripète",
+   "apesanteur"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un satellite tourne autour de la Terre sur une orbite circulaire, moteurs éteints. Quelle affirmation est exacte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il n'est soumis à aucune force, puisqu'il est en apesanteur.",
+   "La gravitation et une force centrifuge s'annulent exactement.",
+   "Il ne tombe pas car, hors de l'atmosphère, la gravitation n'agit plus.",
+   "La gravitation le maintient sur son cercle : il « tombe » en permanence autour de la Terre."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un mouvement circulaire exige une force dirigée vers le centre (centripète).",
+   "Ici, cette force est l'attraction gravitationnelle de la Terre.",
+   "Le satellite est en chute libre permanente : sa vitesse horizontale l'empêche de rejoindre le sol."
+  ],
+  "pourquoi": {
+   "0": "Sans aucune force, il irait tout droit et quitterait son orbite.",
+   "1": "Si les forces s'annulaient, le satellite irait en ligne droite ; une trajectoire courbe exige une force résultante vers le centre.",
+   "2": "La gravitation agit à toute distance ; à 400 km d'altitude, elle vaut encore près de 90 % de sa valeur au sol."
+  },
+  "methode_flash": "Orbite circulaire : la gravitation joue le rôle de force centripète.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0021",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "loi de la gravitation",
+   "inverse du carré"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Deux boules de pétanque s'attirent avec une force gravitationnelle très faible F. Si on les rapproche pour diviser la distance entre leurs centres par 2, la force devient…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "F/4",
+   "F/2",
+   "2F",
+   "4F"
+  ],
+  "bonne": 3,
+  "correction": [
+   "F = G m₁ m₂ / d².",
+   "d ÷ 2 → d² ÷ 4 → F × 4."
+  ],
+  "pourquoi": {
+   "0": "Rapprocher les boules augmente la force, elle ne diminue pas.",
+   "1": "Rapprocher augmente la force, et la distance intervient au carré.",
+   "2": "La distance intervient au carré : il faut multiplier par 2² = 4."
+  },
+  "methode_flash": "Gravitation : distance ÷ k → force × k².",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0022",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "masse volumique",
+   "unités"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un bloc métallique de 540 g occupe un volume de 200 cm³. Quelle est sa masse volumique en kg/m³ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2,7 kg/m³",
+   "270 kg/m³",
+   "≈ 370 kg/m³",
+   "2700 kg/m³"
+  ],
+  "bonne": 3,
+  "correction": [
+   "ρ = m/V = 540/200 = 2,7 g/cm³.",
+   "1 g/cm³ = 1000 kg/m³.",
+   "ρ = 2700 kg/m³ (c'est de l'aluminium)."
+  ],
+  "pourquoi": {
+   "0": "2,7 est la valeur en g/cm³ ; 1 g/cm³ = 1000 kg/m³.",
+   "1": "Tu as multiplié par 100 au lieu de 1000 pour passer de g/cm³ à kg/m³.",
+   "2": "Tu as calculé V/m au lieu de m/V."
+  },
+  "methode_flash": "ρ = m/V ; 1 g/cm³ = 1 kg/L = 1000 kg/m³.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0023",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression",
+   "force pressante",
+   "conversion de surface"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une personne de 60 kg se tient debout ; ses deux pieds touchent le sol sur une surface totale de 300 cm². Prends g = 10 N/kg. Quelle pression exerce-t-elle sur le sol ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 Pa",
+   "2000 Pa",
+   "20 000 Pa",
+   "200 000 Pa"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Force pressante = poids = 60 × 10 = 600 N.",
+   "S = 300 cm² = 300 × 10⁻⁴ m² = 0,03 m².",
+   "p = F/S = 600/0,03 = 20 000 Pa."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 600 N par 300 sans convertir les cm² en m².",
+   "1": "Tu as converti 300 cm² en 0,3 m² : 1 cm² = 10⁻⁴ m², donc 300 cm² = 0,03 m².",
+   "3": "Tu as converti 300 cm² en 0,003 m² au lieu de 0,03 m²."
+  },
+  "methode_flash": "p = F/S en Pa avec S en m² ; 1 cm² = 10⁻⁴ m².",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0024",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression",
+   "surface de contact"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pourquoi s'enfonce-t-on moins dans la neige fraîche avec des raquettes qu'avec de simples chaussures ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le poids est réparti sur une plus grande surface, donc la pression diminue.",
+   "Les raquettes diminuent le poids du randonneur.",
+   "La force exercée sur la neige devient plus petite.",
+   "La pression augmente, ce qui tasse la neige et la rend plus solide."
+  ],
+  "bonne": 0,
+  "correction": [
+   "p = F/S : à force égale (le poids), une surface plus grande donne une pression plus petite.",
+   "La neige s'enfonce moins sous une pression plus faible."
+  ],
+  "pourquoi": {
+   "1": "Le poids ne dépend que de la masse et de g ; les raquettes ne le changent pas.",
+   "2": "La force pressante reste égale au poids ; c'est la surface qui change.",
+   "3": "Une plus grande surface diminue la pression, elle ne l'augmente pas."
+  },
+  "methode_flash": "Même force, surface × k ⇒ pression ÷ k.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0025",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression hydrostatique",
+   "pression atmosphérique",
+   "pression absolue"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une plongeuse descend à 20 m sous la surface de la mer. Prends ρ = 1000 kg/m³, g = 10 N/kg et une pression atmosphérique de 1 bar (10⁵ Pa). Quelle pression totale règne à cette profondeur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 bar",
+   "2 bar",
+   "3 bar",
+   "20 bar"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Pression due à l'eau : ρgh = 1000 × 10 × 20 = 2 × 10⁵ Pa = 2 bar.",
+   "Pression totale : p = p_atm + ρgh = 1 + 2.",
+   "p = 3 bar."
+  ],
+  "pourquoi": {
+   "0": "1 bar est la pression à la surface ; l'eau ajoute ρgh.",
+   "1": "2 bar est la seule contribution de l'eau ; il faut y ajouter la pression atmosphérique.",
+   "3": "Tu as compté 1 bar par mètre : c'est environ 1 bar tous les 10 m d'eau."
+  },
+  "methode_flash": "Dans l'eau : + 1 bar tous les 10 m, en plus de la pression atmosphérique.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0026",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression hydrostatique",
+   "principe fondamental de l'hydrostatique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Trois récipients de formes différentes, A, B et C, contiennent de l'eau jusqu'au même niveau (figure). Dans lequel la pression au fond (points rouges) est-elle la plus grande ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='360' height='220' fill='#ffffff'/><rect x='20' y='70' width='90' height='120' fill='#bcd7f5'/><polyline points='20.0,40.0 20.0,190.0 110.0,190.0 110.0,40.0' fill='none' stroke='#1f2a44' stroke-width='2.4' stroke-linejoin='round'/><path d='M140,190 L140,130 L168,108 L168,70 L182,70 L182,108 L210,130 L210,190 Z' fill='#bcd7f5'/><polyline points='168.0,40.0 168.0,108.0 140.0,130.0 140.0,190.0 210.0,190.0 210.0,130.0 182.0,108.0 182.0,40.0' fill='none' stroke='#1f2a44' stroke-width='2.4' stroke-linejoin='round'/><path d='M262,190 L298,190 L328,70 L232,70 Z' fill='#bcd7f5'/><polyline points='225.0,40.0 262.0,190.0 298.0,190.0 335.0,40.0' fill='none' stroke='#1f2a44' stroke-width='2.4' stroke-linejoin='round'/><line x1='14.0' y1='70.0' x2='346.0' y2='70.0' stroke='#1D6FD6' stroke-width='1.2' stroke-dasharray='6 4'/><circle cx='65' cy='183' r='4' fill='#c0392b'/><text x='65.0' y='212.0' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='bold'>A</text><circle cx='175' cy='183' r='4' fill='#c0392b'/><text x='175.0' y='212.0' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='bold'>B</text><circle cx='280' cy='183' r='4' fill='#c0392b'/><text x='280.0' y='212.0' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='bold'>C</text><text x='65.0' y='63.0' font-size='12' fill='#1D6FD6' text-anchor='middle' font-weight='normal'>même niveau</text></svg>",
+   "alt": "Trois récipients remplis d'eau jusqu'au même niveau : A large et droit, B à col étroit, C évasé vers le haut ; un point rouge au fond de chacun."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Dans A, le plus large.",
+   "Dans B, dont le col est étroit.",
+   "Dans C, qui contient le plus d'eau au-dessus du fond.",
+   "Elle est la même dans les trois."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Dans un liquide au repos : p = p_atm + ρgh, où h est la profondeur sous la surface libre.",
+   "Même liquide et même profondeur pour les trois points.",
+   "La pression au fond est la même dans A, B et C."
+  ],
+  "pourquoi": {
+   "0": "La largeur ne compte pas : la pression ne dépend que de la profondeur.",
+   "1": "La forme du récipient n'intervient pas.",
+   "2": "La quantité d'eau ne compte pas : seule la hauteur d'eau compte."
+  },
+  "methode_flash": "Pression hydrostatique : seule la profondeur compte, pas la forme ni le volume.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0027",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression hydrostatique",
+   "tube en U",
+   "masse volumique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Un tube en U contient de l'eau (1000 kg/m³). On verse de l'huile (800 kg/m³) dans la branche de droite : la colonne d'huile mesure 10 cm au-dessus de l'interface huile-eau (figure). De quelle hauteur h l'eau de la branche de gauche dépasse-t-elle le niveau de l'interface ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 240' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='340' height='240' fill='#ffffff'/><path d='M90,86 L90,205 Q90,230 120,230 L220,230 Q250,230 250,205 L250,150 L210,150 L210,205 Q210,205 200,205 L140,205 Q130,205 130,200 L130,86 Z' fill='#bcd7f5'/><rect x='210' y='70' width='40' height='80' fill='#f6dc8c'/><polyline points='90.0,30.0 90.0,205.0 90.0,205.0' fill='none' stroke='#1f2a44' stroke-width='2.4' stroke-linejoin='round'/><path d='M90,30 L90,205 Q90,230 120,230 L220,230 Q250,230 250,205 L250,30' fill='none' stroke='#1f2a44' stroke-width='2.4'/><path d='M130,30 L130,200 Q130,205 140,205 L200,205 Q210,205 210,200 L210,30' fill='none' stroke='#1f2a44' stroke-width='2.4'/><line x1='40.0' y1='150.0' x2='300.0' y2='150.0' stroke='#8a93a6' stroke-width='1.2' stroke-dasharray='6 4'/><text x='336.0' y='166.0' font-size='12' fill='#8a93a6' text-anchor='end' font-weight='normal'>interface</text><line x1='264.0' y1='70.0' x2='264.0' y2='150.0' stroke='#5b6478' stroke-width='1.2'/><line x1='259.0' y1='70.0' x2='269.0' y2='70.0' stroke='#5b6478' stroke-width='1.2'/><line x1='259.0' y1='150.0' x2='269.0' y2='150.0' stroke='#5b6478' stroke-width='1.2'/><text x='272.0' y='114.0' font-size='12' fill='#5b6478' text-anchor='start' font-weight='normal'>10 cm</text><line x1='76.0' y1='86.0' x2='76.0' y2='150.0' stroke='#5b6478' stroke-width='1.2'/><line x1='71.0' y1='86.0' x2='81.0' y2='86.0' stroke='#5b6478' stroke-width='1.2'/><line x1='71.0' y1='150.0' x2='81.0' y2='150.0' stroke='#5b6478' stroke-width='1.2'/><text x='70.0' y='122.0' font-size='13' fill='#5b6478' text-anchor='end' font-weight='bold'>h ?</text><text x='230.0' y='62.0' font-size='12' fill='#B4551F' text-anchor='middle' font-weight='bold'>huile</text><text x='110.0' y='78.0' font-size='12' fill='#1D6FD6' text-anchor='middle' font-weight='bold'>eau</text></svg>",
+   "alt": "Tube en U : eau en bas et dans la branche de gauche ; dans la branche de droite, une colonne d'huile de 10 cm au-dessus de l'interface ; la hauteur h de l'eau à gauche au-dessus de l'interface est demandée."
+  },
+  "texte_long": null,
+  "propositions": [
+   "2 cm",
+   "8 cm",
+   "10 cm",
+   "12,5 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Au niveau de l'interface, la pression est la même dans les deux branches (même liquide, l'eau, en dessous).",
+   "ρ_eau × g × h = ρ_huile × g × 10 cm.",
+   "h = 800 × 10/1000 = 8 cm."
+  ],
+  "pourquoi": {
+   "0": "2 cm est la différence de niveau entre les deux surfaces libres, pas la hauteur h.",
+   "2": "Les deux liquides n'ont pas la même masse volumique : à pression égale, les hauteurs diffèrent.",
+   "3": "Tu as inversé le rapport : le liquide le plus dense forme la colonne la plus courte."
+  },
+  "methode_flash": "Tube en U : égalise les pressions au niveau de l'interface ; ρ₁h₁ = ρ₂h₂.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0028",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression atmosphérique",
+   "pression hydrostatique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La pression atmosphérique vaut environ 10⁵ Pa. Quelle hauteur d'une colonne d'eau (ρ = 1000 kg/m³, g = 10 N/kg) exerce à sa base la même pression ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "76 cm",
+   "1 m",
+   "10 m",
+   "100 m"
+  ],
+  "bonne": 2,
+  "correction": [
+   "p = ρgh, donc h = p/(ρg).",
+   "h = 10⁵/(1000 × 10) = 10⁵/10⁴.",
+   "h = 10 m."
+  ],
+  "pourquoi": {
+   "0": "76 cm correspond à une colonne de mercure, 13,6 fois plus dense que l'eau.",
+   "1": "Une colonne d'eau d'1 m n'exerce que 10⁴ Pa.",
+   "3": "Tu as divisé par 10³ au lieu de 10⁴ : ρg = 10⁴ Pa par mètre."
+  },
+  "methode_flash": "Repère : 10 m d'eau ≈ 1 bar ≈ la pression atmosphérique.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0029",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression hydrostatique",
+   "pression sanguine",
+   "application médicale"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Chez une personne debout, les pieds sont environ 1,5 m sous le cœur. En assimilant le sang à de l'eau (ρ = 1000 kg/m³) et avec g = 10 N/kg, de combien la pression sanguine dans les pieds dépasse-t-elle celle au niveau du cœur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15 Pa",
+   "1500 Pa",
+   "15 000 Pa",
+   "150 000 Pa"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Différence de pression dans un liquide au repos : Δp = ρgh.",
+   "Δp = 1000 × 10 × 1,5.",
+   "Δp = 15 000 Pa (environ 110 mmHg)."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris ρ = 1 (la masse volumique en kg/L) au lieu de 1000 kg/m³ : en unités SI, Δp = 1000 × 10 × 1,5.",
+   "1": "Tu as oublié de multiplier par g : 1000 × 1,5 = 1500 ; Δp = ρgh = 1000 × 10 × 1,5.",
+   "3": "Tu as multiplié par 10 de trop : ρgh = 1000 × 10 × 1,5."
+  },
+  "methode_flash": "Δp = ρgh : environ 10 kPa par mètre de liquide comme l'eau.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0030",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression hydrostatique",
+   "perfusion",
+   "application médicale"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Pour qu'une perfusion coule, le liquide (ρ ≈ 1000 kg/m³) doit arriver dans la veine avec une surpression de 10 kPa. Avec g = 10 N/kg, à quelle hauteur au-dessus du bras faut-il placer la poche ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 cm",
+   "1 m",
+   "10 m",
+   "100 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Δp = ρgh, donc h = Δp/(ρg).",
+   "h = 10 000/(1000 × 10).",
+   "h = 1 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 10⁵ au lieu de 10⁴.",
+   "2": "Tu as oublié de diviser par g : 10 000/1000 = 10 ; h = Δp/(ρg) = 10 000/10 000 = 1 m.",
+   "3": "Tu as pris 10 kPa pour 10⁶ Pa."
+  },
+  "methode_flash": "h = Δp/(ρg) ; pour l'eau, ρg = 10⁴ Pa/m.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0031",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "pression atmosphérique",
+   "force pressante"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "La pression atmosphérique (10⁵ Pa) pousse sur une fenêtre de 1 m². Pourquoi la vitre ne se brise-t-elle pas ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que la force exercée par l'air sur 1 m² est négligeable.",
+   "Parce que la pression de l'air n'agit que vers le bas.",
+   "Parce que l'air n'a pas de masse.",
+   "Parce que l'air pousse aussi sur l'autre face avec la même pression."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Force sur une face : F = p × S = 10⁵ × 1 = 10⁵ N.",
+   "L'air de la pièce pousse sur l'autre face avec la même pression.",
+   "Les deux forces se compensent : la vitre ne subit presque aucune force résultante."
+  ],
+  "pourquoi": {
+   "0": "10⁵ Pa sur 1 m² font 10⁵ N, le poids d'environ 10 tonnes : ce n'est pas négligeable.",
+   "1": "Dans un fluide, la pression agit dans toutes les directions, perpendiculairement aux parois.",
+   "2": "L'air a une masse (environ 1,2 kg/m³) ; c'est son poids qui crée la pression atmosphérique."
+  },
+  "methode_flash": "La pression d'un fluide agit dans toutes les directions ; ce sont les différences de pression qui comptent.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0032",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "principe de Pascal",
+   "presse hydraulique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un cric hydraulique, le petit piston a une section de 2 cm² et le grand une section de 100 cm². Tu appuies sur le petit piston avec une force de 50 N. Quelle force le grand piston peut-il exercer ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 N",
+   "50 N",
+   "2500 N",
+   "5000 N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Principe de Pascal : la même pression s'exerce sur les deux pistons : F₁/S₁ = F₂/S₂.",
+   "F₂ = 50 × 100/2.",
+   "F₂ = 2500 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé au lieu de multiplier : le grand piston reçoit la même pression sur une surface 50 fois plus grande.",
+   "1": "C'est la pression qui se transmet, pas la force.",
+   "3": "Tu as multiplié par 100 au lieu du rapport des surfaces, 100/2 = 50."
+  },
+  "methode_flash": "Presse hydraulique : F₂/F₁ = S₂/S₁.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0033",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "principe de Pascal",
+   "presse hydraulique",
+   "conservation du volume"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un cric hydraulique, le petit piston a une section de 2 cm² et le grand une section de 100 cm² ; le liquide est incompressible. Tu enfonces le petit piston de 20 cm. De combien le grand piston monte-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,4 cm",
+   "10 cm",
+   "20 cm",
+   "1000 cm"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le liquide est incompressible : le volume poussé d'un côté est le même que celui reçu de l'autre.",
+   "V = 2 cm² × 20 cm = 40 cm³ ; 40 cm³ / 100 cm² = 0,4 cm.",
+   "Le grand piston monte de 0,4 cm : on gagne en force ce qu'on perd en déplacement."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé les 20 cm par la section du petit piston (2) : il faut d'abord le volume déplacé, 2 × 20 = 40 cm³, puis le répartir sur 100 cm².",
+   "2": "Le volume de liquide déplacé est le même, mais il se répartit sur une surface 50 fois plus grande.",
+   "3": "Tu as multiplié au lieu de diviser : le grand piston bouge moins que le petit."
+  },
+  "methode_flash": "Presse hydraulique : S₁d₁ = S₂d₂ ; force × 50, déplacement ÷ 50.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0034",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "principe de Pascal"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Que dit le principe de Pascal pour un liquide incompressible au repos dans un récipient fermé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une variation de pression en un point se transmet intégralement en tout point du liquide.",
+   "La pression est la même en tout point du liquide, quelle que soit la profondeur.",
+   "Une force appliquée en un point se transmet identique en tout point.",
+   "Tout corps plongé dans le liquide subit une poussée égale au poids du liquide déplacé."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le principe de Pascal concerne la transmission des variations de pression dans un liquide.",
+   "Si on augmente la pression de Δp en un point, elle augmente de Δp partout."
+  ],
+  "pourquoi": {
+   "1": "La pression augmente avec la profondeur (ρgh) ; c'est sa variation qui se transmet partout.",
+   "2": "C'est la pression qui se transmet, pas la force : la force dépend de la surface.",
+   "3": "C'est le principe d'Archimède."
+  },
+  "methode_flash": "Pascal : Δp transmise partout ; Archimède : poussée = poids du fluide déplacé.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0035",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "principe de Pascal",
+   "presse hydraulique",
+   "surface d'un disque"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans une presse hydraulique, le diamètre du grand piston est 5 fois celui du petit. Par combien la force est-elle multipliée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5",
+   "10",
+   "25",
+   "125"
+  ],
+  "bonne": 2,
+  "correction": [
+   "F₂/F₁ = S₂/S₁, et S = πd²/4 est proportionnelle à d².",
+   "Diamètre × 5 → surface × 25.",
+   "La force est multipliée par 25."
+  ],
+  "pourquoi": {
+   "0": "Le diamètre est multiplié par 5, mais la force dépend de la surface, proportionnelle au carré du diamètre.",
+   "1": "Il n'y a pas de facteur 2 ici : la surface varie comme le carré du diamètre.",
+   "3": "La surface varie comme le carré du diamètre, pas comme son cube."
+  },
+  "methode_flash": "Pistons ronds : rapport des forces = (rapport des diamètres)².",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0036",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "poussée d'Archimède",
+   "volume immergé"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un galet de 0,5 L est entièrement plongé dans l'eau (ρ = 1000 kg/m³, g = 10 N/kg). Quelle poussée d'Archimède subit-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,5 N",
+   "5 N",
+   "50 N",
+   "500 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Poussée = poids du liquide déplacé : F_A = ρ V g.",
+   "V = 0,5 L = 5 × 10⁻⁴ m³ ; masse d'eau déplacée : 0,5 kg.",
+   "F_A = 0,5 × 10 = 5 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié g : 0,5 L d'eau a une masse de 0,5 kg, donc un poids de 5 N.",
+   "2": "Tu as pris 0,5 L pour 5 L.",
+   "3": "Tu as pris 0,5 L pour 0,05 m³ : 1 L = 10⁻³ m³."
+  },
+  "methode_flash": "Dans l'eau : 1 L immergé ⇒ 10 N de poussée.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0037",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "poussée d'Archimède",
+   "poids apparent"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une pierre de 3 kg et de volume 1 L repose au fond d'un bassin. Prends g = 10 N/kg. Quelle force faut-il exercer pour la soulever lentement dans l'eau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 N",
+   "20 N",
+   "30 N",
+   "40 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Poids : 3 × 10 = 30 N. Poussée : 1 L d'eau déplacé, soit 10 N vers le haut.",
+   "Poids apparent : 30 − 10 = 20 N.",
+   "Il faut exercer 20 N."
+  ],
+  "pourquoi": {
+   "0": "10 N est la poussée d'Archimède, pas la force à exercer.",
+   "2": "30 N serait la force à exercer hors de l'eau ; dans l'eau, la poussée t'aide.",
+   "3": "La poussée d'Archimède est dirigée vers le haut : elle se retranche du poids."
+  },
+  "methode_flash": "Poids apparent dans un fluide = poids − poussée d'Archimède.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0038",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "flottaison",
+   "poussée d'Archimède",
+   "fraction immergée"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une bûche de bois de masse volumique 600 kg/m³ flotte sur l'eau (1000 kg/m³). Quelle fraction de son volume est immergée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "40 %",
+   "60 %",
+   "100 %, car elle s'enfonce entièrement",
+   "≈ 167 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Équilibre de flottaison : poids = poussée, soit ρ_bois V g = ρ_eau V_imm g.",
+   "V_imm/V = ρ_bois/ρ_eau = 600/1000.",
+   "60 % du volume est immergé."
+  ],
+  "pourquoi": {
+   "0": "40 % est la fraction qui dépasse de l'eau.",
+   "2": "Sa masse volumique est inférieure à celle de l'eau : elle flotte en partie émergée.",
+   "3": "Tu as fait ρ_eau/ρ_bois : une fraction ne peut pas dépasser 100 %."
+  },
+  "methode_flash": "Objet flottant : fraction immergée = ρ_objet/ρ_liquide.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0039",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "flottaison",
+   "poussée d'Archimède",
+   "masse volumique du liquide"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un bateau passe d'un fleuve (eau douce) à la mer (eau salée, plus dense). Que deviennent la poussée d'Archimède qu'il subit et son enfoncement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La poussée augmente et le bateau s'enfonce moins.",
+   "La poussée reste la même, et il s'enfonce davantage.",
+   "La poussée diminue, et il s'enfonce davantage.",
+   "La poussée reste égale au poids du bateau, et il s'enfonce moins."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pour un objet qui flotte, la poussée équilibre le poids : elle ne change pas.",
+   "F_A = ρ_liquide × V_imm × g : si ρ augmente, V_imm diminue pour garder la même poussée.",
+   "Le bateau s'enfonce moins en mer."
+  ],
+  "pourquoi": {
+   "0": "Tant que le bateau flotte, la poussée est égale à son poids : elle ne change pas.",
+   "1": "Dans un liquide plus dense, il faut déplacer un volume plus petit pour obtenir la même poussée.",
+   "2": "La poussée vaut toujours le poids pour un objet qui flotte."
+  },
+  "methode_flash": "Flottaison : poussée = poids, toujours ; c'est le volume immergé qui s'adapte.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0040",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "poussée d'Archimède",
+   "profondeur"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Deux canettes identiques et fermées, plus denses que l'eau, sont entièrement immergées dans une piscine : l'une à 1 m de profondeur, l'autre à 3 m. Que peux-tu dire des poussées d'Archimède qu'elles subissent ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elles subissent la même poussée.",
+   "Celle à 3 m subit une poussée 3 fois plus grande.",
+   "Celle à 1 m subit la plus grande poussée, car elle est plus près de la surface.",
+   "Celle à 3 m ne subit plus de poussée, car elle coule."
+  ],
+  "bonne": 0,
+  "correction": [
+   "F_A = ρ_liquide × V_immergé × g.",
+   "Même volume, même liquide : même poussée, quelle que soit la profondeur (pour un liquide incompressible).",
+   "Les deux poussées sont égales."
+  ],
+  "pourquoi": {
+   "1": "La pression augmente avec la profondeur, mais la différence de pression entre le haut et le bas de la canette, elle, reste la même.",
+   "2": "La poussée ne dépend pas de la distance à la surface.",
+   "3": "Un objet qui coule subit quand même une poussée ; elle est simplement plus petite que son poids."
+  },
+  "methode_flash": "La poussée d'Archimède dépend du volume immergé, pas de la profondeur.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0041",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "poussée d'Archimède",
+   "masse volumique",
+   "pesée hydrostatique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un dynamomètre indique 12 N quand un objet y est suspendu dans l'air, et 8 N quand l'objet est entièrement plongé dans l'eau (1000 kg/m³). Quelle est la masse volumique de l'objet ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "≈ 667 kg/m³",
+   "1500 kg/m³",
+   "3000 kg/m³",
+   "4000 kg/m³"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Poussée : 12 − 8 = 4 N = ρ_eau V g.",
+   "Poids : 12 N = ρ_objet V g.",
+   "ρ_objet/ρ_eau = 12/4 = 3, donc ρ_objet = 3000 kg/m³."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 8/12 : un objet moins dense que l'eau flotterait, il ne pourrait pas tirer sur le dynamomètre une fois immergé.",
+   "1": "Tu as fait 12/8 : il faut diviser le poids par la poussée (12 − 8 = 4 N).",
+   "3": "4 N est la poussée d'Archimède, pas une masse volumique."
+  },
+  "methode_flash": "Pesée dans l'eau : ρ_objet/ρ_eau = poids ÷ (poids − poids apparent).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0042",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "flottaison",
+   "poussée d'Archimède",
+   "volume immergé"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un cube en plastique de 10 cm d'arête flotte sur l'eau (1000 kg/m³) ; sa face inférieure est à 6 cm sous la surface. Quelle est sa masse ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,4 kg",
+   "0,6 kg",
+   "1 kg",
+   "6 kg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Volume immergé : 10 × 10 × 6 = 600 cm³ = 0,6 L.",
+   "Flottaison : masse du cube = masse d'eau déplacée.",
+   "m = 0,6 kg."
+  ],
+  "pourquoi": {
+   "0": "0,4 kg correspond aux 4 cm qui dépassent de l'eau, pas à la partie immergée.",
+   "2": "1 kg serait la masse d'un cube d'eau entier : il ne flotterait qu'à ras.",
+   "3": "Tu as pris 600 cm³ pour 6 L : 600 cm³ = 0,6 L."
+  },
+  "methode_flash": "Objet qui flotte : sa masse = masse du liquide déplacé.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0043",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "centre de gravité",
+   "stabilité",
+   "base de sustentation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un carton posé sur une table est incliné de plus en plus. À partir de quand bascule-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dès qu'il est incliné de plus de 45°.",
+   "Dès que son poids devient plus grand que la réaction de la table.",
+   "Seulement quand un seul coin touche encore la table.",
+   "Dès que la verticale passant par son centre de gravité sort de sa base d'appui."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le poids s'applique au centre de gravité.",
+   "Tant que sa droite d'action passe par la base d'appui, son moment ramène l'objet.",
+   "Dès qu'elle en sort, le moment du poids le fait basculer."
+  ],
+  "pourquoi": {
+   "0": "L'angle de basculement dépend de la forme et de la position du centre de gravité, pas d'une valeur fixe.",
+   "1": "Le poids ne change pas quand on incline le carton.",
+   "2": "Il peut rester en équilibre sur une arête tant que la verticale du centre de gravité passe au-dessus d'elle."
+  },
+  "methode_flash": "Équilibre stable sur un appui : la verticale du centre de gravité tombe dans la base.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0044",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "moment d'une force",
+   "bras de levier",
+   "force oblique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On tire sur l'extrémité d'une barre de 0,4 m, articulée à son autre extrémité, avec une force de 30 N qui fait un angle de 30° avec la barre. Quel est le moment de cette force par rapport à l'articulation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 N·m",
+   "≈ 10,4 N·m",
+   "12 N·m",
+   "75 N·m"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Seule la composante de la force perpendiculaire à la barre a un moment : F sin 30° = 15 N.",
+   "M = 15 × 0,4.",
+   "M = 6 N·m."
+  ],
+  "pourquoi": {
+   "1": "Tu as utilisé cos 30° : seule la composante perpendiculaire à la barre fait tourner, F sin 30°.",
+   "2": "Tu as oublié l'angle : 12 N·m vaudrait pour une force perpendiculaire à la barre.",
+   "3": "Tu as divisé la force par la longueur au lieu de multiplier."
+  },
+  "methode_flash": "M = F × d × sin(angle entre la force et la barre).",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0045",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre",
+   "dynamomètre",
+   "tension"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Deux dynamomètres de masse négligeable sont accrochés l'un sous l'autre au plafond, et une masse de 1 kg pend au dynamomètre du bas. Prends g = 10 N/kg. Qu'indiquent les dynamomètres ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 N chacun",
+   "5 N chacun",
+   "10 N en haut et 0 N en bas",
+   "20 N en haut et 10 N en bas"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le dynamomètre du bas est en équilibre entre la masse (10 N vers le bas) et celui du haut : il indique 10 N.",
+   "Celui du haut retient le dynamomètre du bas (sans masse) et la masse : il indique aussi 10 N.",
+   "Les deux indiquent 10 N."
+  ],
+  "pourquoi": {
+   "1": "Le poids n'est pas partagé : chaque dynamomètre est tiré par toute la charge qui pend sous lui.",
+   "2": "Le dynamomètre du bas porte directement la masse : il indique 10 N.",
+   "3": "Les dynamomètres ont une masse négligeable : celui du haut ne porte que les 10 N de la masse."
+  },
+  "methode_flash": "Dans une chaîne d'éléments sans masse, la même tension passe partout.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0046",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre de rotation",
+   "mobile",
+   "moment d'une force"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un mobile est formé d'une tige légère de 60 cm portant une masse de 200 g à une extrémité et de 100 g à l'autre (figure). À quelle distance x de la masse de 200 g faut-il attacher le fil pour que la tige reste horizontale ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='340' height='200' fill='#ffffff'/><line x1='170.0' y1='10.0' x2='170.0' y2='10.0' stroke='#1f2a44' stroke-width='1'/><line x1='126.7' y1='14.0' x2='126.7' y2='70.0' stroke='#1f2a44' stroke-width='1.8'/><line x1='86.7' y1='14.0' x2='166.7' y2='14.0' stroke='#1f2a44' stroke-width='3'/><rect x='40' y='67' width='260' height='6' rx='3' fill='#8a93a6'/><line x1='40.0' y1='70.0' x2='40.0' y2='100.0' stroke='#1f2a44' stroke-width='1.6'/><circle cx='40' cy='122.0' r='22.0' fill='#c9d3e3' stroke='#1f2a44' stroke-width='2'/><text x='40.0' y='127.0' font-size='12' fill='#1f2a44' text-anchor='middle' font-weight='bold'>200 g</text><line x1='300.0' y1='70.0' x2='300.0' y2='100.0' stroke='#1f2a44' stroke-width='1.6'/><circle cx='300' cy='119.0' r='19.0' fill='#c9d3e3' stroke='#1f2a44' stroke-width='2'/><text x='300.0' y='124.0' font-size='12' fill='#1f2a44' text-anchor='middle' font-weight='bold'>100 g</text><line x1='40.0' y1='170.0' x2='300.0' y2='170.0' stroke='#5b6478' stroke-width='1.2'/><line x1='40.0' y1='165.0' x2='40.0' y2='175.0' stroke='#5b6478' stroke-width='1.2'/><line x1='300.0' y1='165.0' x2='300.0' y2='175.0' stroke='#5b6478' stroke-width='1.2'/><text x='170.0' y='188.0' font-size='12' fill='#5b6478' text-anchor='middle' font-weight='normal'>60 cm</text><line x1='40.0' y1='52.0' x2='126.7' y2='52.0' stroke='#c0392b' stroke-width='1.2'/><line x1='40.0' y1='47.0' x2='40.0' y2='57.0' stroke='#c0392b' stroke-width='1.2'/><text x='83.3' y='46.0' font-size='13' fill='#c0392b' text-anchor='middle' font-weight='bold'>x ?</text><text x='134.7' y='40.0' font-size='12' fill='#1f2a44' text-anchor='start' font-weight='normal'>fil</text></svg>",
+   "alt": "Tige horizontale de 60 cm suspendue par un fil ; une masse de 200 g à l'extrémité gauche, une masse de 100 g à l'extrémité droite ; la distance x entre la masse de 200 g et le fil est demandée."
+  },
+  "texte_long": null,
+  "propositions": [
+   "15 cm",
+   "20 cm",
+   "30 cm",
+   "40 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Équilibre des moments autour du fil : 200 × x = 100 × (60 − x).",
+   "200x = 6000 − 100x, soit 300x = 6000.",
+   "x = 20 cm, plus près de la masse la plus lourde."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris la moitié de la demi-tige (30 ÷ 2) parce que la masse est deux fois plus lourde : ce sont x et 60 − x qui doivent être dans le rapport 1 : 2, soit x = 20 cm.",
+   "2": "Au milieu, la masse la plus lourde ferait pencher la tige de son côté.",
+   "3": "Tu as attaché le fil plus près de la masse légère : c'est l'inverse."
+  },
+  "methode_flash": "Point d'équilibre : distances inversement proportionnelles aux masses.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p4-0047",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "équilibre d'un solide",
+   "conditions d'équilibre"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "À quelles conditions un solide initialement immobile reste-t-il en équilibre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La somme des forces est nulle, sans condition sur les moments.",
+   "La somme des moments est nulle, sans condition sur les forces.",
+   "La somme des forces est nulle et la somme des moments par rapport à un point est nulle.",
+   "Toutes les forces qui s'exercent sur lui sont nulles."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Pas de translation : somme des forces nulle.",
+   "Pas de rotation : somme des moments nulle (par rapport à n'importe quel point dans ce cas).",
+   "Il faut les deux conditions."
+  ],
+  "pourquoi": {
+   "0": "Deux forces opposées non alignées font tourner l'objet : il faut aussi que les moments s'annulent.",
+   "1": "Sans somme des forces nulle, le solide se mettrait en translation.",
+   "3": "Un livre posé sur une table subit des forces (poids, réaction) non nulles, mais il est en équilibre."
+  },
+  "methode_flash": "Équilibre statique : ΣF = 0 ET ΣM = 0.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p4-0048",
+  "matiere": "physique",
+  "chapitre": "P4",
+  "notions": [
+   "couple de forces",
+   "moment d'une force",
+   "équilibre d'un solide"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Pour tourner un volant, tu exerces avec tes deux mains deux forces de même norme et de sens opposés, en deux points diamétralement opposés. Que peux-tu dire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La somme des forces est nulle, donc le volant ne bouge pas.",
+   "Les deux moments s'annulent, car les forces sont opposées.",
+   "Le volant se déplace dans la direction de la force la plus proche du conducteur.",
+   "La somme des forces est nulle mais la somme de leurs moments ne l'est pas : le volant tourne."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les forces sont opposées : leur somme est nulle, le centre du volant ne se déplace pas.",
+   "Elles ne sont pas sur la même droite : chacune a un moment de même sens autour de l'axe.",
+   "Le moment total n'est pas nul : le volant tourne (c'est un couple)."
+  ],
+  "pourquoi": {
+   "0": "Une somme des forces nulle empêche la translation, pas la rotation.",
+   "1": "Les deux forces font tourner le volant dans le même sens : leurs moments s'ajoutent.",
+   "2": "Les deux forces ont la même norme : aucune translation."
+  },
+  "methode_flash": "Couple : ΣF = 0 mais ΣM ≠ 0 ⇒ rotation sans translation.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

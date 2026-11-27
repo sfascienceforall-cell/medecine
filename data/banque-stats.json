@@ -1,0 +1,80 @@
+{
+ "version": "de8f7a6f82",
+ "genere": "2026-11-27T01:50:41+01:00",
+ "demo": false,
+ "total": 2338,
+ "sujets": 2,
+ "reservees": 160,
+ "entrainement": 2178,
+ "par_matiere": {
+  "biologie": 571,
+  "chimie": 270,
+  "maths": 613,
+  "partie2": 231,
+  "physique": 653
+ },
+ "par_chapitre": {
+  "B1": 82,
+  "B2": 59,
+  "B3": 101,
+  "B4": 85,
+  "B5": 89,
+  "B6": 87,
+  "B7": 68,
+  "C1": 30,
+  "C2": 30,
+  "C3": 30,
+  "C4": 30,
+  "C5": 30,
+  "C6": 30,
+  "C7": 30,
+  "C8": 30,
+  "C9": 30,
+  "K1": 55,
+  "K2": 48,
+  "K3": 38,
+  "M1": 127,
+  "M2": 52,
+  "M3": 54,
+  "M4": 82,
+  "M5": 93,
+  "M6": 109,
+  "M7": 43,
+  "M8": 53,
+  "P1": 107,
+  "P2": 82,
+  "P3": 50,
+  "P4": 48,
+  "P5": 139,
+  "P6": 46,
+  "P7": 92,
+  "P8": 89,
+  "R1": 30,
+  "R2": 30,
+  "R3": 30
+ },
+ "par_type": {
+  "calcul-mental": 619,
+  "definition": 323,
+  "lecture-graphe": 211,
+  "mise-en-situation": 221,
+  "piege": 322,
+  "raisonnement": 533,
+  "vrai-faux-combine": 109
+ },
+ "par_niveau": {
+  "1": 647,
+  "2": 1155,
+  "3": 536
+ },
+ "par_statut": {
+  "verifiee": 2338
+ },
+ "lues_par_statut": {
+  "retiree": 19,
+  "verifiee": 2338
+ },
+ "ecartees": {
+  "statut retiree": 19
+ }
+}

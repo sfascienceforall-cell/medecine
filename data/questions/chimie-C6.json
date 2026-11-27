@@ -1,0 +1,1344 @@
+[
+ {
+  "id": "ch-c6-0001",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "facteurs cinétiques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Parmi ces modifications, laquelle ne fait PAS augmenter la vitesse de la réaction entre du zinc solide et une solution d'acide chlorhydrique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Chauffer la solution",
+   "Utiliser une solution d'acide plus concentrée",
+   "Utiliser un seul gros morceau de zinc au lieu de poudre",
+   "Ajouter un catalyseur adapté"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Facteurs qui accélèrent : température, concentration, surface de contact, catalyseur.",
+   "Un gros morceau offre une surface de contact plus petite que la poudre : la réaction est plus lente."
+  ],
+  "pourquoi": {
+   "0": "Chauffer augmente la vitesse : les chocs sont plus nombreux et plus énergétiques.",
+   "1": "Plus de réactif par litre = plus de chocs : la vitesse augmente.",
+   "3": "Un catalyseur augmente la vitesse en abaissant l'énergie d'activation."
+  },
+  "methode_flash": "Les 4 facteurs cinétiques : T, concentration, surface de contact (division du solide), catalyseur.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0002",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "catalyseur"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle affirmation décrit correctement un catalyseur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est consommé comme un réactif",
+   "Il augmente la quantité de produit obtenue à l'équilibre",
+   "Il augmente l'énergie d'activation",
+   "Il accélère la réaction et se retrouve intact à la fin"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un catalyseur offre un autre chemin réactionnel, d'énergie d'activation plus faible.",
+   "Il est régénéré en fin de réaction et ne modifie ni ΔH ni la position de l'équilibre."
+  ],
+  "pourquoi": {
+   "0": "Un catalyseur participe à la réaction mais est régénéré : il n'est pas consommé.",
+   "1": "Il accélère autant la réaction directe que l'inverse : la composition à l'équilibre ne change pas.",
+   "2": "C'est l'inverse : il ouvre un chemin avec une énergie d'activation plus basse."
+  },
+  "methode_flash": "Catalyseur : plus vite, pas plus ; intact à la fin.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0003",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "catalyseur",
+   "énergie d'activation",
+   "profil énergétique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique compare le profil énergétique d'une réaction sans catalyseur et avec catalyseur. Quel est l'effet du catalyseur ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 245' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect width='340' height='245' fill='#ffffff'/><line x1='40' y1='215' x2='325' y2='215' stroke='#333'/><line x1='40' y1='215' x2='40' y2='15' stroke='#333'/><text x='46' y='14'>énergie</text><text x='182' y='236' text-anchor='middle'>avancement de la réaction</text><path d='M50,120 L110,120 C140,120 155,35 180,35 C205,35 220,175 250,175 L320,175' fill='none' stroke='#B4551F' stroke-width='3'/><path d='M110,120 C140,120 155,90 180,90 C205,90 220,175 250,175' fill='none' stroke='#2b6cb0' stroke-width='3' stroke-dasharray='7 4'/><text x='52' y='112' font-size='12'>réactifs</text><text x='262' y='167' font-size='12'>produits</text><line x1='200' y1='22' x2='222' y2='22' stroke='#B4551F' stroke-width='3'/><text x='226' y='26' font-size='12'>sans catalyseur</text><line x1='200' y1='42' x2='222' y2='42' stroke='#2b6cb0' stroke-width='3' stroke-dasharray='7 4'/><text x='226' y='46' font-size='12'>avec catalyseur</text></svg>",
+   "alt": "Profil énergétique d'une réaction exothermique : les produits sont plus bas que les réactifs. La courbe sans catalyseur passe par un sommet élevé ; la courbe avec catalyseur (pointillés) part des mêmes réactifs, arrive aux mêmes produits, mais passe par un sommet plus bas."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Il abaisse l'énergie d'activation sans modifier ΔH",
+   "Il abaisse ΔH de la réaction",
+   "Il augmente l'énergie des produits",
+   "Il rend la réaction endothermique"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Seul le sommet (état de transition) est plus bas avec le catalyseur : l'énergie d'activation diminue.",
+   "Les niveaux de départ et d'arrivée sont identiques : ΔH ne change pas."
+  ],
+  "pourquoi": {
+   "1": "Les réactifs et les produits sont aux mêmes niveaux sur les deux courbes : ΔH est inchangé.",
+   "2": "Les produits sont au même niveau avec ou sans catalyseur.",
+   "3": "Les produits restent plus bas que les réactifs : la réaction reste exothermique."
+  },
+  "methode_flash": "Sur un profil : hauteur du sommet = énergie d'activation ; écart départ-arrivée = ΔH.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0004",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "vitesse de réaction",
+   "temps de demi-réaction"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La courbe donne la concentration d'un produit P au cours d'une réaction totale ; en fin de réaction, [P] vaut 0,40 mol/L. Quel est le temps de demi-réaction ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 245' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect width='340' height='245' fill='#ffffff'/><line x1='50' y1='200' x2='310' y2='200' stroke='#e3e3e3'/><text x='44' y='204' text-anchor='end' font-size='12'>0</text><line x1='50' y1='164' x2='310' y2='164' stroke='#e3e3e3'/><text x='44' y='168' text-anchor='end' font-size='12'>0,1</text><line x1='50' y1='128' x2='310' y2='128' stroke='#e3e3e3'/><text x='44' y='132' text-anchor='end' font-size='12'>0,2</text><line x1='50' y1='92' x2='310' y2='92' stroke='#e3e3e3'/><text x='44' y='96' text-anchor='end' font-size='12'>0,3</text><line x1='50' y1='56' x2='310' y2='56' stroke='#e3e3e3'/><text x='44' y='60' text-anchor='end' font-size='12'>0,4</text><line x1='50' y1='20' x2='310' y2='20' stroke='#e3e3e3'/><text x='44' y='24' text-anchor='end' font-size='12'>0,5</text><line x1='50' y1='20' x2='50' y2='200' stroke='#e3e3e3'/><text x='50' y='217' text-anchor='middle' font-size='12'>0</text><line x1='76' y1='20' x2='76' y2='200' stroke='#e3e3e3'/><text x='76' y='217' text-anchor='middle' font-size='12'>1</text><line x1='102' y1='20' x2='102' y2='200' stroke='#e3e3e3'/><text x='102' y='217' text-anchor='middle' font-size='12'>2</text><line x1='128' y1='20' x2='128' y2='200' stroke='#e3e3e3'/><text x='128' y='217' text-anchor='middle' font-size='12'>3</text><line x1='154' y1='20' x2='154' y2='200' stroke='#e3e3e3'/><text x='154' y='217' text-anchor='middle' font-size='12'>4</text><line x1='180' y1='20' x2='180' y2='200' stroke='#e3e3e3'/><text x='180' y='217' text-anchor='middle' font-size='12'>5</text><line x1='206' y1='20' x2='206' y2='200' stroke='#e3e3e3'/><text x='206' y='217' text-anchor='middle' font-size='12'>6</text><line x1='232' y1='20' x2='232' y2='200' stroke='#e3e3e3'/><text x='232' y='217' text-anchor='middle' font-size='12'>7</text><line x1='258' y1='20' x2='258' y2='200' stroke='#e3e3e3'/><text x='258' y='217' text-anchor='middle' font-size='12'>8</text><line x1='284' y1='20' x2='284' y2='200' stroke='#e3e3e3'/><text x='284' y='217' text-anchor='middle' font-size='12'>9</text><line x1='310' y1='20' x2='310' y2='200' stroke='#e3e3e3'/><text x='310' y='217' text-anchor='middle' font-size='12'>10</text><line x1='50' y1='200' x2='315' y2='200' stroke='#333'/><line x1='50' y1='200' x2='50' y2='15' stroke='#333'/><polyline points='50.0,200.0 54.3,191.9 58.7,184.3 63.0,177.1 67.3,170.3 71.7,163.9 76.0,157.8 80.3,152.1 84.7,146.7 89.0,141.6 93.3,136.8 97.7,132.3 102.0,128.0 106.3,124.0 110.7,120.1 115.0,116.5 119.3,113.1 123.7,109.9 128.0,106.9 132.3,104.1 136.7,101.4 141.0,98.8 145.3,96.4 149.7,94.1 154.0,92.0 158.3,90.0 162.7,88.1 167.0,86.3 171.3,84.6 175.7,83.0 180.0,81.5 184.3,80.0 188.7,78.7 193.0,77.4 197.3,76.2 201.7,75.1 206.0,74.0 210.3,73.0 214.7,72.0 219.0,71.1 223.3,70.3 227.7,69.5 232.0,68.7 236.3,68.0 240.7,67.3 245.0,66.7 249.3,66.1 253.7,65.5 258.0,65.0 262.3,64.5 266.7,64.0 271.0,63.6 275.3,63.1 279.7,62.7 284.0,62.4 288.3,62.0 292.7,61.7 297.0,61.4 301.3,61.1 305.7,60.8 310.0,60.5' fill='none' stroke='#B4551F' stroke-width='3'/><text x='180' y='238' text-anchor='middle'>temps (min)</text><text x='56' y='14'>[P] (mol/L)</text></svg>",
+   "alt": "Concentration du produit P en fonction du temps : la courbe part de 0, monte vite puis de moins en moins vite et tend vers 0,40 mol/L. Elle vaut 0,20 mol/L à 2 min, 0,30 mol/L à 4 min, et environ 0,39 mol/L à 10 min."
+  },
+  "texte_long": null,
+  "propositions": [
+   "4 min",
+   "5 min",
+   "10 min",
+   "2 min"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La valeur finale de [P] est 0,40 mol/L ; la moitié vaut 0,20 mol/L.",
+   "On lit sur la courbe [P] = 0,20 mol/L à t = 2 min.",
+   "Réponse : t½ = 2 min. La pente, donc la vitesse, est la plus grande au début."
+  ],
+  "pourquoi": {
+   "0": "À 4 min, [P] = 0,30 mol/L : ce sont les trois quarts de la valeur finale, pas la moitié.",
+   "1": "Tu as pris la moitié de la durée affichée (10 / 2) au lieu de lire le graphe.",
+   "2": "C'est la fin de l'enregistrement, pas le temps où la moitié du produit est formée."
+  },
+  "methode_flash": "t½ = temps pour atteindre la moitié de la valeur finale ; on le lit sur le graphe, on ne divise pas la durée.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0005",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "vitesse moyenne"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La concentration d'un réactif A passe de 0,80 mol/L à 0,20 mol/L en 30 s. Quelle est la vitesse moyenne de disparition de A ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2,7·10⁻² mol·L⁻¹·s⁻¹",
+   "6,7·10⁻³ mol·L⁻¹·s⁻¹",
+   "2,0·10⁻² mol·L⁻¹·s⁻¹",
+   "18 mol·L⁻¹·s⁻¹"
+  ],
+  "bonne": 2,
+  "correction": [
+   "v = −Δ[A] / Δt = (0,80 − 0,20) / 30.",
+   "v = 0,60 / 30 = 0,020 mol·L⁻¹·s⁻¹."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé la concentration initiale (0,80) par la durée, au lieu de la variation.",
+   "1": "Tu as divisé la concentration finale (0,20) par la durée.",
+   "3": "Tu as multiplié la variation par la durée au lieu de diviser."
+  },
+  "methode_flash": "Vitesse moyenne = variation de concentration / durée.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0006",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "vitesse de réaction",
+   "coefficients stœchiométriques"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Pour la réaction 2 N<sub>2</sub>O<sub>5</sub> → 4 NO<sub>2</sub> + O<sub>2</sub>, le dioxygène apparaît à la vitesse de 0,010 mol·L<sup>−1</sup>·s<sup>−1</sup>. À quelle vitesse apparaît NO<sub>2</sub> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,0025 mol·L⁻¹·s⁻¹",
+   "0,040 mol·L⁻¹·s⁻¹",
+   "0,010 mol·L⁻¹·s⁻¹",
+   "0,020 mol·L⁻¹·s⁻¹"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour 1 O₂ formé, il se forme 4 NO₂.",
+   "v(NO₂) = 4 × 0,010 = 0,040 mol·L⁻¹·s⁻¹."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 4 au lieu de multiplier : il se forme 4 NO₂ pour 1 O₂.",
+   "2": "Les vitesses d'apparition ne sont égales que si les coefficients le sont.",
+   "3": "C'est la vitesse de disparition de N₂O₅ (coefficient 2), pas celle d'apparition de NO₂."
+  },
+  "methode_flash": "Les vitesses de formation et de disparition sont dans le rapport des coefficients.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0007",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "théorie des collisions",
+   "température"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pourquoi une élévation de température accélère-t-elle une réaction chimique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La température abaisse l'énergie d'activation",
+   "Les molécules deviennent plus grosses et se heurtent plus",
+   "La concentration des réactifs augmente",
+   "Davantage de chocs ont une énergie suffisante pour être efficaces"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un choc n'est efficace que si son énergie dépasse l'énergie d'activation.",
+   "En chauffant, les particules vont plus vite : plus de chocs, et surtout une plus grande part de chocs efficaces."
+  ],
+  "pourquoi": {
+   "0": "C'est le rôle d'un catalyseur ; la température ne change pas l'énergie d'activation.",
+   "1": "La taille des molécules ne change pas avec la température.",
+   "2": "Chauffer ne change pas la quantité de réactif par litre (en solution)."
+  },
+  "methode_flash": "Température ↑ ⇒ plus de chocs ET plus de chocs efficaces.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0008",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "catalyseur",
+   "équilibre"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "On ajoute un catalyseur à un système déjà à l'équilibre. Que devient la quantité de produit présente à l'équilibre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle augmente",
+   "Elle diminue",
+   "Elle augmente seulement si la réaction est exothermique",
+   "Elle reste la même"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un catalyseur accélère de la même façon les deux sens de la réaction.",
+   "Il permet d'atteindre l'équilibre plus vite, mais ne change pas sa composition."
+  ],
+  "pourquoi": {
+   "0": "Le catalyseur accélère autant la réaction directe que la réaction inverse.",
+   "1": "Le catalyseur ne favorise aucun des deux sens.",
+   "2": "L'effet d'un catalyseur ne dépend pas du signe de ΔH : il ne déplace jamais l'équilibre."
+  },
+  "methode_flash": "Catalyseur : l'équilibre arrive plus vite, mais il ne bouge pas.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0009",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "équilibre dynamique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Que se passe-t-il au niveau moléculaire quand un système chimique est à l'équilibre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les réactions directe et inverse continuent, à la même vitesse",
+   "Les deux réactions se sont arrêtées",
+   "Les concentrations des réactifs et des produits sont égales",
+   "Tous les réactifs ont été transformés"
+  ],
+  "bonne": 0,
+  "correction": [
+   "À l'équilibre, la vitesse de la réaction directe égale celle de la réaction inverse.",
+   "Les concentrations ne varient donc plus, mais les molécules continuent à réagir."
+  ],
+  "pourquoi": {
+   "1": "L'équilibre est dynamique : les deux réactions continuent, mais se compensent.",
+   "2": "Les concentrations sont constantes, pas forcément égales.",
+   "3": "Dans un équilibre, il reste toujours des réactifs : la réaction n'est pas totale."
+  },
+  "methode_flash": "Équilibre = dynamique : v(directe) = v(inverse), concentrations constantes.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0010",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "état d'équilibre"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Pour un système fermé à l'équilibre chimique à température constante :<br>I. les concentrations des espèces ne varient plus ;<br>II. on peut atteindre ce même état d'équilibre en partant uniquement des produits, en quantités équivalentes ;<br>III. les concentrations des réactifs et des produits sont égales.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I, II et III",
+   "I seulement",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I vrai : à l'équilibre, les concentrations restent constantes.",
+   "II vrai : la réaction inverse mène au même équilibre (même Kc). III faux : constantes ne veut pas dire égales.",
+   "Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "1": "III est faux : les concentrations sont constantes, mais en général différentes.",
+   "2": "II est vrai aussi : un équilibre peut être atteint dans les deux sens.",
+   "3": "I est vrai et III est faux."
+  },
+  "methode_flash": "Constantes ≠ égales : c'est le piège classique de l'équilibre.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0011",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "loi d'action de masse"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est l'expression de la constante d'équilibre K<sub>c</sub> de N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) ⇌ 2 NH<sub>3</sub>(g) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Kc = [NH₃]² / ([N₂]·[H₂]³)",
+   "Kc = 2[NH₃] / ([N₂]·3[H₂])",
+   "Kc = [N₂]·[H₂]³ / [NH₃]²",
+   "Kc = [NH₃]² / ([N₂] + [H₂]³)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Kc = produit des concentrations des produits / produit des concentrations des réactifs.",
+   "Chaque concentration est élevée à la puissance de son coefficient : Kc = [NH₃]² / ([N₂]·[H₂]³)."
+  ],
+  "pourquoi": {
+   "1": "Les coefficients deviennent des exposants, pas des facteurs.",
+   "2": "C'est l'inverse : produits au numérateur, réactifs au dénominateur.",
+   "3": "Les concentrations des réactifs se multiplient, elles ne s'additionnent pas."
+  },
+  "methode_flash": "Kc : produits en haut, réactifs en bas, coefficients en exposants.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0012",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "solides"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quelle est l'expression de K<sub>c</sub> pour l'équilibre CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Kc = [CaO]·[CO₂] / [CaCO₃]",
+   "Kc = [CaCO₃] / ([CaO]·[CO₂])",
+   "Kc = [CO₂]",
+   "Kc = [CaO] / [CaCO₃]"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les solides (et les liquides purs) ne figurent pas dans l'expression de Kc.",
+   "Il ne reste que le gaz : Kc = [CO₂]."
+  ],
+  "pourquoi": {
+   "0": "Les solides purs n'apparaissent pas dans Kc (leur « concentration » est constante).",
+   "1": "Expression inversée, et les solides ne doivent pas y figurer.",
+   "3": "Tu as gardé les solides et oublié le seul gaz, CO₂."
+  },
+  "methode_flash": "Dans Kc, on écrit seulement les gaz et les espèces dissoutes.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0013",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "calcul de Kc"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "À l'équilibre H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2 HI(g), on mesure [H<sub>2</sub>] = 0,1 mol/L, [I<sub>2</sub>] = 0,1 mol/L et [HI] = 0,8 mol/L. Que vaut K<sub>c</sub> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "80",
+   "8",
+   "64",
+   "0,016"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Kc = [HI]² / ([H₂]·[I₂]).",
+   "Kc = 0,64 / 0,01 = 64."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié d'élever [HI] au carré (coefficient 2).",
+   "1": "Tu as divisé 0,8 par 0,1 seulement, sans carré et avec une seule concentration de réactif.",
+   "3": "Tu as inversé l'expression (réactifs / produits)."
+  },
+  "methode_flash": "N'oublie pas l'exposant : un coefficient 2 donne un carré.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0014",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "tableau d'avancement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dans un récipient de 1 L, on introduit 1 mol de A et 1 mol de B, qui réagissent selon A(g) + B(g) ⇌ 2 C(g). À l'équilibre, il reste 0,2 mol de A. Que vaut K<sub>c</sub> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "40",
+   "16",
+   "64",
+   "0,016"
+  ],
+  "bonne": 2,
+  "correction": [
+   "A consommé : 1 − 0,2 = 0,8 mol ; donc B restant = 0,2 mol et C formé = 2 × 0,8 = 1,6 mol.",
+   "Dans 1 L : Kc = [C]² / ([A]·[B]) = 1,6² / (0,2 × 0,2) = 2,56 / 0,04.",
+   "Kc = 64."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le carré sur [C] (1,6 / 0,04).",
+   "1": "Tu as pris [C] = 0,8 mol/L : il se forme 2 C pour 1 A consommé.",
+   "3": "Tu as inversé l'expression de Kc."
+  },
+  "methode_flash": "Tableau d'avancement : consommé et formé suivent les coefficients ; puis on remplace dans Kc.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0015",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "quotient de réaction",
+   "sens d'évolution"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour A + B ⇌ C + D (en solution), K<sub>c</sub> = 4. On prépare un mélange où [A] = [B] = [C] = [D] = 1 mol/L. Comment le système évolue-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans le sens inverse, car Q < K",
+   "Dans le sens direct, car Q < K",
+   "Il est déjà à l'équilibre, car toutes les concentrations sont égales",
+   "Dans le sens inverse, car K > 1 favorise les réactifs"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Q = [C][D] / ([A][B]) = 1 × 1 / (1 × 1) = 1.",
+   "Q = 1 < K = 4 : le système forme des produits pour que Q augmente jusqu'à K.",
+   "Réponse : évolution dans le sens direct."
+  ],
+  "pourquoi": {
+   "0": "Si Q < K, il manque des produits : le système en forme, donc évolue dans le sens direct.",
+   "2": "L'équilibre est atteint quand Q = K, pas quand les concentrations sont égales ; ici Q = 1 ≠ 4.",
+   "3": "K > 1 favorise au contraire les produits."
+  },
+  "methode_flash": "Q < K → sens direct ; Q > K → sens inverse ; Q = K → équilibre.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0016",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "concentration"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Le système N<sub>2</sub> + 3 H<sub>2</sub> ⇌ 2 NH<sub>3</sub> est à l'équilibre. On ajoute du diazote N<sub>2</sub>. Comment l'équilibre se déplace-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans le sens inverse, pour produire du N₂",
+   "Dans le sens direct, pour consommer une partie du N₂ ajouté",
+   "Il ne se déplace pas : seule la vitesse change",
+   "Dans le sens inverse, car il y a trop de réactifs"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le Chatelier : le système évolue de façon à s'opposer à la perturbation.",
+   "On ajoute N₂ ; le système consomme du N₂ : sens direct, il se forme plus de NH₃."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : le système s'oppose à la perturbation en consommant le N₂ ajouté.",
+   "2": "Ajouter un réactif rend Q < K : le système se déplace jusqu'à Q = K.",
+   "3": "Le système réagit en consommant l'excès de réactif, donc dans le sens direct."
+  },
+  "methode_flash": "On ajoute une espèce → le système la consomme ; on en retire une → il la reforme.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0017",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "pression"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On comprime le système à l'équilibre N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) ⇌ 2 NH<sub>3</sub>(g) (diminution du volume, T constante). Comment l'équilibre se déplace-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans le sens direct, qui diminue le nombre de moles de gaz",
+   "Dans le sens inverse, qui augmente le nombre de moles de gaz",
+   "Il ne se déplace pas, car la température est constante",
+   "Dans le sens direct, car Kc augmente avec la pression"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Moles de gaz : 1 + 3 = 4 à gauche, 2 à droite.",
+   "Pour s'opposer à la hausse de pression, le système diminue le nombre de moles de gaz : sens direct."
+  ],
+  "pourquoi": {
+   "1": "Une hausse de pression favorise le côté avec MOINS de moles de gaz.",
+   "2": "Kc ne change pas, mais Q change quand on comprime : l'équilibre se déplace.",
+   "3": "Kc ne dépend que de la température, pas de la pression."
+  },
+  "methode_flash": "Compression → côté avec le moins de moles de gaz.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0018",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "pression"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On comprime le système à l'équilibre H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2 HI(g) à température constante. Comment l'équilibre se déplace-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans le sens direct",
+   "Dans le sens inverse",
+   "Il ne se déplace pas",
+   "Dans le sens direct, et Kc augmente"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Moles de gaz : 1 + 1 = 2 à gauche, 2 à droite.",
+   "Une variation de pression ne favorise aucun des deux sens : l'équilibre ne se déplace pas."
+  ],
+  "pourquoi": {
+   "0": "Il y a 2 moles de gaz de chaque côté : aucun sens ne diminue le nombre de moles de gaz.",
+   "1": "Même raison : 2 moles de gaz à gauche, 2 à droite.",
+   "3": "Kc ne dépend que de T, et il n'y a pas de déplacement ici."
+  },
+  "methode_flash": "Compte les moles de GAZ de chaque côté ; si elles sont égales, la pression est sans effet.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0019",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "température",
+   "constante d'équilibre"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "L'équilibre 2 NO<sub>2</sub>(g) ⇌ N<sub>2</sub>O<sub>4</sub>(g) est exothermique dans le sens direct (ΔH &lt; 0). On chauffe le système. Que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il se déplace dans le sens inverse (plus de NO₂) et Kc diminue",
+   "Il se déplace dans le sens direct et Kc augmente",
+   "Il se déplace dans le sens inverse, mais Kc ne change pas",
+   "Il ne se déplace pas, car seul un catalyseur peut le faire"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chauffer favorise le sens qui absorbe la chaleur, c'est-à-dire le sens endothermique (inverse ici).",
+   "Plus de NO₂ et moins de N₂O₄ à l'équilibre : Kc = [N₂O₄] / [NO₂]² diminue."
+  ],
+  "pourquoi": {
+   "1": "Chauffer favorise le sens endothermique, ici le sens inverse.",
+   "2": "Kc dépend de la température : c'est même la seule perturbation qui le modifie.",
+   "3": "Un catalyseur ne déplace jamais un équilibre ; la température, si."
+  },
+  "methode_flash": "Réaction exothermique : T ↑ ⇒ sens inverse et K ↓ ; T ↓ ⇒ sens direct et K ↑.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0020",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "catalyseur"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Pour l'équilibre 2 SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2 SO<sub>3</sub>(g), avec ΔH &lt; 0 :<br>I. une hausse de température augmente Kc ;<br>II. une hausse de pression favorise la formation de SO<sub>3</sub> ;<br>III. un catalyseur augmente la quantité de SO<sub>3</sub> à l'équilibre.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : sens direct exothermique, donc T ↑ favorise le sens inverse : Kc diminue. Faux.",
+   "II : 3 moles de gaz à gauche, 2 à droite : la compression favorise SO₃. Vrai.",
+   "III : un catalyseur ne change pas la composition à l'équilibre. Faux. Réponse : II seulement."
+  ],
+  "pourquoi": {
+   "0": "I est faux : la réaction directe est exothermique, chauffer diminue Kc.",
+   "2": "III est faux : un catalyseur ne déplace pas l'équilibre.",
+   "3": "I et III sont faux."
+  },
+  "methode_flash": "Pour chaque perturbation, pose-toi : quel sens s'y oppose ?",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0021",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "température"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "On ajoute un réactif à un système à l'équilibre, à température constante, et on attend le nouvel équilibre. Que vaut alors K<sub>c</sub> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une valeur plus grande",
+   "Une valeur plus petite",
+   "Une valeur qui dépend de la quantité ajoutée",
+   "La même valeur qu'avant"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Kc ne dépend que de la température.",
+   "Après l'ajout, les concentrations se réajustent jusqu'à ce que Q redevienne égal au même Kc."
+  ],
+  "pourquoi": {
+   "0": "Les concentrations changent, mais elles se réajustent pour redonner le même Kc.",
+   "1": "Kc ne baisse pas non plus : seul un changement de température le modifie.",
+   "2": "Kc ne dépend que de la température, pas des quantités introduites."
+  },
+  "methode_flash": "Kc ne change qu'avec la température.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0022",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphique montre l'évolution des concentrations de A et B pour l'équilibre A ⇌ B en solution, à température constante. Quelle perturbation a eu lieu à l'instant t₁ ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 245' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect width='340' height='245' fill='#ffffff'/><line x1='50' y1='200' x2='310' y2='200' stroke='#e3e3e3'/><text x='44' y='204' text-anchor='end' font-size='12'>0</text><line x1='50' y1='166' x2='310' y2='166' stroke='#e3e3e3'/><text x='44' y='170' text-anchor='end' font-size='12'>0,2</text><line x1='50' y1='132' x2='310' y2='132' stroke='#e3e3e3'/><text x='44' y='136' text-anchor='end' font-size='12'>0,4</text><line x1='50' y1='98' x2='310' y2='98' stroke='#e3e3e3'/><text x='44' y='102' text-anchor='end' font-size='12'>0,6</text><line x1='50' y1='64' x2='310' y2='64' stroke='#e3e3e3'/><text x='44' y='68' text-anchor='end' font-size='12'>0,8</text><line x1='50' y1='30' x2='310' y2='30' stroke='#e3e3e3'/><text x='44' y='34' text-anchor='end' font-size='12'>1,0</text><line x1='50' y1='200' x2='315' y2='200' stroke='#333'/><line x1='50' y1='200' x2='50' y2='15' stroke='#333'/><line x1='154' y1='20' x2='154' y2='200' stroke='#888' stroke-dasharray='4 3'/><text x='154' y='217' text-anchor='middle'>t₁</text><polyline points='50,98.0 154,98.0 154.0,47.0 156.6,48.6 159.2,50.1 161.8,51.4 164.4,52.6 167.0,53.7 169.6,54.7 172.2,55.6 174.8,56.4 177.4,57.1 180.0,57.7 182.6,58.3 185.2,58.9 187.8,59.4 190.4,59.8 193.0,60.2 195.6,60.6 198.2,60.9 200.8,61.2 203.4,61.5 206.0,61.7 208.6,61.9 211.2,62.1 213.8,62.3 216.4,62.5 219.0,62.6 221.6,62.7 224.2,62.9 226.8,63.0 229.4,63.1 232.0,63.2 234.6,63.2 237.2,63.3 239.8,63.4 242.4,63.4 245.0,63.5 247.6,63.5 250.2,63.6 252.8,63.6 255.4,63.7 258.0,63.7 260.6,63.7 263.2,63.7 265.8,63.8 268.4,63.8 271.0,63.8 273.6,63.8 276.2,63.8 278.8,63.9 281.4,63.9 284.0,63.9 286.6,63.9 289.2,63.9 291.8,63.9 294.4,63.9 297.0,63.9 299.6,63.9 302.2,63.9 304.8,63.9 307.4,64.0 310.0,64.0' fill='none' stroke='#B4551F' stroke-width='3'/><polyline points='50,149.0 154,149.0 154.0,149.0 156.6,147.4 159.2,145.9 161.8,144.6 164.4,143.4 167.0,142.3 169.6,141.3 172.2,140.4 174.8,139.6 177.4,138.9 180.0,138.3 182.6,137.7 185.2,137.1 187.8,136.6 190.4,136.2 193.0,135.8 195.6,135.4 198.2,135.1 200.8,134.8 203.4,134.5 206.0,134.3 208.6,134.1 211.2,133.9 213.8,133.7 216.4,133.5 219.0,133.4 221.6,133.3 224.2,133.1 226.8,133.0 229.4,132.9 232.0,132.8 234.6,132.8 237.2,132.7 239.8,132.6 242.4,132.6 245.0,132.5 247.6,132.5 250.2,132.4 252.8,132.4 255.4,132.3 258.0,132.3 260.6,132.3 263.2,132.3 265.8,132.2 268.4,132.2 271.0,132.2 273.6,132.2 276.2,132.2 278.8,132.1 281.4,132.1 284.0,132.1 286.6,132.1 289.2,132.1 291.8,132.1 294.4,132.1 297.0,132.1 299.6,132.1 302.2,132.1 304.8,132.1 307.4,132.0 310.0,132.0' fill='none' stroke='#2b6cb0' stroke-width='3'/><text x='57.8' y='91' font-size='13' fill='#B4551F' font-weight='bold'>[A]</text><text x='57.8' y='142' font-size='13' fill='#2b6cb0' font-weight='bold'>[B]</text><text x='180' y='238' text-anchor='middle'>temps</text><text x='56' y='14'>concentration (mol/L)</text></svg>",
+   "alt": "Concentrations de A et de B en fonction du temps. Avant t₁ : [A] = 0,6 mol/L et [B] = 0,3 mol/L, constantes. À t₁, [A] saute brusquement à 0,9 mol/L tandis que [B] reste à 0,3 mol/L ; ensuite [A] diminue jusqu'à 0,8 mol/L et [B] augmente jusqu'à 0,4 mol/L, puis les deux restent constantes."
+  },
+  "texte_long": null,
+  "propositions": [
+   "On a ajouté un catalyseur",
+   "On a ajouté de l'espèce A",
+   "On a retiré de l'espèce B",
+   "On a augmenté la température"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À t₁, seule [A] saute brusquement (0,6 → 0,9 mol/L) : on a ajouté du A.",
+   "Ensuite, l'équilibre se déplace dans le sens direct : [A] baisse à 0,8 et [B] monte à 0,4 mol/L.",
+   "Vérification : K = 0,3 / 0,6 = 0,4 / 0,8 = 0,5, inchangé. Réponse : ajout de A."
+  ],
+  "pourquoi": {
+   "0": "Un catalyseur ne provoque ni saut de concentration ni déplacement de l'équilibre.",
+   "2": "Retirer B ferait chuter [B] brusquement ; ici c'est [A] qui saute vers le haut.",
+   "3": "Le rapport [B]/[A] vaut 0,5 avant (0,3 / 0,6) et après (0,4 / 0,8) : K n'a pas changé, donc T non plus."
+  },
+  "methode_flash": "Un saut vertical d'une seule courbe = ajout ou retrait de cette espèce ; un K changé = changement de T.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0023",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "interprétation"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Pour une réaction, K<sub>c</sub> = 10<sup>−10</sup> à 25 °C. Que peut-on en conclure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À l'équilibre, il ne s'est formé presque aucun produit",
+   "La réaction est très lente",
+   "La réaction est presque totale",
+   "À l'équilibre, réactifs et produits ont des concentrations égales"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Kc = produits / réactifs : une valeur très petite veut dire très peu de produits.",
+   "L'équilibre est très déplacé vers les réactifs."
+  ],
+  "pourquoi": {
+   "1": "Kc renseigne sur la position de l'équilibre, pas sur la vitesse pour l'atteindre.",
+   "2": "Une réaction presque totale a au contraire un Kc très grand.",
+   "3": "Kc = 1 correspondrait plutôt à des quantités comparables, pas Kc = 10⁻¹⁰."
+  },
+  "methode_flash": "K ≫ 1 : presque total ; K ≪ 1 : presque rien ne se forme. K ne dit rien de la vitesse.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0024",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "réaction inverse"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "La constante d'équilibre de A ⇌ B vaut 50 à une température donnée. Que vaut celle de B ⇌ A à la même température ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "50",
+   "−50",
+   "2",
+   "0,02"
+  ],
+  "bonne": 3,
+  "correction": [
+   "K(inverse) = 1 / K(directe).",
+   "K = 1 / 50 = 0,02."
+  ],
+  "pourquoi": {
+   "0": "En inversant l'équation, on inverse le rapport produits / réactifs.",
+   "1": "Une constante d'équilibre est toujours positive.",
+   "2": "Tu as fait 100 / 50 au lieu de 1 / 50."
+  },
+  "methode_flash": "Équation inversée → K inversé (1/K).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0025",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "constante d'équilibre",
+   "coefficients"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Pour N<sub>2</sub> + 3 H<sub>2</sub> ⇌ 2 NH<sub>3</sub>, K<sub>c</sub> = 16 à une température donnée. Que vaut K<sub>c</sub> pour ½ N<sub>2</sub> + 3/2 H<sub>2</sub> ⇌ NH<sub>3</sub> à la même température ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8",
+   "256",
+   "4",
+   "0,25"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les coefficients deviennent les exposants : les diviser par 2 donne K' = K<sup>1/2</sup>.",
+   "K' = √16 = 4."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé K par 2 : diviser les coefficients par 2 revient à prendre la racine carrée de K.",
+   "1": "Tu as élevé K au carré : c'est ce qu'il faudrait si on doublait les coefficients.",
+   "3": "Tu as pris l'inverse de la racine : l'équation n'a pas été inversée."
+  },
+  "methode_flash": "Coefficients × n ⇒ K à la puissance n ; équation inversée ⇒ 1/K.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0026",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "hémoglobine"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Dans le sang, l'hémoglobine fixe le dioxygène : Hb + O<sub>2</sub> ⇌ HbO<sub>2</sub>. En haute montagne, la concentration en O<sub>2</sub> dissous dans le sang diminue. Que devient l'équilibre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il se déplace dans le sens inverse : moins d'HbO₂ se forme",
+   "Il se déplace dans le sens direct : plus d'HbO₂ se forme",
+   "Il ne bouge pas, car K est constant",
+   "Il se déplace dans le sens inverse, car K diminue en altitude"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Moins de O₂ : le système s'oppose en reformant du O₂, sens inverse.",
+   "Moins d'HbO₂ se forme : le sang transporte moins de dioxygène."
+  ],
+  "pourquoi": {
+   "1": "Retirer un réactif (O₂) favorise le sens qui le reforme, donc le sens inverse.",
+   "2": "K est constant, mais Q change quand [O₂] baisse : l'équilibre se déplace.",
+   "3": "K ne dépend que de la température ; c'est la baisse de [O₂] qui déplace l'équilibre."
+  },
+  "methode_flash": "Le principe de Le Chatelier s'applique aussi dans le corps : moins de réactif ⇒ sens inverse.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0027",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "Le Chatelier",
+   "cinétique",
+   "procédé industriel"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "La synthèse de l'ammoniac (N<sub>2</sub> + 3 H<sub>2</sub> ⇌ 2 NH<sub>3</sub>, ΔH &lt; 0) est réalisée industriellement vers 450 °C, avec un catalyseur. Pourquoi ne travaille-t-on pas à basse température ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À haute température, Kc est plus grand, donc on obtient plus d'ammoniac",
+   "Le catalyseur augmente le rendement seulement à haute température",
+   "À basse température, l'équilibre serait plus favorable, mais il serait atteint trop lentement",
+   "La réaction est en fait endothermique dans le sens direct"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Thermodynamique : réaction exothermique, donc une basse T favorise NH₃ (Kc plus grand).",
+   "Cinétique : à basse T, la réaction est beaucoup trop lente, même avec un catalyseur.",
+   "450 °C est un compromis entre rendement et vitesse."
+  ],
+  "pourquoi": {
+   "0": "La réaction est exothermique : chauffer DIMINUE Kc.",
+   "1": "Un catalyseur n'augmente jamais le rendement à l'équilibre, il accélère seulement.",
+   "3": "L'énoncé donne ΔH < 0 : la réaction directe est exothermique."
+  },
+  "methode_flash": "Rendement (équilibre) et vitesse (cinétique) sont deux questions différentes : l'industrie cherche un compromis.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0028",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "vitesse de réaction",
+   "température"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour une réaction donnée, on admet que la vitesse double environ chaque fois que la température augmente de 10 °C. Par quel facteur la vitesse est-elle multipliée entre 20 °C et 50 °C ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6",
+   "8",
+   "3",
+   "2,5"
+  ],
+  "bonne": 1,
+  "correction": [
+   "De 20 °C à 50 °C : 3 tranches de 10 °C, donc 3 doublements.",
+   "Facteur = 2³ = 8."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné : trois doublements font 2 × 2 × 2, pas 3 × 2.",
+   "2": "Tu as compté le nombre de tranches de 10 °C sans les traduire en doublements.",
+   "3": "Tu as fait le rapport des températures (50 / 20)."
+  },
+  "methode_flash": "Des doublements successifs se multiplient : n doublements ⇒ × 2ⁿ.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0029",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "surface de contact",
+   "vitesse de réaction"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "On fait réagir une même masse de carbonate de calcium avec le même volume d'acide en excès, une fois en poudre, une fois en un seul morceau. On mesure le volume de CO<sub>2</sub> dégagé. Quelle interprétation est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 245' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect width='340' height='245' fill='#ffffff'/><line x1='50' y1='200.0' x2='310' y2='200.0' stroke='#e3e3e3'/><text x='44' y='204.0' text-anchor='end' font-size='12'>0</text><line x1='50' y1='175.0' x2='310' y2='175.0' stroke='#e3e3e3'/><text x='44' y='179.0' text-anchor='end' font-size='12'>10</text><line x1='50' y1='150.0' x2='310' y2='150.0' stroke='#e3e3e3'/><text x='44' y='154.0' text-anchor='end' font-size='12'>20</text><line x1='50' y1='125.0' x2='310' y2='125.0' stroke='#e3e3e3'/><text x='44' y='129.0' text-anchor='end' font-size='12'>30</text><line x1='50' y1='100.0' x2='310' y2='100.0' stroke='#e3e3e3'/><text x='44' y='104.0' text-anchor='end' font-size='12'>40</text><line x1='50' y1='75.0' x2='310' y2='75.0' stroke='#e3e3e3'/><text x='44' y='79.0' text-anchor='end' font-size='12'>50</text><line x1='50' y1='50.0' x2='310' y2='50.0' stroke='#e3e3e3'/><text x='44' y='54.0' text-anchor='end' font-size='12'>60</text><line x1='50' y1='25.0' x2='310' y2='25.0' stroke='#e3e3e3'/><text x='44' y='29.0' text-anchor='end' font-size='12'>70</text><text x='50' y='217' text-anchor='middle' font-size='12'>0</text><text x='102' y='217' text-anchor='middle' font-size='12'>2</text><text x='154' y='217' text-anchor='middle' font-size='12'>4</text><text x='206' y='217' text-anchor='middle' font-size='12'>6</text><text x='258' y='217' text-anchor='middle' font-size='12'>8</text><text x='310' y='217' text-anchor='middle' font-size='12'>10</text><line x1='50' y1='200' x2='315' y2='200' stroke='#333'/><line x1='50' y1='200' x2='50' y2='15' stroke='#333'/><polyline points='50.0,200.0 54.3,171.8 58.7,148.9 63.0,130.3 67.3,115.2 71.7,102.9 76.0,93.0 80.3,84.9 84.7,78.3 89.0,73.0 93.3,68.7 97.7,65.2 102.0,62.3 106.3,60.0 110.7,58.1 115.0,56.6 119.3,55.4 123.7,54.3 128.0,53.5 132.3,52.9 136.7,52.3 141.0,51.9 145.3,51.5 149.7,51.2 154.0,51.0 158.3,50.8 162.7,50.7 167.0,50.5 171.3,50.4 175.7,50.4 180.0,50.3 184.3,50.2 188.7,50.2 193.0,50.2 197.3,50.1 201.7,50.1 206.0,50.1 210.3,50.1 214.7,50.1 219.0,50.0 223.3,50.0 227.7,50.0 232.0,50.0 236.3,50.0 240.7,50.0 245.0,50.0 249.3,50.0 253.7,50.0 258.0,50.0 262.3,50.0 266.7,50.0 271.0,50.0 275.3,50.0 279.7,50.0 284.0,50.0 288.3,50.0 292.7,50.0 297.0,50.0 301.3,50.0 305.7,50.0 310.0,50.0' fill='none' stroke='#B4551F' stroke-width='3'/><polyline points='50.0,200.0 54.3,191.9 58.7,184.2 63.0,177.0 67.3,170.1 71.7,163.6 76.0,157.5 80.3,151.7 84.7,146.2 89.0,141.0 93.3,136.1 97.7,131.4 102.0,127.0 106.3,122.9 110.7,118.9 115.0,115.2 119.3,111.7 123.7,108.3 128.0,105.2 132.3,102.2 136.7,99.4 141.0,96.7 145.3,94.2 149.7,91.8 154.0,89.5 158.3,87.4 162.7,85.4 167.0,83.5 171.3,81.7 175.7,79.9 180.0,78.3 184.3,76.8 188.7,75.4 193.0,74.0 197.3,72.7 201.7,71.5 206.0,70.3 210.3,69.2 214.7,68.2 219.0,67.2 223.3,66.3 227.7,65.4 232.0,64.5 236.3,63.8 240.7,63.0 245.0,62.3 249.3,61.6 253.7,61.0 258.0,60.4 262.3,59.9 266.7,59.3 271.0,58.8 275.3,58.3 279.7,57.9 284.0,57.5 288.3,57.1 292.7,56.7 297.0,56.3 301.3,56.0 305.7,55.7 310.0,55.4' fill='none' stroke='#2b6cb0' stroke-width='3' stroke-dasharray='7 4'/><text x='76.0' y='44.0' font-weight='bold' fill='#B4551F'>1</text><text x='133.2' y='120' font-weight='bold' fill='#2b6cb0'>2</text><text x='180' y='238' text-anchor='middle'>temps (min)</text><text x='56' y='14'>volume de CO₂ (mL)</text></svg>",
+   "alt": "Volume de CO₂ dégagé en fonction du temps pour deux expériences. La courbe 1 monte très vite et atteint 60 mL vers 3 min ; la courbe 2 (pointillés) monte plus lentement et approche les mêmes 60 mL vers 10 min."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La courbe 1 est le morceau : il réagit plus vite car il est plus compact",
+   "La courbe 1 est la poudre : surface de contact plus grande, même volume final",
+   "La courbe 1 est la poudre, car elle produit plus de gaz au total",
+   "La courbe 2 est la poudre, car la réaction dure plus longtemps"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Même masse de CaCO₃ ⇒ même volume final de CO₂ (60 mL).",
+   "La poudre, plus divisée, offre une plus grande surface : la réaction est plus rapide (courbe 1, plus raide)."
+  ],
+  "pourquoi": {
+   "0": "Un solide compact offre moins de surface : il réagit plus lentement.",
+   "2": "Les deux courbes tendent vers le même volume (60 mL) : même masse, même quantité de gaz.",
+   "3": "La poudre réagit plus vite, donc dure moins longtemps."
+  },
+  "methode_flash": "Les facteurs cinétiques changent la pente (vitesse), pas la valeur finale (quantité).",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c6-0030",
+  "matiere": "chimie",
+  "chapitre": "C6",
+  "notions": [
+   "vitesse de réaction",
+   "facteurs cinétiques"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Quelles affirmations sont correctes ?<br>I. Diluer le milieu réactionnel diminue en général la vitesse de la réaction.<br>II. La vitesse d'une réaction diminue en général au cours du temps.<br>III. Un catalyseur modifie le ΔH de la réaction.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I et II seulement",
+   "I seulement",
+   "II et III seulement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : diluer diminue les concentrations, donc les chocs : vrai.",
+   "II : les réactifs sont consommés au fil du temps, la vitesse diminue : vrai.",
+   "III : un catalyseur abaisse l'énergie d'activation, pas ΔH : faux. Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "III est faux : un catalyseur ne change ni l'état initial ni l'état final, donc pas ΔH.",
+   "2": "II est vrai aussi : les réactifs s'épuisent, la vitesse baisse.",
+   "3": "III est faux et I est vrai."
+  },
+  "methode_flash": "Un catalyseur modifie le chemin, jamais le départ ni l'arrivée.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

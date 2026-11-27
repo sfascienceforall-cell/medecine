@@ -1,0 +1,4280 @@
+[
+ {
+  "id": "ma-m5-0001",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "intersection de droites",
+   "distance entre deux points"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Sur le plan d'une ville, muni d'un repère orthonormé (unité : 1 km), trois avenues rectilignes ont pour équations a : 2x − y = 1, b : y = 3 et c : x − y = −4. Le carrefour A est le croisement de a et b, le carrefour B celui de a et c. Quelle distance à vol d'oiseau sépare A de B ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3√5 km",
+   "9 km",
+   "45 km",
+   "3 km"
+  ],
+  "bonne": 0,
+  "correction": [
+   "A : y = 3 dans 2x − y = 1 donne x = 2, donc A(2 ; 3).",
+   "B : en soustrayant x − y = −4 de 2x − y = 1, on obtient x = 5, puis y = 9, donc B(5 ; 9).",
+   "AB = √(3² + 6²) = √45 = 3√5 km."
+  ],
+  "pourquoi": {
+   "1": "Tu as additionné les écarts 3 et 6 au lieu d'utiliser Pythagore.",
+   "2": "45 est le carré de la distance : il manque la racine carrée.",
+   "3": "Tu as calculé √(3 + 6) : les écarts doivent être élevés au carré avant d'être additionnés."
+  },
+  "methode_flash": "Distance = √(Δx² + Δy²) ; on simplifie la racine en sortant les carrés parfaits (45 = 9 × 5).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5730686917"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0002",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "intersection de droites",
+   "distance à l'origine"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, les droites d'équations y = x + 1 et x + 2y = 8 se croisent en un point P. À quelle distance de l'origine O se trouve P ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5",
+   "13",
+   "√5",
+   "√13"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On remplace y par x + 1 : x + 2(x + 1) = 8, donc 3x = 6 et x = 2.",
+   "Alors y = 3 : P(2 ; 3).",
+   "OP = √(2² + 3²) = √13."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné les coordonnées 2 et 3 au lieu de calculer √(2² + 3²).",
+   "1": "13 est OP² : il faut encore prendre la racine.",
+   "2": "Tu as calculé √(2 + 3) : les coordonnées doivent être élevées au carré."
+  },
+  "methode_flash": "Substitution d'abord, distance ensuite : √(x² + y²) pour la distance à l'origine.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5730686917"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0003",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "intersection de droites",
+   "distance entre deux points",
+   "triangle rectangle"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on trace d₁ : y = −x + 4, d₂ : x = 1 et d₃ : y = 2x − 2. On note A = d₁ ∩ d₂, B = d₁ ∩ d₃ et C = d₂ ∩ d₃.<br>I. AB = √2.<br>II. Le triangle ABC est rectangle en B.<br>III. AC = 3.<br>Quelles affirmations sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et III seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "A(1 ; 3), B(2 ; 2) (car −x + 4 = 2x − 2 donne x = 2) et C(1 ; 0).",
+   "AB = √(1 + 1) = √2 (I vraie) ; AC = 3 (III vraie).",
+   "BA⃗ = (−1 ; 1), BC⃗ = (−1 ; −2) : produit scalaire 1 − 2 = −1 ≠ 0, pas d'angle droit en B (II fausse)."
+  ],
+  "pourquoi": {
+   "0": "III est vraie aussi : A(1 ; 3) et C(1 ; 0) sont sur la même verticale, à 3 unités.",
+   "2": "II est fausse : BA⃗·BC⃗ = −1 ≠ 0, et I est vraie.",
+   "3": "II est fausse : les pentes de d₁ (−1) et d₃ (2) ne donnent pas un produit égal à −1."
+  },
+  "methode_flash": "Angle droit en B ⇔ BA⃗·BC⃗ = 0 (ou produit des pentes = −1).",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5730686917"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0004",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "équation cartésienne"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, la droite d a pour équation 3x − 4y = 2. Parmi ces équations, laquelle décrit la droite perpendiculaire à d qui contient le point B(2 ; −1) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4x + 3y = 5",
+   "3x − 4y = 10",
+   "4x + 3y = 11",
+   "4x − 3y = 11"
+  ],
+  "bonne": 0,
+  "correction": [
+   "d s'écrit y = 3x/4 − 1/2 : pente 3/4 ; une perpendiculaire a pour pente −4/3.",
+   "Droite cherchée : 4x + 3y = c ; elle contient B : c = 4·2 + 3·(−1) = 5.",
+   "Équation : 4x + 3y = 5."
+  ],
+  "pourquoi": {
+   "1": "C'est la parallèle à d passant par B (même pente 3/4).",
+   "2": "Bonne pente −4/3, mais erreur de signe sur l'ordonnée de B : la droite ne passe pas par (2 ; −1).",
+   "3": "Pente 4/3 : tu as inversé la pente sans changer son signe."
+  },
+  "methode_flash": "Perpendiculaire : on inverse la pente ET on change son signe ; ensuite on impose le point.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f120e87dd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0005",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "appartenance d'un point à une droite"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, la droite p est perpendiculaire à la droite y = −2x + 3 et passe par le point A(4 ; 1). Lequel de ces points est situé sur p ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(−2 ; −2)",
+   "(2 ; 5)",
+   "(0 ; 3)",
+   "(6 ; 3)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pente de p : l'opposée de l'inverse de −2, soit 1/2.",
+   "p : y = 1 + (x − 4)/2.",
+   "Pour x = −2 : y = 1 − 3 = −2. Le point (−2 ; −2) est sur p."
+  ],
+  "pourquoi": {
+   "1": "Ce point est sur la parallèle de pente −2 passant par A, pas sur la perpendiculaire.",
+   "2": "C'est le point où la droite de départ coupe l'axe des ordonnées, pas un point de p.",
+   "3": "Ce point est sur la droite de pente 1 passant par A : la pente de p est 1/2."
+  },
+  "methode_flash": "Pour tester un point, remplace x dans l'équation et compare y.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f120e87dd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0006",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "pente à partir d'une équation cartésienne"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quatre droites sont tracées dans un repère orthonormé : d₁ : 2x + 3y = 1, d₂ : 3x − 2y = 4, d₃ : 2x − 3y = 6 et d₄ : x + 3y = 2. Laquelle de ces paires est formée de deux droites perpendiculaires ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "d₁ et d₂",
+   "d₁ et d₃",
+   "d₂ et d₃",
+   "d₂ et d₄"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pour ax + by = c, la pente vaut −a/b.",
+   "Pentes : d₁ : −2/3 ; d₂ : 3/2 ; d₃ : 2/3 ; d₄ : −1/3.",
+   "Seul d₁ et d₂ donnent (−2/3)·(3/2) = −1 : elles sont perpendiculaires."
+  ],
+  "pourquoi": {
+   "1": "Leurs pentes −2/3 et 2/3 sont opposées, mais leur produit vaut −4/9, pas −1.",
+   "2": "Leurs pentes 3/2 et 2/3 sont inverses mais de même signe : produit +1, pas −1.",
+   "3": "Pentes 3/2 et −1/3 : produit −1/2."
+  },
+  "methode_flash": "Perpendiculaires ⇔ produit des pentes = −1 : il faut à la fois l'inverse et le signe opposé.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f120e87dd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0007",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "vecteurs orthogonaux",
+   "rotation d'un quart de tour",
+   "somme de vecteurs"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un robot part de l'origine O d'un repère orthonormé. Il effectue d'abord le déplacement u⃗(4 ; 1), puis tourne d'un quart de tour vers la gauche (sens inverse des aiguilles d'une montre) et parcourt la même distance en ligne droite. En quel point arrive-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(5 ; −3)",
+   "(3 ; 5)",
+   "(5 ; 5)",
+   "(3 ; −3)"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un quart de tour vers la gauche transforme (a ; b) en (−b ; a) : le second déplacement est w⃗(−1 ; 4).",
+   "Vérification : u⃗ · w⃗ = −4 + 4 = 0 et ‖w⃗‖ = ‖u⃗‖ = √17.",
+   "Arrivée : O + u⃗ + w⃗ = (4 − 1 ; 1 + 4) = (3 ; 5)."
+  ],
+  "pourquoi": {
+   "0": "Tu as tourné vers la droite : w⃗(1 ; −4) au lieu de (−1 ; 4).",
+   "2": "Tu as seulement échangé les composantes : (1 ; 4) n'est pas orthogonal à (4 ; 1), car 4 + 4 = 8 ≠ 0.",
+   "3": "Tu as changé le signe des deux composantes : (−1 ; −4) n'est pas orthogonal à u⃗."
+  },
+  "methode_flash": "Quart de tour à gauche : (a ; b) devient (−b ; a) ; à droite : (b ; −a).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3a4bab194a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0008",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "vecteur orthogonal",
+   "norme d'un vecteur"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, on donne u⃗(3 ; −2). Quel vecteur est à la fois orthogonal à u⃗ et de norme 2√13 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(4 ; 6)",
+   "(2 ; 3)",
+   "(−4 ; 6)",
+   "(6 ; 4)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un vecteur orthogonal à (3 ; −2) est (2 ; 3), de norme √13.",
+   "Pour doubler la norme, on double le vecteur : (4 ; 6).",
+   "Vérification : 12 − 12 = 0 et √(16 + 36) = √52 = 2√13."
+  ],
+  "pourquoi": {
+   "1": "Il est bien orthogonal à u⃗, mais sa norme vaut √13 seulement.",
+   "2": "(3 ; −2)·(−4 ; 6) = −12 − 12 = −24 ≠ 0 : pas orthogonal.",
+   "3": "(3 ; −2)·(6 ; 4) = 18 − 8 = 10 ≠ 0 : tu as doublé u⃗ en changeant un signe, sans échanger les composantes."
+  },
+  "methode_flash": "Orthogonal à (a ; b) : k·(b ; a) avec un changement de signe ; on règle k pour la norme.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3a4bab194a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0009",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "vecteurs orthogonaux",
+   "paramètre",
+   "produit scalaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour quelle valeur du réel k les vecteurs a⃗(k ; 3) et b⃗(2 ; k − 5) sont-ils orthogonaux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−3",
+   "3",
+   "5",
+   "7,5"
+  ],
+  "bonne": 1,
+  "correction": [
+   "a⃗ · b⃗ = 2k + 3(k − 5) = 5k − 15.",
+   "Orthogonaux ⇔ 5k − 15 = 0.",
+   "k = 3."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe en isolant k : 5k = 15 donne k = +3.",
+   "2": "k = 5 annule seulement la deuxième composante de b⃗, pas le produit scalaire.",
+   "3": "Tu as oublié le terme 3k : le produit scalaire vaut 2k + 3(k − 5)."
+  },
+  "methode_flash": "Orthogonalité ⇔ produit scalaire nul : x·x′ + y·y′ = 0.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3a4bab194a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0010",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "triangle équilatéral",
+   "hauteur d'un triangle équilatéral",
+   "mise en équation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Une étiquette de flacon a la forme d'un carré de côté x surmonté d'un triangle équilatéral dont la base est le côté supérieur du carré (figure, pas à l'échelle). La hauteur totale de l'étiquette vaut 10 cm. Combien vaut x ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 270' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='300' height='270' fill='#ffffff'/><polygon points='80,240 200,240 200,120 80,120' fill='#e7effb' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='80,120 200,120 140.0,16.1' fill='#fbe9e7' stroke='#c0392b' stroke-width='2.5'/><text x='140.0' y='185.0' font-size='13' fill='#1D6FD6' text-anchor='middle' font-weight='normal'>carré</text><text x='214.0' y='185.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='normal' font-style='italic'>x</text><text x='140.0' y='260.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='normal' font-style='italic'>x</text><line x1='40' y1='240' x2='40' y2='16.1' stroke='#1f2a44' stroke-width='1.5'/><path d='M35,232 L40,240 L45,232' fill='none' stroke='#1f2a44' stroke-width='1.5'/><path d='M35,24.1 L40,16.1 L45,24.1' fill='none' stroke='#1f2a44' stroke-width='1.5'/><text transform='rotate(-90 26 128.0)' x='26.0' y='128.0' font-size='13' fill='#1f2a44' text-anchor='middle' font-weight='normal'>10 cm</text></svg>",
+   "alt": "Carré de côté x surmonté d'un triangle équilatéral ; une flèche verticale indique la hauteur totale de 10 cm."
+  },
+  "texte_long": null,
+  "propositions": [
+   "5(√3 − 1) cm",
+   "20/3 cm",
+   "10(2 − √2) cm",
+   "20(2 − √3) cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Hauteur d'un triangle équilatéral de côté x : (√3/2)·x.",
+   "Hauteur totale : x + (√3/2)x = 10, donc x(2 + √3) = 20.",
+   "x = 20/(2 + √3) = 20(2 − √3) cm (on multiplie par le conjugué, (2 + √3)(2 − √3) = 1)."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris √3·x comme hauteur du triangle : c'est la hauteur d'un triangle équilatéral de côté 2x.",
+   "1": "Tu as pris x/2 comme hauteur du triangle : c'est la moitié de la base, pas la hauteur.",
+   "2": "Tu as utilisé √2/2 au lieu de √3/2 : ça, c'est pour la diagonale d'un carré."
+  },
+  "methode_flash": "Triangle équilatéral de côté a : hauteur a√3/2, aire a²√3/4.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-cf834bb19e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0011",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "triangle équilatéral",
+   "hauteur d'un triangle équilatéral"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un triangle équilatéral a une hauteur de 6 cm. Combien mesure son côté ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3√3 cm",
+   "4√3 cm",
+   "12 cm",
+   "2√3 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Hauteur = (√3/2) · côté.",
+   "Côté = 2 · 6/√3 = 12/√3.",
+   "12/√3 = 12√3/3 = 4√3 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié la hauteur par √3/2 au lieu de diviser.",
+   "2": "Tu as doublé la hauteur : le côté n'est pas le double de la hauteur.",
+   "3": "Tu as divisé la hauteur par √3 : il manque le facteur 2."
+  },
+  "methode_flash": "Côté = 2h/√3 : on rationalise en multipliant haut et bas par √3.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf834bb19e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0012",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "aire d'un triangle équilatéral",
+   "aire d'un disque",
+   "figure composée"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un logo est formé d'un triangle équilatéral de côté 4 cm et d'un demi-disque construit vers l'extérieur sur un de ses côtés (figure). Quelle est l'aire totale du logo ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 240' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='300' height='240' fill='#ffffff'/><path d='M110,200 A80,80 0 0 1 190.0,61.4 Z' fill='#efe7fb' stroke='#7A3FC9' stroke-width='2.5'/><polygon points='110,200 270,200 190.0,61.4' fill='#e7effb' stroke='#1D6FD6' stroke-width='2.5'/><text x='190.0' y='222.0' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='normal'>4 cm</text><text x='256.0' y='130.7' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='normal'>4 cm</text></svg>",
+   "alt": "Triangle équilatéral de côté 4 cm avec un demi-disque posé vers l'extérieur sur son côté gauche."
+  },
+  "texte_long": null,
+  "propositions": [
+   "(4√3 + 4π) cm²",
+   "(8√3 + 2π) cm²",
+   "(4√3 + 2π) cm²",
+   "(4√3 + 8π) cm²"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Triangle : hauteur 4·√3/2 = 2√3, aire 4·2√3/2 = 4√3 cm².",
+   "Demi-disque de diamètre 4, donc de rayon 2 : aire π·2²/2 = 2π cm².",
+   "Aire totale : (4√3 + 2π) cm²."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté le disque entier (π·2² = 4π) au lieu du demi-disque.",
+   "1": "Tu as oublié de diviser par 2 l'aire du triangle (base × hauteur / 2).",
+   "3": "Tu as pris 4 cm comme rayon : 4 cm est le diamètre du demi-disque."
+  },
+  "methode_flash": "Le côté sur lequel on pose le demi-disque est un diamètre : rayon = côté/2.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf834bb19e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0013",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "projection orthogonale",
+   "produit scalaire",
+   "distance minimale"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, un sentier rectiligne passe par les bornes A(−2 ; 1) et B(4 ; −1). Une randonneuse se trouve au point C(1 ; 5) et veut rejoindre le sentier par le chemin le plus court. En quel point H arrive-t-elle sur le sentier ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(1 ; 0)",
+   "(2/5 ; 1/5)",
+   "(−1/2 ; 1/2)",
+   "(1/2 ; −1/2)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le chemin le plus court arrive perpendiculairement : H = A + t·AB⃗ avec t = (AC⃗·AB⃗)/‖AB⃗‖².",
+   "AB⃗ = (6 ; −2), AC⃗ = (3 ; 4) : AC⃗·AB⃗ = 18 − 8 = 10 et ‖AB⃗‖² = 40, donc t = 1/4.",
+   "H = (−2 + 6/4 ; 1 − 2/4) = (−1/2 ; 1/2). Vérification : CH⃗·AB⃗ = (−3/2)·6 + (−9/2)·(−2) = 0."
+  ],
+  "pourquoi": {
+   "0": "C'est le milieu de [AB] : il ne serait le bon point que si CA = CB.",
+   "1": "Tu as divisé par ‖AC⃗‖² au lieu de ‖AB⃗‖² dans le coefficient de projection.",
+   "3": "Erreur de signe sur les deux coordonnées : vérifie que H = A + t·AB⃗."
+  },
+  "methode_flash": "Pied de la perpendiculaire : t = (AC⃗·AB⃗)/‖AB⃗‖², puis H = A + t·AB⃗.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6ed22e9432"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0014",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "distance d'un point à une droite"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, quelle est la distance entre le point P(3 ; 4) et la droite d : 3x + 4y − 5 = 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,8",
+   "4",
+   "5",
+   "20"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Distance de (x₀ ; y₀) à ax + by + c = 0 : |ax₀ + by₀ + c| / √(a² + b²).",
+   "Numérateur : |9 + 16 − 5| = 20 ; dénominateur : √25 = 5.",
+   "Distance = 20/5 = 4."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par a² + b² = 25 au lieu de √(a² + b²) = 5.",
+   "2": "Tu as oublié le terme −5 au numérateur : 9 + 16 = 25, puis 25/5 = 5.",
+   "3": "Tu as oublié de diviser par √(3² + 4²)."
+  },
+  "methode_flash": "d(P, d) = |ax₀ + by₀ + c| / √(a² + b²).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6ed22e9432"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0015",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "projection orthogonale",
+   "angle droit",
+   "produit scalaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne A(1 ; 2), B(4 ; 3) et C(0 ; k). Pour quelle valeur de k le pied de la perpendiculaire abaissée de C sur la droite AB est-il le point A lui-même ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−1",
+   "7/3",
+   "5",
+   "15"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le pied est A ⇔ AC⃗ ⊥ AB⃗ ⇔ AC⃗·AB⃗ = 0.",
+   "AC⃗ = (−1 ; k − 2) et AB⃗ = (3 ; 1) : −3 + k − 2 = 0.",
+   "k = 5."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe en développant (k − 2).",
+   "1": "Tu as pris AB⃗ = (1 ; 3) en échangeant ses composantes.",
+   "3": "Avec k = 15, c'est en B que l'angle est droit (BC⃗·AB⃗ = 0), pas en A."
+  },
+  "methode_flash": "« Le projeté de C est A » se traduit par un angle droit en A : AC⃗·AB⃗ = 0.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6ed22e9432"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0016",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "norme d'une différence",
+   "produit scalaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Deux vecteurs a⃗ et b⃗ vérifient ‖a⃗‖ = 5, ‖b⃗‖ = 4 et a⃗ · b⃗ = −2. Combien vaut ‖a⃗ − b⃗‖ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "√37",
+   "√41",
+   "3√5"
+  ],
+  "bonne": 3,
+  "correction": [
+   "‖a⃗ − b⃗‖² = ‖a⃗‖² − 2 a⃗·b⃗ + ‖b⃗‖².",
+   "= 25 − 2·(−2) + 16 = 45.",
+   "‖a⃗ − b⃗‖ = √45 = 3√5."
+  ],
+  "pourquoi": {
+   "0": "La norme d'une différence n'est pas la différence des normes.",
+   "1": "Tu as calculé ‖a⃗ + b⃗‖ : pour une différence, le double produit est soustrait.",
+   "2": "Tu as oublié le terme −2 a⃗·b⃗ (comme si les vecteurs étaient orthogonaux)."
+  },
+  "methode_flash": "‖a⃗ ± b⃗‖² = ‖a⃗‖² ± 2 a⃗·b⃗ + ‖b⃗‖² : comme une identité remarquable.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2c0fcbc612"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0017",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "angle entre deux vecteurs",
+   "norme d'une somme",
+   "produit scalaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Deux vecteurs u⃗ et v⃗ ont pour normes ‖u⃗‖ = 3 et ‖v⃗‖ = 5, et leur somme a pour norme ‖u⃗ + v⃗‖ = 7. Quelle est l'amplitude de l'angle entre u⃗ et v⃗ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "60°",
+   "90°",
+   "120°",
+   "30°"
+  ],
+  "bonne": 0,
+  "correction": [
+   "49 = ‖u⃗ + v⃗‖² = 9 + 2 u⃗·v⃗ + 25, donc u⃗·v⃗ = 15/2.",
+   "cos θ = (15/2)/(3·5) = 1/2.",
+   "θ = 60°."
+  ],
+  "pourquoi": {
+   "1": "On aurait ‖u⃗ + v⃗‖² = 9 + 25 = 34, pas 49 : les vecteurs ne sont pas orthogonaux.",
+   "2": "Erreur de signe : u⃗·v⃗ = +15/2, donc le cosinus est positif.",
+   "3": "cos θ = 1/2 correspond à 60° ; c'est le sinus de 30° qui vaut 1/2."
+  },
+  "methode_flash": "De la norme d'une somme on tire le produit scalaire, puis cos θ = u⃗·v⃗ / (‖u⃗‖‖v⃗‖).",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2c0fcbc612"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0018",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "inégalité triangulaire",
+   "théorème de Pythagore vectoriel",
+   "norme"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Pour deux vecteurs quelconques u⃗ et v⃗ du plan :<br>I. ‖u⃗ + v⃗‖ ≤ ‖u⃗‖ + ‖v⃗‖.<br>II. Si u⃗ · v⃗ = 0, alors ‖u⃗ + v⃗‖² = ‖u⃗‖² + ‖v⃗‖².<br>III. ‖u⃗ − v⃗‖ = ‖u⃗‖ − ‖v⃗‖.<br>Quelles affirmations sont toujours vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III seulement",
+   "I, II et III",
+   "I et II seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : inégalité triangulaire, toujours vraie.",
+   "II : ‖u⃗ + v⃗‖² = ‖u⃗‖² + 2u⃗·v⃗ + ‖v⃗‖², et le terme du milieu est nul.",
+   "III : fausse (contre-exemple u⃗ = (1 ; 0), v⃗ = (0 ; 1)). Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "II est vraie aussi : c'est le théorème de Pythagore écrit avec des vecteurs.",
+   "1": "III est fausse : avec u⃗ = (1 ; 0) et v⃗ = (0 ; 1), ‖u⃗ − v⃗‖ = √2 ≠ 0.",
+   "2": "III est fausse : une norme ne se distribue pas sur une différence."
+  },
+  "methode_flash": "Un seul contre-exemple suffit pour rejeter une affirmation « toujours vraie ».",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2c0fcbc612"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0019",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "intersection de droites",
+   "distance entre deux points",
+   "périmètre"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, l'axe des abscisses et les droites y = x + 2 et y = −x + 4 délimitent un triangle. Quel est son périmètre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 + 3√2",
+   "6 + 6√2",
+   "18",
+   "12√2"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sommets : (1 ; 3) (croisement des deux droites), (−2 ; 0) et (4 ; 0) (sur l'axe des abscisses).",
+   "Côté sur l'axe : 6 ; côtés obliques : √(3² + 3²) = 3√2 chacun.",
+   "Périmètre : 6 + 6√2."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté qu'un seul des deux côtés obliques (ils mesurent chacun 3√2).",
+   "2": "Tu as mesuré chaque côté oblique par |Δx| + |Δy| = 6 au lieu de Pythagore.",
+   "3": "On ne peut pas additionner 6 et 6√2 en « 12√2 » : ce ne sont pas des termes semblables."
+  },
+  "methode_flash": "Commence par les sommets (intersections deux à deux), puis mesure chaque côté.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5d8dd95ef3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0020",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "intersection de droites",
+   "aire d'un triangle"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, les droites y = 2x et y = −x + 6 et l'axe des abscisses forment un triangle. Quelle est son aire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6",
+   "12",
+   "18",
+   "24"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les droites se coupent quand 2x = −x + 6 : x = 2, y = 4.",
+   "Base sur l'axe des abscisses : de (0 ; 0) à (6 ; 0), longueur 6 ; hauteur : 4.",
+   "Aire = 6·4/2 = 12."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris l'abscisse 2 du sommet comme hauteur : la hauteur est l'ordonnée 4.",
+   "2": "Tu as pris 6 (ordonnée à l'origine de la 2e droite) comme hauteur.",
+   "3": "Tu as oublié de diviser par 2."
+  },
+  "methode_flash": "Triangle posé sur l'axe Ox : la hauteur est l'ordonnée du troisième sommet.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5d8dd95ef3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0021",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "nature d'un triangle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, les droites y = 2x + 1, y = −x/2 + 6 et y = 4 délimitent un triangle. Ce triangle est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "rectangle et isocèle",
+   "isocèle mais pas rectangle",
+   "rectangle mais pas isocèle",
+   "équilatéral"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Pentes 2 et −1/2 : produit −1, donc angle droit au point commun (2 ; 5).",
+   "Les deux autres sommets sont (3/2 ; 4) et (4 ; 4).",
+   "Côtés de l'angle droit : √(1/4 + 1) = √5/2 et √(4 + 1) = √5, différents : rectangle non isocèle."
+  ],
+  "pourquoi": {
+   "0": "Les deux côtés de l'angle droit mesurent √5/2 et √5 : ils ne sont pas égaux.",
+   "1": "Les pentes 2 et −1/2 ont un produit −1 : il y a un angle droit.",
+   "3": "Un triangle avec un angle droit ne peut pas être équilatéral."
+  },
+  "methode_flash": "Repère d'abord les pentes : produit −1 ⇒ angle droit sans aucun calcul de longueur.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5d8dd95ef3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0022",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "système 2×2",
+   "droites perpendiculaires",
+   "équation cartésienne"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, P est le point commun aux droites 2x − y = 5 et x + 3y = −1. On trace la droite qui passe par P et qui coupe à angle droit la droite 5x + 2y = 3. En quel point cette droite coupe-t-elle l'axe des ordonnées ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(0 ; 4)",
+   "(0 ; −9/5)",
+   "(0 ; −1/5)",
+   "(0 ; −6)"
+  ],
+  "bonne": 1,
+  "correction": [
+   "P : y = 2x − 5 dans x + 3y = −1 donne 7x = 14, donc P(2 ; −1).",
+   "Pente de 5x + 2y = 3 : −5/2 ; pente perpendiculaire : 2/5.",
+   "y = −1 + (2/5)(x − 2) ; en x = 0 : y = −1 − 4/5 = −9/5, point (0 ; −9/5)."
+  ],
+  "pourquoi": {
+   "0": "Tu as gardé la pente −5/2 : c'est la parallèle à 5x + 2y = 3 passant par P.",
+   "2": "Pente −2/5 : tu as inversé la pente sans changer son signe.",
+   "3": "Pente 5/2 : tu as changé le signe de la pente sans l'inverser."
+  },
+  "methode_flash": "Perpendiculaire : pente m′ = −1/m ; puis on remplace x par 0 pour l'ordonnée à l'origine.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-437dd630c9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0023",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "médiatrice d'un segment",
+   "milieu",
+   "droites perpendiculaires"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne A(1 ; 2) et B(5 ; 4). Quelle est l'équation de la médiatrice du segment [AB] ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "y = −2x + 9",
+   "y = −2x + 4",
+   "y = 2x − 3",
+   "y = x/2 + 3/2"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Milieu de [AB] : (3 ; 3) ; pente de AB : 2/4 = 1/2.",
+   "Médiatrice : perpendiculaire à AB (pente −2) passant par le milieu.",
+   "y − 3 = −2(x − 3), soit y = −2x + 9."
+  ],
+  "pourquoi": {
+   "1": "Bonne pente, mais cette droite passe par A au lieu du milieu de [AB].",
+   "2": "Elle passe par le milieu, mais sa pente devrait être −2 (opposée de l'inverse de 1/2).",
+   "3": "C'est la droite AB elle-même, pas sa médiatrice."
+  },
+  "methode_flash": "Médiatrice = milieu + direction perpendiculaire.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-437dd630c9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0024",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites concourantes",
+   "système 2×2",
+   "paramètre"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour quelle valeur du réel m les trois droites x + 2y = 4, 3x − y = 5 et mx + y = 7 passent-elles par un même point ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7/2",
+   "4",
+   "6",
+   "3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les deux premières droites se coupent en (2 ; 1) (x = 4 − 2y, puis 12 − 7y = 5).",
+   "La troisième doit passer par (2 ; 1) : 2m + 1 = 7.",
+   "m = 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le terme y du point commun : 2m + 1 = 7, pas 2m = 7.",
+   "1": "Erreur de signe sur l'ordonnée du point commun (y = 1, pas −1).",
+   "2": "Tu as oublié de diviser par l'abscisse 2 du point commun."
+  },
+  "methode_flash": "Concourantes : on calcule le point commun de deux droites, puis on l'impose à la troisième.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-437dd630c9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0025",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "pente",
+   "paramètre"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne A(−1 ; 2), B(3 ; 4) et la droite δ : kx + 3y = 7, où k est un réel. Pour quelle valeur de k la droite δ est-elle perpendiculaire à la droite AB ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−6",
+   "−3/2",
+   "3/2",
+   "6"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pente de AB : (4 − 2)/(3 + 1) = 1/2.",
+   "Pente de δ : −k/3.",
+   "Perpendiculaires : (1/2)·(−k/3) = −1, donc k = 6."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe : la pente de δ est −k/3, pas k/3.",
+   "1": "Avec k = −3/2, δ a la pente 1/2 : elle est parallèle à AB.",
+   "2": "Tu as pris k/3 comme pente de δ et imposé des pentes égales."
+  },
+  "methode_flash": "Pente de ax + by = c : −a/b. Perpendiculaires : produit des pentes = −1.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4420b3181f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0026",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites parallèles",
+   "pente",
+   "paramètre"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour quelle valeur du réel k la droite (k − 1)x + 2y = 3 est-elle parallèle à la droite passant par (0 ; 1) et (2 ; −3) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−3",
+   "0",
+   "2",
+   "5"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pente de la droite par (0 ; 1) et (2 ; −3) : −4/2 = −2.",
+   "Pente de (k − 1)x + 2y = 3 : −(k − 1)/2.",
+   "Parallèles : −(k − 1)/2 = −2, donc k − 1 = 4 et k = 5."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris (k − 1)/2 comme pente, sans le signe moins.",
+   "1": "Avec k = 0, la pente vaut 1/2 : la droite serait perpendiculaire, pas parallèle.",
+   "2": "Tu as cherché une perpendiculaire avec une pente sans son signe moins."
+  },
+  "methode_flash": "Parallèles ⇔ même pente (droites non verticales).",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4420b3181f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0027",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "vecteur directeur",
+   "vecteur normal",
+   "équation cartésienne"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel vecteur est un vecteur directeur de la droite d'équation 3x − 2y + 1 = 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(3 ; −2)",
+   "(−2 ; 3)",
+   "(2 ; 3)",
+   "(3 ; 2)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Pour ax + by + c = 0, un vecteur directeur est (−b ; a) ou (b ; −a).",
+   "Ici a = 3, b = −2 : (2 ; 3).",
+   "Vérification : la pente 3/2 de (2 ; 3) est bien celle de la droite (y = 3x/2 + 1/2)."
+  ],
+  "pourquoi": {
+   "0": "C'est un vecteur normal (perpendiculaire) à la droite : ses composantes sont les coefficients de x et y.",
+   "1": "Sa pente serait −3/2 ; la droite a pour pente 3/2.",
+   "3": "Sa pente serait 2/3 : tu as inversé la pente."
+  },
+  "methode_flash": "ax + by + c = 0 : (a ; b) est normal, (−b ; a) est directeur.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4420b3181f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0028",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "projection orthogonale",
+   "droites perpendiculaires",
+   "intersection"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, on donne la droite d : x + 3y = 5 et le point M(4 ; 7). Quel est le point de d le plus proche de M ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(2 ; 1)",
+   "(3 ; 4)",
+   "(13/2 ; −1/2)",
+   "(−1 ; 2)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le point le plus proche est le pied H de la perpendiculaire à d passant par M.",
+   "Pente de d : −1/3 ; perpendiculaire par M : pente 3, y = 3x − 5.",
+   "x + 3(3x − 5) = 5 donne x = 2, puis y = 1 : H(2 ; 1)."
+  ],
+  "pourquoi": {
+   "1": "Ce point est sur la perpendiculaire à d passant par M, mais pas sur d (3 + 12 ≠ 5).",
+   "2": "Tu as pris −3 comme pente de la perpendiculaire : il fallait 3.",
+   "3": "Ce point est sur d, mais MH⃗ = (−5 ; −5) n'est pas perpendiculaire à d."
+  },
+  "methode_flash": "Point le plus proche d'une droite = pied de la perpendiculaire.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-265ef5c796"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0029",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "intersection"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, la droite p passe par l'origine et est perpendiculaire à la droite d : y = 2x − 5. En quel point p coupe-t-elle d ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(−1 ; 2)",
+   "(5/4 ; −5/2)",
+   "(5/2 ; 0)",
+   "(2 ; −1)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "p : pente −1/2 et passe par O, donc y = −x/2.",
+   "2x − 5 = −x/2 donne 5x/2 = 5, soit x = 2.",
+   "y = −1 : le point est (2 ; −1)."
+  ],
+  "pourquoi": {
+   "0": "Tu as échangé l'abscisse et l'ordonnée du point.",
+   "1": "Tu as pris −2 comme pente de p au lieu de −1/2.",
+   "2": "C'est le point où d coupe l'axe des abscisses."
+  },
+  "methode_flash": "Droite par l'origine : y = mx, sans ordonnée à l'origine.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-265ef5c796"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0030",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "projection orthogonale",
+   "lecture de graphique",
+   "équation de droite"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "La figure montre une droite d et un point M dans un repère orthonormé. On trace la perpendiculaire à d passant par M. En quel point H coupe-t-elle d ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 308 308' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='308' height='308' fill='#ffffff'/><line x1='26' y1='282' x2='26' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='58' y1='282' x2='58' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='90' y1='282' x2='90' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='122' y1='282' x2='122' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='154' y1='282' x2='154' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='186' y1='282' x2='186' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='218' y1='282' x2='218' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='250' y1='282' x2='250' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='282' y1='282' x2='282' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='282' x2='282' y2='282' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='250' x2='282' y2='250' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='218' x2='282' y2='218' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='186' x2='282' y2='186' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='154' x2='282' y2='154' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='122' x2='282' y2='122' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='90' x2='282' y2='90' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='58' x2='282' y2='58' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='26' x2='282' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='90' y1='288' x2='90' y2='18' stroke='#6b7489' stroke-width='1.6'/><path d='M85,24 L90,14 L95,24 Z' fill='#6b7489'/><text x='102.0' y='22.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>y</text><line x1='20' y1='186' x2='290' y2='186' stroke='#6b7489' stroke-width='1.6'/><path d='M284,181 L294,186 L284,191 Z' fill='#6b7489'/><text x='290.0' y='204.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>x</text><text x='81.0' y='181.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>0</text><text x='122.0' y='202.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><text x='81.0' y='150.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><line x1='26.0' y1='186.0' x2='282.0' y2='58.0' stroke='#1D6FD6' stroke-width='2.4'/><text x='262.8' y='51.6' font-size='15' fill='#1D6FD6' text-anchor='middle' font-weight='bold' font-style='italic'>d</text><circle cx='218.0' cy='250.0' r='4.5' fill='#c0392b' stroke='#ffffff' stroke-width='1.5'/><text x='232.0' y='242.0' font-size='15' fill='#c0392b' text-anchor='middle' font-weight='bold'>M</text></svg>",
+   "alt": "Repère quadrillé : droite d passant par (0 ; 1) et (4 ; 3), point M en (4 ; −2)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "(2 ; 2)",
+   "(4 ; 3)",
+   "(−1 ; 1/2)",
+   "(3 ; 0)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Lecture : d passe par (0 ; 1) et (4 ; 3), donc y = x/2 + 1 ; M(4 ; −2).",
+   "Perpendiculaire par M : pente −2, y = −2x + 6.",
+   "x/2 + 1 = −2x + 6 donne x = 2, y = 2 : H(2 ; 2)."
+  ],
+  "pourquoi": {
+   "1": "C'est le point de d situé à la verticale de M : la verticale n'est pas perpendiculaire à d.",
+   "2": "Tu as pris −1/2 comme pente de la perpendiculaire : c'est −2.",
+   "3": "C'est là que la perpendiculaire coupe l'axe des abscisses, pas d."
+  },
+  "methode_flash": "Sur un graphique, lis deux points « ronds » de la droite pour obtenir sa pente.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-265ef5c796"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0031",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "relation de Chasles",
+   "parallélogramme",
+   "centre d'un parallélogramme"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "ABCD est un parallélogramme de centre O (point de rencontre des diagonales), comme sur la figure. À quel vecteur la somme OA⃗ + OB⃗ est-elle égale ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='320' height='200' fill='#ffffff'/><polygon points='30,170 200,170 268,68 98,68' fill='#e7effb' stroke='#1D6FD6' stroke-width='2.5'/><line x1='30' y1='170' x2='268' y2='68' stroke='#6b7489' stroke-width='1.5' stroke-dasharray='5 4'/><line x1='200' y1='170' x2='98' y2='68' stroke='#6b7489' stroke-width='1.5' stroke-dasharray='5 4'/><circle cx='30' cy='170' r='3.5' fill='#1f2a44'/><text x='18.0' y='184.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>A</text><circle cx='200' cy='170' r='3.5' fill='#1f2a44'/><text x='212.0' y='184.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>B</text><circle cx='268' cy='68' r='3.5' fill='#1f2a44'/><text x='280.0' y='62.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>C</text><circle cx='98' cy='68' r='3.5' fill='#1f2a44'/><text x='86.0' y='62.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>D</text><circle cx='149.0' cy='119.0' r='3.5' fill='#1f2a44'/><text x='149.0' y='109.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>O</text></svg>",
+   "alt": "Parallélogramme ABCD (A en bas à gauche, B en bas à droite, C en haut à droite, D en haut à gauche) avec ses diagonales en pointillés qui se coupent en O."
+  },
+  "texte_long": null,
+  "propositions": [
+   "CB⃗",
+   "AB⃗",
+   "BD⃗",
+   "AC⃗"
+  ],
+  "bonne": 0,
+  "correction": [
+   "O est le milieu de [AC], donc OA⃗ = −OC⃗ = CO⃗.",
+   "OA⃗ + OB⃗ = CO⃗ + OB⃗ = CB⃗ (Chasles).",
+   "Réponse : CB⃗ (qui est aussi égal à DA⃗)."
+  ],
+  "pourquoi": {
+   "1": "Chasles s'applique à OA⃗ + AB⃗ (le 2e vecteur part de l'arrivée du 1er) ; ici les deux vecteurs partent de O.",
+   "2": "BD⃗ = 2·BO⃗ : il ne fait intervenir que B et D.",
+   "3": "AC⃗ = 2·OC⃗ : il ne fait intervenir que A et C."
+  },
+  "methode_flash": "Centre d'un parallélogramme : OA⃗ = −OC⃗ et OB⃗ = −OD⃗ ; puis Chasles.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ce39ff5878"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0032",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "relation de Chasles",
+   "opposé d'un vecteur"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "A, B, C et D sont quatre points quelconques du plan. À quoi est égal AB⃗ − CB⃗ + CD⃗ − AD⃗ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2CB⃗",
+   "0⃗",
+   "2AD⃗",
+   "AC⃗"
+  ],
+  "bonne": 1,
+  "correction": [
+   "On remplace chaque soustraction par l'opposé : −CB⃗ = BC⃗ et −AD⃗ = DA⃗.",
+   "AB⃗ + BC⃗ + CD⃗ + DA⃗ : on part de A et on revient en A.",
+   "La somme vaut le vecteur nul."
+  ],
+  "pourquoi": {
+   "0": "Tu as traité −CB⃗ comme +CB⃗ : en réalité −CB⃗ = BC⃗.",
+   "2": "Tu as traité −AD⃗ comme +AD⃗ : en réalité −AD⃗ = DA⃗.",
+   "3": "AB⃗ + BC⃗ = AC⃗, mais il reste CD⃗ + DA⃗ = CA⃗, qui annule AC⃗."
+  },
+  "methode_flash": "−XY⃗ = YX⃗ : on retourne la flèche, puis on enchaîne avec Chasles.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ce39ff5878"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0033",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "parallélogramme",
+   "égalité de vecteurs",
+   "règle du parallélogramme"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 1,
+  "enonce": "ABCD est un parallélogramme de centre O.<br>I. AB⃗ = DC⃗.<br>II. OA⃗ = OC⃗.<br>III. AB⃗ + AD⃗ = AC⃗.<br>Quelles affirmations sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : côtés opposés parallèles, de même longueur et de même sens : vraie.",
+   "II : O est le milieu de [AC], donc OA⃗ = −OC⃗ : fausse.",
+   "III : règle du parallélogramme : vraie. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "III est vraie aussi : c'est la règle du parallélogramme.",
+   "1": "II est fausse : OA⃗ et OC⃗ ont la même longueur mais des sens opposés.",
+   "3": "II est fausse : OA⃗ = −OC⃗."
+  },
+  "methode_flash": "Deux vecteurs égaux : même direction, même sens, même longueur.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ce39ff5878"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0034",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "norme d'un vecteur",
+   "multiplication par un réel",
+   "somme de vecteurs"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Sur un plan quadrillé en mètres, un drone vole en ligne droite de P(2 ; −1) à Q(−1 ; 3). Il effectue ensuite le déplacement −4·PQ⃗. À quelle distance de son point de départ P se trouve-t-il à la fin ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25 m",
+   "15 m",
+   "20 m",
+   "5 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "PQ⃗ = (−3 ; 4), de norme 5 m.",
+   "Déplacement total depuis P : PQ⃗ − 4·PQ⃗ = −3·PQ⃗.",
+   "Distance à P : |−3|·5 = 15 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as ajouté 4·PQ⃗ au lieu de −4·PQ⃗ (ou additionné les distances parcourues 5 + 20) : le second trajet revient en arrière.",
+   "2": "20 m est la longueur du second trajet seul, pas la distance au point de départ.",
+   "3": "5 m est la distance de P à Q : le drone ne s'arrête pas en Q."
+  },
+  "methode_flash": "Additionne les vecteurs avant de prendre la norme : ‖k·v⃗‖ = |k|·‖v⃗‖.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-050e66900c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0035",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "norme d'un vecteur",
+   "multiplication par un réel",
+   "valeur absolue"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On donne u⃗(1 ; −2). Pour quelles valeurs du réel k le vecteur k·u⃗ a-t-il une norme égale à 15 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "k = 3√5 uniquement",
+   "k = −5 ou k = 5",
+   "k = −3√5 ou k = 3√5",
+   "k = −3 ou k = 3"
+  ],
+  "bonne": 2,
+  "correction": [
+   "‖u⃗‖ = √(1 + 4) = √5.",
+   "‖k·u⃗‖ = |k|·√5 = 15, donc |k| = 15/√5 = 3√5.",
+   "k = 3√5 ou k = −3√5."
+  ],
+  "pourquoi": {
+   "0": "Il manque la solution négative : ‖k·u⃗‖ dépend de |k|.",
+   "1": "Tu as pris ‖u⃗‖ = 1 + 2 = 3 au lieu de √5.",
+   "3": "Tu as divisé 15 par ‖u⃗‖² = 5 au lieu de ‖u⃗‖ = √5."
+  },
+  "methode_flash": "|k| = a donne deux valeurs : k = a ou k = −a.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-050e66900c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0036",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "vecteur unitaire",
+   "norme d'un vecteur"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel est le vecteur de norme 1 qui a la même direction et le même sens que v⃗(−6 ; 8) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(3/5 ; −4/5)",
+   "(−3/7 ; 4/7)",
+   "(−3/5 ; 4/5)",
+   "(−0,06 ; 0,08)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "‖v⃗‖ = √(36 + 64) = 10.",
+   "Vecteur unitaire : v⃗/‖v⃗‖ = (−6/10 ; 8/10).",
+   "(−3/5 ; 4/5)."
+  ],
+  "pourquoi": {
+   "0": "Il est de norme 1 mais de sens opposé à v⃗.",
+   "1": "Tu as divisé par |−6| + |8| = 14 au lieu de ‖v⃗‖ = 10.",
+   "3": "Tu as divisé par ‖v⃗‖² = 100 au lieu de ‖v⃗‖ = 10."
+  },
+  "methode_flash": "Unitaire de même sens : on divise chaque composante par la norme.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-050e66900c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0037",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites parallèles",
+   "intersection avec un axe"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, la droite p est parallèle à la droite 3x − y + 2 = 0 et passe par B(−1 ; 4). En quel point p coupe-t-elle l'axe des abscisses ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(0 ; 7)",
+   "(7/3 ; 0)",
+   "(−2/3 ; 0)",
+   "(−7/3 ; 0)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La droite donnée s'écrit y = 3x + 2 : pente 3.",
+   "p : y = 3x + q avec 4 = −3 + q, donc q = 7.",
+   "Sur l'axe des abscisses, y = 0 : 3x + 7 = 0, x = −7/3."
+  ],
+  "pourquoi": {
+   "0": "C'est le point de p sur l'axe des ordonnées, pas sur l'axe des abscisses.",
+   "1": "Erreur de signe : 3x + 7 = 0 donne x = −7/3.",
+   "2": "C'est le point où la droite de départ (et non p) coupe l'axe des abscisses."
+  },
+  "methode_flash": "Axe des abscisses : y = 0 ; axe des ordonnées : x = 0.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d7d27902f8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0038",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites parallèles",
+   "lecture de graphique",
+   "ordonnée à l'origine"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Sur la figure, on a tracé une droite d et un point B dans un repère orthonormé. Quelle est l'ordonnée à l'origine de la droite parallèle à d passant par B ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 256 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='256' height='290' fill='#ffffff'/><line x1='26' y1='264' x2='26' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='60' y1='264' x2='60' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='94' y1='264' x2='94' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='128' y1='264' x2='128' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='162' y1='264' x2='162' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='196' y1='264' x2='196' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='230' y1='264' x2='230' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='264' x2='230' y2='264' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='230' x2='230' y2='230' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='196' x2='230' y2='196' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='162' x2='230' y2='162' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='128' x2='230' y2='128' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='94' x2='230' y2='94' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='60' x2='230' y2='60' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='26' x2='230' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='60' y1='270' x2='60' y2='18' stroke='#6b7489' stroke-width='1.6'/><path d='M55,24 L60,14 L65,24 Z' fill='#6b7489'/><text x='72.0' y='22.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>y</text><line x1='20' y1='196' x2='238' y2='196' stroke='#6b7489' stroke-width='1.6'/><path d='M232,191 L242,196 L232,201 Z' fill='#6b7489'/><text x='238.0' y='214.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>x</text><text x='51.0' y='191.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>0</text><text x='94.0' y='212.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><text x='51.0' y='158.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><line x1='43.0' y1='264.0' x2='162.0' y2='26.0' stroke='#1D6FD6' stroke-width='2.4'/><text x='179.0' y='39.6' font-size='15' fill='#1D6FD6' text-anchor='middle' font-weight='bold' font-style='italic'>d</text><circle cx='162.0' cy='162.0' r='4.5' fill='#c0392b' stroke='#ffffff' stroke-width='1.5'/><text x='176.0' y='180.0' font-size='15' fill='#c0392b' text-anchor='middle' font-weight='bold'>B</text></svg>",
+   "alt": "Repère quadrillé : droite d passant par (0 ; −1) et (2 ; 3), point B en (3 ; 1)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "−1",
+   "−1/2",
+   "7",
+   "−5"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Lecture : d passe par (0 ; −1) et (2 ; 3) : pente 4/2 = 2 ; B(3 ; 1).",
+   "Parallèle : y = 2x + q, et 1 = 6 + q.",
+   "q = −5."
+  ],
+  "pourquoi": {
+   "0": "C'est l'ordonnée à l'origine de d elle-même.",
+   "1": "Tu as pris 1/2 comme pente : d monte de 2 quand x augmente de 1, sa pente est 2.",
+   "2": "Erreur de signe : 1 = 2·3 + q donne q = −5."
+  },
+  "methode_flash": "Pente = déplacement vertical ÷ déplacement horizontal entre deux points lus sur la grille.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d7d27902f8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0039",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "position relative de deux droites",
+   "droites parallèles"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Les droites d₁ : 2x − 4y = 3 et d₂ : y = x/2 + 5 sont :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "confondues",
+   "parallèles et distinctes",
+   "perpendiculaires",
+   "sécantes sans être perpendiculaires"
+  ],
+  "bonne": 1,
+  "correction": [
+   "d₁ : 4y = 2x − 3, donc y = x/2 − 3/4 : pente 1/2.",
+   "d₂ : pente 1/2, ordonnée à l'origine 5.",
+   "Même pente, ordonnées à l'origine différentes : parallèles et distinctes."
+  ],
+  "pourquoi": {
+   "0": "Elles ont la même pente, mais pas la même ordonnée à l'origine (−3/4 et 5).",
+   "2": "Les deux pentes valent 1/2 : leur produit est 1/4, pas −1.",
+   "3": "Des droites de même pente ne se coupent pas."
+  },
+  "methode_flash": "Mets les deux droites sous la forme y = mx + p avant de comparer.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d7d27902f8"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0040",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "angle entre deux vecteurs",
+   "produit scalaire",
+   "norme"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne P(4 ; 2), Q(1 ; 1) et R(2 ; 3). Quelle est l'amplitude de l'angle PQR ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "45°",
+   "60°",
+   "120°",
+   "135°"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les vecteurs partent du sommet Q : QP⃗ = (3 ; 1), QR⃗ = (1 ; 2).",
+   "QP⃗·QR⃗ = 3 + 2 = 5 ; ‖QP⃗‖·‖QR⃗‖ = √10·√5 = 5√2.",
+   "cos = 5/(5√2) = √2/2, donc l'angle vaut 45°."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé le produit scalaire 5 par 10 (= ‖QP⃗‖²) au lieu de ‖QP⃗‖·‖QR⃗‖ = 5√2.",
+   "2": "Tu as pris PQ⃗ au lieu de QP⃗ (signe changé) et divisé par 10 au lieu de 5√2.",
+   "3": "Tu as utilisé PQ⃗ au lieu de QP⃗ : le produit scalaire change de signe."
+  },
+  "methode_flash": "Angle au sommet Q : les deux vecteurs partent de Q.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b8060325ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0041",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "cosinus d'un angle",
+   "produit scalaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel est le cosinus de l'angle formé par les vecteurs u⃗(2 ; −1) et v⃗(1 ; 3) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "√2/10",
+   "−1/5",
+   "√2/2",
+   "−√2/10"
+  ],
+  "bonne": 3,
+  "correction": [
+   "u⃗·v⃗ = 2·1 + (−1)·3 = −1.",
+   "‖u⃗‖ = √5, ‖v⃗‖ = √10, produit √50 = 5√2.",
+   "cos = −1/(5√2) = −√2/10."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe : u⃗·v⃗ = 2 − 3 = −1.",
+   "1": "Tu as pris ‖u⃗‖·‖v⃗‖ = 5 : en réalité √5·√10 = 5√2.",
+   "2": "Tu as croisé les composantes (2·3 + (−1)·1 = 5) au lieu de multiplier x par x et y par y."
+  },
+  "methode_flash": "cos θ = (xx′ + yy′)/(‖u⃗‖‖v⃗‖) ; un cosinus négatif signale un angle obtus.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b8060325ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0042",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "signe du produit scalaire",
+   "nature d'un triangle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne A(0 ; 0), B(4 ; 0) et C(5 ; 3). Le triangle ABC est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "rectangle en B",
+   "acutangle (trois angles aigus)",
+   "obtusangle en B",
+   "obtusangle en A"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le signe du produit scalaire donne la nature de l'angle : > 0 aigu, = 0 droit, < 0 obtus.",
+   "En B : BA⃗ = (−4 ; 0), BC⃗ = (1 ; 3), produit −4 < 0.",
+   "L'angle en B est obtus : triangle obtusangle en B."
+  ],
+  "pourquoi": {
+   "0": "BA⃗·BC⃗ = −4, pas 0 : l'angle en B n'est pas droit.",
+   "1": "BA⃗·BC⃗ = −4 < 0 : l'angle en B est obtus.",
+   "3": "AB⃗·AC⃗ = 20 > 0 : l'angle en A est aigu."
+  },
+  "methode_flash": "Pas besoin du cosinus : le signe du produit scalaire suffit pour classer un angle.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b8060325ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0043",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "distance d'un point à une droite",
+   "droites perpendiculaires",
+   "équation de droite"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Sur un plan (unité : 1 m), une canalisation rectiligne passe par les regards A(0 ; −2) et B(2 ; 4). On raccorde une maison située en C(7 ; −1) par le tuyau le plus court possible, perpendiculaire à la canalisation. Quelle est la longueur de ce tuyau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2√10 m",
+   "2 m",
+   "5√2 m",
+   "20 m"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Canalisation : pente 6/2 = 3, par (0 ; −2) : y = 3x − 2, soit 3x − y − 2 = 0.",
+   "Distance de C : |3·7 − (−1) − 2|/√(3² + 1²) = 20/√10.",
+   "20/√10 = 2√10 m (le pied du tuyau est en (1 ; 1))."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé par 3² + 1² = 10 au lieu de √10.",
+   "2": "5√2 m est la distance de C à un regard (A ou B) : ce n'est pas le chemin perpendiculaire.",
+   "3": "Tu as oublié de diviser par √(3² + 1²)."
+  },
+  "methode_flash": "Distance de (x₀ ; y₀) à ax + by + c = 0 : |ax₀ + by₀ + c|/√(a² + b²).",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6d835868a9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0044",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "aire d'un triangle",
+   "coordonnées",
+   "échelle"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un terrain triangulaire a ses bornes aux points A(1 ; 1), B(5 ; 3) et C(2 ; 5) d'un repère orthonormé dont l'unité vaut 10 m. Quelle est l'aire du terrain ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "70 m²",
+   "700 m²",
+   "1 000 m²",
+   "1 400 m²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Rectangle englobant [1 ; 5] × [1 ; 5] : aire 16 unités.",
+   "On retire les trois triangles d'angle : 4·2/2 + 3·2/2 + 1·4/2 = 4 + 3 + 2 = 9 ; il reste 7 unités.",
+   "1 unité d'aire = 100 m², donc 700 m²."
+  ],
+  "pourquoi": {
+   "0": "L'aire en unités vaut 7, mais une unité d'aire vaut 10 m × 10 m = 100 m², pas 10 m².",
+   "2": "Dans la méthode du rectangle, tu as oublié de retirer un des trois triangles d'angle.",
+   "3": "Tu as calculé le déterminant de AB⃗ et AC⃗ (14 unités d'aire) sans le diviser par 2 : l'aire du triangle en est la moitié."
+  },
+  "methode_flash": "Changement d'échelle : les longueurs × k, les aires × k².",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6d835868a9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0045",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "orthocentre",
+   "triangle rectangle",
+   "produit scalaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, on donne A(0 ; 0), B(4 ; 2) et C(−1 ; 2). Où se trouve l'orthocentre du triangle ABC (point commun de ses trois hauteurs) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(1 ; 4/3)",
+   "(3/2 ; 2)",
+   "(4 ; 2)",
+   "(0 ; 0)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "AB⃗·AC⃗ = 4·(−1) + 2·2 = 0 : le triangle est rectangle en A.",
+   "Dans un triangle rectangle, les deux côtés de l'angle droit sont des hauteurs ; elles se coupent en A.",
+   "L'orthocentre est A(0 ; 0)."
+  ],
+  "pourquoi": {
+   "0": "C'est le centre de gravité (moyenne des trois sommets), pas l'orthocentre.",
+   "1": "C'est le milieu de [BC] : dans un triangle rectangle en A, c'est le centre du cercle circonscrit.",
+   "2": "B est un sommet, mais l'angle droit n'est pas en B : BA⃗·BC⃗ = 20 ≠ 0."
+  },
+  "methode_flash": "Triangle rectangle : orthocentre = sommet de l'angle droit.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6d835868a9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0046",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "égalité de vecteurs",
+   "composantes d'un vecteur",
+   "mouvement rectiligne uniforme"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, un mobile suit une trajectoire rectiligne à vitesse constante. À t = 0 s, il est en P(a ; −1) ; à t = 1 s, en Q(5 ; 3) ; à t = 4 s, en R(14 ; b). Combien valent a et b ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "a = 2 et b = 15",
+   "a = 8 et b = 15",
+   "a = 2 et b = 7",
+   "a = 11/4 et b = 19"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Vitesse constante : le déplacement de 1 s à 4 s est 3 fois celui de 0 à 1 s, donc QR⃗ = 3·PQ⃗.",
+   "Abscisses : 14 − 5 = 3(5 − a), donc 5 − a = 3 et a = 2.",
+   "Ordonnées : b − 3 = 3·(3 − (−1)) = 12, donc b = 15."
+  ],
+  "pourquoi": {
+   "1": "Erreur de signe : 5 − a = 3 donne a = 2, pas a = 8.",
+   "2": "Pour les ordonnées, tu as oublié le facteur 3 : tu as écrit b − 3 = 4 au lieu de b − 3 = 3·4 = 12.",
+   "3": "Tu as pris QR⃗ = 4·PQ⃗ : de 1 s à 4 s, il s'écoule 3 s, pas 4."
+  },
+  "methode_flash": "Vitesse constante : déplacements proportionnels aux durées.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-cf7f3520f3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0047",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "points alignés",
+   "colinéarité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, pour quelle valeur de k les points A(1 ; 2), B(3 ; 5) et C(7 ; k) sont-ils alignés ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6",
+   "9",
+   "11",
+   "14"
+  ],
+  "bonne": 2,
+  "correction": [
+   "AB⃗ = (2 ; 3) et AC⃗ = (6 ; k − 2).",
+   "Alignés ⇔ AC⃗ = 3·AB⃗ (car 6 = 3·2), donc k − 2 = 9.",
+   "k = 11."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé la pente : elle vaut 3/2, pas 2/3.",
+   "1": "9 est la valeur de k − 2 ; il faut encore ajouter 2.",
+   "3": "Tu as écrit BC⃗ = 3·AB⃗ ; or BC⃗ = (4 ; k − 5) = 2·AB⃗, donc k − 5 = 6 et non 9."
+  },
+  "methode_flash": "Trois points alignés ⇔ deux vecteurs qui les relient sont colinéaires.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf7f3520f3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0048",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "partage d'un segment",
+   "multiplication d'un vecteur par un réel"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne A(−2 ; 5) et B(4 ; −1). Le point M du segment [AB] est deux fois plus éloigné de A que de B. Quelles sont ses coordonnées ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(0 ; 3)",
+   "(1 ; 2)",
+   "(10 ; −7)",
+   "(2 ; 1)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "AM = 2·MB, et AM + MB = AB, donc AM = (2/3)·AB.",
+   "AB⃗ = (6 ; −6), donc AM⃗ = (4 ; −4).",
+   "M = (−2 + 4 ; 5 − 4) = (2 ; 1)."
+  ],
+  "pourquoi": {
+   "0": "Ce point est deux fois plus proche de A que de B : AM⃗ = (1/3)·AB⃗.",
+   "1": "C'est le milieu de [AB], à égale distance de A et de B.",
+   "2": "Tu as pris AM⃗ = 2·AB⃗ : ce point n'est même pas sur le segment."
+  },
+  "methode_flash": "AM = 2MB sur [AB] ⇔ AM⃗ = (2/3)·AB⃗.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cf7f3520f3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0049",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "intersection avec un axe"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, la droite d : y = −3x + 2 passe par T(3 ; −7). La droite p est perpendiculaire à d en T. Quelle est l'abscisse du point où p coupe l'axe des abscisses ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−18",
+   "−8",
+   "16/3",
+   "24"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pente de p : 1/3 (car (−3)·(1/3) = −1).",
+   "p : y = −7 + (x − 3)/3.",
+   "y = 0 ⇔ x − 3 = 21 ⇔ x = 24."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris −1/3 comme pente de p : l'opposé de l'inverse de −3 est +1/3.",
+   "1": "−8 est l'ordonnée du point où p coupe l'axe des ordonnées.",
+   "2": "Tu as pris 3 comme pente de p : il faut aussi inverser."
+  },
+  "methode_flash": "Pente perpendiculaire à m : −1/m.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-08223cf953"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0050",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "tangente à un cercle",
+   "vecteur normal",
+   "équation cartésienne"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, un cercle a pour centre Ω(1 ; 2) et passe par T(4 ; 6). Quelle est l'équation de la tangente au cercle en T ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3x + 4y = 36",
+   "4x − 3y = −2",
+   "3x + 4y = 11",
+   "4x + 3y = 34"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La tangente en T est perpendiculaire au rayon ΩT⃗ = (3 ; 4).",
+   "ΩT⃗ est donc un vecteur normal : 3x + 4y = c.",
+   "Par T : c = 12 + 24 = 36, d'où 3x + 4y = 36."
+  ],
+  "pourquoi": {
+   "1": "C'est la droite ΩT (le rayon), pas la tangente qui lui est perpendiculaire.",
+   "2": "Bonne direction, mais cette droite passe par le centre Ω au lieu de T.",
+   "3": "Elle passe par T, mais sa pente −4/3 n'est pas perpendiculaire au rayon (pente 4/3)."
+  },
+  "methode_flash": "Tangente en T ⊥ rayon : (a ; b) = ΩT⃗ donne directement ax + by = c.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-08223cf953"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0051",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "lecture de graphique",
+   "ordonnée à l'origine"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Sur la figure, le point A est sur la droite d. La droite p est perpendiculaire à d et passe par A. Quelle est l'ordonnée à l'origine de p ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 268 268' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='268' height='268' fill='#ffffff'/><line x1='26' y1='242' x2='26' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='62' y1='242' x2='62' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='98' y1='242' x2='98' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='134' y1='242' x2='134' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='170' y1='242' x2='170' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='206' y1='242' x2='206' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='242' y1='242' x2='242' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='242' x2='242' y2='242' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='206' x2='242' y2='206' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='170' x2='242' y2='170' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='134' x2='242' y2='134' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='98' x2='242' y2='98' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='62' x2='242' y2='62' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='26' x2='242' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='98' y1='248' x2='98' y2='18' stroke='#6b7489' stroke-width='1.6'/><path d='M93,24 L98,14 L103,24 Z' fill='#6b7489'/><text x='110.0' y='22.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>y</text><line x1='20' y1='206' x2='250' y2='206' stroke='#6b7489' stroke-width='1.6'/><path d='M244,201 L254,206 L244,211 Z' fill='#6b7489'/><text x='250.0' y='224.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>x</text><text x='89.0' y='201.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>0</text><text x='134.0' y='222.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><text x='89.0' y='166.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><line x1='80.0' y1='26.0' x2='188.0' y2='242.0' stroke='#1D6FD6' stroke-width='2.4'/><text x='191.6' y='224.0' font-size='15' fill='#1D6FD6' text-anchor='middle' font-weight='bold' font-style='italic'>d</text><circle cx='134.0' cy='134.0' r='4.5' fill='#c0392b' stroke='#ffffff' stroke-width='1.5'/><text x='148.0' y='126.0' font-size='15' fill='#c0392b' text-anchor='middle' font-weight='bold'>A</text></svg>",
+   "alt": "Repère quadrillé : droite d passant par (0 ; 4) et (2 ; 0), point A en (1 ; 2) sur d."
+  },
+  "texte_long": null,
+  "propositions": [
+   "5/2",
+   "3/2",
+   "0",
+   "4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Lecture : d passe par (0 ; 4) et (2 ; 0) : pente −2 ; A(1 ; 2).",
+   "p : pente 1/2, y = 2 + (x − 1)/2.",
+   "En x = 0 : y = 2 − 1/2 = 3/2."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe : p s'écrit y = 2 + (x − 1)/2, pas y = 2 + (x + 1)/2.",
+   "2": "Tu as pris 2 comme pente de p ; la pente de d vaut −2, celle de p vaut 1/2.",
+   "3": "C'est l'ordonnée à l'origine de d."
+  },
+  "methode_flash": "Une droite qui descend a une pente négative ; sa perpendiculaire monte.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-08223cf953"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0052",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "médiatrice",
+   "droites perpendiculaires",
+   "intersection de droites"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, on donne A(−1 ; −2) et B(3 ; 0). En quel point la médiatrice du segment [AB] coupe-t-elle la droite r : y = x − 5 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(−2 ; −7)",
+   "(7 ; 2)",
+   "(1 ; −1)",
+   "(2 ; −3)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Milieu de [AB] : (1 ; −1) ; pente de AB : 2/4 = 1/2, donc pente de la médiatrice : −2.",
+   "Médiatrice : y = −1 − 2(x − 1) = −2x + 1.",
+   "−2x + 1 = x − 5 donne x = 2, puis y = −3."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris 2 comme pente de la médiatrice : il manque le changement de signe.",
+   "1": "Tu as pris la pente 1/2 de AB : ta droite est parallèle à AB, pas perpendiculaire.",
+   "2": "(1 ; −1) est le milieu de [AB] ; il n'est pas sur r, car 1 − 5 = −4 ≠ −1."
+  },
+  "methode_flash": "Médiatrice : passe par le milieu, pente = −1/(pente du segment).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-244cb7990b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0053",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "hauteur d'un triangle",
+   "droites perpendiculaires",
+   "équation de droite"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne le triangle A(1 ; 1), B(5 ; −1), C(4 ; 4). Quelle est l'équation de la hauteur issue de C ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "y = 2x − 4",
+   "y = −x/2 + 6",
+   "y = 2x − 1",
+   "y = −2x + 12"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La hauteur issue de C passe par C et est perpendiculaire à (AB).",
+   "Pente de AB : −2/4 = −1/2 ; pente de la hauteur : 2.",
+   "y − 4 = 2(x − 4), soit y = 2x − 4."
+  ],
+  "pourquoi": {
+   "1": "C'est la parallèle à AB passant par C, pas la perpendiculaire.",
+   "2": "Bonne pente, mais cette droite passe par A : la hauteur issue de C doit passer par C.",
+   "3": "Elle passe par C, mais sa pente −2 n'est pas perpendiculaire à AB (pente −1/2)."
+  },
+  "methode_flash": "Hauteur issue d'un sommet : passe par ce sommet, perpendiculaire au côté opposé.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-244cb7990b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0054",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "médiane d'un triangle",
+   "milieu",
+   "équation de droite"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne le triangle A(2 ; 1), B(4 ; 7), C(−2 ; 3). Quelle est l'équation de la médiane issue de A ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "y = −3x/2 + 4",
+   "y = −3x/2 + 13/2",
+   "y = −4x + 9",
+   "y = x − 1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La médiane issue de A joint A au milieu de [BC].",
+   "Milieu de [BC] : ((4 − 2)/2 ; (7 + 3)/2) = (1 ; 5).",
+   "Pente : (5 − 1)/(1 − 2) = −4, et y = −4x + 9 passe par A."
+  ],
+  "pourquoi": {
+   "0": "C'est la hauteur issue de A (perpendiculaire à BC), pas la médiane.",
+   "1": "C'est la médiatrice de [BC] : perpendiculaire en son milieu.",
+   "3": "Tu as calculé le « milieu » comme une demi-différence (3 ; 2) au lieu d'une demi-somme."
+  },
+  "methode_flash": "Médiane → milieu ; médiatrice → milieu + perpendiculaire ; hauteur → sommet + perpendiculaire.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-244cb7990b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0055",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "parallélogramme",
+   "égalité de vecteurs",
+   "coordonnées"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, EFGH est un parallélogramme (sommets dans cet ordre) avec E(−3 ; 2), F(1 ; 5) et H(4 ; −1). Quelles sont les coordonnées de G ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(0 ; −4)",
+   "(−6 ; 8)",
+   "(8 ; 2)",
+   "(5 ; 4)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "EFGH parallélogramme ⇔ EF⃗ = HG⃗.",
+   "EF⃗ = (4 ; 3).",
+   "G = H + EF⃗ = (4 + 4 ; −1 + 3) = (8 ; 2)."
+  ],
+  "pourquoi": {
+   "0": "Tu as écrit HG⃗ = FE⃗ : le sens est inversé, il faut HG⃗ = EF⃗.",
+   "1": "Tu as écrit EG⃗ = HF⃗ : ce point fait de EHFG un parallélogramme, l'ordre EFGH n'est pas respecté.",
+   "3": "Tu as additionné F et H sans retirer E."
+  },
+  "methode_flash": "Parallélogramme ABCD : AB⃗ = DC⃗, donc D = A + C − B.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-756d9df7f5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0056",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "parallélogramme",
+   "milieu des diagonales"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "ABCD est un parallélogramme avec A(1 ; −2), B(6 ; 0) et C(5 ; 4). Quelles sont les coordonnées de D ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(10 ; 6)",
+   "(2 ; −6)",
+   "(3 ; 1)",
+   "(0 ; 2)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les diagonales [AC] et [BD] ont le même milieu : (3 ; 1).",
+   "D est le symétrique de B par rapport à ce milieu : D = A + C − B.",
+   "D = (1 + 5 − 6 ; −2 + 4 − 0) = (0 ; 2)."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé B + C − A : ce point serait opposé à A, pas à B.",
+   "1": "Tu as calculé A + B − C : ce point serait opposé à C.",
+   "2": "C'est le centre du parallélogramme (milieu de [AC]), pas le sommet D."
+  },
+  "methode_flash": "Les diagonales d'un parallélogramme se coupent en leur milieu : A + C = B + D.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-756d9df7f5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0057",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "nature d'un quadrilatère",
+   "produit scalaire",
+   "norme"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne A(0 ; 0), B(3 ; 1), C(2 ; 4) et D(−1 ; 3). Le quadrilatère ABCD est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un carré",
+   "un rectangle qui n'est pas un carré",
+   "un losange qui n'est pas un carré",
+   "un parallélogramme quelconque"
+  ],
+  "bonne": 0,
+  "correction": [
+   "AB⃗ = DC⃗ = (3 ; 1) : ABCD est un parallélogramme.",
+   "AD⃗ = (−1 ; 3) : AB⃗·AD⃗ = −3 + 3 = 0, donc un angle droit (rectangle).",
+   "‖AB⃗‖ = ‖AD⃗‖ = √10 (losange) : c'est un carré."
+  ],
+  "pourquoi": {
+   "1": "AB = AD = √10 : deux côtés consécutifs égaux, donc c'est aussi un losange.",
+   "2": "AB⃗·AD⃗ = −3 + 3 = 0 : il y a un angle droit.",
+   "3": "Il a un angle droit et deux côtés consécutifs égaux."
+  },
+  "methode_flash": "Parallélogramme + angle droit = rectangle ; + côtés consécutifs égaux = losange ; les deux = carré.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-756d9df7f5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0058",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "combinaison linéaire",
+   "relation de Chasles",
+   "règle du parallélogramme"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "ABCD est un parallélogramme. On veut écrire le vecteur BD⃗ + 3·AB⃗ à l'aide des seuls vecteurs AC⃗ et AD⃗. Quelle écriture est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2AC⃗ − AD⃗",
+   "2AC⃗ + AD⃗",
+   "3AD⃗ − 2AC⃗",
+   "4AC⃗ − 5AD⃗"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Règle du parallélogramme : AC⃗ = AB⃗ + AD⃗, donc AB⃗ = AC⃗ − AD⃗.",
+   "BD⃗ = AD⃗ − AB⃗ = 2AD⃗ − AC⃗.",
+   "BD⃗ + 3AB⃗ = 2AD⃗ − AC⃗ + 3AC⃗ − 3AD⃗ = 2AC⃗ − AD⃗."
+  ],
+  "pourquoi": {
+   "1": "En développant 3·AB⃗ = 3(AC⃗ − AD⃗), tu n'as multiplié que AC⃗ par 3.",
+   "2": "Tu as écrit AB⃗ = AD⃗ − AC⃗ : c'est l'opposé, car AC⃗ = AB⃗ + AD⃗.",
+   "3": "Tu as écrit BD⃗ = AB⃗ − AD⃗ : c'est DB⃗, le sens est inversé."
+  },
+  "methode_flash": "Exprime d'abord chaque vecteur « gênant » dans la nouvelle base, puis regroupe.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7048cb31ff"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0059",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "centre de gravité",
+   "médiane",
+   "combinaison linéaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "G est le centre de gravité du triangle ABC (point commun des trois médianes). Quelle égalité est vraie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "AG⃗ = (2/3)(AB⃗ + AC⃗)",
+   "AG⃗ = (1/2)(AB⃗ + AC⃗)",
+   "AG⃗ = (1/3)(AB⃗ + AC⃗)",
+   "AG⃗ = (1/3)(AB⃗ + BC⃗)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "M milieu de [BC] : AM⃗ = (1/2)(AB⃗ + AC⃗).",
+   "G est situé aux deux tiers de la médiane à partir du sommet : AG⃗ = (2/3)AM⃗.",
+   "AG⃗ = (1/3)(AB⃗ + AC⃗)."
+  ],
+  "pourquoi": {
+   "0": "AG⃗ = (2/3)·AM⃗ avec AM⃗ = (1/2)(AB⃗ + AC⃗) : tu as oublié le 1/2.",
+   "1": "Ça, c'est AM⃗, où M est le milieu de [BC] ; G est aux 2/3 de [AM].",
+   "3": "AB⃗ + BC⃗ = AC⃗ : ce vecteur pointe vers C, pas vers G."
+  },
+  "methode_flash": "Centre de gravité : aux 2/3 de chaque médiane en partant du sommet.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7048cb31ff"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0060",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "point défini par une relation vectorielle",
+   "relation de Chasles"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "A et B sont deux points distincts. Le point M vérifie MA⃗ − 3·MB⃗ = 0⃗. Quelle égalité donne la position de M ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "AM⃗ = (3/4)·AB⃗",
+   "AM⃗ = 3·AB⃗",
+   "AM⃗ = −(3/2)·AB⃗",
+   "AM⃗ = (3/2)·AB⃗"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chasles : MB⃗ = MA⃗ + AB⃗.",
+   "MA⃗ − 3MA⃗ − 3AB⃗ = 0⃗, donc −2MA⃗ = 3AB⃗, soit MA⃗ = −(3/2)AB⃗.",
+   "AM⃗ = (3/2)·AB⃗ : M est au-delà de B sur la droite AB."
+  ],
+  "pourquoi": {
+   "0": "C'est la solution de MA⃗ + 3·MB⃗ = 0⃗ : erreur de signe.",
+   "1": "Tu as recopié le coefficient 3 de la relation : avec AM⃗ = 3·AB⃗, on a MA⃗ = −3·AB⃗ et MB⃗ = −2·AB⃗, donc MA⃗ − 3·MB⃗ = 3·AB⃗ ≠ 0⃗.",
+   "2": "Chasles mal appliqué : MB⃗ = MA⃗ + AB⃗, pas MA⃗ − AB⃗."
+  },
+  "methode_flash": "Pour placer M, ramène tout à des vecteurs qui partent d'un même point connu (ici A).",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7048cb31ff"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0061",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "équation de droite",
+   "vecteur directeur",
+   "intersection de droites",
+   "distance"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Sur le plan d'une salle (repère orthonormé, unité : 1 m), un mur rectiligne relie les points (8 ; 0) et (0 ; 8). Un pointeur laser placé à l'origine envoie un rayon dans la direction du vecteur (3 ; 1). À quelle distance du laser le rayon touche-t-il le mur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4√2 m",
+   "2√10 m",
+   "6 m",
+   "8 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Mur : x + y = 8 ; rayon : points (3t ; t) avec t ≥ 0.",
+   "3t + t = 8 donne t = 2 : impact en (6 ; 2).",
+   "Distance : √(6² + 2²) = √40 = 2√10 m."
+  ],
+  "pourquoi": {
+   "0": "4√2 m est la distance la plus courte de l'origine au mur (perpendiculaire) : le rayon n'arrive pas à angle droit.",
+   "2": "6 est seulement l'abscisse du point d'impact.",
+   "3": "8 m est la distance de l'origine aux extrémités du mur sur les axes."
+  },
+  "methode_flash": "Point d'une demi-droite : (origine) + t·(vecteur directeur), puis on impose l'équation de l'autre droite.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-62a315fdb4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0062",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "équation cartésienne",
+   "points d'intersection avec les axes"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est l'équation de la droite qui coupe l'axe des abscisses en (−2 ; 0) et l'axe des ordonnées en (0 ; 5) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5x + 2y + 10 = 0",
+   "2x − 5y + 25 = 0",
+   "2x − 5y − 10 = 0",
+   "5x − 2y + 10 = 0"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Forme x/a + y/b = 1 avec a = −2 et b = 5 : x/(−2) + y/5 = 1.",
+   "En multipliant par 10 : −5x + 2y = 10.",
+   "Soit 5x − 2y + 10 = 0 (vérification : (−2 ; 0) et (0 ; 5) conviennent)."
+  ],
+  "pourquoi": {
+   "0": "Elle passe par (−2 ; 0), mais en x = 0 elle donne y = −5 : erreur de signe sur la pente.",
+   "1": "Elle passe par (0 ; 5), mais sa pente 2/5 est l'inverse de la bonne pente 5/2.",
+   "2": "Tu as échangé les deux valeurs dans x/a + y/b = 1 : elle passe par (5 ; 0) et (0 ; −2)."
+  },
+  "methode_flash": "Droite par (a ; 0) et (0 ; b) : x/a + y/b = 1.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-62a315fdb4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0063",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "lecture de graphique",
+   "équation de droite",
+   "intersection de droites"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Sur la figure, les droites d et e se coupent en un point qui n'est pas sur un nœud de la grille. Quelles sont ses coordonnées exactes ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 290 256' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='290' height='256' fill='#ffffff'/><line x1='26' y1='230' x2='26' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='60' y1='230' x2='60' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='94' y1='230' x2='94' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='128' y1='230' x2='128' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='162' y1='230' x2='162' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='196' y1='230' x2='196' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='230' y1='230' x2='230' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='264' y1='230' x2='264' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='230' x2='264' y2='230' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='196' x2='264' y2='196' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='162' x2='264' y2='162' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='128' x2='264' y2='128' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='94' x2='264' y2='94' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='60' x2='264' y2='60' stroke='#d9dee8' stroke-width='1'/><line x1='26' y1='26' x2='264' y2='26' stroke='#d9dee8' stroke-width='1'/><line x1='60' y1='236' x2='60' y2='18' stroke='#6b7489' stroke-width='1.6'/><path d='M55,24 L60,14 L65,24 Z' fill='#6b7489'/><text x='72.0' y='22.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>y</text><line x1='20' y1='196' x2='272' y2='196' stroke='#6b7489' stroke-width='1.6'/><path d='M266,191 L276,196 L266,201 Z' fill='#6b7489'/><text x='272.0' y='214.0' font-size='14' fill='#6b7489' text-anchor='middle' font-weight='normal' font-style='italic'>x</text><text x='51.0' y='191.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>0</text><text x='94.0' y='212.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><text x='51.0' y='158.0' font-size='12' fill='#6b7489' text-anchor='middle' font-weight='normal'>1</text><line x1='26.0' y1='77.0' x2='264.0' y2='196.0' stroke='#1D6FD6' stroke-width='2.4'/><text x='250.4' y='167.1' font-size='15' fill='#1D6FD6' text-anchor='middle' font-weight='bold' font-style='italic'>d</text><line x1='43.0' y1='230.0' x2='145.0' y2='26.0' stroke='#c0392b' stroke-width='2.4'/><text x='153.5' y='39.6' font-size='15' fill='#c0392b' text-anchor='middle' font-weight='bold' font-style='italic'>e</text></svg>",
+   "alt": "Repère quadrillé : droite d passant par (0 ; 3) et (4 ; 1), droite e passant par l'origine et (1 ; 2)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "(12/5 ; 6/5)",
+   "(3/4 ; 3/2)",
+   "(6/5 ; 12/5)",
+   "(3 ; 3/2)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Lecture : d passe par (0 ; 3) et (4 ; 1) : y = 3 − x/2 ; e passe par (0 ; 0) et (1 ; 2) : y = 2x.",
+   "2x = 3 − x/2 ⇔ 5x/2 = 3 ⇔ x = 6/5.",
+   "y = 2·6/5 = 12/5."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé l'abscisse et l'ordonnée.",
+   "1": "Tu as pris −2 comme pente de d : elle descend de 1 quand x augmente de 2, pente −1/2.",
+   "3": "Tu as pris 1/2 comme pente de e : elle monte de 2 quand x augmente de 1, pente 2."
+  },
+  "methode_flash": "Quand l'intersection tombe entre deux nœuds, on lit les équations et on calcule.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-62a315fdb4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0064",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "aire du losange",
+   "sinus d'un angle"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un carreau de faïence a la forme d'un losange de 32 cm de périmètre dont un angle mesure 150°. Quelle est l'aire du carreau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "16 cm²",
+   "32 cm²",
+   "32√3 cm²",
+   "64 cm²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Côté : 32/4 = 8 cm.",
+   "Aire d'un losange (parallélogramme) : côté² · sin(angle) = 64 · sin 150°.",
+   "sin 150° = sin 30° = 1/2, donc aire = 32 cm²."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé l'aire d'un seul des deux triangles qui forment le losange.",
+   "2": "Tu as utilisé le cosinus de 150° (en valeur absolue) au lieu de son sinus.",
+   "3": "Tu as oublié le sinus : côté² n'est l'aire que pour un carré."
+  },
+  "methode_flash": "Aire d'un parallélogramme = a·b·sin(angle) ; sin(180° − α) = sin α.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-fe120e0fc4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0065",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "losange",
+   "diagonales perpendiculaires",
+   "théorème de Pythagore"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Les diagonales d'un losange mesurent 6 cm et 8 cm. Quel est son périmètre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "14 cm",
+   "20 cm",
+   "24 cm",
+   "28 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les diagonales d'un losange se coupent à angle droit en leur milieu : demi-diagonales 3 cm et 4 cm.",
+   "Côté : √(3² + 4²) = 5 cm (Pythagore).",
+   "Périmètre : 4 · 5 = 20 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné les deux diagonales.",
+   "2": "24 cm² est l'aire du losange (6·8/2), pas son périmètre.",
+   "3": "Tu as additionné deux fois chaque diagonale."
+  },
+  "methode_flash": "Losange : diagonales perpendiculaires qui se coupent en leur milieu.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fe120e0fc4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0066",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "aire du losange",
+   "théorème de Pythagore"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un losange a des côtés de 10 cm et une diagonale de 12 cm. Quelle est son aire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "60 cm²",
+   "96 cm²",
+   "120 cm²",
+   "192 cm²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Demi-diagonale connue : 6 cm ; l'autre demi-diagonale vaut √(10² − 6²) = 8 cm.",
+   "Diagonales : 12 cm et 16 cm.",
+   "Aire = 12 · 16 / 2 = 96 cm²."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé (côté × diagonale)/2 : ce n'est pas une formule d'aire du losange.",
+   "2": "Tu as multiplié le côté par la diagonale.",
+   "3": "Tu as oublié de diviser le produit des diagonales par 2."
+  },
+  "methode_flash": "Aire du losange = (D · d)/2.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fe120e0fc4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0067",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "milieu d'un segment",
+   "relation de Chasles",
+   "combinaison linéaire"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "ABCD est un parallélogramme ; I est le milieu de [AB] et J le milieu de [BC] (figure). Comment s'écrit IJ⃗ à l'aide des vecteurs AB⃗ et CB⃗ ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 330 220' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='330' height='220' fill='#ffffff'/><polygon points='65,190 305,190 265,30 25,30' fill='#eef6f1' stroke='#1E8A5A' stroke-width='2.5'/><line x1='185.0' y1='190.0' x2='285.0' y2='110.0' stroke='#c0392b' stroke-width='2.2'/><circle cx='65' cy='190' r='3.5' fill='#1f2a44'/><text x='55.0' y='206.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>A</text><circle cx='305' cy='190' r='3.5' fill='#1f2a44'/><text x='315.0' y='206.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>B</text><circle cx='265' cy='30' r='3.5' fill='#1f2a44'/><text x='277.0' y='24.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>C</text><circle cx='25' cy='30' r='3.5' fill='#1f2a44'/><text x='15.0' y='24.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>D</text><circle cx='185.0' cy='190.0' r='3.5' fill='#1f2a44'/><text x='185.0' y='208.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>I</text><circle cx='285.0' cy='110.0' r='3.5' fill='#1f2a44'/><text x='299.0' y='114.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>J</text></svg>",
+   "alt": "Parallélogramme ABCD (A en bas à gauche, B en bas à droite, C en haut à droite, D en haut à gauche) ; I milieu de [AB], J milieu de [BC], segment [IJ] en rouge."
+  },
+  "texte_long": null,
+  "propositions": [
+   "IJ⃗ = (1/2)AB⃗ − (1/2)CB⃗",
+   "IJ⃗ = (1/2)AB⃗ + (1/2)CB⃗",
+   "IJ⃗ = AB⃗ − CB⃗",
+   "IJ⃗ = −(1/2)AB⃗ + (1/2)CB⃗"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chasles : IJ⃗ = IB⃗ + BJ⃗.",
+   "IB⃗ = (1/2)AB⃗ et BJ⃗ = (1/2)BC⃗ = −(1/2)CB⃗.",
+   "IJ⃗ = (1/2)AB⃗ − (1/2)CB⃗."
+  ],
+  "pourquoi": {
+   "1": "Le signe devant CB⃗ est faux : BJ⃗ va de B vers C, c'est −(1/2)CB⃗.",
+   "2": "Ça, c'est AC⃗ = 2·IJ⃗ : tu as oublié les coefficients 1/2.",
+   "3": "C'est JI⃗, le vecteur opposé."
+  },
+  "methode_flash": "Avec des milieux, passe par le sommet commun et prends la moitié de chaque côté.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6209922d95"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0068",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "milieu d'un segment",
+   "relation de Chasles",
+   "quadrilatère quelconque"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "ABCD est un quadrilatère quelconque ; M est le milieu de [AB] et N le milieu de [CD]. Quelle égalité est toujours vraie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "MN⃗ = AD⃗ + BC⃗",
+   "MN⃗ = (1/2)(AB⃗ + DC⃗)",
+   "MN⃗ = (1/2)(AD⃗ + BC⃗)",
+   "MN⃗ = (1/2)(AD⃗ − BC⃗)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Deux chemins : MN⃗ = MA⃗ + AD⃗ + DN⃗ et MN⃗ = MB⃗ + BC⃗ + CN⃗.",
+   "En les additionnant : MA⃗ + MB⃗ = 0⃗ et DN⃗ + CN⃗ = 0⃗ (milieux).",
+   "2MN⃗ = AD⃗ + BC⃗, donc MN⃗ = (1/2)(AD⃗ + BC⃗)."
+  ],
+  "pourquoi": {
+   "0": "Il manque le facteur 1/2 : MN⃗ est la MOYENNE de AD⃗ et BC⃗.",
+   "1": "AB⃗ et DC⃗ sont les côtés qui portent M et N, pas ceux qui les relient.",
+   "3": "Erreur de signe : en partant de B, on va vers C, c'est +BC⃗."
+  },
+  "methode_flash": "Astuce des deux chemins : on les additionne pour faire disparaître les demi-segments.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6209922d95"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0069",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "théorème des milieux",
+   "distance entre deux points"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, ABCD est le parallélogramme A(0 ; 0), B(6 ; 2), C(8 ; 6), D(2 ; 4). I et J sont les milieux de [AB] et de [BC]. Combien mesure [IJ] ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5",
+   "7",
+   "10",
+   "25"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I(3 ; 1) et J(7 ; 4).",
+   "IJ⃗ = (4 ; 3), donc IJ = √(16 + 9) = 5.",
+   "Contrôle : dans le triangle ABC, [IJ] joint deux milieux, donc IJ = AC/2 = 10/2 = 5."
+  ],
+  "pourquoi": {
+   "1": "Tu as additionné les écarts 4 et 3 au lieu d'appliquer Pythagore.",
+   "2": "10 est la longueur de la diagonale [AC] ; IJ en est la moitié.",
+   "3": "25 est IJ² : il manque la racine carrée."
+  },
+  "methode_flash": "Droite des milieux : le segment qui joint deux milieux vaut la moitié du troisième côté.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6209922d95"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0070",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "pente irrationnelle",
+   "ordonnée à l'origine"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, la droite d a pour équation y = √3·x. La droite d′ est perpendiculaire à d et coupe l'axe des abscisses au point (2√3 ; 0). Quelle est l'ordonnée à l'origine de d′ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−2",
+   "2",
+   "6",
+   "−6"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pente de d′ : −1/√3 (car √3·(−1/√3) = −1).",
+   "d′ : y = −(x − 2√3)/√3.",
+   "En x = 0 : y = 2√3/√3 = 2."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris 1/√3 : tu as inversé la pente sans changer son signe.",
+   "2": "Tu as pris −√3 : tu as changé le signe sans inverser.",
+   "3": "Tu as gardé la pente √3 : ta droite est parallèle à d."
+  },
+  "methode_flash": "Perpendiculaire à une pente m : pente −1/m ; un point et une pente fixent la droite.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-acdc1ce019"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m5-0071",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "pente et angle d'inclinaison",
+   "droites perpendiculaires"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une droite d monte en faisant un angle de 30° avec l'axe des abscisses. Quelle est la pente d'une droite perpendiculaire à d ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−√3/3",
+   "√3",
+   "−2",
+   "−√3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pente de d : tan 30° = √3/3.",
+   "Pente perpendiculaire : −1/(√3/3) = −3/√3.",
+   "−3/√3 = −√3."
+  ],
+  "pourquoi": {
+   "0": "C'est l'opposé de la pente de d : il faut aussi l'inverser.",
+   "1": "Tu as inversé la pente de d sans changer son signe : cette droite fait 60° avec Ox, elle n'est pas perpendiculaire à d.",
+   "2": "Tu as pris sin 30° = 1/2 comme pente : la pente est la tangente de l'angle."
+  },
+  "methode_flash": "Pente = tangente de l'angle avec l'axe des abscisses.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-acdc1ce019"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0072",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "droites perpendiculaires",
+   "équation du second degré",
+   "paramètre"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pour quelles valeurs du réel m les droites y = mx + 1 et y = (m − 3)x + 2 sont-elles perpendiculaires ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aucune valeur de m",
+   "m = 3/2 uniquement",
+   "m = (3 − √5)/2 ou m = (3 + √5)/2",
+   "m = (3 − √13)/2 ou m = (3 + √13)/2"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Perpendiculaires ⇔ m(m − 3) = −1 ⇔ m² − 3m + 1 = 0.",
+   "Δ = 9 − 4 = 5.",
+   "m = (3 ± √5)/2."
+  ],
+  "pourquoi": {
+   "0": "Le discriminant de m² − 3m + 1 = 0 vaut 9 − 4 = 5 > 0 : il y a deux solutions.",
+   "1": "3/2 est le sommet de la parabole m² − 3m + 1, pas une racine.",
+   "3": "Tu as écrit m(m − 3) = 1 : le produit des pentes doit valoir −1."
+  },
+  "methode_flash": "Produit des pentes = −1, puis équation du second degré si le paramètre est dans les deux pentes.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-acdc1ce019"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0073",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "produit scalaire",
+   "projection orthogonale",
+   "sens des vecteurs"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "ABCD est un rectangle avec AB = 4 et AD = 3. Combien vaut le produit scalaire AB⃗ · CA⃗ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−20",
+   "−16",
+   "−12",
+   "16"
+  ],
+  "bonne": 1,
+  "correction": [
+   "CA⃗ = −AC⃗, donc AB⃗ · CA⃗ = −AB⃗ · AC⃗.",
+   "Le projeté orthogonal de C sur (AB) est B : AB⃗ · AC⃗ = AB² = 16.",
+   "AB⃗ · CA⃗ = −16."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié les longueurs 4 et 5 sans tenir compte de l'angle entre les vecteurs.",
+   "2": "Tu as multiplié AB par AD : le projeté de CA⃗ sur (AB) a pour longueur 4, pas 3.",
+   "3": "C'est AB⃗ · AC⃗ : CA⃗ est l'opposé de AC⃗, le signe change."
+  },
+  "methode_flash": "u⃗ · v⃗ = ‖u⃗‖ × (projeté de v⃗ sur u⃗), avec un signe moins si le projeté va dans l'autre sens.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-10a6558248"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0074",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "produit scalaire",
+   "triangle équilatéral",
+   "angle entre deux vecteurs"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "ABC est un triangle équilatéral de côté 4. Combien vaut AB⃗ · BC⃗ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−8√3",
+   "−8",
+   "8",
+   "8√3"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour mesurer l'angle entre AB⃗ et BC⃗, on les fait partir du même point : l'angle vaut 180° − 60° = 120°.",
+   "AB⃗ · BC⃗ = 4 · 4 · cos 120° = 16 · (−1/2).",
+   "AB⃗ · BC⃗ = −8."
+  ],
+  "pourquoi": {
+   "0": "Tu as remplacé cos 120° par −sin 60° = −√3/2 : cos 120° vaut −1/2.",
+   "2": "C'est AB⃗ · AC⃗ : en mettant AB⃗ et BC⃗ « bout à bout », l'angle entre eux vaut 120°, pas 60°.",
+   "3": "Tu as utilisé sin 60° au lieu de cos 120°."
+  },
+  "methode_flash": "L'angle entre deux vecteurs se mesure quand ils partent du même point.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-10a6558248"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0075",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "produit scalaire",
+   "diagonales du carré",
+   "projection orthogonale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "ABCD est un carré de côté 3 et de centre O. Combien vaut AO⃗ · AB⃗ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0",
+   "9/2",
+   "9√2/2",
+   "9"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le projeté orthogonal de O sur (AB) est le milieu de [AB], à 3/2 de A.",
+   "AO⃗ · AB⃗ = AB × 3/2 = 3 × 3/2.",
+   "AO⃗ · AB⃗ = 9/2."
+  ],
+  "pourquoi": {
+   "0": "Ce sont les diagonales qui sont perpendiculaires (OA⃗ · OB⃗ = 0), pas AO⃗ et AB⃗.",
+   "2": "Tu as multiplié AO = 3√2/2 par AB = 3 sans le cos 45°.",
+   "3": "C'est AC⃗ · AB⃗ : AO⃗ n'est que la moitié de AC⃗."
+  },
+  "methode_flash": "Dans un carré, projette sur un côté : les calculs deviennent des produits de longueurs.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-10a6558248"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0076",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "théorème de Pythagore"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Une échelle de 13 m est appuyée contre la façade verticale d'un hôpital, son pied étant posé à 5 m du mur sur un sol horizontal. À quelle hauteur le haut de l'échelle touche-t-il la façade ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 m",
+   "12 m",
+   "√194 m",
+   "18 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le mur, le sol et l'échelle forment un triangle rectangle d'hypoténuse 13 m.",
+   "h² = 13² − 5² = 169 − 25 = 144.",
+   "h = 12 m."
+  ],
+  "pourquoi": {
+   "0": "Tu as soustrait les longueurs (13 − 5) au lieu de leurs carrés.",
+   "2": "Tu as additionné les carrés : 13 m est l'hypoténuse, il faut soustraire.",
+   "3": "Tu as additionné les longueurs."
+  },
+  "methode_flash": "L'hypoténuse est le plus long côté, en face de l'angle droit : c² = a² + b².",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0077",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "réciproque du théorème de Pythagore",
+   "triangle rectangle"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Les longueurs suivantes sont celles des trois côtés d'un triangle (en cm). Lequel est rectangle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 ; 8 ; 11",
+   "4 ; 5 ; 6",
+   "5 ; 12 ; 14",
+   "7 ; 24 ; 25"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un triangle est rectangle si le carré du plus grand côté est égal à la somme des carrés des deux autres.",
+   "7² + 24² = 49 + 576 = 625 = 25².",
+   "Seul le triangle 7 ; 24 ; 25 est rectangle."
+  ],
+  "pourquoi": {
+   "0": "36 + 64 = 100 ≠ 121 : il faudrait 10 cm (multiple de 3 ; 4 ; 5), pas 11.",
+   "1": "16 + 25 = 41 ≠ 36 : trois nombres qui se suivent ne suffisent pas.",
+   "2": "25 + 144 = 169 = 13², pas 14² = 196."
+  },
+  "methode_flash": "Teste toujours le PLUS GRAND côté comme hypoténuse.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0078",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "théorème de Thalès",
+   "droites parallèles",
+   "proportionnalité"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Sur la figure (pas à l'échelle), D est sur [AB], E est sur [AC] et la droite DE est parallèle à BC. On a AD = 4 cm, DB = 6 cm et DE = 3 cm. Combien mesure [BC] ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='320' height='230' fill='#ffffff'/><polygon points='160,20 30,210 290,210' fill='#f5f7fb' stroke='#1f2a44' stroke-width='2.2'/><line x1='108.0' y1='96.0' x2='212.0' y2='96.0' stroke='#1D6FD6' stroke-width='2.6'/><circle cx='160.0' cy='20.0' r='3.5' fill='#1f2a44'/><text x='160.0' y='14.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>A</text><circle cx='30.0' cy='210.0' r='3.5' fill='#1f2a44'/><text x='18.0' y='216.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>B</text><circle cx='290.0' cy='210.0' r='3.5' fill='#1f2a44'/><text x='302.0' y='216.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>C</text><circle cx='108.0' cy='96.0' r='3.5' fill='#1f2a44'/><text x='94.0' y='98.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>D</text><circle cx='212.0' cy='96.0' r='3.5' fill='#1f2a44'/><text x='226.0' y='98.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>E</text><text x='116.0' y='62.0' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='normal'>4</text><text x='51.0' y='157.0' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='normal'>6</text><text x='160.0' y='89.0' font-size='14' fill='#1D6FD6' text-anchor='middle' font-weight='bold'>3</text><text x='160.0' y='202.0' font-size='15' fill='#c0392b' text-anchor='middle' font-weight='bold'>?</text></svg>",
+   "alt": "Triangle ABC, A en haut ; D sur [AB] et E sur [AC], segment [DE] parallèle à [BC]. AD = 4, DB = 6, DE = 3, BC inconnu."
+  },
+  "texte_long": null,
+  "propositions": [
+   "2 cm",
+   "4,5 cm",
+   "5 cm",
+   "7,5 cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Thalès : AD/AB = DE/BC, avec AB = 4 + 6 = 10 cm.",
+   "BC = DE · AB/AD = 3 · 10/4.",
+   "BC = 7,5 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as écrit BC/DE = AD/DB : le rapport doit comparer AB (tout le côté) à AD.",
+   "1": "Tu as utilisé DB = 6 au lieu de AB = 10 dans le rapport.",
+   "2": "Tu as divisé par DB au lieu de AD : le rapport est AB/AD = 10/4."
+  },
+  "methode_flash": "Thalès : on compare toujours des longueurs mesurées depuis le sommet commun A.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0079",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "agrandissement et réduction",
+   "volume"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une maquette de flacon est une réduction à l'échelle 1/2 du vrai flacon (toutes les longueurs sont divisées par 2). La maquette contient 50 mL. Combien contient le vrai flacon ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100 mL",
+   "150 mL",
+   "200 mL",
+   "400 mL"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Longueurs × 2, donc aires × 2² et volumes × 2³.",
+   "2³ = 8.",
+   "50 × 8 = 400 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par 2 : c'est le rapport des longueurs, pas des volumes.",
+   "1": "Tu as multiplié par 3 (l'exposant) au lieu de 2³ = 8.",
+   "2": "Tu as multiplié par 2² = 4 : c'est le rapport des aires."
+  },
+  "methode_flash": "Agrandissement de rapport k : longueurs × k, aires × k², volumes × k³.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0080",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "volume d'un cône",
+   "agrandissement et réduction"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un verre a la forme d'un cône dont la pointe est en bas. On le remplit d'eau jusqu'à la moitié de sa hauteur. Quelle fraction du volume du verre l'eau occupe-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La moitié",
+   "Un quart",
+   "Un huitième",
+   "Un tiers"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'eau forme un petit cône semblable au verre, de rapport 1/2 (hauteur et rayon divisés par 2).",
+   "Volume × (1/2)³.",
+   "L'eau occupe 1/8 du volume."
+  ],
+  "pourquoi": {
+   "0": "Le verre s'élargit vers le haut : la moitié basse contient beaucoup moins que la moitié haute.",
+   "1": "Tu as appliqué (1/2)², le rapport des aires, au lieu de (1/2)³.",
+   "3": "Le 1/3 de la formule du cône (πr²h/3) ne donne pas ce rapport."
+  },
+  "methode_flash": "Un cône coupé parallèlement à sa base donne un petit cône semblable : volume × k³.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0081",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "volume d'une sphère"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quel est le volume d'une bille sphérique de 6 cm de diamètre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12π cm³",
+   "36π cm³",
+   "144π cm³",
+   "288π cm³"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Rayon : 3 cm.",
+   "V = (4/3)πr³ = (4/3)π · 27.",
+   "V = 36π cm³."
+  ],
+  "pourquoi": {
+   "0": "Tu as élevé le rayon au carré au lieu de le mettre au cube.",
+   "2": "Tu as calculé 4πr² (une aire) avec r = 6 cm.",
+   "3": "Tu as pris 6 cm comme rayon : c'est le diamètre."
+  },
+  "methode_flash": "Sphère : V = (4/3)πr³, aire = 4πr². Attention diamètre ≠ rayon.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0082",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "volume d'un cylindre",
+   "volume d'un cône"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un flacon cylindrique a un rayon intérieur de 3 cm et une hauteur intérieure de 10 cm. Quel est son volume ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30π cm³",
+   "60π cm³",
+   "90π cm³",
+   "360π cm³"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Volume d'un cylindre : aire de la base × hauteur = πr²h.",
+   "π · 3² · 10.",
+   "V = 90π cm³ (environ 283 mL)."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 3 : c'est la formule du cône, pas du cylindre.",
+   "1": "Tu as calculé 2πrh, l'aire de la surface latérale, pas le volume.",
+   "3": "Tu as pris le diamètre 6 cm à la place du rayon."
+  },
+  "methode_flash": "Cylindre : πr²h ; cône de même base et même hauteur : trois fois moins.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0083",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "géométrie dans l'espace",
+   "diagonale du cube",
+   "théorème de Pythagore"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le cube de la figure a une arête de 2 cm. Combien mesure la grande diagonale [PQ], qui traverse le cube ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 260 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='260' height='230' fill='#ffffff'/><line x1='40' y1='200' x2='95' y2='155' stroke='#6b7489' stroke-width='1.5' stroke-dasharray='5 4'/><line x1='95' y1='155' x2='215' y2='155' stroke='#6b7489' stroke-width='1.5' stroke-dasharray='5 4'/><line x1='95' y1='155' x2='95' y2='35' stroke='#6b7489' stroke-width='1.5' stroke-dasharray='5 4'/><polygon points='40,200 160,200 160,80 40,80' fill='#e7effb' fill-opacity='0.6' stroke='#1D6FD6' stroke-width='2.2'/><line x1='160' y1='200' x2='215' y2='155' stroke='#1D6FD6' stroke-width='2.2'/><line x1='160' y1='80' x2='215' y2='35' stroke='#1D6FD6' stroke-width='2.2'/><line x1='40' y1='80' x2='95' y2='35' stroke='#1D6FD6' stroke-width='2.2'/><polyline points='95,35 215,35 215,155' fill='none' stroke='#1D6FD6' stroke-width='2.2'/><line x1='40' y1='200' x2='215' y2='35' stroke='#c0392b' stroke-width='2.6'/><text x='30.0' y='216.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>P</text><text x='227.0' y='31.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>Q</text><text x='100.0' y='220.0' font-size='14' fill='#1f2a44' text-anchor='middle' font-weight='normal'>2 cm</text></svg>",
+   "alt": "Cube en perspective, arête 2 cm ; la grande diagonale [PQ] relie un sommet avant bas à un sommet arrière haut."
+  },
+  "texte_long": null,
+  "propositions": [
+   "2√2 cm",
+   "2√3 cm",
+   "4 cm",
+   "6 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Diagonale d'une face : √(2² + 2²) = 2√2 cm.",
+   "Grande diagonale : √((2√2)² + 2²) = √(8 + 4) = √12.",
+   "PQ = 2√3 cm (en général a√3)."
+  ],
+  "pourquoi": {
+   "0": "C'est la diagonale d'une face ; la grande diagonale demande un second Pythagore.",
+   "2": "Tu as additionné deux arêtes : une diagonale n'est pas un chemin le long des arêtes.",
+   "3": "Tu as additionné trois arêtes au lieu d'utiliser Pythagore."
+  },
+  "methode_flash": "Cube d'arête a : diagonale d'une face a√2, grande diagonale a√3.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0084",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "angle inscrit",
+   "angle au centre",
+   "cercle"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Sur la figure, A, B et M sont sur un cercle de centre O, et l'angle inscrit AMB mesure 35°. Combien mesure l'angle au centre AOB qui intercepte le même arc ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 260 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='260' height='250' fill='#ffffff'/><circle cx='130' cy='130' r='95' fill='#ffffff' stroke='#1f2a44' stroke-width='2'/><polyline points='75.5,207.8 113.5,36.4 184.5,207.8' fill='none' stroke='#1D6FD6' stroke-width='2.4'/><polyline points='75.5,207.8 130,130 184.5,207.8' fill='none' stroke='#c0392b' stroke-width='2.2' stroke-dasharray='6 4'/><circle cx='75.5' cy='207.8' r='3.5' fill='#1f2a44'/><text x='61.5' y='219.8' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>A</text><circle cx='184.5' cy='207.8' r='3.5' fill='#1f2a44'/><text x='198.5' y='219.8' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>B</text><circle cx='113.5' cy='36.4' r='3.5' fill='#1f2a44'/><text x='109.5' y='26.4' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>M</text><circle cx='130.0' cy='130.0' r='3.5' fill='#1f2a44'/><text x='130.0' y='120.0' font-size='16' fill='#1f2a44' text-anchor='middle' font-weight='bold'>O</text><text x='117.5' y='88.4' font-size='13' fill='#1D6FD6' text-anchor='middle' font-weight='bold'>35°</text><text x='130.0' y='176.0' font-size='15' fill='#c0392b' text-anchor='middle' font-weight='bold'>?</text></svg>",
+   "alt": "Cercle de centre O ; A en bas à gauche, B en bas à droite, M en haut ; angle AMB de 35° en bleu, angle AOB inconnu en rouge pointillé."
+  },
+  "texte_long": null,
+  "propositions": [
+   "17,5°",
+   "35°",
+   "70°",
+   "145°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un angle inscrit vaut la moitié de l'angle au centre qui intercepte le même arc.",
+   "AOB = 2 · AMB = 2 · 35°.",
+   "AOB = 70°."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 2 : c'est l'angle inscrit qui vaut la moitié de l'angle au centre, pas l'inverse.",
+   "1": "L'angle au centre n'est pas égal à l'angle inscrit : il est deux fois plus grand.",
+   "3": "Tu as calculé 180° − 35° : ce n'est pas la relation entre angle inscrit et angle au centre."
+  },
+  "methode_flash": "Angle au centre = 2 × angle inscrit (même arc).",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0085",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "aire du trapèze"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "La section d'un fossé d'irrigation est un trapèze : 8 m de largeur en haut, 4 m au fond et 3 m de profondeur. Quelle est l'aire de cette section ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12 m²",
+   "18 m²",
+   "36 m²",
+   "96 m²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Aire d'un trapèze : (grande base + petite base) × hauteur / 2.",
+   "(8 + 4) · 3 / 2.",
+   "Aire = 18 m²."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié la petite base par la hauteur, comme pour un rectangle.",
+   "2": "Tu as oublié de diviser par 2 la somme des bases.",
+   "3": "Tu as multiplié les trois longueurs."
+  },
+  "methode_flash": "Trapèze : moyenne des deux bases × hauteur.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0086",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "triangles semblables",
+   "agrandissement et réduction",
+   "aire"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un triangle d'aire 8 cm² est agrandi : toutes ses longueurs sont multipliées par 3/2. Quelle est l'aire du nouveau triangle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12 cm²",
+   "16 cm²",
+   "18 cm²",
+   "27 cm²"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les longueurs sont multipliées par k = 3/2.",
+   "Les aires sont multipliées par k² = 9/4.",
+   "8 · 9/4 = 18 cm²."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié l'aire par 3/2 : c'est le rapport des longueurs.",
+   "1": "Tu as doublé l'aire : le rapport des aires vaut (3/2)² = 9/4, pas 2.",
+   "3": "Tu as utilisé (3/2)³ : ce rapport est celui des volumes."
+  },
+  "methode_flash": "Figures semblables de rapport k : aires × k².",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0087",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "équation du cercle",
+   "complétion du carré"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, le cercle Γ a pour équation x² + y² − 4x + 6y − 12 = 0. Quels sont son centre et son rayon ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Centre (2 ; −3), rayon 5",
+   "Centre (−2 ; 3), rayon 5",
+   "Centre (2 ; −3), rayon 1",
+   "Centre (2 ; −3), rayon 2√3"
+  ],
+  "bonne": 0,
+  "correction": [
+   "x² − 4x = (x − 2)² − 4 et y² + 6y = (y + 3)² − 9.",
+   "L'équation devient (x − 2)² + (y + 3)² = 4 + 9 + 12 = 25.",
+   "Centre (2 ; −3), rayon 5."
+  ],
+  "pourquoi": {
+   "1": "Signes inversés : x² − 4x = (x − 2)² − 4 donne une abscisse +2.",
+   "2": "Tu as calculé r² = 4 + 9 − 12 : le −12 passe de l'autre côté et devient +12.",
+   "3": "Tu as pris r² = 12 en oubliant les termes 4 et 9 créés par les carrés."
+  },
+  "methode_flash": "Cercle (x − a)² + (y − b)² = r² : centre (a ; b), attention aux signes.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0088",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "position relative d'une droite et d'un cercle",
+   "distance d'un point à une droite"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un repère orthonormé, on considère le cercle de centre Ω(1 ; 2) et de rayon 3, ainsi que la droite d : 3x + 4y = 26. Quelle est la position de d par rapport au cercle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "d est tangente au cercle",
+   "d coupe le cercle en deux points",
+   "d ne rencontre pas le cercle",
+   "d passe par le centre Ω"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Distance de Ω à d : |3·1 + 4·2 − 26| / √(3² + 4²) = 15/5 = 3.",
+   "Cette distance est égale au rayon.",
+   "La droite est tangente au cercle."
+  ],
+  "pourquoi": {
+   "1": "Il faudrait une distance de Ω à d inférieure à 3 ; elle vaut exactement 3.",
+   "2": "Il faudrait une distance supérieure à 3 ; elle vaut exactement 3.",
+   "3": "3·1 + 4·2 = 11 ≠ 26 : Ω n'est pas sur d."
+  },
+  "methode_flash": "Comparer la distance centre–droite au rayon : < r sécante, = r tangente, > r extérieure.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0089",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "cercle",
+   "distance entre deux points"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, lequel de ces points est situé sur le cercle de centre Ω(2 ; 1) et de rayon 5 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(7 ; 6)",
+   "(2 ; 5)",
+   "(−1 ; 5)",
+   "(6 ; 0)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un point est sur le cercle si sa distance à Ω vaut 5, c'est-à-dire si (x − 2)² + (y − 1)² = 25.",
+   "Pour (−1 ; 5) : (−3)² + 4² = 9 + 16 = 25.",
+   "C'est le point (−1 ; 5)."
+  ],
+  "pourquoi": {
+   "0": "Il est à √(25 + 25) = 5√2 de Ω : on a avancé de 5 dans les deux directions à la fois.",
+   "1": "Il est à 4 de Ω seulement (même abscisse, écart vertical 4).",
+   "3": "Il est à √(16 + 1) = √17 de Ω."
+  },
+  "methode_flash": "Compare les carrés des distances à r² : on évite les racines.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0090",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "cercle",
+   "milieu",
+   "distance entre deux points"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé, on donne A(−1 ; 3) et B(5 ; −5). Quels sont le centre et le rayon du cercle de diamètre [AB] ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Centre (2 ; −1), rayon 5",
+   "Centre (2 ; −1), rayon 10",
+   "Centre (3 ; −4), rayon 5",
+   "Centre (2 ; −1), rayon 7"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le centre est le milieu de [AB] : ((−1 + 5)/2 ; (3 − 5)/2) = (2 ; −1).",
+   "AB = √(6² + 8²) = 10.",
+   "Rayon : 10/2 = 5."
+  ],
+  "pourquoi": {
+   "1": "10 est la longueur du diamètre AB ; le rayon en est la moitié.",
+   "2": "Tu as calculé la demi-différence des coordonnées au lieu de la demi-somme.",
+   "3": "Tu as pris (|6| + |8|)/2 au lieu de √(6² + 8²)/2."
+  },
+  "methode_flash": "Cercle de diamètre [AB] : centre = milieu de [AB], rayon = AB/2.",
+  "temps_cible": 70,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0091",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "équation du cercle"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé, quelle est l'équation du cercle de centre (−1 ; 2) qui passe par l'origine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(x − 1)² + (y + 2)² = 5",
+   "(x + 1)² + (y − 2)² = √5",
+   "(x + 1)² + (y − 2)² = 5",
+   "(x + 1)² + (y − 2)² = 3"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Centre (−1 ; 2) : (x + 1)² + (y − 2)² = r².",
+   "L'origine est sur le cercle : r² = 1 + 4 = 5.",
+   "Équation : (x + 1)² + (y − 2)² = 5."
+  ],
+  "pourquoi": {
+   "0": "Signes inversés : le centre (a ; b) donne (x − a)², donc (x + 1)² ici.",
+   "1": "Le membre de droite est r², pas r : r² = 5.",
+   "3": "Tu as pris |−1| + |2| = 3 au lieu de r² = 1 + 4 = 5."
+  },
+  "methode_flash": "Équation du cercle : (x − a)² + (y − b)² = r² ; à droite, le CARRÉ du rayon.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0092",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "géométrie dans l'espace",
+   "distance entre deux points"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un repère orthonormé de l'espace, quelle est la distance entre les points A(1 ; 0 ; 2) et B(3 ; −1 ; 4) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "√5",
+   "3",
+   "5",
+   "9"
+  ],
+  "bonne": 1,
+  "correction": [
+   "AB⃗ = (2 ; −1 ; 2).",
+   "AB = √(4 + 1 + 4) = √9.",
+   "AB = 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié la troisième coordonnée.",
+   "2": "Tu as additionné les écarts 2, 1 et 2 sans les mettre au carré.",
+   "3": "9 est AB² : il manque la racine carrée."
+  },
+  "methode_flash": "Dans l'espace : AB = √(Δx² + Δy² + Δz²).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m5-0093",
+  "matiere": "maths",
+  "chapitre": "M5",
+  "notions": [
+   "géométrie dans l'espace",
+   "vecteurs orthogonaux",
+   "produit scalaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un repère orthonormé de l'espace, pour quelle valeur de k les vecteurs u⃗(1 ; 2 ; −1) et v⃗(3 ; k ; 1) sont-ils orthogonaux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−2",
+   "−3/2",
+   "−1",
+   "1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "u⃗ · v⃗ = 1·3 + 2·k + (−1)·1 = 2k + 2.",
+   "Orthogonaux ⇔ 2k + 2 = 0.",
+   "k = −1."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe sur le dernier terme : (−1)·1 = −1, pas +1.",
+   "1": "Tu as oublié la troisième composante dans le produit scalaire.",
+   "3": "Erreur de signe en isolant k : 2k + 2 = 0 donne k = −1."
+  },
+  "methode_flash": "Produit scalaire dans l'espace : xx′ + yy′ + zz′, trois termes.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

@@ -1,0 +1,4320 @@
+[
+ {
+  "id": "ph-p8-0001",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réfraction",
+   "indice de réfraction",
+   "réflexion totale"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un rayon qui va d'un milieu A vers un milieu B se rapproche de la normale. On envoie maintenant la lumière en sens inverse, de B vers A. Que peut-il se produire si l'angle d'incidence est assez grand ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une réfraction qui rapproche toujours le rayon de la normale",
+   "Une réflexion totale, au-delà d'un angle limite",
+   "Aucune déviation, quel que soit l'angle",
+   "Une réflexion totale, quel que soit l'angle d'incidence"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le rayon se rapproche de la normale en entrant dans B : B est plus réfringent que A.",
+   "De B vers A, la lumière va vers un milieu moins réfringent : le rayon s'écarte de la normale.",
+   "Au-delà de l'angle limite, il n'y a plus de rayon réfracté : réflexion totale."
+  ],
+  "pourquoi": {
+   "0": "Vers un milieu moins réfringent, le rayon s'écarte de la normale ; il ne s'en rapproche pas.",
+   "2": "Les indices sont différents : il y a déviation dès que l'incidence n'est pas nulle.",
+   "3": "Sous faible incidence, une partie de la lumière traverse : la réflexion totale n'apparaît qu'au-delà de l'angle limite."
+  },
+  "methode_flash": "Réflexion totale : seulement vers un milieu moins réfringent, au-delà de l'angle limite.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2e4cac6b83"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0002",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "indice de réfraction",
+   "vitesse de la lumière"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un verre a un indice de réfraction de 1,5. À quelle vitesse la lumière s'y propage-t-elle ? (c = 3 × 10⁸ m/s)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,5 × 10⁸ m/s",
+   "2 × 10⁸ m/s",
+   "3 × 10⁸ m/s",
+   "4,5 × 10⁸ m/s"
+  ],
+  "bonne": 1,
+  "correction": [
+   "n = c/v, donc v = c/n.",
+   "v = 3 × 10⁸ / 1,5 = 2 × 10⁸ m/s."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé c par 2 au lieu de 1,5.",
+   "2": "C'est la vitesse dans le vide ; dans le verre, la lumière est plus lente.",
+   "3": "Tu as multiplié c par n : rien ne va plus vite que la lumière dans le vide."
+  },
+  "methode_flash": "v = c/n : plus l'indice est grand, plus la lumière est lente.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2e4cac6b83"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0003",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loi de Snell-Descartes",
+   "indice de réfraction"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un rayon passe de l'air dans un matériau transparent fictif, choisi pour simplifier les calculs. L'angle d'incidence vaut 60° et l'angle de réfraction 30°. Quel est l'indice de ce matériau ? (sin 30° = 0,5 ; sin 60° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,58",
+   "0,87",
+   "1,73",
+   "2"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Snell-Descartes : 1 × sin 60° = n × sin 30°.",
+   "n = 0,87/0,5 ≈ 1,73 (c'est √3)."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé le rapport : un indice est toujours supérieur à 1 pour un milieu matériel.",
+   "1": "Tu as gardé sin 60° seul, sans diviser par sin 30°.",
+   "3": "Tu as divisé les angles (60/30) au lieu de leurs sinus."
+  },
+  "methode_flash": "n₁ sin i = n₂ sin r : on divise des sinus, jamais des angles.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2e4cac6b83"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0004",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loupe",
+   "vergence",
+   "image virtuelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Tu veux utiliser une lentille de vergence +10 δ comme loupe pour lire un timbre (image droite et agrandie). À quelle distance maximale du timbre peux-tu la tenir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 cm",
+   "20 cm",
+   "0,1 cm",
+   "10 cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Distance focale : f = 1/V = 1/10 m = 10 cm.",
+   "Une lentille convergente donne une image droite et agrandie seulement si l'objet est entre le foyer objet et la lentille.",
+   "Distance maximale : 10 cm (au-delà, l'image devient réelle et renversée)."
+  ],
+  "pourquoi": {
+   "0": "À 5 cm, la loupe fonctionne, mais ce n'est pas le maximum : toute distance inférieure à 10 cm convient.",
+   "1": "Entre 10 cm et 20 cm, l'image est réelle et renversée : ce n'est plus une loupe.",
+   "2": "Tu as exprimé f = 1/V en centimètres : 1/10 m = 10 cm, pas 0,1 cm."
+  },
+  "methode_flash": "Loupe : objet entre F et la lentille, donc à moins de f = 1/V.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loupe et le microscope",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/loupe-microscope/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1a3955baf6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0005",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "formule des lentilles",
+   "grandissement",
+   "image virtuelle"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un objet est placé à 8 cm d'une lentille convergente de distance focale 12 cm. Où se forme l'image et quelle est sa taille par rapport à l'objet ? (convention : 1/f = 1/p + 1/p', distance image négative si l'image est virtuelle)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Réelle, à 24 cm, de l'autre côté, agrandie 3 fois",
+   "Réelle, à 4,8 cm, de l'autre côté, réduite (× 0,6)",
+   "Virtuelle, à 4,8 cm, du côté de l'objet, réduite (× 0,6)",
+   "Virtuelle, à 24 cm, du côté de l'objet, agrandie 3 fois"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1/p' = 1/12 − 1/8 = 2/24 − 3/24 = −1/24, donc p' = −24 cm : image virtuelle du côté de l'objet.",
+   "Grandissement : |p'|/p = 24/8 = 3, image droite.",
+   "Réponse : virtuelle, à 24 cm, agrandie 3 fois."
+  ],
+  "pourquoi": {
+   "0": "Le signe négatif de p' indique une image virtuelle, du même côté que l'objet.",
+   "1": "Tu as additionné les inverses : 1/p' = 1/f − 1/p.",
+   "2": "Tu as additionné 1/12 et 1/8 au lieu de soustraire."
+  },
+  "methode_flash": "1/p' = 1/f − 1/p ; p' < 0 ⇒ image virtuelle.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1a3955baf6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0006",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "construction d'image",
+   "lentille convergente"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un objet, d'abord très loin d'une lentille convergente, est rapproché peu à peu jusqu'à son foyer objet F (sans le dépasser). Que fait son image réelle pendant ce temps ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle s'éloigne de la lentille et rapetisse",
+   "Elle se rapproche de la lentille et grandit",
+   "Elle ne bouge pas, seule sa taille change",
+   "Elle s'éloigne de la lentille et grandit"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Objet à l'infini : image en F'. Objet en 2F : image en 2F', même taille.",
+   "Objet tout près de F : image très loin et très grande.",
+   "Réponse : elle s'éloigne et grandit."
+  ],
+  "pourquoi": {
+   "0": "L'image grandit : |p'|/p augmente quand l'objet approche de F.",
+   "1": "Quand l'objet approche de F, l'image part vers l'infini : elle s'éloigne.",
+   "2": "Si l'objet bouge, la position de l'image change aussi."
+  },
+  "methode_flash": "L'objet approche de F ⇒ l'image fuit vers l'infini en grandissant.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1a3955baf6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0007",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille convergente",
+   "relation de conjugaison",
+   "retour inverse de la lumière"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Sur un banc d'optique, une lampe est à 24 cm d'une lentille convergente et son image nette se forme sur un écran à 120 cm de l'autre côté. On échange la lampe et l'écran : la lampe est maintenant à 120 cm de la lentille. Où faut-il placer l'écran pour retrouver une image nette ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "120 cm",
+   "20 cm",
+   "144 cm",
+   "24 cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La relation 1/f = 1/p + 1/p' ne change pas si on échange p et p'.",
+   "Avec p = 120 cm, l'image se forme donc à p' = 24 cm.",
+   "Vérification : 1/24 + 1/120 = 6/120, f = 20 cm dans les deux cas. Réponse : 24 cm."
+  ],
+  "pourquoi": {
+   "0": "Si l'écran restait à 120 cm, on aurait p = p' = 120 cm, ce qui demanderait f = 60 cm.",
+   "1": "20 cm est la distance focale : l'image ne s'y forme que pour un objet très lointain.",
+   "2": "144 cm est la distance entre la lampe et l'écran ; l'écran, lui, doit être à 24 cm de la lentille."
+  },
+  "methode_flash": "Retour inverse de la lumière : objet et image sont interchangeables.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-8929e074e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0008",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "formule des lentilles",
+   "image réelle"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une petite lampe est posée sur l'axe d'une lentille convergente de distance focale 20 cm, à 30 cm de celle-ci. À quelle distance derrière la lentille ses rayons se recoupent-ils ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 cm",
+   "12 cm",
+   "20 cm",
+   "60 cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1/p' = 1/f − 1/p = 1/20 − 1/30 = 3/60 − 2/60 = 1/60.",
+   "p' = 60 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 30 − 20 : les distances ne se soustraient pas, ce sont leurs inverses.",
+   "1": "Tu as additionné 1/20 et 1/30 au lieu de les soustraire.",
+   "2": "Les rayons se recoupent en F' seulement s'ils arrivent parallèles."
+  },
+  "methode_flash": "1/p' = 1/f − 1/p, puis on inverse.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8929e074e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0009",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "tracé de rayons",
+   "image virtuelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une source ponctuelle est placée sur l'axe d'une lentille convergente, entre le foyer objet F et la lentille. Comment sont les rayons après la lentille ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ils divergent, comme s'ils venaient d'un point situé avant la lentille",
+   "Ils convergent exactement en F'",
+   "Ils ressortent parallèles à l'axe",
+   "Ils convergent vers un point situé au-delà de F'"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Source plus près que F : la lentille ne suffit pas à rendre les rayons convergents.",
+   "Ils restent divergents ; leurs prolongements se coupent avant la lentille : image virtuelle.",
+   "Réponse : ils divergent depuis un point virtuel."
+  ],
+  "pourquoi": {
+   "1": "Seuls des rayons arrivant parallèles à l'axe convergent en F'.",
+   "2": "C'est le cas d'une source placée exactement en F.",
+   "3": "Il faudrait que la source soit au-delà de F."
+  },
+  "methode_flash": "Avant F : divergents ; en F : parallèles ; au-delà de F : convergents.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-8929e074e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0010",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "nature de l'image",
+   "myopie"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Tu regardes le visage d'un ami myope à travers ses lunettes, dont les verres sont divergents. Comment ses yeux te paraissent-ils ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Plus grands, car ses verres grossissent",
+   "De la même taille, car les verres sont minces",
+   "Plus petits et renversés",
+   "Plus petits, et à l'endroit"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ses yeux sont des objets réels placés derrière les verres divergents, vus de ta position.",
+   "Une lentille divergente donne d'un objet réel une image virtuelle, droite et plus petite.",
+   "Ses yeux paraissent plus petits, et à l'endroit."
+  ],
+  "pourquoi": {
+   "0": "Ce sont des verres convergents (hypermétropie) qui font paraître les yeux plus grands.",
+   "1": "Même mince, un verre divergent modifie la taille de l'image.",
+   "2": "L'image d'un objet réel par une lentille divergente est toujours droite, jamais renversée."
+  },
+  "methode_flash": "Divergente : image virtuelle, droite, réduite.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L’œil et sa correction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/oeil/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1e37fa8a76"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0011",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "formule des lentilles"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un objet est placé à 15 cm d'une lentille divergente de distance focale −10 cm. Où se forme son image ? (convention : 1/f = 1/p + 1/p', distance image négative si l'image est virtuelle)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À 6 cm de la lentille, du côté de l'objet",
+   "À 30 cm de la lentille, de l'autre côté",
+   "À 6 cm de la lentille, de l'autre côté",
+   "À 30 cm de la lentille, du côté de l'objet"
+  ],
+  "bonne": 0,
+  "correction": [
+   "1/p' = 1/f − 1/p = −1/10 − 1/15 = −3/30 − 2/30 = −5/30.",
+   "p' = −6 cm : image virtuelle, à 6 cm, du côté de l'objet."
+  ],
+  "pourquoi": {
+   "1": "Tu as pris f = +10 cm : la lentille est divergente.",
+   "2": "p' négatif : l'image est virtuelle, du côté de l'objet.",
+   "3": "Tu as fait 1/10 − 1/15 en oubliant le signe de f."
+  },
+  "methode_flash": "Divergente : f < 0, et l'image est toujours du côté de l'objet.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1e37fa8a76"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0012",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "nature de l'image"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Un objet réel est placé devant une lentille divergente, à n'importe quelle distance. Quelles affirmations sont exactes ?<br>I. L'image est toujours virtuelle.<br>II. L'image est toujours plus petite que l'objet.<br>III. On peut recueillir l'image sur un écran si l'objet est assez loin.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : vrai, quelle que soit la distance.",
+   "II : vrai, l'image est entre F' et la lentille, plus proche que l'objet.",
+   "III : faux, une image virtuelle ne peut pas être projetée. Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "II est juste aussi : le grandissement d'une divergente est toujours inférieur à 1 pour un objet réel.",
+   "2": "III est faux : une image virtuelle ne se projette pas sur un écran.",
+   "3": "III est faux : l'image d'une divergente n'est jamais réelle pour un objet réel."
+  },
+  "methode_flash": "Divergente : rien à projeter, tout est réduit.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1e37fa8a76"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0013",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "angle limite",
+   "indice de réfraction"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "L'indice du diamant vaut 2,4, celui du verre 1,5. Pourquoi un diamant taillé étincelle-t-il bien plus qu'une imitation en verre de même forme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce qu'il émet lui-même de la lumière",
+   "Parce que son indice élevé lui donne un angle limite plus grand",
+   "Parce que la lumière va plus vite dans le diamant",
+   "Parce que son angle limite est petit : beaucoup de rayons sont piégés par réflexion totale"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Angle limite vers l'air : sin θL = 1/n.",
+   "Diamant : sin θL ≈ 0,42 (θL ≈ 25°) ; verre : sin θL ≈ 0,67 (θL ≈ 42°).",
+   "Avec un petit angle limite, la plupart des rayons subissent plusieurs réflexions totales avant de ressortir par le dessus : le diamant étincelle."
+  ],
+  "pourquoi": {
+   "0": "Un diamant n'est pas une source de lumière : il renvoie la lumière qu'il reçoit.",
+   "1": "C'est l'inverse : plus l'indice est grand, plus l'angle limite est petit.",
+   "2": "v = c/n : avec un indice plus grand, la lumière va moins vite dans le diamant."
+  },
+  "methode_flash": "sin θL = n₂/n₁ : grand indice, petit angle limite.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2c8d54309d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0014",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "angle limite",
+   "réflexion totale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un cristal transparent fictif a un indice de réfraction supposé égal à 2. Quel est l'angle limite pour la lumière qui passe de ce cristal vers l'air ? (sin 30° = 1/2 ; sin 45° ≈ 0,71 ; sin 60° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30°",
+   "45°",
+   "60°",
+   "90°"
+  ],
+  "bonne": 0,
+  "correction": [
+   "À l'angle limite, le rayon réfracté rase la surface : n sin θ<sub>L</sub> = 1 × sin 90°.",
+   "sin θ<sub>L</sub> = 1/n = 1/2.",
+   "θ<sub>L</sub> = 30°."
+  ],
+  "pourquoi": {
+   "1": "45° correspondrait à un indice de √2 ≈ 1,41.",
+   "2": "Tu as utilisé cos θ = 1/n au lieu de sin θ = 1/n.",
+   "3": "90° est l'angle de réfraction à la limite, pas l'angle d'incidence limite."
+  },
+  "methode_flash": "sin θ<sub>L</sub> = n₂/n₁.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2c8d54309d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0015",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "fibre optique",
+   "réflexion totale"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans une fibre optique (comme celle d'un endoscope), pourquoi la lumière reste-t-elle prisonnière du cœur de la fibre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que le cœur est plus réfringent que la gaine et que l'incidence dépasse l'angle limite",
+   "Parce que la lumière est absorbée puis réémise par le verre",
+   "Parce que la gaine est recouverte d'une couche de métal qui réfléchit la lumière",
+   "Parce que le cœur est moins réfringent que la gaine qui l'entoure"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La lumière frappe la paroi du cœur sous une grande incidence.",
+   "Si le cœur est plus réfringent que la gaine et que l'incidence dépasse l'angle limite, toute la lumière est réfléchie.",
+   "Réponse : cœur plus réfringent et incidence supérieure à l'angle limite."
+  ],
+  "pourquoi": {
+   "1": "La lumière n'est pas absorbée : elle rebondit sans perte sur la paroi.",
+   "2": "Pas de métal : c'est la réflexion totale à l'interface cœur/gaine.",
+   "3": "C'est l'inverse : la réflexion totale exige un cœur plus réfringent."
+  },
+  "methode_flash": "Fibre optique = réflexions totales en série.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2c8d54309d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0016",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "foyer image",
+   "rayons particuliers"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Un rayon arrive parallèlement à l'axe optique sur une lentille divergente ; après la lentille, il s'écarte de l'axe. Par quel point passe le prolongement vers l'arrière du rayon qui ressort ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Par le centre optique O",
+   "Par le foyer image F', situé du côté d'où vient la lumière",
+   "Par un foyer situé derrière la lentille, du côté opposé à la lumière",
+   "Par le point situé à deux distances focales, du côté de la lumière"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour une lentille divergente, le foyer image F' est du même côté que la lumière incidente.",
+   "Un rayon parallèle à l'axe ressort en semblant venir de F'.",
+   "Son prolongement vers l'arrière passe par F'."
+  ],
+  "pourquoi": {
+   "0": "Seul un rayon qui passe par O n'est pas dévié ; celui-ci arrive parallèle à l'axe, loin de O.",
+   "2": "C'est le cas d'une lentille convergente : le rayon y passe réellement par F', derrière elle.",
+   "3": "Le point à deux distances focales n'intervient pas dans le tracé du rayon parallèle à l'axe."
+  },
+  "methode_flash": "Divergente : le rayon parallèle à l'axe semble venir de F'.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6f9188ae9f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0017",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "tracé de rayons",
+   "centre optique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un rayon passe par le centre optique O d'une lentille mince. Comment ressort-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parallèle à l'axe optique",
+   "En passant par le foyer image F'",
+   "En étant renvoyé vers l'arrière",
+   "Sans être dévié"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Au centre d'une lentille mince, les deux faces sont presque parallèles.",
+   "Le rayon traverse comme une lame mince : il n'est pas dévié.",
+   "Réponse : sans déviation."
+  ],
+  "pourquoi": {
+   "0": "C'est le cas d'un rayon passant par le foyer objet F (lentille convergente).",
+   "1": "C'est le cas d'un rayon arrivant parallèle à l'axe.",
+   "2": "Une lentille transmet la lumière ; elle ne la renvoie pas comme un miroir."
+  },
+  "methode_flash": "Par O : tout droit.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6f9188ae9f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0018",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "tracé de rayons",
+   "foyer objet"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Après avoir traversé une lentille convergente, un rayon ressort parallèle à l'axe optique. Par où passait-il avant la lentille ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Par le foyer objet F",
+   "Par le foyer image F'",
+   "Par le centre optique O",
+   "Parallèlement à l'axe, lui aussi"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le chemin de la lumière est réversible.",
+   "Un rayon parallèle à l'axe passe par F' ; à l'envers, un rayon passant par F ressort parallèle.",
+   "Réponse : par le foyer objet F."
+  ],
+  "pourquoi": {
+   "1": "F' est le point où passent, après la lentille, les rayons arrivés parallèles.",
+   "2": "Un rayon par O ressort sans déviation, pas forcément parallèle à l'axe.",
+   "3": "Un rayon parallèle à l'axe ressort en passant par F', pas parallèle."
+  },
+  "methode_flash": "Par F avant ⇒ parallèle après.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6f9188ae9f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0019",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réfraction",
+   "lois de Snell-Descartes",
+   "couches parallèles"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un rayon venant de l'air traverse une couche d'eau (n = 1,33), puis entre dans un bloc de verre (n = 1,5). On enlève la couche d'eau : le rayon passe directement de l'air au verre, avec le même angle d'incidence dans l'air. Comment est son angle de réfraction dans le verre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Plus grand qu'avec la couche d'eau",
+   "Plus petit qu'avec la couche d'eau",
+   "Le même qu'avec la couche d'eau",
+   "Cela dépend de l'épaisseur de la couche d'eau"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Entre couches à faces parallèles, n·sin θ garde la même valeur d'une couche à l'autre.",
+   "Avec l'eau : 1 × sin θ(air) = 1,33 × sin θ(eau) = 1,5 × sin θ(verre) ; sans l'eau : 1 × sin θ(air) = 1,5 × sin θ(verre).",
+   "L'angle dans le verre ne dépend que de l'angle dans l'air : il est le même."
+  ],
+  "pourquoi": {
+   "0": "La couche d'eau ne change pas le produit n·sin θ ; elle ne modifie donc pas l'angle final dans le verre.",
+   "1": "Même raison : seuls l'indice du verre et l'angle dans l'air fixent l'angle dans le verre.",
+   "3": "Une couche à faces parallèles décale le rayon, mais ne change pas sa direction finale."
+  },
+  "methode_flash": "Couches parallèles : n·sin θ est le même dans toutes les couches.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ae0dbb473a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0020",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réfraction",
+   "lame à faces parallèles"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un rayon traverse en oblique une vitre (lame de verre à faces parallèles) entourée d'air. Comment est le rayon qui ressort de l'autre côté ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parallèle au rayon incident, mais légèrement décalé",
+   "Exactement dans le prolongement du rayon incident",
+   "Plus proche de la normale que le rayon incident",
+   "Bloqué par réflexion totale sur la seconde face"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Entrée : sin i = n sin r. Sortie : n sin r = sin i'.",
+   "Donc i' = i : le rayon sort parallèle à sa direction d'arrivée.",
+   "Le passage dans le verre l'a seulement décalé latéralement."
+  ],
+  "pourquoi": {
+   "1": "Le rayon est dévié dans le verre : il ressort décalé.",
+   "2": "En ressortant dans l'air, il retrouve son angle de départ.",
+   "3": "L'angle sur la seconde face est toujours inférieur à l'angle limite pour une lame à faces parallèles."
+  },
+  "methode_flash": "Faces parallèles : direction conservée, rayon décalé.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ae0dbb473a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0021",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loi de Snell-Descartes",
+   "milieux successifs"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un rayon traverse trois couches parallèles : un matériau fictif d'indice √2 (valeur supposée), où il fait 30° avec la normale, puis une couche d'indice 1,3, puis l'air. Quel angle fait-il avec la normale dans l'air ? (sin 45° = √2/2)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Environ 21°",
+   "30°",
+   "45°",
+   "60°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Snell-Descartes à chaque interface : n sin θ garde la même valeur d'une couche à l'autre.",
+   "Donc √2 × sin 30° = 1 × sin θ<sub>air</sub>, sans avoir besoin de la couche du milieu.",
+   "sin θ<sub>air</sub> = √2/2 : θ = 45°."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par √2 au lieu de multiplier.",
+   "1": "Le rayon est dévié : l'indice change entre le premier matériau et l'air.",
+   "3": "Tu as multiplié l'angle par 2 au lieu de multiplier le sinus par √2."
+  },
+  "methode_flash": "Couches parallèles : n sin θ se conserve, les couches intermédiaires ne comptent pas.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ae0dbb473a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0022",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "foyer image",
+   "vergence",
+   "objet à l'infini"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Avec une lentille de vergence +5 δ, tu concentres la lumière du Soleil sur une feuille. À quelle distance de la lentille dois-tu placer la feuille pour obtenir le point le plus brillant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 cm",
+   "5 cm",
+   "20 cm",
+   "40 cm"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le Soleil est très loin : ses rayons arrivent parallèles et convergent au foyer image F'.",
+   "f = 1/V = 1/5 = 0,2 m.",
+   "Réponse : 20 cm."
+  ],
+  "pourquoi": {
+   "0": "Erreur de conversion : 0,2 m valent 20 cm.",
+   "1": "La vergence ne se lit pas en centimètres : f = 1/V en mètres.",
+   "3": "40 cm = 2f : c'est la position de l'image d'un objet placé en 2F, pas du Soleil."
+  },
+  "methode_flash": "Objet à l'infini ⇒ image au foyer, à f = 1/V.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5c6ef63882"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0023",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "mise au point",
+   "formule des lentilles"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "L'objectif d'un appareil photo est réglé pour un paysage lointain : l'image se forme sur le capteur. Tu veux ensuite photographier une fleur à 1 m. Que faut-il faire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Rapprocher l'objectif du capteur",
+   "Ne rien changer : l'image reste au foyer",
+   "Retourner l'objectif",
+   "Éloigner l'objectif du capteur"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Paysage lointain : image en F', le capteur est à f de l'objectif.",
+   "Objet plus proche : 1/p' = 1/f − 1/p devient plus petit, donc p' devient plus grand que f.",
+   "Il faut éloigner l'objectif du capteur."
+  ],
+  "pourquoi": {
+   "0": "Pour un objet proche, l'image se forme plus loin que F' : il faut s'éloigner du capteur.",
+   "1": "Seuls les objets très lointains donnent une image au foyer.",
+   "2": "L'orientation de la lentille ne change pas sa distance focale."
+  },
+  "methode_flash": "Objet qui se rapproche ⇒ image qui s'éloigne.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5c6ef63882"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0024",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "construction d'image",
+   "objet en 2F"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un objet est placé à deux fois la distance focale d'une lentille convergente. Comment est son image ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Réelle, renversée, deux fois plus petite, au foyer F'",
+   "Virtuelle, droite, deux fois plus grande, du côté de l'objet",
+   "Réelle, droite, de même taille, à 2f derrière la lentille",
+   "Réelle, renversée, de même taille, à 2f derrière la lentille"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1/p' = 1/f − 1/(2f) = 1/(2f) : p' = 2f.",
+   "Grandissement : −p'/p = −1 : même taille, renversée.",
+   "Réponse : réelle, renversée, même taille, à 2f."
+  ],
+  "pourquoi": {
+   "0": "Au foyer, on trouve l'image d'un objet très lointain.",
+   "1": "Une image virtuelle demande un objet plus proche que F.",
+   "2": "Une image réelle donnée par une seule lentille est toujours renversée."
+  },
+  "methode_flash": "Objet en 2F ⇒ image en 2F', même taille, renversée.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5c6ef63882"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0025",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "formation d'image",
+   "lentille"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une lentille convergente projette sur un écran l'image nette d'une bougie. On colle un carton opaque sur la moitié supérieure de la lentille. Qu'observe-t-on sur l'écran ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La bougie entière, mais moins lumineuse",
+   "Seulement la moitié inférieure de la bougie",
+   "Plus rien du tout",
+   "Seulement la moitié supérieure de la bougie"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chaque point de la bougie envoie des rayons sur toute la surface de la lentille.",
+   "La moitié libre suffit à faire converger les rayons de chaque point vers son image.",
+   "Image complète, mais avec deux fois moins de lumière."
+  ],
+  "pourquoi": {
+   "1": "Chaque point de la lentille reçoit des rayons de toute la bougie : rien n'est coupé.",
+   "2": "La moitié libre de la lentille forme encore toute l'image.",
+   "3": "Le carton ne supprime aucune partie de l'image, seulement une partie de la lumière."
+  },
+  "methode_flash": "Cacher une partie d'une lentille assombrit l'image, sans la couper.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ad50c06217"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0026",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loupe",
+   "distance focale",
+   "diamètre"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On remplace une loupe par une autre, taillée dans le même verre avec les mêmes courbures, mais deux fois plus large. Que devient le grossissement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il ne change pas",
+   "Il double",
+   "Il est divisé par deux",
+   "Il est multiplié par quatre"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La distance focale ne dépend que du verre et des courbures des faces.",
+   "Même f ⇒ même grossissement ; seuls le champ et la luminosité augmentent.",
+   "Réponse : il ne change pas."
+  ],
+  "pourquoi": {
+   "1": "Le grossissement dépend de la distance focale, pas du diamètre.",
+   "2": "Un plus grand diamètre ne réduit pas le grossissement.",
+   "3": "La surface quadruple, mais cela ne change que la quantité de lumière."
+  },
+  "methode_flash": "Le diamètre règle la lumière ; la courbure règle le grossissement.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loupe et le microscope",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/loupe-microscope/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ad50c06217"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0027",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "distance focale",
+   "courbure",
+   "vergence"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Deux lentilles convergentes sont taillées dans le même verre ; la première est nettement plus bombée que la seconde. Quelle affirmation est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les deux ont la même distance focale, car elles sont dans le même verre",
+   "La plus bombée a la plus grande distance focale",
+   "La plus bombée est divergente",
+   "La plus bombée a la plus petite distance focale"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une lentille plus bombée dévie plus fortement les rayons.",
+   "Elle les fait converger plus près : f plus courte, vergence plus grande.",
+   "Réponse : la plus bombée a la plus petite distance focale."
+  ],
+  "pourquoi": {
+   "0": "La focale dépend aussi de la courbure des faces.",
+   "1": "Inversion : plus bombée = plus convergente = focale plus courte.",
+   "2": "Une lentille plus épaisse au centre qu'au bord est toujours convergente (dans l'air)."
+  },
+  "methode_flash": "Plus bombée ⇒ plus convergente ⇒ f plus petite.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ad50c06217"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0028",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "grandissement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un objet de 6 cm de haut est placé à 15 cm d'une lentille divergente de distance focale −30 cm. Quelle est la hauteur de son image ? (convention : 1/f = 1/p + 1/p', distance image négative si l'image est virtuelle)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 cm",
+   "3 cm",
+   "4 cm",
+   "12 cm"
+  ],
+  "bonne": 2,
+  "correction": [
+   "1/p' = −1/30 − 1/15 = −3/30, donc p' = −10 cm (image virtuelle).",
+   "Grandissement : |p'|/p = 10/15 = 2/3.",
+   "Hauteur : 6 × 2/3 = 4 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris un grandissement de 1/3 sans calculer la position de l'image.",
+   "1": "Tu as divisé la hauteur par 2 parce que l'objet est à mi-chemin du foyer.",
+   "3": "Tu as pris f = +30 cm : avec une convergente, on obtiendrait 12 cm, mais la lentille est divergente."
+  },
+  "methode_flash": "Position d'abord, taille ensuite : h' = h × |p'|/p.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c7630b74da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0029",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "grandissement",
+   "loupe",
+   "image virtuelle"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un objet est placé à 4 cm d'une lentille convergente de distance focale 8 cm. Quel est le grandissement (rapport des tailles image/objet) ? (convention : 1/f = 1/p + 1/p', distance image négative si l'image est virtuelle)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/2",
+   "2/3",
+   "1",
+   "2"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1/p' = 1/8 − 1/4 = −1/8, donc p' = −8 cm.",
+   "Grandissement : |p'|/p = 8/4 = 2 (image droite, virtuelle)."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé p/|p'| au lieu de |p'|/p.",
+   "1": "Tu as additionné 1/8 et 1/4 au lieu de les soustraire.",
+   "2": "Tu as comparé |p'| à f au lieu de |p'| à p."
+  },
+  "methode_flash": "Objet à f/2 d'une convergente : image virtuelle 2 fois plus grande.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loupe et le microscope",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/loupe-microscope/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c7630b74da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0030",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "grandissement",
+   "image réelle"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une lentille donne d'un objet placé à 60 cm une image réelle deux fois plus petite que lui. À quelle distance de la lentille se trouve l'image ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15 cm",
+   "30 cm",
+   "60 cm",
+   "120 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Grandissement = p'/p (en valeur absolue).",
+   "p'/60 = 1/2, donc p' = 30 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 4 au lieu de 2.",
+   "2": "Image à 60 cm : grandissement 1, pas 1/2.",
+   "3": "Tu as multiplié par 2 : l'image plus petite est plus proche de la lentille."
+  },
+  "methode_flash": "|γ| = p'/p : taille et distance varient ensemble.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c7630b74da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0031",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "angle limite",
+   "indice de réfraction"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un bloc de verre (n = 1,5) est d'abord dans l'air, puis plongé dans l'eau (n = 1,33). Comment évolue l'angle limite de réflexion totale sur une face du bloc ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il augmente : environ 62° au lieu de 42°",
+   "Il diminue : environ 30° au lieu de 42°",
+   "Il reste le même, environ 42°",
+   "Il n'existe plus : la réflexion totale devient impossible"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Angle limite : sin θL = n(extérieur) / n(verre).",
+   "Dans l'air : 1/1,5 ≈ 0,67, θL ≈ 42° ; dans l'eau : 1,33/1,5 ≈ 0,89, θL ≈ 62°.",
+   "L'angle limite augmente : la réflexion totale demande une incidence plus rasante."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé une seconde fois par l'indice de l'eau : 1/(1,5 × 1,33) ≈ 0,5 donne 30°.",
+   "2": "L'angle limite dépend des deux indices, pas seulement de celui du verre.",
+   "3": "Le verre reste plus réfringent que l'eau (1,5 > 1,33) : la réflexion totale reste possible, au-delà de 62°."
+  },
+  "methode_flash": "sin θL = n₂/n₁ : plus le milieu extérieur est réfringent, plus θL est grand.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4edbe96790"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0032",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "angle limite",
+   "eau"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "La lumière passe de l'eau (n = 4/3) vers l'air. Que vaut le sinus de l'angle limite ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/3",
+   "3/4",
+   "4/3",
+   "√2/2"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À l'angle limite : n<sub>eau</sub> sin θ<sub>L</sub> = n<sub>air</sub> × sin 90°.",
+   "sin θ<sub>L</sub> = 1/(4/3) = 3/4 (θ<sub>L</sub> ≈ 49°)."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 4/3 − 1 au lieu de 1/(4/3).",
+   "2": "Un sinus ne peut pas dépasser 1 : tu as inversé le rapport.",
+   "3": "√2/2 correspond à un angle limite de 45°, donc à un indice √2."
+  },
+  "methode_flash": "sin θ<sub>L</sub> = n<sub>moins réfringent</sub> / n<sub>plus réfringent</sub>.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4edbe96790"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0033",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "angle limite"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 1,
+  "enonce": "Quelles affirmations sur la réflexion totale sont exactes ?<br>I. Elle n'est possible que si la lumière va vers un milieu d'indice plus petit.<br>II. Elle se produit quand l'angle d'incidence dépasse l'angle limite.<br>III. Même en réflexion totale, une partie de la lumière traverse la surface.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II seulement",
+   "I et II seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai, il faut n₁ > n₂.",
+   "II : vrai, au-delà de θ<sub>L</sub> il n'y a plus de rayon réfracté.",
+   "III : faux, la totalité de la lumière est réfléchie. Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "II est juste aussi : c'est la condition sur l'angle.",
+   "1": "I est juste aussi : sans milieu moins réfringent, il n'y a pas d'angle limite.",
+   "3": "III est faux : en réflexion totale, toute la lumière est réfléchie."
+  },
+  "methode_flash": "Réflexion totale = n₁ > n₂ ET incidence > angle limite.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4edbe96790"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0034",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "miroir plan",
+   "images multiples"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Deux miroirs plans verticaux forment entre eux un angle α = 60°. Tu poses une bougie entre les deux. On admet que, lorsque 360°/α est un nombre entier pair, le nombre d'images vaut 360°/α − 1. Combien d'images de la bougie vois-tu dans les miroirs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6",
+   "5",
+   "3",
+   "2"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Relation donnée : nombre d'images = 360°/α − 1 (ici 360°/α est entier et pair).",
+   "360°/60° = 6.",
+   "Nombre d'images : 6 − 1 = 5."
+  ],
+  "pourquoi": {
+   "0": "6 = 360°/α : les 6 secteurs de 60° contiennent la bougie elle-même et ses images ; il faut retirer l'objet (− 1).",
+   "2": "Tu as divisé 6 par 2 : chaque image donnée par un miroir est encore réfléchie par l'autre.",
+   "3": "Tu n'as compté que les images directes (une par miroir) ; les images d'images comptent aussi."
+  },
+  "methode_flash": "Deux miroirs à α : 360°/α − 1 images.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux miroirs",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c08-deux-miroirs/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-23a948e3ea"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p8-0035",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion",
+   "miroirs plans",
+   "catadioptre"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Deux miroirs plans sont assemblés à angle droit. Un rayon, dans un plan perpendiculaire à leur arête, se réfléchit sur l'un puis sur l'autre. Comment repart-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parallèlement à sa direction d'arrivée, en sens inverse",
+   "Dans la même direction et le même sens qu'à l'arrivée",
+   "Perpendiculairement à sa direction d'arrivée",
+   "Il reste piégé entre les deux miroirs"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Deux miroirs à angle α font tourner le rayon d'un angle 2α au total.",
+   "Ici 2 × 90° = 180° : le rayon repart vers l'arrière.",
+   "C'est le principe des catadioptres de vélo."
+  ],
+  "pourquoi": {
+   "1": "Ce serait un rayon non dévié : deux réflexions à 90° le renvoient vers l'arrière.",
+   "2": "Chaque réflexion tourne le rayon ; les deux ensemble le font tourner de 180°.",
+   "3": "Avec un angle de 90°, le rayon ressort après deux réflexions."
+  },
+  "methode_flash": "Coin à 90° : retour à l'envoyeur.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux miroirs",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c08-deux-miroirs/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-23a948e3ea"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0036",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion",
+   "rotation d'un miroir"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un rayon fixe tombe sur un miroir plan. On fait tourner le miroir de 10°. De quel angle tourne le rayon réfléchi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5°",
+   "10°",
+   "20°",
+   "40°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Si le miroir tourne de 10°, sa normale aussi : l'angle d'incidence change de 10°.",
+   "L'angle de réflexion change aussi de 10°, de l'autre côté de la normale.",
+   "Le rayon réfléchi tourne de 2 × 10° = 20°."
+  ],
+  "pourquoi": {
+   "0": "Le rayon réfléchi tourne plus que le miroir, pas moins.",
+   "1": "La normale tourne de 10°, mais l'incidence et la réflexion changent chacune de 10°.",
+   "3": "Tu as compté le doublement deux fois."
+  },
+  "methode_flash": "Miroir qui tourne de α ⇒ rayon réfléchi qui tourne de 2α.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Miroir plan et réflexion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/reflexion-miroir/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-23a948e3ea"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0037",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "fibre optique",
+   "réflexion totale",
+   "angle limite"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une fibre optique, la lumière avance par réflexions totales sur la paroi du cœur. Si l'on courbe trop fortement la fibre, une partie de la lumière s'échappe. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans le coude, l'angle d'incidence sur la paroi devient plus petit que l'angle limite",
+   "Dans le coude, l'angle d'incidence sur la paroi devient plus grand que l'angle limite",
+   "La courbure fait baisser l'indice du cœur jusqu'à celui de l'air",
+   "La lumière ralentit dans le coude et ne peut plus avancer"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La réflexion totale exige un angle d'incidence supérieur à l'angle limite.",
+   "Dans un coude serré, la paroi se tourne vers le rayon : l'incidence devient moins rasante, l'angle d'incidence diminue.",
+   "Sous l'angle limite, une partie de la lumière est réfractée et sort de la fibre."
+  ],
+  "pourquoi": {
+   "1": "Au-dessus de l'angle limite, la réflexion reste totale : la lumière ne sortirait pas.",
+   "2": "Courber la fibre ne change pas la matière du cœur, donc pas son indice.",
+   "3": "La célérité dans le cœur dépend de son indice, pas de la forme de la fibre."
+  },
+  "methode_flash": "Réflexion totale si incidence > angle limite ; sinon, une partie sort.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d70db561ce"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0038",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "loi de Snell-Descartes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un bloc de verre (n = 1,5), un rayon arrive sur la face qui le sépare de l'air avec un angle d'incidence de 60°. Que devient-il ? (sin 60° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il ressort en s'écartant de la normale",
+   "Il ressort sans être dévié",
+   "Il ressort en se rapprochant de la normale",
+   "Il est totalement réfléchi"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Snell-Descartes : sin r = 1,5 × sin 60° ≈ 1,3.",
+   "Un sinus ne dépasse pas 1 : pas de rayon réfracté.",
+   "Réponse : réflexion totale."
+  ],
+  "pourquoi": {
+   "0": "Pour ressortir, il faudrait sin r = 1,5 × 0,87 ≈ 1,3 : impossible.",
+   "1": "Seul un rayon d'incidence nulle traverse sans déviation.",
+   "2": "Vers un milieu moins réfringent, un rayon réfracté s'écarte toujours de la normale."
+  },
+  "methode_flash": "Si n₁ sin i > n₂, aucun rayon ne sort.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d70db561ce"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0039",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "angle limite",
+   "réflexion totale",
+   "réflexion partielle"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Pour un verre entouré d'air, l'angle limite vaut 42°. Quelles affirmations sont exactes ?<br>I. Sous une incidence de 30°, une partie de la lumière ressort dans l'air.<br>II. Sous une incidence de 50°, toute la lumière est réfléchie.<br>III. Sous une incidence de 42°, le rayon réfracté rase la surface.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : 30° < 42°, réfraction (plus une faible réflexion). Vrai.",
+   "II : 50° > 42°, réflexion totale. Vrai.",
+   "III : à 42°, l'angle de réfraction vaut 90°. Vrai. Réponse : I, II et III."
+  ],
+  "pourquoi": {
+   "0": "II et III sont justes aussi.",
+   "1": "III est juste aussi : c'est la définition de l'angle limite.",
+   "2": "I est juste : en dessous de l'angle limite, la lumière ressort (avec une petite réflexion partielle)."
+  },
+  "methode_flash": "Sous l'angle limite : ça sort ; au-dessus : tout revient.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d70db561ce"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0040",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille convergente",
+   "vergence",
+   "relation de conjugaison"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une lampe est à 15 cm d'une lentille convergente ; son image nette se forme sur un écran à 30 cm de l'autre côté. Sans bouger la lampe, on remplace la lentille par une lentille plus convergente. Où faut-il déplacer l'écran pour retrouver une image nette ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Plus près de la lentille",
+   "Plus loin de la lentille",
+   "Nulle part : l'image reste nette au même endroit",
+   "Aucune position : il n'y a plus d'image réelle"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Au départ : 1/f = 1/15 + 1/30 = 1/10, f = 10 cm.",
+   "Plus convergente : f plus petite, donc 1/p' = 1/f − 1/p plus grand.",
+   "p' diminue : l'écran doit se rapprocher de la lentille."
+  ],
+  "pourquoi": {
+   "1": "Une lentille plus convergente dévie davantage les rayons : ils se recoupent plus tôt, pas plus loin.",
+   "2": "La position de l'image dépend de la distance focale ; si f change, l'image se déplace.",
+   "3": "La lampe reste au-delà du nouveau foyer (f < 10 cm < 15 cm) : l'image reste réelle."
+  },
+  "methode_flash": "Lentille plus convergente : image réelle plus proche.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6b1f2a5db9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0041",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "vergence",
+   "formule des lentilles"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un objet est à 25 cm d'une lentille et son image réelle se forme à 1 m de celle-ci. Quelle est la vergence de la lentille ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,2 δ",
+   "3 δ",
+   "5 δ",
+   "125 δ"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Distances en mètres : p = 0,25 m, p' = 1 m.",
+   "V = 1/p + 1/p' = 4 + 1 = 5 δ."
+  ],
+  "pourquoi": {
+   "0": "Tu as donné f en mètres au lieu de la vergence 1/f.",
+   "1": "Tu as soustrait 1/1 de 1/0,25 au lieu de les additionner.",
+   "3": "Tu as additionné les distances en centimètres."
+  },
+  "methode_flash": "Vergence en dioptries : distances en mètres.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6b1f2a5db9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0042",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "formule des lentilles",
+   "banc d'optique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Sur un banc d'optique, un objet et un écran sont séparés de 40 cm. Tu disposes d'une lentille de distance focale 10 cm. Où dois-tu la placer pour obtenir une image nette sur l'écran ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À 10 cm de l'objet",
+   "À 20 cm de l'objet",
+   "À 30 cm de l'objet",
+   "Aucune position ne convient"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Il faut p + p' = 40 et 1/p + 1/p' = 1/10.",
+   "p = p' = 20 cm convient : 1/20 + 1/20 = 1/10.",
+   "C'est la seule solution (distance objet-écran égale à 4f) : lentille au milieu."
+  ],
+  "pourquoi": {
+   "0": "Objet au foyer : l'image serait à l'infini, pas sur l'écran.",
+   "2": "Alors 1/10 + 1/30 ≠ 1/10 : l'image ne tombe pas sur l'écran.",
+   "3": "Il existe une position, et une seule, car 40 cm = 4f."
+  },
+  "methode_flash": "Objet-écran = 4f : une seule position, lentille au milieu.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6b1f2a5db9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0043",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "prisme",
+   "instruments d'optique"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Dans des jumelles, on renvoie la lumière avec des prismes de verre, par réflexion totale, plutôt qu'avec des miroirs métalliques. Quel est l'avantage principal ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le prisme agrandit l'image",
+   "La réflexion totale renvoie toute la lumière, sans couche métallique qui en absorbe une partie ou se ternit",
+   "Le prisme décompose la lumière en couleurs, ce qui rend l'image plus nette",
+   "La lumière va plus vite dans le verre que dans l'air"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un miroir métallique absorbe toujours une partie de la lumière, et sa couche peut s'abîmer.",
+   "Une réflexion totale renvoie toute la lumière qui atteint la face (hors petites pertes à l'entrée et à la sortie du prisme).",
+   "Avantage : une image plus lumineuse, avec un système qui ne se ternit pas."
+  ],
+  "pourquoi": {
+   "0": "Une réflexion sur une face plane ne change pas la taille de l'image.",
+   "2": "Décomposer la lumière donnerait des franges colorées : ce serait un défaut. Ici, les rayons entrent et sortent perpendiculairement aux faces.",
+   "3": "La lumière va moins vite dans le verre (v = c/n)."
+  },
+  "methode_flash": "Réflexion totale = toute la lumière réfléchie.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-e3acbe0d12"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0044",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "prisme",
+   "jumelles"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans des jumelles, un rayon entre perpendiculairement par l'hypoténuse d'un prisme de verre isocèle rectangle (angle limite 42°). De quel angle est-il dévié en ressortant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "45°",
+   "90°",
+   "135°",
+   "180°"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le rayon frappe la première petite face sous 45° > 42° : réflexion totale, il tourne de 90°.",
+   "Il frappe ensuite la seconde petite face, encore sous 45° : il tourne de nouveau de 90°.",
+   "Il ressort par l'hypoténuse en sens inverse : déviation de 180°."
+  ],
+  "pourquoi": {
+   "0": "45° est l'angle d'incidence sur chaque petite face, pas la déviation.",
+   "1": "Une seule réflexion donnerait 90° ; ici il y en a deux.",
+   "2": "Ce n'est pas une somme de 90° et 45° : chaque réflexion tourne le rayon de 90°."
+  },
+  "methode_flash": "Entrée par l'hypoténuse : deux virages à 90°, retour en arrière.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-e3acbe0d12"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0045",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "angle limite",
+   "prisme"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On fabrique un prisme isocèle rectangle dans un plastique dont l'angle limite vaut 48°. Un rayon y entre perpendiculairement à une petite face. La réflexion sur l'hypoténuse est-elle totale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Non, une partie de la lumière ressort par l'hypoténuse",
+   "Oui, car l'angle d'incidence sur l'hypoténuse dépasse 48°",
+   "Oui, car le rayon entre sans déviation",
+   "Non, car le rayon ne peut pas entrer dans le prisme"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le rayon atteint l'hypoténuse sous 45°.",
+   "45° < 48° : on est en dessous de l'angle limite.",
+   "Une partie de la lumière est réfractée vers l'extérieur : la réflexion n'est pas totale."
+  ],
+  "pourquoi": {
+   "1": "L'angle d'incidence sur l'hypoténuse vaut 45°, moins que 48°.",
+   "2": "Entrer sans déviation ne dit rien sur ce qui se passe à l'hypoténuse.",
+   "3": "Sous incidence normale, le rayon entre toujours."
+  },
+  "methode_flash": "Ça marche seulement si 45° dépasse l'angle limite du matériau.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-e3acbe0d12"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0046",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "miroir plan",
+   "loi de la réflexion"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un rayon fixe frappe un miroir plan avec un angle d'incidence de 30°. De quel angle, au minimum, faut-il tourner le miroir pour que le rayon réfléchi reparte exactement vers la source ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15°",
+   "60°",
+   "30°",
+   "90°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le rayon repart vers la source si l'angle d'incidence devient nul : le miroir doit être perpendiculaire au rayon.",
+   "La normale fait 30° avec le rayon : il faut la tourner de 30°.",
+   "Le miroir tourne de 30° (le rayon réfléchi, lui, tourne de 60°)."
+  ],
+  "pourquoi": {
+   "0": "Tourner le miroir d'un angle α change l'incidence de α, pas de 2α : c'est le rayon réfléchi qui tourne de 2α.",
+   "1": "60° est l'angle dont tourne le rayon réfléchi, soit le double de la rotation du miroir.",
+   "3": "Après 90° de rotation, l'incidence vaudrait 60° : le rayon ne reviendrait pas vers la source."
+  },
+  "methode_flash": "Retour vers la source : incidence nulle, miroir perpendiculaire au rayon.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Deux miroirs",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c08-deux-miroirs/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4a5b3e9f22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0047",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loi de la réflexion",
+   "angle d'incidence"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un rayon frappe un miroir plan en faisant 20° avec la surface du miroir. Que vaut l'angle de réflexion ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20°",
+   "40°",
+   "70°",
+   "140°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'angle d'incidence se mesure depuis la normale : 90° − 20° = 70°.",
+   "Loi de la réflexion : angle de réflexion = angle d'incidence = 70°."
+  ],
+  "pourquoi": {
+   "0": "Les angles d'incidence et de réflexion se mesurent par rapport à la normale, pas à la surface.",
+   "1": "Tu as doublé l'angle de 20° : 40° est la déviation du rayon (180° − 2 × 70°), pas l'angle de réflexion.",
+   "3": "140° = 2 × 70° est l'angle entre le rayon incident et le rayon réfléchi, pas l'angle de réflexion."
+  },
+  "methode_flash": "Toujours mesurer les angles depuis la normale.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Miroir plan et réflexion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/reflexion-miroir/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4a5b3e9f22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0048",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loi de la réflexion"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un rayon arrive sur un miroir plan avec un angle d'incidence de 35°. Quel angle font entre eux le rayon incident et le rayon réfléchi, de part et d'autre de la normale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "35°",
+   "70°",
+   "110°",
+   "145°"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Angle d'incidence = angle de réflexion = 35°.",
+   "Les deux rayons sont de part et d'autre de la normale : 35° + 35° = 70°."
+  ],
+  "pourquoi": {
+   "0": "35° est l'angle entre un des rayons et la normale.",
+   "2": "110° est la déviation du rayon (180° − 70°), pas l'angle entre les deux rayons.",
+   "3": "Tu as fait 180° − 35° : ce n'est ni l'angle entre les deux rayons (2 × 35°), ni la déviation (110°)."
+  },
+  "methode_flash": "Entre incident et réfléchi : 2i.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Miroir plan et réflexion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/reflexion-miroir/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4a5b3e9f22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0049",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille convergente",
+   "grandissement",
+   "relation de conjugaison"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une lentille convergente a une distance focale de 8 cm. À quelle distance de la lentille faut-il poser un objet pour que son image réelle ait exactement la même taille que lui ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 cm",
+   "16 cm",
+   "4 cm",
+   "32 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Même taille : |γ| = p'/p = 1, donc p' = p.",
+   "1/f = 1/p + 1/p = 2/p, donc p = 2f.",
+   "p = 2 × 8 = 16 cm."
+  ],
+  "pourquoi": {
+   "0": "Un objet au foyer donne une image à l'infini, pas une image de même taille.",
+   "2": "À 4 cm, l'objet est entre F et la lentille : l'image est virtuelle et agrandie.",
+   "3": "À 32 cm (4f), l'image réelle est 3 fois plus petite que l'objet."
+  },
+  "methode_flash": "Image réelle de même taille : objet et image à 2f.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4932f6a095"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0050",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "formule des lentilles",
+   "position de l'objet"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On veut obtenir avec une lentille convergente de focale 10 cm une image réelle sur un écran placé à 30 cm de la lentille. Quelle doit être la distance entre l'objet et la lentille ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7,5 cm",
+   "15 cm",
+   "20 cm",
+   "40 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "1/p = 1/f − 1/p' = 1/10 − 1/30 = 2/30.",
+   "p = 15 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné 1/10 et 1/30 : l'objet serait alors plus près que F, sans image réelle.",
+   "2": "Tu as fait 30 − 10.",
+   "3": "Tu as additionné les distances."
+  },
+  "methode_flash": "La formule est symétrique : on trouve p comme on trouve p'.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4932f6a095"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0051",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "construction d'image",
+   "rayons particuliers"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La figure montre les trois rayons particuliers issus du point B d'un objet AB placé devant une lentille convergente. D'après cette construction, comment est l'image A'B' ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 240' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='380' height='240' fill='#ffffff'/><line x1='5.0' y1='130.0' x2='375.0' y2='130.0' stroke='#8a8a8a' stroke-width='1.2' stroke-dasharray='6 4'/><line x1='140.0' y1='40.0' x2='140.0' y2='220.0' stroke='#1b1b1b' stroke-width='2.2'/><polyline points='132,48 140,40 148,48' fill='none' stroke='#1b1b1b' stroke-width='2.2'/><polyline points='132,212 140,220 148,212' fill='none' stroke='#1b1b1b' stroke-width='2.2'/><line x1='85.0' y1='126.0' x2='85.0' y2='134.0' stroke='#1b1b1b' stroke-width='1.6'/><text x='85.0' y='148.0' font-size='13' text-anchor='middle' fill='#1b1b1b' font-style='italic'>F</text><line x1='195.0' y1='126.0' x2='195.0' y2='134.0' stroke='#1b1b1b' stroke-width='1.6'/><text x='195.0' y='148.0' font-size='13' text-anchor='middle' fill='#1b1b1b' font-style='italic'>F'</text><line x1='30.0' y1='126.0' x2='30.0' y2='134.0' stroke='#1b1b1b' stroke-width='1.6'/><text x='30.0' y='148.0' font-size='13' text-anchor='middle' fill='#1b1b1b' font-style='italic'>2F</text><line x1='250.0' y1='126.0' x2='250.0' y2='134.0' stroke='#1b1b1b' stroke-width='1.6'/><text x='250.0' y='148.0' font-size='13' text-anchor='middle' fill='#1b1b1b' font-style='italic'>2F'</text><line x1='57.5' y1='130.0' x2='57.5' y2='90.0' stroke='#c0392b' stroke-width='2.4'/><polygon points='57.5,90.0 61.0,98.3 54.0,98.3' fill='#c0392b'/><text x='51.5' y='86.0' font-size='13' text-anchor='end' fill='#c0392b' font-weight='bold'>B</text><text x='51.5' y='146.0' font-size='13' text-anchor='end' fill='#c0392b' font-weight='bold'>A</text><polyline points='57.5,90.0 140.0,90.0 370.0,257.3' fill='none' stroke='#1D6FD6' stroke-width='1.5'/><polygon points='102.8,90.0 95.5,93.5 95.5,86.5' fill='#1D6FD6'/><polygon points='258.2,176.0 250.4,174.6 254.5,168.9' fill='#1D6FD6'/><polyline points='57.5,90.0 370.0,241.5' fill='none' stroke='#1D6FD6' stroke-width='1.5'/><polygon points='217.3,167.5 209.3,167.5 212.4,161.2' fill='#1D6FD6'/><polyline points='57.5,90.0 140.0,210.0 370.0,210.0' fill='none' stroke='#1D6FD6' stroke-width='1.5'/><polygon points='101.0,153.3 94.1,149.3 99.8,145.4' fill='#1D6FD6'/><polygon points='259.0,210.0 251.8,213.5 251.8,206.5' fill='#1D6FD6'/></svg>",
+   "alt": "Lentille convergente, foyers F et F', points 2F et 2F'. Objet AB (flèche vers le haut) posé sur l'axe entre 2F et F. Trois rayons issus de B sont tracés : parallèle à l'axe puis passant par F' ; passant par O sans déviation ; passant par F puis ressortant parallèle à l'axe. Ils se recoupent sous l'axe, au-delà de 2F'."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Réelle, droite, de même taille que AB, en 2F'",
+   "Virtuelle, droite, plus grande que AB, du côté de l'objet",
+   "Réelle, renversée, plus petite que AB, entre F' et 2F'",
+   "Réelle, renversée, plus grande que AB, au-delà de 2F'"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les trois rayons se croisent derrière la lentille, sous l'axe : image réelle et renversée.",
+   "Le point de croisement est plus loin que 2F' et plus loin de l'axe que B : image agrandie.",
+   "Réponse : réelle, renversée, agrandie, au-delà de 2F'."
+  ],
+  "pourquoi": {
+   "0": "Les rayons se croisent sous l'axe : l'image est renversée.",
+   "1": "Les rayons se coupent réellement derrière la lentille : l'image est réelle.",
+   "2": "Ce serait le cas d'un objet placé au-delà de 2F ; ici AB est entre 2F et F."
+  },
+  "methode_flash": "Objet entre 2F et F : image réelle, renversée, agrandie, au-delà de 2F'.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4932f6a095"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0052",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "angle limite",
+   "indice de réfraction",
+   "célérité de la lumière"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Dans un plastique transparent, la lumière se propage à 2 × 10⁸ m/s. Que vaut le sinus de l'angle limite pour la lumière qui sort de ce plastique vers l'air ? (c = 3 × 10⁸ m/s)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3/2",
+   "2/3",
+   "1/3",
+   "4/9"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Indice : n = c/v = 3/2 = 1,5.",
+   "Angle limite vers l'air : sin θL = 1/n.",
+   "sin θL = 2/3."
+  ],
+  "pourquoi": {
+   "0": "3/2 est l'indice n ; un sinus ne peut pas dépasser 1.",
+   "2": "Tu as calculé (c − v)/c = 1/3 : l'indice se calcule par le rapport c/v.",
+   "3": "Tu as élevé le rapport au carré : sin θL = 1/n, sans carré."
+  },
+  "methode_flash": "n = c/v et sin θL = 1/n = v/c.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-cb9ebdda95"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0053",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "angle limite"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un rayon se propage dans un verre (n = 1,5) et atteint la surface verre/air. Pour lesquelles de ces incidences y a-t-il réflexion totale ? (sin 30° = 0,50 ; sin 40° ≈ 0,64 ; sin 50° ≈ 0,77 ; sin 60° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30° et 40° seulement",
+   "40°, 50° et 60°",
+   "50° et 60° seulement",
+   "60° seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Réflexion totale si 1,5 sin i > 1, soit sin i > 0,67.",
+   "0,77 et 0,87 conviennent ; 0,50 et 0,64 non.",
+   "Réponse : 50° et 60° seulement."
+  ],
+  "pourquoi": {
+   "0": "Ce sont les petites incidences : la lumière ressort encore.",
+   "1": "1,5 × 0,64 = 0,96 < 1 : à 40°, la lumière ressort encore.",
+   "3": "1,5 × 0,77 ≈ 1,16 > 1 : à 50°, il y a déjà réflexion totale."
+  },
+  "methode_flash": "Calcule sin θ<sub>L</sub> = 1/n, puis compare les sinus.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cb9ebdda95"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0054",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réflexion totale",
+   "fenêtre de Snell"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une plongeuse, sous la surface calme d'une piscine, regarde vers le haut. Que voit-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le ciel dans un disque au-dessus d'elle et, autour, le reflet du fond de la piscine",
+   "Le ciel dans toutes les directions, jusqu'à l'horizon",
+   "Rien, car la surface de l'eau est opaque vue d'en dessous",
+   "Seulement le reflet du fond de la piscine"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La lumière du ciel entre dans l'eau en se rapprochant de la normale : elle reste dans un cône d'angle limite (≈ 49°).",
+   "Au-delà de ce cône, la surface renvoie par réflexion totale la lumière venant du fond.",
+   "Réponse : un disque de ciel entouré du reflet du fond."
+  ],
+  "pourquoi": {
+   "1": "Les rayons venant de l'air entrent tous dans un cône d'environ 49° autour de la verticale.",
+   "2": "La surface est transparente sous les petites incidences.",
+   "3": "Les rayons proches de la verticale traversent la surface : elle voit le ciel au-dessus d'elle."
+  },
+  "methode_flash": "Sous l'eau : un hublot de ciel, puis un miroir.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La fenêtre de Snell",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/4e/p4-c09-fenetre-snell/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-cb9ebdda95"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0055",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille convergente",
+   "forme des lentilles"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "La figure montre la coupe de quatre lentilles en verre utilisées dans l'air. Laquelle est convergente ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 140' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='360' height='140' fill='#ffffff'/><polygon points='48.0,22.0 46.8,24.0 45.7,26.0 44.7,28.0 43.7,30.0 42.8,32.0 41.9,34.0 41.1,36.0 40.3,38.0 39.6,40.0 39.0,42.0 38.4,44.0 37.9,46.0 37.5,48.0 37.1,50.0 36.8,52.0 36.5,54.0 36.3,56.0 36.1,58.0 36.0,60.0 36.0,62.0 36.0,64.0 36.1,66.0 36.3,68.0 36.5,70.0 36.8,72.0 37.1,74.0 37.5,76.0 37.9,78.0 38.4,80.0 39.0,82.0 39.6,84.0 40.3,86.0 41.1,88.0 41.9,90.0 42.8,92.0 43.7,94.0 44.7,96.0 45.7,98.0 46.8,100.0 48.0,102.0 56.0,102.0 55.4,100.0 54.9,98.0 54.3,96.0 53.8,94.0 53.4,92.0 52.9,90.0 52.5,88.0 52.2,86.0 51.8,84.0 51.5,82.0 51.2,80.0 51.0,78.0 50.7,76.0 50.5,74.0 50.4,72.0 50.2,70.0 50.1,68.0 50.1,66.0 50.0,64.0 50.0,62.0 50.0,60.0 50.1,58.0 50.1,56.0 50.2,54.0 50.4,52.0 50.5,50.0 50.7,48.0 51.0,46.0 51.2,44.0 51.5,42.0 51.8,40.0 52.2,38.0 52.5,36.0 52.9,34.0 53.4,32.0 53.8,30.0 54.3,28.0 54.9,26.0 55.4,24.0 56.0,22.0' fill='#dcecf9' stroke='#1D6FD6' stroke-width='1.8'/><text x='50.0' y='125.0' font-size='14' text-anchor='middle' fill='#1b1b1b' font-weight='bold'>1</text><polygon points='127.0,22.0 127.8,24.0 128.5,26.0 129.2,28.0 129.9,30.0 130.5,32.0 131.1,34.0 131.6,36.0 132.1,38.0 132.6,40.0 133.0,42.0 133.4,44.0 133.7,46.0 134.0,48.0 134.3,50.0 134.5,52.0 134.7,54.0 134.8,56.0 134.9,58.0 135.0,60.0 135.0,62.0 135.0,64.0 134.9,66.0 134.8,68.0 134.7,70.0 134.5,72.0 134.3,74.0 134.0,76.0 133.7,78.0 133.4,80.0 133.0,82.0 132.6,84.0 132.1,86.0 131.6,88.0 131.1,90.0 130.5,92.0 129.9,94.0 129.2,96.0 128.5,98.0 127.8,100.0 127.0,102.0 147.0,102.0 146.2,100.0 145.5,98.0 144.8,96.0 144.1,94.0 143.5,92.0 142.9,90.0 142.4,88.0 141.9,86.0 141.4,84.0 141.0,82.0 140.6,80.0 140.3,78.0 140.0,76.0 139.7,74.0 139.5,72.0 139.3,70.0 139.2,68.0 139.1,66.0 139.0,64.0 139.0,62.0 139.0,60.0 139.1,58.0 139.2,56.0 139.3,54.0 139.5,52.0 139.7,50.0 140.0,48.0 140.3,46.0 140.6,44.0 141.0,42.0 141.4,40.0 141.9,38.0 142.4,36.0 142.9,34.0 143.5,32.0 144.1,30.0 144.8,28.0 145.5,26.0 146.2,24.0 147.0,22.0' fill='#dcecf9' stroke='#1D6FD6' stroke-width='1.8'/><text x='137.0' y='125.0' font-size='14' text-anchor='middle' fill='#1b1b1b' font-weight='bold'>2</text><polygon points='220.0,22.0 220.0,24.0 220.0,26.0 220.0,28.0 220.0,30.0 220.0,32.0 220.0,34.0 220.0,36.0 220.0,38.0 220.0,40.0 220.0,42.0 220.0,44.0 220.0,46.0 220.0,48.0 220.0,50.0 220.0,52.0 220.0,54.0 220.0,56.0 220.0,58.0 220.0,60.0 220.0,62.0 220.0,64.0 220.0,66.0 220.0,68.0 220.0,70.0 220.0,72.0 220.0,74.0 220.0,76.0 220.0,78.0 220.0,80.0 220.0,82.0 220.0,84.0 220.0,86.0 220.0,88.0 220.0,90.0 220.0,92.0 220.0,94.0 220.0,96.0 220.0,98.0 220.0,100.0 220.0,102.0 238.0,102.0 236.9,100.0 235.9,98.0 234.9,96.0 234.0,94.0 233.2,92.0 232.4,90.0 231.6,88.0 231.0,86.0 230.3,84.0 229.8,82.0 229.2,80.0 228.8,78.0 228.3,76.0 228.0,74.0 227.7,72.0 227.4,70.0 227.2,68.0 227.1,66.0 227.0,64.0 227.0,62.0 227.0,60.0 227.1,58.0 227.2,56.0 227.4,54.0 227.7,52.0 228.0,50.0 228.3,48.0 228.8,46.0 229.2,44.0 229.8,42.0 230.3,40.0 231.0,38.0 231.6,36.0 232.4,34.0 233.2,32.0 234.0,30.0 234.9,28.0 235.9,26.0 236.9,24.0 238.0,22.0' fill='#dcecf9' stroke='#1D6FD6' stroke-width='1.8'/><text x='224.0' y='125.0' font-size='14' text-anchor='middle' fill='#1b1b1b' font-weight='bold'>3</text><polygon points='309.0,22.0 308.4,24.0 307.9,26.0 307.3,28.0 306.8,30.0 306.4,32.0 305.9,34.0 305.5,36.0 305.2,38.0 304.8,40.0 304.5,42.0 304.2,44.0 304.0,46.0 303.7,48.0 303.5,50.0 303.4,52.0 303.2,54.0 303.1,56.0 303.1,58.0 303.0,60.0 303.0,62.0 303.0,64.0 303.1,66.0 303.1,68.0 303.2,70.0 303.4,72.0 303.5,74.0 303.7,76.0 304.0,78.0 304.2,80.0 304.5,82.0 304.8,84.0 305.2,86.0 305.5,88.0 305.9,90.0 306.4,92.0 306.8,94.0 307.3,96.0 307.9,98.0 308.4,100.0 309.0,102.0 325.0,102.0 323.6,100.0 322.3,98.0 321.1,96.0 320.0,94.0 318.9,92.0 317.9,90.0 316.9,88.0 316.0,86.0 315.2,84.0 314.5,82.0 313.8,80.0 313.2,78.0 312.7,76.0 312.3,74.0 311.9,72.0 311.6,70.0 311.3,68.0 311.1,66.0 311.0,64.0 311.0,62.0 311.0,60.0 311.1,58.0 311.3,56.0 311.6,54.0 311.9,52.0 312.3,50.0 312.7,48.0 313.2,46.0 313.8,44.0 314.5,42.0 315.2,40.0 316.0,38.0 316.9,36.0 317.9,34.0 318.9,32.0 320.0,30.0 321.1,28.0 322.3,26.0 323.6,24.0 325.0,22.0' fill='#dcecf9' stroke='#1D6FD6' stroke-width='1.8'/><text x='311.0' y='125.0' font-size='14' text-anchor='middle' fill='#1b1b1b' font-weight='bold'>4</text></svg>",
+   "alt": "Coupes de quatre lentilles en verre. 1 : faces courbées dans le même sens, plus épaisse au centre qu'au bord. 2 : deux faces creuses, mince au centre. 3 : une face plane et une face creuse, mince au centre. 4 : faces courbées dans le même sens, plus mince au centre qu'au bord."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La lentille 1",
+   "La lentille 2",
+   "La lentille 3",
+   "La lentille 4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Dans l'air, une lentille à bords minces (plus épaisse au centre) est convergente.",
+   "Une lentille à bords épais (plus mince au centre) est divergente.",
+   "Seule la lentille 1 est plus épaisse au centre."
+  ],
+  "pourquoi": {
+   "1": "Deux faces creuses : plus mince au centre, donc divergente.",
+   "2": "Plane d'un côté, creuse de l'autre : plus mince au centre, donc divergente.",
+   "3": "Ses faces sont courbées dans le même sens, mais elle est plus mince au centre : divergente."
+  },
+  "methode_flash": "Centre épais : convergente ; centre mince : divergente.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-18fffed48a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0056",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "foyer",
+   "image réelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pour savoir si une lentille est divergente, tu essaies de concentrer la lumière du Soleil sur une feuille en la plaçant derrière la lentille. Que constates-tu avec une lentille divergente ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un point très lumineux, à une distance égale à sa focale",
+   "Une image du Soleil renversée et agrandie",
+   "Aucun point lumineux : la tache s'élargit quand on éloigne la feuille",
+   "Un point lumineux, mais seulement si la feuille est collée à la lentille"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une lentille divergente fait diverger un faisceau parallèle.",
+   "Les rayons ne se recoupent jamais derrière elle : l'image du Soleil est virtuelle.",
+   "Sur la feuille, on n'obtient qu'une tache qui s'agrandit quand on l'éloigne."
+  ],
+  "pourquoi": {
+   "0": "C'est le comportement d'une lentille convergente (rayons concentrés au foyer image).",
+   "1": "Une image réelle sur la feuille demande des rayons qui se recoupent : impossible avec une lentille divergente.",
+   "3": "Même tout près, les rayons s'écartent déjà : la tache est seulement de la taille de la lentille."
+  },
+  "methode_flash": "Divergente : pas d'image réelle d'un objet réel, pas de point de feu.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-18fffed48a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0057",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "vergence",
+   "lentilles accolées"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On accole une lentille de vergence +5 δ et une lentille de vergence −2 δ. Comment se comporte l'ensemble ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Convergent, de distance focale 3 m",
+   "Convergent, de distance focale ≈ 14 cm",
+   "Divergent, de distance focale ≈ 33 cm",
+   "Convergent, de distance focale ≈ 33 cm"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Lentilles accolées : les vergences s'additionnent : 5 + (−2) = +3 δ.",
+   "V > 0 : convergent ; f = 1/3 m ≈ 33 cm."
+  ],
+  "pourquoi": {
+   "0": "f = 1/V = 1/3 m, pas 3 m.",
+   "1": "Tu as additionné 5 et 2 en oubliant le signe de la divergente.",
+   "2": "La somme des vergences est positive : l'ensemble converge."
+  },
+  "methode_flash": "Accolées : V = V₁ + V₂, avec les signes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-18fffed48a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0058",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "grandissement",
+   "lentille convergente",
+   "projecteur"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "L'objectif d'un projecteur, de focale de quelques centimètres, donne d'une diapositive une image nette sur un mur situé à 3 m. On recule le projecteur pour que le mur soit à 6 m, puis on refait la mise au point. Comment devient l'image ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Environ 4 fois plus grande",
+   "Environ 2 fois plus grande",
+   "De la même taille",
+   "Environ 2 fois plus petite"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La diapositive est tout près du foyer de l'objectif : p ≈ f, très petit devant la distance du mur.",
+   "Grandissement : |γ| = p'/p = (p' − f)/f ≈ p'/f, à peu près proportionnel à la distance du mur.",
+   "Mur deux fois plus loin : image environ 2 fois plus grande."
+  ],
+  "pourquoi": {
+   "0": "Tu as raisonné sur la surface éclairée (qui varie en d²) ; la taille de l'image, elle, varie comme p'.",
+   "2": "Après la mise au point, la taille dépend de la distance du mur : l'image grandit.",
+   "3": "Plus le mur est loin, plus l'image d'un projecteur est grande, pas plus petite."
+  },
+  "methode_flash": "Projecteur : taille de l'image ≈ (distance du mur / f) × taille de la diapositive.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Lentille mince : construire l’image",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/lentille-image/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-24c0e8f67d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "ph-p8-0059",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "grandissement",
+   "position de l'objet"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Avec une lentille convergente de focale 15 cm, on veut une image réelle 3 fois plus grande que l'objet. À quelle distance de la lentille faut-il placer l'objet ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 cm",
+   "20 cm",
+   "45 cm",
+   "60 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "p' = 3p, donc 1/p + 1/(3p) = 1/15.",
+   "4/(3p) = 1/15, donc 3p = 60 et p = 20 cm.",
+   "Vérification : image à 60 cm, rapport 60/20 = 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé f par 3 ; à 5 cm, l'objet serait plus près que F et l'image virtuelle.",
+   "2": "Tu as multiplié f par 3 : on obtiendrait une image plus petite que l'objet.",
+   "3": "60 cm est la distance de l'image, pas celle de l'objet."
+  },
+  "methode_flash": "Pose p' = γp et résous une seule équation.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-24c0e8f67d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0060",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "grandissement",
+   "taille de l'image"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un objet de 2 cm de haut est placé à 20 cm d'une lentille ; son image réelle se forme à 80 cm de celle-ci. Comment est cette image ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 cm de haut, renversée",
+   "0,5 cm de haut, droite",
+   "8 cm de haut, droite",
+   "0,5 cm de haut, renversée"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Grandissement : p'/p = 80/20 = 4.",
+   "Hauteur : 2 × 4 = 8 cm ; image réelle, donc renversée."
+  ],
+  "pourquoi": {
+   "1": "Rapport inversé et sens faux : l'image réelle est agrandie et renversée.",
+   "2": "Une image réelle donnée par une lentille est renversée.",
+   "3": "Tu as inversé le rapport : l'image, plus loin, est plus grande."
+  },
+  "methode_flash": "Image réelle : renversée ; taille × p'/p.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-24c0e8f67d"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0061",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loi de Snell-Descartes",
+   "angle et normale"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un rayon passe de l'eau (n = 4/3) dans l'air. Il arrive sur la surface en faisant 60° avec celle-ci. Que vaut le sinus de l'angle entre le rayon réfracté et la normale ? (sin 30° = 1/2 ; sin 60° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3/8",
+   "Aucun : il y a réflexion totale",
+   "1/2",
+   "2/3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'angle d'incidence se mesure depuis la normale : 90° − 60° = 30°.",
+   "Snell-Descartes : (4/3) × sin 30° = sin r.",
+   "sin r = 2/3 (< 1 : le rayon sort, r ≈ 42°)."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 4/3 au lieu de multiplier : en sortant de l'eau, le sinus augmente.",
+   "1": "Tu as pris 60° comme angle d'incidence ; mesuré depuis la normale, il vaut 30°.",
+   "2": "sin r = 1/2 voudrait dire que le rayon n'est pas dévié ; en passant de l'eau à l'air, il s'écarte de la normale."
+  },
+  "methode_flash": "Avant Snell-Descartes, convertis tout angle « avec la surface » en angle avec la normale.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Réfraction et réflexion totale",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/refraction/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a15039e4b9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0062",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loi de Snell-Descartes",
+   "angle et normale",
+   "lecture de schéma"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Un rayon passe de l'air dans un matériau transparent fictif d'indice √3, valeur supposée (figure). Il arrive en faisant 30° avec la surface. Que vaut l'angle α entre le rayon réfracté et la surface ? (sin 30° = 1/2 ; sin 60° = √3/2)",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13'><rect width='360' height='220' fill='#ffffff'/><rect x='0' y='100' width='360' height='120' fill='#dcecf9'/><line x1='0.0' y1='100.0' x2='360.0' y2='100.0' stroke='#1b1b1b' stroke-width='1.6'/><line x1='180.0' y1='15.0' x2='180.0' y2='205.0' stroke='#8a8a8a' stroke-width='1.2' stroke-dasharray='6 4'/><polyline points='50.1,25.0 180.0,100.0' fill='none' stroke='#1b1b1b' stroke-width='1.8'/><polygon points='118.5,64.5 110.5,63.9 114.0,57.9' fill='#1b1b1b'/><polyline points='180.0,100.0 235.0,195.3' fill='none' stroke='#1D6FD6' stroke-width='1.8'/><polygon points='209.5,151.1 202.9,146.6 208.9,143.1' fill='#1D6FD6'/><path d='M 140.2 77.0 A 46 46 0 0 0 134.0 100.0' fill='none' stroke='#c0392b' stroke-width='1.4'/><text x='120.1' y='89.0' font-size='13' text-anchor='middle' fill='#c0392b'>30°</text><path d='M 200.0 134.6 A 40 40 0 0 0 220.0 100.0' fill='none' stroke='#c0392b' stroke-width='1.4'/><text x='226.8' y='132.0' font-size='13' text-anchor='middle' fill='#c0392b'>α</text><text x='20.0' y='30.0' font-size='13' text-anchor='start' fill='#1b1b1b' font-weight='bold'>air</text><text x='20.0' y='200.0' font-size='13' text-anchor='start' fill='#1b1b1b' font-weight='bold'>matériau (n = √3)</text></svg>",
+   "alt": "Surface horizontale entre l'air (en haut) et un matériau fictif d'indice √3 (en bas) ; la normale est en pointillés. Le rayon incident arrive de la gauche en faisant 30° avec la surface (et non avec la normale). Le rayon réfracté descend dans le matériau ; α est l'angle entre ce rayon et la surface."
+  },
+  "texte_long": null,
+  "propositions": [
+   "17°",
+   "30°",
+   "60°",
+   "73°"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Angle d'incidence (depuis la normale) : 90° − 30° = 60°.",
+   "sin r = sin 60°/√3 = (√3/2)/√3 = 1/2 : r = 30° depuis la normale.",
+   "α = 90° − 30° = 60°."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris 30° comme angle d'incidence alors qu'il est mesuré depuis la surface.",
+   "1": "30° est l'angle de réfraction mesuré depuis la normale ; α est mesuré depuis la surface.",
+   "3": "Tu as pris 30° pour l'incidence, puis converti le résultat (17°) en angle avec la surface."
+  },
+  "methode_flash": "Normale d'abord, surface ensuite : convertis à l'entrée et à la sortie.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a15039e4b9"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0063",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille convergente",
+   "foyer objet",
+   "image à l'infini"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Un objet est posé exactement au foyer objet F d'une lentille convergente de distance focale 12 cm. Où se forme son image ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À l'infini : les rayons issus d'un point de l'objet ressortent parallèles",
+   "Au foyer image F', à 12 cm derrière la lentille",
+   "À 24 cm derrière la lentille, de même taille que l'objet",
+   "Sur l'objet lui-même, du même côté que lui"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les rayons issus d'un même point du plan focal objet ressortent parallèles entre eux.",
+   "Avec p = f : 1/p' = 1/f − 1/f = 0.",
+   "L'image est rejetée à l'infini."
+  ],
+  "pourquoi": {
+   "1": "C'est un objet à l'infini qui a son image en F' ; ici, c'est l'inverse.",
+   "2": "Une image de même taille à 24 cm correspond à un objet placé à 2f = 24 cm.",
+   "3": "Une lentille ne renvoie pas l'image sur l'objet lui-même."
+  },
+  "methode_flash": "Objet en F : image à l'infini ; objet à l'infini : image en F'.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c3edf7c1e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0064",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "grandissement",
+   "image virtuelle",
+   "loupe"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une lentille donne d'un objet placé à 6 cm une image virtuelle située à 18 cm, du même côté que l'objet. Comment est cette image par rapport à l'objet ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 fois plus grande et renversée",
+   "3 fois plus grande et droite",
+   "3 fois plus petite et droite",
+   "2 fois plus grande et droite"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Grandissement : |γ| = |p'|/p = 18/6 = 3.",
+   "Une image virtuelle donnée par une lentille mince est droite.",
+   "Image 3 fois plus grande, droite."
+  ],
+  "pourquoi": {
+   "0": "Une image renversée est réelle ; ici l'image est virtuelle, donc droite.",
+   "2": "Tu as fait p/p' : l'image est plus loin de la lentille que l'objet, elle est donc plus grande.",
+   "3": "Tu as calculé (18 − 6)/6 = 2 : le grandissement est le rapport des distances, pas leur écart relatif."
+  },
+  "methode_flash": "|γ| = |p'|/p ; image virtuelle = image droite.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loupe et le microscope",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/loupe-microscope/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c3edf7c1e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0065",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "nature de l'image"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "À travers une lentille inconnue, l'image virtuelle d'un objet paraît plus petite et plus proche de la lentille que l'objet lui-même. Quelle est cette lentille ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une divergente",
+   "Une convergente, avec l'objet entre F et la lentille",
+   "Impossible à dire sans la distance focale",
+   "Une convergente, avec l'objet au-delà de 2F"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une image virtuelle réduite n'est possible qu'avec une lentille divergente.",
+   "Avec une convergente, l'image virtuelle (effet loupe) est toujours agrandie.",
+   "Réponse : une divergente."
+  ],
+  "pourquoi": {
+   "1": "Dans ce cas, l'image virtuelle est plus grande et plus loin que l'objet.",
+   "2": "La nature de l'image suffit à trancher.",
+   "3": "L'image serait réelle, de l'autre côté de la lentille."
+  },
+  "methode_flash": "Virtuelle et plus petite ⇒ divergente.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c3edf7c1e0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0066",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille",
+   "indice de réfraction",
+   "convergence"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une bulle d'air sphérique est emprisonnée dans un bloc de verre. Éclairée par un faisceau parallèle, comment se comporte-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Comme une lame à faces parallèles, sans effet",
+   "Comme un miroir qui renvoie toute la lumière",
+   "Comme une lentille convergente",
+   "Comme une lentille divergente"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une lentille bombée en verre dans l'air converge parce que n(lentille) > n(milieu).",
+   "Ici c'est l'inverse : l'air de la bulle est moins réfringent que le verre autour.",
+   "Le rôle est inversé : la bulle fait diverger le faisceau."
+  ],
+  "pourquoi": {
+   "0": "Ses faces sont courbes : elle dévie les rayons.",
+   "1": "La plupart des rayons traversent la bulle.",
+   "2": "Une forme bombée ne converge que si elle est plus réfringente que le milieu qui l'entoure."
+  },
+  "methode_flash": "Forme bombée + milieu intérieur moins réfringent = divergent.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-b3bc0344b6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0067",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille",
+   "indice de réfraction",
+   "milieu extérieur"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une lentille biconvexe en verre (n = 1,5) est plongée dans un liquide d'indice 1,7. Comment se comporte-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle reste convergente, avec la même focale",
+   "Elle n'a plus aucun effet",
+   "Elle reste convergente, mais moins fortement",
+   "Elle devient divergente"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En entrant dans la lentille, la lumière passe ici d'un milieu plus réfringent (1,7) à un milieu moins réfringent (1,5).",
+   "Les déviations s'inversent par rapport à l'air : les rayons sont écartés de l'axe.",
+   "Réponse : elle devient divergente."
+  ],
+  "pourquoi": {
+   "0": "La focale dépend de l'écart entre l'indice du verre et celui du milieu.",
+   "1": "Il faudrait un liquide de même indice que le verre (1,5).",
+   "2": "Ce serait le cas dans un liquide d'indice compris entre 1 et 1,5."
+  },
+  "methode_flash": "Ce qui compte, c'est n(lentille) − n(milieu) : son signe décide.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b3bc0344b6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0068",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille",
+   "indice de réfraction",
+   "distance focale"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une lentille convergente en verre (n = 1,5) est sortie de l'air et plongée dans l'eau (n = 1,33). Que devient sa distance focale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle augmente : la lentille converge moins fort",
+   "La lentille devient divergente",
+   "Elle diminue : la lentille converge plus fort",
+   "Elle ne change pas"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les rayons sont déviés à cause de l'écart d'indice entre le verre et le milieu.",
+   "Écart verre/eau (0,17) plus petit que verre/air (0,5) : déviations plus faibles.",
+   "La focale augmente."
+  ],
+  "pourquoi": {
+   "1": "Le verre reste plus réfringent que l'eau : la lentille reste convergente.",
+   "2": "L'écart d'indice entre le verre et l'eau est plus petit qu'entre le verre et l'air.",
+   "3": "La focale dépend du milieu dans lequel la lentille est plongée."
+  },
+  "methode_flash": "Moins d'écart d'indice ⇒ moins de déviation ⇒ focale plus longue.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-b3bc0344b6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0069",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "vergence",
+   "lentille divergente",
+   "distance focale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Sur une ordonnance, l'opticien lit : « −2,5 δ ». Quelle lentille doit-il tailler ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une lentille convergente de distance focale 40 cm",
+   "Une lentille divergente de distance focale −40 cm",
+   "Une lentille divergente de distance focale −2,5 m",
+   "Une lentille divergente de distance focale −25 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Vergence négative : lentille divergente.",
+   "f = 1/V = 1/(−2,5) m = −0,4 m.",
+   "Lentille divergente de distance focale −40 cm."
+  ],
+  "pourquoi": {
+   "0": "Le signe moins indique une lentille divergente.",
+   "2": "La vergence n'est pas une distance : f = 1/V, pas V.",
+   "3": "Erreur de calcul : 1/2,5 = 0,4 m = 40 cm, pas 25 cm."
+  },
+  "methode_flash": "f = 1/V (V en δ, f en m) ; V < 0 : divergente.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f0fef8ccf5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0070",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lentille divergente",
+   "taille de l'image"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un objet de 8 cm est placé à 36 cm d'une lentille divergente de distance focale −12 cm. Quelle est la hauteur de son image ? (convention : 1/f = 1/p + 1/p', distance image négative si l'image est virtuelle)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2 cm",
+   "2,7 cm",
+   "4 cm",
+   "24 cm"
+  ],
+  "bonne": 0,
+  "correction": [
+   "1/p' = −1/12 − 1/36 = −4/36, p' = −9 cm.",
+   "Rapport : 9/36 = 1/4.",
+   "Hauteur : 8/4 = 2 cm."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé 8 par 3 (rapport p/|f|) au lieu d'utiliser |p'|/p.",
+   "2": "Tu as pris f = +12 cm : on trouve alors p' = 18 cm et un rapport 1/2.",
+   "3": "Tu as multiplié la hauteur par 3 : une divergente réduit l'image."
+  },
+  "methode_flash": "Divergente : image toujours plus petite ; calcule p' puis |p'|/p.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f0fef8ccf5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0071",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "vergence",
+   "lentille divergente",
+   "foyer"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un faisceau parallèle à l'axe traverse une lentille et en ressort en s'évasant. Prolongés vers l'arrière, les rayons sortants se croisent en un point à 50 cm de la lentille, du côté d'où vient la lumière. Quelle est sa vergence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+2 δ",
+   "−2 δ",
+   "−0,02 δ",
+   "−50 δ"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le point d'où semblent venir les rayons est le foyer image, à 0,5 m : f = −0,5 m.",
+   "V = 1/f = −2 δ."
+  ],
+  "pourquoi": {
+   "0": "Un faisceau qui s'évase après la lentille : elle est divergente, vergence négative.",
+   "2": "Tu as laissé la distance en centimètres : 50 cm = 0,5 m.",
+   "3": "La vergence est l'inverse de la distance focale, pas la distance elle-même."
+  },
+  "methode_flash": "Vergence = 1/f, f en mètres, signe moins pour une divergente.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f0fef8ccf5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0072",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "lunette astronomique",
+   "grossissement",
+   "instruments d'optique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une lunette astronomique est formée d'un objectif de focale 80 cm et d'un oculaire de focale 4 cm, réglée pour une observation sans fatigue. On admet que son grossissement vaut G = f<sub>objectif</sub>/f<sub>oculaire</sub>. Que vaut G ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,05",
+   "84",
+   "20",
+   "320"
+  ],
+  "bonne": 2,
+  "correction": [
+   "G = f(objectif) / f(oculaire).",
+   "G = 80 cm / 4 cm.",
+   "G = 20."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé le rapport : 4/80 = 0,05 ; une lunette grossit, G > 1.",
+   "1": "84 cm est la longueur de la lunette (f₁ + f₂), pas son grossissement.",
+   "3": "Tu as multiplié les focales au lieu de les diviser."
+  },
+  "methode_flash": "Lunette : G = f₁/f₂ ; longueur = f₁ + f₂.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-573627b523"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p8-0073",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "système afocal",
+   "lentille divergente",
+   "foyers"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une lunette de Galilée associe un objectif convergent de focale 30 cm et un oculaire divergent de focale −10 cm. Pour qu'un faisceau parallèle ressorte parallèle, quelle distance doit séparer les lentilles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 cm",
+   "20 cm",
+   "30 cm",
+   "40 cm"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le foyer objet d'une divergente est derrière elle : il doit coïncider avec F'₁, à 30 cm de l'objectif.",
+   "L'oculaire est donc 10 cm avant F'₁ : d = 30 + (−10) = 20 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris seulement la focale de l'oculaire.",
+   "2": "Les foyers doivent coïncider : l'oculaire divergent se place avant F'₁.",
+   "3": "Tu as additionné les valeurs absolues : la focale de l'oculaire est négative."
+  },
+  "methode_flash": "Afocal : d = f₁ + f₂, avec les signes.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-573627b523"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0074",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "système afocal",
+   "élargisseur de faisceau"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Pour élargir un faisceau laser de 2 mm de diamètre, on utilise deux lentilles convergentes de focales 5 cm puis 20 cm, réglées pour que le faisceau ressorte parallèle. Quel est le diamètre du faisceau à la sortie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,5 mm",
+   "2 mm",
+   "8 mm",
+   "10 mm"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les rayons se croisent au foyer commun, à 5 cm de la 1re lentille et 20 cm de la 2e.",
+   "Triangles semblables : le diamètre est multiplié par 20/5 = 4.",
+   "Sortie : 2 × 4 = 8 mm."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 4 : la seconde lentille a la plus grande focale, le faisceau s'élargit.",
+   "1": "Le faisceau ressort parallèle mais plus large : son diamètre change.",
+   "3": "Tu as multiplié 2 mm par 5 cm : c'est le rapport des focales (20/5) qui compte."
+  },
+  "methode_flash": "Afocal : diamètre multiplié par f₂/f₁.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-573627b523"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0075",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "œil",
+   "myopie",
+   "correction"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Chez une personne myope, où se forme l'image d'un objet lointain, et quelle lentille la corrige ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Derrière la rétine ; corrigée par une lentille convergente",
+   "Derrière la rétine ; corrigée par une lentille divergente",
+   "Devant la rétine ; corrigée par une lentille divergente",
+   "Devant la rétine ; corrigée par une lentille convergente"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'œil myope est trop convergent (ou trop long) : l'image d'un objet lointain se forme avant la rétine.",
+   "Une lentille divergente diminue la convergence et ramène l'image sur la rétine."
+  ],
+  "pourquoi": {
+   "0": "C'est la description de l'hypermétropie.",
+   "1": "Image derrière la rétine : hypermétropie, corrigée par une convergente.",
+   "3": "Une convergente rapprocherait encore l'image : il faut au contraire la reculer."
+  },
+  "methode_flash": "Myope : trop convergent ⇒ verre divergent.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L’œil et sa correction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/oeil/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0076",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "œil",
+   "hypermétropie",
+   "correction"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un œil hypermétrope au repos forme l'image d'un objet lointain derrière la rétine. Quelle lentille corrige ce défaut ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une lame à faces parallèles",
+   "Aucune lentille ne peut corriger ce défaut",
+   "Une lentille convergente, pour rapprocher l'image",
+   "Une lentille divergente, pour éloigner l'image"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'œil hypermétrope n'est pas assez convergent.",
+   "Une lentille convergente ajoute de la vergence : l'image revient sur la rétine."
+  ],
+  "pourquoi": {
+   "0": "Une lame ne change pas la convergence de l'œil.",
+   "1": "Des verres convergents le corrigent très bien.",
+   "3": "L'image est déjà trop loin : il faut la rapprocher."
+  },
+  "methode_flash": "Hypermétrope : pas assez convergent ⇒ verre convergent.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L’œil et sa correction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/oeil/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0077",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "œil",
+   "accommodation",
+   "cristallin"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Tu lisais un panneau au loin et tu regardes maintenant ton téléphone de près. Que fait ton cristallin pour que l'image reste nette ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il se bombe, sa vergence augmente",
+   "Il s'éloigne de la rétine",
+   "Il ne change pas ; c'est la pupille qui fait la mise au point",
+   "Il s'aplatit, sa vergence diminue"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Objet proche : il faut plus de convergence pour former l'image sur la rétine, à distance fixe.",
+   "Les muscles ciliaires bombent le cristallin : sa vergence augmente (accommodation)."
+  ],
+  "pourquoi": {
+   "1": "Dans l'œil humain, le cristallin ne se déplace pas : il change de forme.",
+   "2": "La pupille règle la quantité de lumière, pas la netteté.",
+   "3": "C'est ce qu'il fait pour regarder au loin."
+  },
+  "methode_flash": "Voir de près = bomber le cristallin = plus de vergence.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L’œil et sa correction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/oeil/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0078",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "œil",
+   "presbytie"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Avec l'âge, beaucoup de personnes ont du mal à lire de près. Quelle est la cause de cette presbytie et comment la corrige-t-on ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le cristallin devient trop convergent ; on porte des verres divergents pour lire",
+   "L'œil devient trop long ; on porte des verres divergents pour lire",
+   "La pupille se ferme ; on porte des verres teintés",
+   "Le cristallin perd sa souplesse ; on porte des verres convergents pour lire"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le cristallin durcit et n'arrive plus à se bomber : l'accommodation diminue.",
+   "De près, il manque de la vergence : des verres convergents la fournissent."
+  ],
+  "pourquoi": {
+   "0": "Le cristallin n'arrive plus à se bomber : il manque de vergence de près.",
+   "1": "Un œil trop long décrit la myopie, pas la presbytie.",
+   "2": "La pupille n'est pas en cause : c'est l'accommodation qui diminue."
+  },
+  "methode_flash": "Presbytie : accommodation perdue ⇒ convergents pour lire.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L’œil et sa correction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/oeil/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0079",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "œil",
+   "myopie",
+   "vergence"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Une personne myope voit net jusqu'à 50 cm au maximum (son punctum remotum). Le verre correcteur, collé à l'œil, doit donner d'un objet très lointain une image virtuelle à 50 cm. Quelle est sa vergence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+2 δ",
+   "−2 δ",
+   "−0,5 δ",
+   "−50 δ"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Objet lointain : image au foyer image du verre. Il faut f = −0,5 m (foyer du côté de l'objet).",
+   "V = 1/f = −2 δ."
+  ],
+  "pourquoi": {
+   "0": "Un myope se corrige avec une lentille divergente : vergence négative.",
+   "2": "Tu as pris la distance en mètres comme vergence, sans l'inverser.",
+   "3": "Tu as gardé la distance en centimètres."
+  },
+  "methode_flash": "Myope : V = −1/(punctum remotum en m).",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L’œil et sa correction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/oeil/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0080",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "œil",
+   "vergence",
+   "modèle de l'œil"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un modèle simplifié de l'œil, le cristallin est une lentille mince et la rétine est 2 cm derrière lui. Quelle vergence faut-il pour voir net un objet très lointain ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,5 δ",
+   "2 δ",
+   "50 δ",
+   "200 δ"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Objet lointain : l'image se forme au foyer, qui doit être sur la rétine : f = 0,02 m.",
+   "V = 1/0,02 = 50 δ."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé 2 au lieu de 0,02 m.",
+   "1": "Tu as pris la distance en centimètres comme vergence.",
+   "3": "Erreur de conversion : 2 cm = 0,02 m."
+  },
+  "methode_flash": "Œil au repos : f = distance cristallin-rétine.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "L’œil et sa correction",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/oeil/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0081",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loupe",
+   "grossissement"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Le grossissement commercial d'une loupe vaut G = 0,25/f (f en mètres). Quel est celui d'une loupe de focale 5 cm ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,2",
+   "1,25",
+   "5",
+   "20"
+  ],
+  "bonne": 2,
+  "correction": [
+   "f = 5 cm = 0,05 m.",
+   "G = 0,25/0,05 = 5 : la loupe grossit 5 fois."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé f/0,25 au lieu de 0,25/f.",
+   "1": "Tu as multiplié 0,25 par 5.",
+   "3": "Tu as divisé 1 par 0,05 sans le facteur 0,25."
+  },
+  "methode_flash": "G = 0,25 × V : une loupe de +20 δ grossit 5 fois.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loupe et le microscope",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/loupe-microscope/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0082",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loupe",
+   "position de l'objet"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Pour utiliser correctement une loupe (lentille convergente), où dois-tu placer l'objet observé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Du même côté que ton œil",
+   "Exactement à deux fois la distance focale",
+   "Entre le foyer objet F et la loupe",
+   "Au-delà du foyer objet F, loin de la loupe"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une loupe donne une image virtuelle, droite et agrandie.",
+   "Cela n'arrive que si l'objet est plus près de la lentille que son foyer objet."
+  ],
+  "pourquoi": {
+   "0": "L'objet est de l'autre côté de la lentille ; l'œil regarde à travers.",
+   "1": "En 2F, l'image est réelle et de même taille : pas d'effet loupe.",
+   "3": "Au-delà de F, l'image est réelle et renversée."
+  },
+  "methode_flash": "Loupe : objet entre F et la lentille.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loupe et le microscope",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/loupe-microscope/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0083",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "loupe",
+   "image virtuelle",
+   "grandissement"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un horloger tient une pièce à 8 cm d'une loupe de focale 10 cm. Où se trouve l'image observée et combien de fois est-elle plus grande que la pièce ? (convention : 1/f = 1/p + 1/p', distance image négative si l'image est virtuelle)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À 4,4 cm, du côté de la pièce ; réduite (× 0,56)",
+   "À 40 cm, du côté de l'œil ; 5 fois plus grande",
+   "À 2 cm, du côté de la pièce ; réduite (× 0,25)",
+   "À 40 cm, du côté de la pièce ; 5 fois plus grande"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1/p' = 1/10 − 1/8 = 4/40 − 5/40 = −1/40 : p' = −40 cm (virtuelle, côté pièce).",
+   "Grandissement : 40/8 = 5."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné 1/10 et 1/8 au lieu de les soustraire.",
+   "1": "L'image d'une loupe est virtuelle : elle est du côté de l'objet.",
+   "2": "Tu as fait 10 − 8 : on combine les inverses, pas les distances."
+  },
+  "methode_flash": "Objet juste en deçà de F : image lointaine et très agrandie.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loupe et le microscope",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/loupe-microscope/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0084",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "miroir plan",
+   "image"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Tu te tiens à 1,5 m d'un grand miroir plan, puis tu avances de 0,5 m vers lui. Quelle distance te sépare alors de ton image ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 m",
+   "2 m",
+   "2,5 m",
+   "3 m"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Après avoir avancé, tu es à 1,5 − 0,5 = 1 m du miroir.",
+   "Ton image est symétrique : 1 m derrière le miroir.",
+   "Distance toi-image : 1 + 1 = 2 m."
+  ],
+  "pourquoi": {
+   "0": "1 m est ta distance au miroir ; l'image est aussi loin derrière lui.",
+   "2": "Tu as gardé 1,5 m pour ta distance au miroir et ajouté 1 m pour l'image.",
+   "3": "C'est la distance avant d'avancer."
+  },
+  "methode_flash": "Miroir plan : l'image est aussi loin derrière que l'objet est devant.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Miroir plan et réflexion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/reflexion-miroir/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0085",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "miroir plan",
+   "champ de vision"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une personne de 1,80 m veut se voir en entier dans un miroir plan vertical. Quelle hauteur minimale de miroir lui faut-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,45 m",
+   "0,90 m",
+   "1,80 m",
+   "Cela dépend de sa distance au miroir"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le rayon venant des pieds se réfléchit à mi-hauteur entre les yeux et les pieds.",
+   "Celui venant du haut de la tête se réfléchit à mi-hauteur entre la tête et les yeux.",
+   "La partie utile du miroir vaut la moitié de la taille : 0,90 m, à toute distance."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 4 : la hauteur utile vaut la moitié de la taille, pas le quart.",
+   "2": "Un miroir de ta taille suffit, mais ce n'est pas le minimum.",
+   "3": "Le résultat est le même à toute distance : les triangles semblables gardent le rapport 1/2."
+  },
+  "methode_flash": "Se voir en entier : un miroir de la moitié de sa taille.",
+  "temps_cible": 105,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Miroir plan et réflexion",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/reflexion-miroir/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0086",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "indice de réfraction",
+   "vitesse de la lumière"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans le diamant, la lumière se propage à 1,25 × 10⁸ m/s. Quel est l'indice de réfraction du diamant ? (c = 3 × 10⁸ m/s)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,42",
+   "1,25",
+   "2,4",
+   "3,75"
+  ],
+  "bonne": 2,
+  "correction": [
+   "n = c/v = 3 × 10⁸ / 1,25 × 10⁸.",
+   "n = 2,4."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé v/c au lieu de c/v.",
+   "1": "Tu as pris la vitesse dans le diamant pour l'indice.",
+   "3": "Tu as multiplié 3 par 1,25."
+  },
+  "methode_flash": "n = c/v, toujours supérieur à 1.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0087",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "dispersion",
+   "prisme",
+   "indice de réfraction"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un prisme de verre décompose la lumière blanche. Quelle couleur est la plus déviée, et pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le violet, car l'indice du verre est plus grand pour le violet",
+   "Le rouge, car l'indice du verre est plus grand pour le rouge",
+   "Toutes de la même façon ; seule l'intensité change",
+   "Le violet, car il va plus vite dans le verre"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'indice du verre dépend de la couleur : il est un peu plus grand pour le violet que pour le rouge.",
+   "Plus l'indice est grand, plus la déviation est forte : le violet est le plus dévié."
+  ],
+  "pourquoi": {
+   "1": "C'est l'inverse : l'indice augmente du rouge vers le violet.",
+   "2": "S'il n'y avait pas de différence de déviation, il n'y aurait pas d'arc-en-ciel.",
+   "3": "Le violet va moins vite dans le verre : son indice est plus grand."
+  },
+  "methode_flash": "Dispersion : violet le plus dévié, rouge le moins.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0088",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "réfraction",
+   "profondeur apparente"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Debout au bord d'une piscine, tu regardes une pièce au fond. Comment la vois-tu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Moins profonde qu'en réalité",
+   "Invisible, à cause de la réflexion totale",
+   "Exactement à sa profondeur réelle",
+   "Plus profonde qu'en réalité"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les rayons venant de la pièce s'écartent de la normale en passant de l'eau dans l'air.",
+   "Ton œil les prolonge en ligne droite : ils semblent venir d'un point plus haut.",
+   "La pièce paraît moins profonde."
+  ],
+  "pourquoi": {
+   "1": "Pour des regards pas trop rasants, la lumière sort bien de l'eau.",
+   "2": "Ce serait vrai sans réfraction ; la surface dévie les rayons.",
+   "3": "Les rayons s'écartent de la normale en sortant de l'eau : la pièce paraît remonter."
+  },
+  "methode_flash": "Eau vue d'en haut : tout paraît moins profond.",
+  "temps_cible": 75,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La profondeur apparente d’un bassin",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/universite/physique/ph-profondeur-apparente/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p8-0089",
+  "matiere": "physique",
+  "chapitre": "P8",
+  "notions": [
+   "vergence",
+   "distance focale"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Une lentille convergente a une distance focale de 25 cm. Quelle est sa vergence ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,04 δ",
+   "0,25 δ",
+   "4 δ",
+   "25 δ"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Distance focale en mètres : f = 0,25 m.",
+   "V = 1/f = 1/0,25 = 4 δ."
+  ],
+  "pourquoi": {
+   "0": "Tu as gardé la distance en centimètres : 1/25 = 0,04.",
+   "1": "Tu as donné f en mètres au lieu de son inverse.",
+   "3": "La vergence est l'inverse de f, pas f elle-même."
+  },
+  "methode_flash": "V (δ) = 1/f (m).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

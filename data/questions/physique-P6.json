@@ -1,0 +1,2350 @@
+[
+ {
+  "id": "ph-p6-0001",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "charge au repos",
+   "travail de la force magnétique"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On considère les affirmations suivantes :<br>I. Un proton immobile placé dans un champ magnétique ne subit aucune force magnétique.<br>II. Un neutron qui traverse un champ magnétique est dévié.<br>III. La force magnétique sur une particule chargée ne modifie pas la norme de sa vitesse.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III seulement",
+   "I, II et III",
+   "I et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : F = q·v·B·sin θ = 0 si v = 0 : vrai.",
+   "II : neutron, q = 0 : faux.",
+   "III : F ⊥ v, aucun travail, |v| constante : vrai."
+  ],
+  "pourquoi": {
+   "0": "III est vrai : la force magnétique est toujours perpendiculaire à la vitesse, elle ne fait que la faire tourner.",
+   "1": "II est faux : le neutron n’a pas de charge, F = q·v·B = 0.",
+   "2": "Le neutron n’est pas chargé : il traverse le champ sans être dévié."
+  },
+  "methode_flash": "Force magnétique : il faut une charge ET une vitesse (non parallèle à B).",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a5cce17b16"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0002",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "direction de la force",
+   "sens de la force"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "On considère les affirmations suivantes :<br>I. Un électron qui se déplace parallèlement aux lignes d’un champ magnétique n’est pas dévié.<br>II. La force magnétique sur un électron en mouvement est parallèle à sa vitesse.<br>III. Un électron et un proton lancés avec la même vitesse dans le même champ subissent des forces de même sens.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I seulement",
+   "I et II seulement",
+   "II et III seulement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : v ∥ B, sin θ = 0, pas de force : vrai.",
+   "II : la force est perpendiculaire à v⃗ (et à B⃗) : faux.",
+   "III : signe de q opposé, force opposée : faux."
+  ],
+  "pourquoi": {
+   "0": "III est faux : les charges sont de signes opposés, les forces aussi.",
+   "2": "II est faux : la force magnétique est toujours perpendiculaire à la vitesse.",
+   "3": "I est vrai (sin 0° = 0), II et III sont faux."
+  },
+  "methode_flash": "F = q·v·B·sin θ : le signe de q fixe le sens, l’angle fixe l’intensité.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a5cce17b16"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p6-0003",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "particules"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "On lance successivement quatre particules à la même vitesse, perpendiculairement à un champ magnétique uniforme. Laquelle traverse le champ en ligne droite ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un électron",
+   "Un proton",
+   "Un ion Na⁺",
+   "Un neutron"
+  ],
+  "bonne": 3,
+  "correction": [
+   "F = q·v·B : une particule sans charge ne subit aucune force magnétique.",
+   "Seul le neutron est neutre."
+  ],
+  "pourquoi": {
+   "0": "L’électron est chargé (−e) : il est dévié.",
+   "1": "Le proton est chargé (+e) : il est dévié.",
+   "2": "Un ion est chargé : il est dévié, même s’il est lourd."
+  },
+  "methode_flash": "Neutre → pas dévié ; chargé et v ⊥ B → dévié.",
+  "temps_cible": 25,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a5cce17b16"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0004",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "angle entre I et B"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un fil rectiligne de 40 cm, parcouru par un courant de 3 A, est placé perpendiculairement aux lignes d’un champ magnétique uniforme de 0,2 T. On le fait ensuite pivoter jusqu’à ce qu’il soit parallèle aux lignes de champ. Que vaut alors la force de Laplace sur le fil ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,24 N",
+   "0,12 N",
+   "24 N",
+   "0 N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "F = B·I·L·sin θ, θ = angle entre le fil et le champ.",
+   "Au départ (θ = 90°) : F = 0,2 × 3 × 0,4 = 0,24 N.",
+   "Fil parallèle au champ : θ = 0°, sin θ = 0, donc F = 0."
+  ],
+  "pourquoi": {
+   "0": "C’est la force quand le fil est perpendiculaire au champ ; parallèle au champ, sin θ = 0.",
+   "1": "La force ne diminue pas de moitié : elle varie comme sin θ, qui vaut 0 pour θ = 0°.",
+   "2": "Tu as laissé la longueur en centimètres ; de toute façon, parallèle au champ, la force est nulle."
+  },
+  "methode_flash": "Courant parallèle (ou opposé) au champ : pas de force de Laplace.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le rail de Laplace : un courant dans un champ pousse la tige",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-rail-laplace/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-bfbbb839e6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p6-0005",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "F = B·I·L"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un fil rectiligne de 20 cm, parcouru par un courant de 5 A, est placé perpendiculairement à un champ magnétique uniforme de 0,1 T. Quelle est l’intensité de la force de Laplace ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 N",
+   "0,1 N",
+   "1 N",
+   "2,5 N"
+  ],
+  "bonne": 1,
+  "correction": [
+   "F = B·I·L (fil ⊥ champ).",
+   "F = 0,1 × 5 × 0,2.",
+   "F = 0,1 N."
+  ],
+  "pourquoi": {
+   "0": "Tu as laissé la longueur en centimètres : 20 cm = 0,2 m.",
+   "2": "Erreur d’une puissance de 10 : 0,1 × 5 × 0,2 = 0,1.",
+   "3": "Tu as divisé par la longueur au lieu de la multiplier."
+  },
+  "methode_flash": "F = B·I·L, L en mètres, B en teslas.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le rail de Laplace : un courant dans un champ pousse la tige",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-rail-laplace/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bfbbb839e6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0006",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "angle entre I et B"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un fil de 50 cm parcouru par 10 A est placé dans un champ uniforme de 0,4 T ; le fil fait un angle de 30° avec les lignes de champ. Que vaut la force de Laplace ? (sin 30° = 0,5 ; cos 30° ≈ 0,87)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 N",
+   "2 N",
+   "1,7 N",
+   "0 N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F = B·I·L·sin θ.",
+   "F = 0,4 × 10 × 0,5 × 0,5.",
+   "F = 1 N."
+  ],
+  "pourquoi": {
+   "1": "C’est la valeur pour un fil perpendiculaire au champ : il faut multiplier par sin 30°.",
+   "2": "Tu as pris cos 30° : la force dépend du sinus de l’angle entre le fil et B.",
+   "3": "La force n’est nulle que si le fil est parallèle au champ (0°)."
+  },
+  "methode_flash": "Laplace : sin θ (θ entre fil et B) ; θ = 90° donne le maximum.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bfbbb839e6"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0007",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "électro-aimant",
+   "bobine",
+   "noyau de fer"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans une casse automobile, une grue soulève les carcasses de voitures avec un gros disque qu’on peut « éteindre » pour lâcher la charge. Sur quel principe ce disque fonctionne-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un aimant permanent très puissant",
+   "L’induction : un aimant qui bouge crée un courant",
+   "L’attraction électrostatique entre charges",
+   "Un électro-aimant : une bobine parcourue par un courant autour d’un noyau de fer"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un courant dans une bobine crée un champ magnétique, renforcé par le noyau de fer.",
+   "On coupe le courant : le champ disparaît et la charge tombe.",
+   "C’est un électro-aimant."
+  ],
+  "pourquoi": {
+   "0": "Un aimant permanent ne s’éteint pas : on ne pourrait pas lâcher la carcasse.",
+   "1": "L’induction produit un courant ; ici on veut produire une force d’attraction à volonté.",
+   "2": "Le fer est attiré par un champ magnétique, pas par une charge électrique."
+  },
+  "methode_flash": "Électro-aimant = bobine + courant + noyau de fer ; aimant « à interrupteur ».",
+  "temps_cible": 30,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le solénoïde : B = μ₀·N·I/L et le noyau de fer",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-solenoide/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-19a6e9f3bd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0008",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "électro-aimant",
+   "pôles",
+   "sens du courant"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment inverser les pôles nord et sud d’un électro-aimant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En doublant l’intensité du courant",
+   "En inversant le sens du courant",
+   "En retirant le noyau de fer",
+   "En ajoutant des spires"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le sens du champ d’une bobine dépend du sens de rotation du courant dans les spires.",
+   "Courant inversé → champ inversé → pôles échangés."
+  ],
+  "pourquoi": {
+   "0": "Plus de courant donne un champ plus intense, mais de même sens.",
+   "2": "Le champ devient plus faible, mais les pôles restent du même côté.",
+   "3": "Le champ augmente, son sens ne change pas."
+  },
+  "methode_flash": "Sens du courant → sens du champ ; intensité du courant → intensité du champ.",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le solénoïde : B = μ₀·N·I/L et le noyau de fer",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-solenoide/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-19a6e9f3bd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0009",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "solénoïde",
+   "B = μ₀·N·I/L",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un long solénoïde, le champ intérieur vaut B = μ₀·N·I/L (N spires sur une longueur L). On bobine deux fois plus de spires sur une longueur deux fois plus courte, avec le même courant. Le champ est multiplié par…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "4",
+   "2",
+   "1/4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "N × 2 → B × 2.",
+   "L ÷ 2 → B × 2.",
+   "Total : B × 4."
+  ],
+  "pourquoi": {
+   "0": "N double et L est divisée par 2 : les deux effets vont dans le même sens, ils ne se compensent pas.",
+   "2": "Tu n’as pris en compte qu’un des deux changements.",
+   "3": "L est au dénominateur : la diviser par 2 multiplie B par 2."
+  },
+  "methode_flash": "B ∝ N/L : c’est le nombre de spires par mètre qui compte.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le solénoïde : B = μ₀·N·I/L et le noyau de fer",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-solenoide/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-19a6e9f3bd"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0010",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "règle de la main droite",
+   "produit vectoriel"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un fil parallèle à l’axe y est parcouru par un courant dans le sens des y positifs. Le champ magnétique, uniforme, est orienté selon +x (schéma : x vers la droite, y vers le haut, z sortant de la feuille). Quelle est la direction de la force de Laplace sur le fil ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='250' fill='#fff'/><line x1='150' y1='145' x2='291' y2='145' stroke='#222' stroke-width='2'/><polygon points='300,145 291,140.9 291,149.1' fill='#222' stroke='#222' stroke-width='1'/><text x='308' y='150' font-size='15' text-anchor='start' fill='#222' font-weight='bold' font-style='italic'>x</text><line x1='150' y1='145' x2='150' y2='34' stroke='#222' stroke-width='2'/><polygon points='150,25 145.9,34 154.1,34' fill='#222' stroke='#222' stroke-width='1'/><text x='144' y='19' font-size='15' text-anchor='end' fill='#222' font-weight='bold' font-style='italic'>y</text><line x1='150' y1='145' x2='77.4' y2='194.9' stroke='#222' stroke-width='2'/><polygon points='70,200 79.7,198.2 75.1,191.6' fill='#222' stroke='#222' stroke-width='1'/><text x='60' y='213' font-size='15' text-anchor='end' fill='#222' font-weight='bold' font-style='italic'>z</text><text x='160' y='230' font-size='12' text-anchor='start' fill='#8a8f98'>(z sort de la feuille)</text><line x1='210' y1='175' x2='210' y2='35' stroke='#b87333' stroke-width='5'/><line x1='224' y1='135' x2='224' y2='75' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='224,65 219.5,75 228.5,75' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='232' y='105' font-size='16' text-anchor='start' fill='#1D6FD6' font-weight='bold' font-style='italic'>I</text><line x1='170' y1='30' x2='281' y2='30' stroke='#8a8f98' stroke-width='2'/><polygon points='290,30 281,25.9 281,34' fill='#8a8f98' stroke='#8a8f98' stroke-width='1'/><text x='300' y='34' font-size='16' text-anchor='start' fill='#8a8f98' font-weight='bold' font-style='italic'>B</text></svg>",
+   "alt": "Repère x vers la droite, y vers le haut, z sortant de la feuille. Un fil parallèle à y est parcouru par un courant I dans le sens de y ; le champ magnétique B est dirigé selon x."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Selon −z (elle entre dans la feuille)",
+   "Selon +z (elle sort de la feuille)",
+   "Selon +x, dans le sens du champ",
+   "Selon −y, opposée au courant"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F⃗ = I·L⃗ × B⃗ : perpendiculaire au fil (y) et au champ (x), donc selon z.",
+   "Sens : y⃗ × x⃗ = −z⃗.",
+   "La force entre dans la feuille."
+  ],
+  "pourquoi": {
+   "1": "Tu as fait B × I au lieu de I × B : l’ordre inverse le sens.",
+   "2": "La force de Laplace est perpendiculaire au champ, jamais parallèle.",
+   "3": "La force est perpendiculaire au fil : elle ne peut pas être selon y."
+  },
+  "methode_flash": "F ⊥ I et F ⊥ B ; l’ordre « I puis B » donne le sens (main droite).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-55a063cded"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0011",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "règle de la main droite"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un fil horizontal parcouru par un courant vers la droite est placé dans un champ magnétique uniforme qui entre dans la feuille (schéma). Quel est le sens de la force de Laplace sur le fil ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 210' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='210' fill='#fff'/><circle cx='40' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='25.8' x2='44.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='34.2' x2='44.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='25.8' x2='84.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='34.2' x2='84.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='25.8' x2='124.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='34.2' x2='124.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='160' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='155.8' y1='25.8' x2='164.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='155.8' y1='34.2' x2='164.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='195.8' y1='25.8' x2='204.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='195.8' y1='34.2' x2='204.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='25.8' x2='244.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='34.2' x2='244.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='25.8' x2='284.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='34.2' x2='284.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='25.8' x2='324.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='34.2' x2='324.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='145.8' x2='44.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='154.2' x2='44.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='145.8' x2='84.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='154.2' x2='84.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='145.8' x2='124.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='154.2' x2='124.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='160' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='155.8' y1='145.8' x2='164.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='155.8' y1='154.2' x2='164.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='195.8' y1='145.8' x2='204.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='195.8' y1='154.2' x2='204.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='145.8' x2='244.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='154.2' x2='244.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='145.8' x2='284.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='154.2' x2='284.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='145.8' x2='324.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='154.2' x2='324.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><line x1='20' y1='105' x2='340' y2='105' stroke='#b87333' stroke-width='5'/><line x1='150' y1='88' x2='220' y2='88' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='230,88 220,83.5 220,92.5' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='130' y='94' font-size='16' text-anchor='middle' fill='#1D6FD6' font-weight='bold' font-style='italic'>I</text><text x='340' y='24' font-size='16' text-anchor='end' fill='#8a8f98' font-weight='bold' font-style='italic'>B</text></svg>",
+   "alt": "Champ magnétique uniforme entrant dans la feuille (croix cerclées). Un fil horizontal est parcouru par un courant I vers la droite."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Vers le haut de la feuille",
+   "Vers le bas de la feuille",
+   "Vers la droite, dans le sens du courant",
+   "Elle entre dans la feuille, comme le champ"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F⃗ = I·L⃗ × B⃗ avec L⃗ vers la droite et B⃗ entrant.",
+   "Main droite : index selon I, majeur selon B, le pouce indique F.",
+   "F est vers le haut."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé le sens du champ (ou de la règle) : avec B entrant et I vers la droite, F est vers le haut.",
+   "2": "La force est perpendiculaire au fil.",
+   "3": "La force est perpendiculaire au champ : elle reste dans le plan de la feuille."
+  },
+  "methode_flash": "B entrant, I vers la droite : F vers le haut.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le rail de Laplace : un courant dans un champ pousse la tige",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-rail-laplace/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-55a063cded"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0012",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "rail de Laplace",
+   "sens du champ"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Une tige métallique posée sur deux rails est parcourue par un courant dirigé vers le haut de la feuille ; on observe qu’elle roule vers la droite (schéma). Quel est le sens du champ magnétique ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='200' fill='#fff'/><line x1='20' y1='40' x2='340' y2='40' stroke='#777' stroke-width='4'/><line x1='20' y1='160' x2='340' y2='160' stroke='#777' stroke-width='4'/><line x1='20' y1='40' x2='20' y2='160' stroke='#777' stroke-width='2'/><rect x='8' y='85' width='24' height='30' rx='2' fill='#fff' stroke='#222' stroke-width='1.5'/><text x='20' y='105' font-size='14' text-anchor='middle' fill='#C0392B' font-weight='bold'>+</text><line x1='180' y1='34' x2='180' y2='166' stroke='#b87333' stroke-width='7'/><line x1='198' y1='130' x2='198' y2='80' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='198,70 193.5,80 202.5,80' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='206' y='104' font-size='16' text-anchor='start' fill='#1D6FD6' font-weight='bold' font-style='italic'>I</text><line x1='186' y1='183' x2='250' y2='183' stroke='#C8641E' stroke-width='2.5'/><polygon points='260,183 250,178.5 250,187.5' fill='#C8641E' stroke='#C8641E' stroke-width='1'/><text x='268' y='188' font-size='16' text-anchor='start' fill='#C8641E' font-weight='bold' font-style='italic'>F</text><text x='90' y='105' font-size='16' text-anchor='middle' fill='#8a8f98' font-weight='bold'>B = ?</text></svg>",
+   "alt": "Deux rails horizontaux reliés à un générateur ; une tige verticale posée sur les rails est parcourue par un courant I vers le haut de la feuille et poussée vers la droite par une force F."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Il entre dans la feuille",
+   "Vers la droite, dans le sens du mouvement",
+   "Il sort de la feuille",
+   "Vers le haut, dans le sens du courant"
+  ],
+  "bonne": 2,
+  "correction": [
+   "B est perpendiculaire au courant et à la force : il est perpendiculaire à la feuille.",
+   "Test : I vers le haut et B sortant donnent F⃗ = I·L⃗ × B⃗ vers la droite.",
+   "Le champ sort de la feuille."
+  ],
+  "pourquoi": {
+   "0": "Avec B entrant, I vers le haut donnerait une force vers la gauche.",
+   "1": "Un champ parallèle à F ne peut pas produire cette force : F est perpendiculaire à B.",
+   "3": "Un champ parallèle au courant ne produit aucune force."
+  },
+  "methode_flash": "Pour trouver B, teste les deux sens perpendiculaires à I et à F.",
+  "temps_cible": 65,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le rail de Laplace : un courant dans un champ pousse la tige",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-rail-laplace/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-55a063cded"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0013",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "cadre parcouru par un courant",
+   "couple"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Un cadre rectangulaire, dans le plan de la feuille, est parcouru par un courant dans le sens des aiguilles d’une montre. Il est placé dans un champ magnétique uniforme qui entre dans la feuille (schéma). On considère :<br>I. Les forces sur deux côtés opposés ont la même intensité et des sens opposés.<br>II. Le cadre se met à tourner.<br>III. Les forces sont dans le plan du cadre et tendent à l’étirer.<br>Lesquelles sont exactes ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 230' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='230' fill='#fff'/><circle cx='30' cy='25' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='20.8' x2='34.2' y2='29.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='29.2' x2='34.2' y2='20.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='330' cy='25' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='20.8' x2='334.2' y2='29.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='29.2' x2='334.2' y2='20.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='30' cy='75' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='70.8' x2='34.2' y2='79.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='79.2' x2='34.2' y2='70.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='330' cy='75' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='70.8' x2='334.2' y2='79.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='79.2' x2='334.2' y2='70.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='30' cy='125' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='120.8' x2='34.2' y2='129.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='129.2' x2='34.2' y2='120.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='130' cy='125' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='125.8' y1='120.8' x2='134.2' y2='129.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='125.8' y1='129.2' x2='134.2' y2='120.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='180' cy='125' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='175.8' y1='120.8' x2='184.2' y2='129.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='175.8' y1='129.2' x2='184.2' y2='120.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='230' cy='125' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='225.8' y1='120.8' x2='234.2' y2='129.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='225.8' y1='129.2' x2='234.2' y2='120.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='330' cy='125' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='120.8' x2='334.2' y2='129.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='129.2' x2='334.2' y2='120.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='30' cy='175' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='170.8' x2='34.2' y2='179.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='25.8' y1='179.2' x2='34.2' y2='170.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='330' cy='175' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='170.8' x2='334.2' y2='179.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='325.8' y1='179.2' x2='334.2' y2='170.8' stroke='#8a8f98' stroke-width='1.5'/><rect x='90' y='55' width='180' height='120' fill='none' stroke='#b87333' stroke-width='5'/><line x1='150' y1='43' x2='200' y2='43' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='210,43 200,38.5 200,47.5' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><line x1='282' y1='95' x2='282' y2='125' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='282,135 286.5,125 277.5,125' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><line x1='210' y1='187' x2='160' y2='187' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='150,187 160,191.5 160,182.5' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><line x1='78' y1='135' x2='78' y2='105' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='78,95 73.5,105 82.5,105' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='180' y='35' font-size='15' text-anchor='middle' fill='#1D6FD6' font-weight='bold' font-style='italic'>I</text></svg>",
+   "alt": "Cadre rectangulaire dans le plan de la feuille, parcouru par un courant I dans le sens des aiguilles d’une montre, placé dans un champ magnétique uniforme entrant dans la feuille."
+  },
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I et III seulement",
+   "II seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Chaque côté est perpendiculaire à B : force B·I·L dans le plan, perpendiculaire au côté ; côtés opposés, courants opposés, forces opposées (I vrai).",
+   "Courant horaire et B entrant : la règle de la main droite donne des forces dirigées vers l’extérieur, le cadre est étiré (III vrai).",
+   "Forces opposées et alignées : ni résultante ni couple, le cadre ne tourne pas (II faux). Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "II est faux : toutes les forces sont dans le plan du cadre, opposées et alignées deux à deux, sans couple.",
+   "2": "II est faux (pas de couple), et I est vrai : côtés opposés, courants opposés, forces opposées.",
+   "3": "II est faux : un cadre ne tourne que si le champ a une composante dans son plan."
+  },
+  "methode_flash": "Un cadre tourne quand B est dans son plan, pas quand B lui est perpendiculaire.",
+  "temps_cible": 80,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le moteur à courant continu et son commutateur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-moteur-cc/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0019ca5890"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p6-0014",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "moteur à courant continu",
+   "commutateur",
+   "couple"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un moteur à courant continu, un commutateur (collecteur) relie la bobine tournante au générateur. Quel est son rôle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Augmenter l’intensité du courant pour faire tourner le moteur plus vite",
+   "Transformer le courant continu en tension continue plus élevée",
+   "Créer le champ magnétique de l’aimant fixe",
+   "Inverser le courant dans la bobine à chaque demi-tour, pour que le couple garde le même sens"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Sans commutateur, après un demi-tour, les forces de Laplace ramèneraient la bobine en arrière : elle oscillerait.",
+   "En inversant le courant à chaque demi-tour, on garde un couple dans le même sens.",
+   "La rotation continue."
+  ],
+  "pourquoi": {
+   "0": "Le commutateur ne change pas l’intensité, seulement le sens du courant dans la bobine.",
+   "1": "C’est le rôle d’un convertisseur, pas du collecteur.",
+   "2": "Le champ vient de l’aimant (ou des bobines fixes), pas du commutateur."
+  },
+  "methode_flash": "Moteur CC : le collecteur inverse I tous les demi-tours.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le moteur à courant continu et son commutateur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-moteur-cc/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0019ca5890"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0015",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Laplace",
+   "cadre parcouru par un courant"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un cadre triangulaire parcouru par un courant est placé dans un champ magnétique uniforme horizontal, dans le plan du cadre (schéma, côtés numérotés). Sur quel(s) côté(s) la force de Laplace est-elle nulle ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 220' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='220' fill='#fff'/><line x1='20' y1='30' x2='331' y2='30' stroke='#8a8f98' stroke-width='1.8'/><polygon points='340,30 331,25.9 331,34' fill='#8a8f98' stroke='#8a8f98' stroke-width='1'/><line x1='20' y1='205' x2='331' y2='205' stroke='#8a8f98' stroke-width='1.8'/><polygon points='340,205 331,200.9 331,209.1' fill='#8a8f98' stroke='#8a8f98' stroke-width='1'/><text x='340' y='22' font-size='16' text-anchor='end' fill='#8a8f98' font-weight='bold' font-style='italic'>B</text><polygon points='95,172 265,172 180,52' fill='none' stroke='#b87333' stroke-width='5' stroke-linejoin='round'/><text x='180' y='194' font-size='15' text-anchor='middle' fill='#C8641E' font-weight='bold'>1</text><text x='232' y='106' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><text x='128' y='106' font-size='15' text-anchor='end' fill='#C8641E' font-weight='bold'>3</text><line x1='205' y1='160' x2='163' y2='160' stroke='#1D6FD6' stroke-width='2'/><polygon points='155,160 163,163.6 163,156.4' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='180' y='150' font-size='14' text-anchor='middle' fill='#1D6FD6' font-weight='bold' font-style='italic'>I</text></svg>",
+   "alt": "Cadre triangulaire dans le plan de la feuille : côté 1 horizontal (en bas), côtés 2 (à droite) et 3 (à gauche) obliques ; il est parcouru par un courant I ; champ magnétique horizontal vers la droite, dans le plan du cadre."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Sur les côtés 2 et 3",
+   "Sur aucun côté",
+   "Sur le côté 1 seulement",
+   "Sur les trois côtés"
+  ],
+  "bonne": 2,
+  "correction": [
+   "F = B·I·L·sin θ, θ = angle entre le côté et le champ.",
+   "Côté 1 (horizontal), parallèle à B : θ = 0° ou 180°, F = 0.",
+   "Côtés 2 et 3, obliques : F ≠ 0 (forces perpendiculaires à la feuille, de sens opposés : couple)."
+  ],
+  "pourquoi": {
+   "0": "Les côtés obliques ne sont pas parallèles au champ : sin θ ≠ 0, ils subissent une force.",
+   "1": "Le côté 1 est horizontal, donc parallèle au champ : sin 0° = 0.",
+   "3": "Seul le côté parallèle à B échappe à la force."
+  },
+  "methode_flash": "Côté parallèle à B : aucune force.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le moteur à courant continu et son commutateur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-moteur-cc/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0019ca5890"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p6-0016",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "règle de la main droite",
+   "champ magnétique terrestre"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Au-dessus de l’équateur, le champ magnétique terrestre est à peu près horizontal et dirigé vers le nord. Des protons venus de l’espace y descendent verticalement vers le sol. Dans quelle direction sont-ils déviés en entrant dans ce champ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Vers l’est",
+   "Vers l’ouest",
+   "Vers le nord, dans le sens du champ",
+   "Ils ne sont pas déviés"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F⃗ = q·v⃗ × B⃗ avec q > 0 ; prends x vers l’est, y vers le nord, z vers le haut.",
+   "v⃗ vers le bas (−z), B⃗ vers le nord (+y) : (−z) × y = +x.",
+   "Les protons sont déviés vers l’est."
+  ],
+  "pourquoi": {
+   "1": "C’est le sens de la force sur une charge négative (un électron) : pour un proton, q > 0.",
+   "2": "La force magnétique est toujours perpendiculaire au champ, jamais dans son sens.",
+   "3": "La vitesse (verticale) est perpendiculaire au champ (horizontal) : la force est maximale, pas nulle."
+  },
+  "methode_flash": "Sens de la force : produit vectoriel v⃗ × B⃗, puis on l’inverse si la charge est négative.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-38d8ba34ce"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p6-0017",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "rayon de la trajectoire",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un champ magnétique uniforme, une particule chargée lancée perpendiculairement au champ décrit un cercle de rayon r = m·v/(q·B). Si on la lance deux fois plus vite, le rayon…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "quadruple",
+   "est divisé par 2",
+   "double",
+   "ne change pas"
+  ],
+  "bonne": 2,
+  "correction": [
+   "r = m·v/(q·B).",
+   "v × 2 → r × 2."
+  ],
+  "pourquoi": {
+   "0": "r est proportionnel à v, pas à v².",
+   "1": "Plus rapide, la particule est plus difficile à faire tourner : le cercle s’agrandit.",
+   "3": "La force double, mais la force nécessaire pour tourner (m·v²/r) quadruple : le rayon augmente."
+  },
+  "methode_flash": "Rayon : ∝ m·v, ∝ 1/(q·B).",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-38d8ba34ce"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0018",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "signe de la charge",
+   "règle de la main droite"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un électron entre avec une vitesse horizontale vers la droite dans un champ magnétique uniforme qui sort de la feuille (schéma). Dans quel sens est-il dévié au moment où il entre ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 210' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='210' fill='#fff'/><circle cx='40' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='160' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='160' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='30' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='160' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='160' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='70' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='110' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='110' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='110' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='110' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='110' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='150' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='150' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='150' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='150' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='150' r='2' fill='#8a8f98' stroke='#8a8f98' stroke-width='1.5'/><circle cx='70' cy='125' r='9' fill='#fde8d8' stroke='#C8641E' stroke-width='2'/><text x='70' y='130' font-size='15' text-anchor='middle' fill='#C8641E' font-weight='bold'>−</text><line x1='84' y1='125' x2='160' y2='125' stroke='#C8641E' stroke-width='2.5'/><polygon points='170,125 160,120.5 160,129.5' fill='#C8641E' stroke='#C8641E' stroke-width='1'/><text x='127' y='145' font-size='15' text-anchor='middle' fill='#C8641E' font-weight='bold' font-style='italic'>v</text><text x='340' y='24' font-size='16' text-anchor='end' fill='#8a8f98' font-weight='bold' font-style='italic'>B</text></svg>",
+   "alt": "Champ magnétique uniforme sortant de la feuille (points cerclés). Un électron y entre avec une vitesse horizontale vers la droite."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Vers le bas de la feuille",
+   "Vers la gauche, il est freiné",
+   "Il sort de la feuille, dans le sens du champ",
+   "Vers le haut de la feuille"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pour une charge positive : v⃗ × B⃗ (droite × sortant) est vers le bas.",
+   "L’électron est négatif : la force est opposée.",
+   "Il est dévié vers le haut."
+  ],
+  "pourquoi": {
+   "0": "C’est le sens pour une charge positive : la charge négative de l’électron inverse la force.",
+   "1": "La force magnétique est perpendiculaire à la vitesse : elle ne freine jamais.",
+   "2": "La force est perpendiculaire à B : elle reste dans le plan de la feuille."
+  },
+  "methode_flash": "Charge négative : applique la règle comme pour + puis inverse le sens.",
+  "temps_cible": 60,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "variante",
+   "modele": "f-38d8ba34ce"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0019",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "aimants",
+   "pôles magnétiques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "On approche le pôle nord d’un aimant droit du pôle nord d’un autre aimant. Que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les aimants se repoussent",
+   "Les aimants s’attirent",
+   "Rien, deux pôles nord n’interagissent pas",
+   "Ils s’attirent puis se repoussent"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pôles de même nom : répulsion.",
+   "Pôles de noms contraires : attraction."
+  ],
+  "pourquoi": {
+   "1": "Ce sont des pôles de noms contraires qui s’attirent.",
+   "2": "Deux pôles interagissent toujours : ici ils se repoussent.",
+   "3": "La force entre deux pôles de même nom est répulsive à toute distance."
+  },
+  "methode_flash": "N–N ou S–S : répulsion ; N–S : attraction.",
+  "temps_cible": 20,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant, des boussoles, des lignes de champ",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-aimant-boussoles/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0020",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "lignes de champ",
+   "aimant droit"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "À l’extérieur d’un aimant droit, comment sont orientées les lignes de champ magnétique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elles sortent par le pôle sud et rentrent par le pôle nord",
+   "Elles vont en ligne droite d’un pôle à l’autre, à l’intérieur de l’aimant uniquement",
+   "Elles sortent par le pôle nord et rentrent par le pôle sud",
+   "Elles forment des cercles centrés sur le milieu de l’aimant"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Par convention, le champ sort du pôle nord.",
+   "À l’extérieur, il va du nord vers le sud (et se referme à l’intérieur)."
+  ],
+  "pourquoi": {
+   "0": "C’est l’inverse : à l’extérieur, le champ va du nord vers le sud.",
+   "1": "Les lignes de champ existent tout autour de l’aimant ; c’est ce que montre la limaille.",
+   "3": "Des cercles concentriques, c’est le champ d’un fil rectiligne."
+  },
+  "methode_flash": "À l’extérieur d’un aimant : N → S.",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant, des boussoles, des lignes de champ",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-aimant-boussoles/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0021",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "champ magnétique terrestre",
+   "boussole"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le pôle nord de l’aiguille d’une boussole pointe vers le nord géographique. Que peut-on en déduire sur le pôle magnétique situé près du pôle nord géographique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C’est un pôle nord magnétique",
+   "C’est un pôle sud magnétique",
+   "Ce n’est pas un pôle, l’aiguille suit la rotation de la Terre",
+   "Cela dépend de l’hémisphère où se trouve la boussole"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le pôle nord de l’aiguille est attiré vers le nord géographique.",
+   "Seul un pôle de nom contraire attire un pôle nord.",
+   "Près du nord géographique se trouve donc un pôle sud magnétique."
+  ],
+  "pourquoi": {
+   "0": "Le nord de l’aiguille est attiré : il faut un pôle de nom contraire, donc un sud.",
+   "2": "L’aiguille s’aligne sur le champ magnétique, pas sur l’axe de rotation.",
+   "3": "Partout, l’aiguille indique le même pôle : la nature de ce pôle ne change pas."
+  },
+  "methode_flash": "La Terre se comporte comme un aimant dont le sud est au nord géographique.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une boussole qui plonge : l’inclinaison du champ terrestre",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-boussole-terre/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0022",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "aimants",
+   "pôles magnétiques"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "On casse un aimant droit en deux, au milieu, entre son pôle nord et son pôle sud. Qu’obtient-on ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un morceau « nord » seul et un morceau « sud » seul",
+   "Deux morceaux de fer non aimantés",
+   "Deux aimants, chacun avec un pôle nord et un pôle sud",
+   "Deux aimants avec deux pôles nord chacun"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chaque morceau garde l’aimantation de la matière.",
+   "Les nouvelles extrémités deviennent des pôles opposés.",
+   "On obtient deux aimants complets."
+  ],
+  "pourquoi": {
+   "0": "On n’a jamais isolé un pôle magnétique : chaque morceau redevient un aimant complet.",
+   "1": "L’aimantation est dans toute la matière, elle ne disparaît pas à la cassure.",
+   "3": "Chaque aimant a un nord et un sud, jamais deux pôles de même nom."
+  },
+  "methode_flash": "Pas de pôle magnétique isolé.",
+  "temps_cible": 25,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0023",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "champ d’un fil rectiligne",
+   "expérience d’Œrsted"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un fil vertical traverse un carton horizontal ; on y fait passer un courant intense. Quelle forme prennent les lignes de champ magnétique dans le carton (limaille de fer) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Des cercles centrés sur le fil",
+   "Des droites qui partent du fil",
+   "Des droites parallèles au fil",
+   "Il n’y a pas de champ, le fil n’est pas un aimant"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un courant crée un champ magnétique (Œrsted).",
+   "Autour d’un fil rectiligne, les lignes de champ sont des cercles centrés sur le fil."
+  ],
+  "pourquoi": {
+   "1": "Le champ d’un fil tourne autour de lui ; il n’est pas radial.",
+   "2": "Dans le plan du carton, perpendiculaire au fil, les lignes sont des cercles.",
+   "3": "Œrsted l’a montré : un courant crée un champ magnétique."
+  },
+  "methode_flash": "Fil rectiligne : lignes de champ circulaires, sens donné par la main droite.",
+  "temps_cible": 30,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Champ d'un fil et boussoles : l'effet d'Œrsted",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-fil-boussoles/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0024",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "champ d’un fil rectiligne",
+   "règle de la main droite"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un fil perpendiculaire à la feuille est parcouru par un courant qui sort de la feuille (schéma). Quel est le sens du champ magnétique créé au point P, situé à droite du fil ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 200' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='200' fill='#fff'/><circle cx='140' cy='100' r='45' fill='none' stroke='#8a8f98' stroke-width='1.2' stroke-dasharray='5 4'/><circle cx='140' cy='100' r='80' fill='none' stroke='#8a8f98' stroke-width='1.2' stroke-dasharray='5 4'/><circle cx='140' cy='100' r='10' fill='none' stroke='#1D6FD6' stroke-width='1.5'/><circle cx='140' cy='100' r='2' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1.5'/><text x='140' y='132' font-size='15' text-anchor='middle' fill='#1D6FD6' font-weight='bold' font-style='italic'>I</text><circle cx='220' cy='100' r='4' fill='#222' stroke='#222' stroke-width='1.5'/><text x='230' y='105' font-size='15' text-anchor='start' fill='#222' font-weight='bold'>P</text></svg>",
+   "alt": "Vue de dessus : un fil perpendiculaire à la feuille, parcouru par un courant qui sort de la feuille ; un point P est situé à sa droite."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Vers le bas de la feuille",
+   "Vers le haut de la feuille",
+   "Vers la droite, en s’éloignant du fil",
+   "Il sort de la feuille, comme le courant"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Main droite : pouce dans le sens du courant (vers toi), les doigts tournent dans le sens inverse des aiguilles d’une montre.",
+   "À droite du fil, ce sens de rotation est dirigé vers le haut."
+  ],
+  "pourquoi": {
+   "0": "Ce serait le cas si le courant entrait dans la feuille.",
+   "2": "Le champ d’un fil n’est pas radial : il tourne autour du fil.",
+   "3": "Le champ est perpendiculaire au fil, donc dans le plan de la feuille."
+  },
+  "methode_flash": "Courant sortant : champ qui tourne dans le sens inverse des aiguilles d’une montre.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Champ d'un fil et boussoles : l'effet d'Œrsted",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-fil-boussoles/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0025",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "champ d’un fil rectiligne",
+   "proportionnalité"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le champ créé par un long fil rectiligne vaut B = μ₀·I/(2π·d), à la distance d du fil. On double le courant et on se place deux fois plus loin. Le champ est…",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "multiplié par 4",
+   "divisé par 4",
+   "multiplié par 2",
+   "inchangé"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I × 2 → B × 2.",
+   "d × 2 → B ÷ 2.",
+   "B inchangé."
+  ],
+  "pourquoi": {
+   "0": "Le courant est au numérateur, la distance au dénominateur : leurs effets se compensent.",
+   "1": "Doubler I multiplie B par 2 ; seul l’éloignement divise par 2.",
+   "2": "Tu as oublié l’effet de la distance."
+  },
+  "methode_flash": "B d’un fil ∝ I/d.",
+  "temps_cible": 35,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Champ d'un fil et boussoles : l'effet d'Œrsted",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-fil-boussoles/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0026",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "solénoïde",
+   "pôles",
+   "sens du courant"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un solénoïde est posé horizontalement. Vu depuis son extrémité droite, le courant tourne dans les spires dans le sens inverse des aiguilles d’une montre. Que peux-tu dire de cette extrémité ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C’est un pôle sud",
+   "Ce n’est un pôle que si le solénoïde a un noyau de fer",
+   "C’est un pôle nord",
+   "Les deux extrémités sont des pôles nord"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Main droite : les doigts suivent le courant, le pouce donne le sens du champ à l’intérieur.",
+   "Courant antihoraire vu de droite : le champ sort par la droite.",
+   "Le champ sort par un pôle nord : l’extrémité droite est un nord."
+  ],
+  "pourquoi": {
+   "0": "Main droite : doigts dans le sens du courant (antihoraire vu de face), le pouce pointe vers toi ; le champ sort par cette face.",
+   "1": "Le noyau renforce le champ, mais une bobine seule a déjà un nord et un sud.",
+   "3": "Un solénoïde a toujours un nord et un sud, comme un aimant droit."
+  },
+  "methode_flash": "Face où le courant tourne en sens antihoraire = face nord.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le solénoïde : B = μ₀·N·I/L et le noyau de fer",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-solenoide/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0027",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "solénoïde",
+   "noyau de fer",
+   "champ uniforme"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On considère un long solénoïde parcouru par un courant continu :<br>I. À l’intérieur, loin des extrémités, le champ est pratiquement uniforme.<br>II. Introduire un noyau de fer doux renforce fortement le champ.<br>III. Le champ intérieur ne dépend pas de l’intensité du courant.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "I, II et III",
+   "II et III seulement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : vrai (lignes parallèles et régulièrement espacées).",
+   "II : vrai.",
+   "III : faux, B ∝ I."
+  ],
+  "pourquoi": {
+   "0": "II est vrai : le fer s’aimante et renforce le champ (principe de l’électro-aimant).",
+   "2": "III est faux : B = μ₀·N·I/L est proportionnel à I.",
+   "3": "I est vrai et III est faux."
+  },
+  "methode_flash": "Solénoïde : champ uniforme à l’intérieur, ∝ N·I/L, renforcé par le fer.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le solénoïde : B = μ₀·N·I/L et le noyau de fer",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-solenoide/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0028",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "tesla",
+   "unités SI",
+   "force de Laplace"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "À partir de la force de Laplace F = B·I·L, à quoi le tesla est-il égal ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "N·A·m",
+   "N·m/A",
+   "N/(A·m)",
+   "A·m/N"
+  ],
+  "bonne": 2,
+  "correction": [
+   "B = F/(I·L).",
+   "Unités : N/(A·m)."
+  ],
+  "pourquoi": {
+   "0": "B = F/(I·L) : on divise par l’ampère et le mètre, on ne multiplie pas.",
+   "1": "Le mètre doit être au dénominateur, avec l’ampère.",
+   "3": "C’est l’inverse du tesla."
+  },
+  "methode_flash": "1 T = 1 N/(A·m).",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0029",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "fils parallèles",
+   "force entre courants"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Deux longs câbles parallèles, proches l’un de l’autre, sont parcourus par des courants de même sens. Que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ils se repoussent",
+   "Ils n’exercent aucune force l’un sur l’autre",
+   "Ils tournent l’un autour de l’autre",
+   "Ils s’attirent"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Chaque câble crée un champ ; l’autre câble, parcouru par un courant, y subit une force de Laplace.",
+   "Courants de même sens : attraction ; de sens opposés : répulsion."
+  ],
+  "pourquoi": {
+   "0": "C’est le cas pour des courants de sens opposés.",
+   "1": "Chaque câble est dans le champ magnétique de l’autre : il subit une force de Laplace.",
+   "2": "Les forces sont dirigées l’un vers l’autre, perpendiculairement aux câbles."
+  },
+  "methode_flash": "Courants parallèles de même sens : attraction (l’inverse des charges).",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0030",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "F = q·v·B",
+   "puissances de dix"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un proton (q = 1,6·10⁻¹⁹ C) se déplace à 10⁶ m/s perpendiculairement à un champ magnétique de 0,5 T. Quelle est l’intensité de la force magnétique (F = q·v·B) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8·10⁻¹⁴ N",
+   "3,2·10⁻¹³ N",
+   "1,6·10⁻¹³ N",
+   "8·10⁻²⁰ N"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F = q·v·B (v ⊥ B).",
+   "F = 1,6·10⁻¹⁹ × 10⁶ × 0,5.",
+   "F = 0,8·10⁻¹³ = 8·10⁻¹⁴ N."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé par B au lieu de multiplier.",
+   "2": "Tu as oublié le champ : c’est q·v seulement.",
+   "3": "Tu as oublié la vitesse : c’est q·B seulement."
+  },
+  "methode_flash": "F = |q|·v·B·sin θ.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p6-0031",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "travail nul",
+   "énergie cinétique"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un électron décrit un cercle dans un champ magnétique uniforme (dans le vide). Comment évolue son énergie cinétique au cours d’un tour ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle augmente, car une force agit sur l’électron",
+   "Elle diminue, le champ freine l’électron",
+   "Elle reste constante",
+   "Elle augmente puis diminue à chaque tour"
+  ],
+  "bonne": 2,
+  "correction": [
+   "F⃗ ⊥ v⃗ à chaque instant : la puissance F⃗·v⃗ est nulle.",
+   "Travail nul : Ec constante (mouvement circulaire uniforme)."
+  ],
+  "pourquoi": {
+   "0": "La force est perpendiculaire à la vitesse : elle ne travaille pas.",
+   "1": "Un champ magnétique seul ne peut pas freiner une charge.",
+   "3": "La norme de la vitesse ne varie jamais : Ec est constante tout le long."
+  },
+  "methode_flash": "Un champ magnétique dévie les charges, il ne les accélère pas en norme.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0032",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "spectromètre de masse",
+   "rayon de la trajectoire",
+   "isotopes"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans un spectromètre de masse, des ions ³⁵Cl⁻ et ³⁷Cl⁻ entrent avec la même vitesse dans un même champ magnétique perpendiculaire. Que peux-tu dire de leurs trajectoires (r = m·v/(|q|·B)) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les ions ³⁵Cl⁻ décrivent un demi-cercle de plus grand rayon",
+   "Les deux ions suivent la même trajectoire, car ils ont la même charge",
+   "Les deux ions sont déviés dans des sens opposés",
+   "Les ions ³⁷Cl⁻ décrivent un demi-cercle de plus grand rayon"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Même charge, même vitesse, même champ : r ∝ m.",
+   "³⁷Cl⁻ est plus lourd : rayon plus grand.",
+   "Le spectromètre sépare ainsi les isotopes."
+  ],
+  "pourquoi": {
+   "0": "Le rayon est proportionnel à la masse : le plus lourd tourne le moins.",
+   "1": "À même charge et même vitesse, c’est la masse qui fait la différence.",
+   "2": "Même signe de charge : même sens de déviation."
+  },
+  "methode_flash": "Spectromètre : à même q et v, r ∝ m.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Spectromètre de masse : trier des isotopes",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-spectrometre/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0033",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "rail de Laplace",
+   "deuxième loi de Newton",
+   "F = B·I·L"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une tige de 20 g et de 10 cm de long repose sur deux rails horizontaux, perpendiculairement à un champ magnétique vertical de 0,5 T. On fait passer 4 A dans la tige. Sans frottement, quelle est son accélération au démarrage ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,01 m/s²",
+   "10 m/s²",
+   "1 000 m/s²",
+   "20 m/s²"
+  ],
+  "bonne": 1,
+  "correction": [
+   "F = B·I·L = 0,5 × 4 × 0,1 = 0,2 N.",
+   "a = F/m = 0,2/0,02.",
+   "a = 10 m/s²."
+  ],
+  "pourquoi": {
+   "0": "Tu as laissé la masse en grammes : 20 g = 0,02 kg.",
+   "2": "Tu as laissé la longueur en centimètres : 10 cm = 0,1 m.",
+   "3": "Tu as oublié le champ : I·L/m ne donne pas une accélération."
+  },
+  "methode_flash": "Laplace puis Newton : a = B·I·L/m.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le rail de Laplace : un courant dans un champ pousse la tige",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-rail-laplace/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0034",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "force de Lorentz",
+   "règle de la main droite"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un proton se déplace vers le haut de la feuille dans un champ magnétique uniforme qui entre dans la feuille (schéma). Dans quel sens est-il dévié au moment considéré ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 210' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='210' fill='#fff'/><circle cx='40' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='25.8' x2='44.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='34.2' x2='44.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='25.8' x2='84.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='34.2' x2='84.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='25.8' x2='124.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='34.2' x2='124.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='160' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='155.8' y1='25.8' x2='164.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='155.8' y1='34.2' x2='164.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='200' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='195.8' y1='25.8' x2='204.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='195.8' y1='34.2' x2='204.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='25.8' x2='244.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='34.2' x2='244.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='25.8' x2='284.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='34.2' x2='284.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='30' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='25.8' x2='324.2' y2='34.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='34.2' x2='324.2' y2='25.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='65.8' x2='44.2' y2='74.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='74.2' x2='44.2' y2='65.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='65.8' x2='84.2' y2='74.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='74.2' x2='84.2' y2='65.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='65.8' x2='124.2' y2='74.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='74.2' x2='124.2' y2='65.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='65.8' x2='244.2' y2='74.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='74.2' x2='244.2' y2='65.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='65.8' x2='284.2' y2='74.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='74.2' x2='284.2' y2='65.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='70' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='65.8' x2='324.2' y2='74.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='74.2' x2='324.2' y2='65.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='105.8' x2='44.2' y2='114.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='114.2' x2='44.2' y2='105.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='105.8' x2='84.2' y2='114.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='114.2' x2='84.2' y2='105.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='105.8' x2='124.2' y2='114.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='114.2' x2='124.2' y2='105.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='105.8' x2='244.2' y2='114.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='114.2' x2='244.2' y2='105.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='105.8' x2='284.2' y2='114.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='114.2' x2='284.2' y2='105.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='110' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='105.8' x2='324.2' y2='114.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='114.2' x2='324.2' y2='105.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='40' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='145.8' x2='44.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='35.8' y1='154.2' x2='44.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='80' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='145.8' x2='84.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='75.8' y1='154.2' x2='84.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='120' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='145.8' x2='124.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='115.8' y1='154.2' x2='124.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='240' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='145.8' x2='244.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='235.8' y1='154.2' x2='244.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='280' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='145.8' x2='284.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='275.8' y1='154.2' x2='284.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='320' cy='150' r='6' fill='none' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='145.8' x2='324.2' y2='154.2' stroke='#8a8f98' stroke-width='1.5'/><line x1='315.8' y1='154.2' x2='324.2' y2='145.8' stroke='#8a8f98' stroke-width='1.5'/><circle cx='180' cy='170' r='9' fill='#dbe8fa' stroke='#1D6FD6' stroke-width='2'/><text x='180' y='175' font-size='15' text-anchor='middle' fill='#1D6FD6' font-weight='bold'>+</text><line x1='180' y1='156' x2='180' y2='80' stroke='#1D6FD6' stroke-width='2.5'/><polygon points='180,70 175.5,80 184.5,80' fill='#1D6FD6' stroke='#1D6FD6' stroke-width='1'/><text x='194' y='100' font-size='15' text-anchor='start' fill='#1D6FD6' font-weight='bold' font-style='italic'>v</text><text x='340' y='24' font-size='16' text-anchor='end' fill='#8a8f98' font-weight='bold' font-style='italic'>B</text></svg>",
+   "alt": "Champ magnétique uniforme entrant dans la feuille. Un proton se déplace verticalement vers le haut."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Vers la gauche",
+   "Vers la droite",
+   "Vers le haut, il est accéléré",
+   "Il entre dans la feuille, comme le champ"
+  ],
+  "bonne": 0,
+  "correction": [
+   "F⃗ = q·v⃗ × B⃗, avec q > 0, v⃗ vers le haut, B⃗ entrant.",
+   "Main droite : la force est vers la gauche."
+  ],
+  "pourquoi": {
+   "1": "C’est le sens pour une charge négative, ou pour un champ sortant.",
+   "2": "La force magnétique est perpendiculaire à la vitesse : elle ne l’accélère pas en norme.",
+   "3": "La force est perpendiculaire à B, donc dans le plan de la feuille."
+  },
+  "methode_flash": "Charge + : index = v, majeur = B, pouce = F.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une charge dans un champ magnétique uniforme",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-particule-champ/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0035",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "moteur à courant continu",
+   "sens de rotation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un petit moteur à courant continu tourne dans le sens des aiguilles d’une montre. Que faut-il faire pour qu’il tourne dans l’autre sens ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Brancher une deuxième pile identique en série",
+   "Inverser les fils de la pile (sens du courant)",
+   "Diminuer l’intensité du courant",
+   "C’est impossible sans démonter le moteur"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le sens des forces de Laplace dépend du sens du courant.",
+   "Courant inversé → forces inversées → rotation inversée."
+  ],
+  "pourquoi": {
+   "0": "Le moteur tournerait plus vite, dans le même sens.",
+   "2": "Il tournerait moins vite, toujours dans le même sens.",
+   "3": "Il suffit d’inverser le courant (ou l’aimant) pour inverser les forces de Laplace."
+  },
+  "methode_flash": "Inverser I (ou B) inverse la force de Laplace.",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Le moteur à courant continu et son commutateur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c02-moteur-cc/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0036",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "champ magnétique terrestre",
+   "ordre de grandeur"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel est l’ordre de grandeur du champ magnétique terrestre en Belgique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,5 T",
+   "5·10⁻¹ T",
+   "5·10⁻⁵ T",
+   "5·10³ T"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le champ terrestre vaut quelques dizaines de microteslas.",
+   "Ordre de grandeur : 5·10⁻⁵ T."
+  ],
+  "pourquoi": {
+   "0": "C’est l’ordre de grandeur du champ d’un appareil d’IRM, environ 30 000 fois plus intense.",
+   "1": "C’est le champ d’un bon aimant au néodyme, au contact.",
+   "3": "Un tel champ n’existe pas dans la vie courante."
+  },
+  "methode_flash": "Terre ≈ 50 µT ; aimant ≈ 0,1 à 1 T ; IRM ≈ 1,5 à 3 T.",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Une boussole qui plonge : l’inclinaison du champ terrestre",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c01-boussole-terre/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0037",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "induction électromagnétique",
+   "variation du flux"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un aimant est posé immobile à l’intérieur d’une bobine reliée à un ampèremètre. Que mesure l’ampèremètre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un courant constant",
+   "Un courant alternatif",
+   "Aucun courant",
+   "Un courant d’autant plus grand que l’aimant est fort"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L’induction demande une variation du champ magnétique (du flux) à travers la bobine.",
+   "Aimant immobile : pas de variation, pas de courant."
+  ],
+  "pourquoi": {
+   "0": "Un aimant immobile crée un champ constant : sans variation, rien n’est induit.",
+   "1": "Il faudrait que l’aimant bouge (ou tourne) pour faire varier le champ dans la bobine.",
+   "3": "Même un aimant très puissant n’induit rien s’il ne bouge pas."
+  },
+  "methode_flash": "Pas de variation de flux → pas de courant induit.",
+  "temps_cible": 30,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant traverse une bobine : la tension induite",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-aimant-bobine/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0038",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "induction électromagnétique",
+   "variation du flux"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une bobine est reliée à un ampèremètre. Laquelle de ces actions produit un courant dans la bobine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Laisser un aimant immobile à côté de la bobine",
+   "Brancher une deuxième bobine identique en parallèle, sans aimant",
+   "Chauffer la bobine",
+   "Approcher rapidement un aimant de la bobine"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Il faut faire varier le champ magnétique à travers la bobine.",
+   "Approcher l’aimant augmente ce champ : un courant est induit."
+  ],
+  "pourquoi": {
+   "0": "Le champ ne varie pas : aucun courant induit.",
+   "1": "Sans source de champ variable, rien n’est induit.",
+   "2": "La température ne crée pas de courant induit : il faut un champ magnétique qui varie."
+  },
+  "methode_flash": "Induction = flux magnétique qui varie.",
+  "temps_cible": 25,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant traverse une bobine : la tension induite",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-aimant-bobine/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0039",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "loi de Lenz",
+   "induction électromagnétique"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On approche le pôle nord d’un aimant d’une face d’une bobine fermée. D’après la loi de Lenz, comment se comporte la face de la bobine tournée vers l’aimant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Comme un pôle nord, qui repousse l’aimant",
+   "Comme un pôle sud, qui attire l’aimant",
+   "Elle ne devient pas un pôle, le courant induit est trop faible",
+   "Comme un pôle nord ou sud au hasard"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Lenz : le courant induit s’oppose à la variation qui le crée.",
+   "L’aimant approche : la bobine le repousse.",
+   "Elle présente un pôle nord face au pôle nord de l’aimant."
+  ],
+  "pourquoi": {
+   "1": "Le courant induit s’oppose à la cause : il freine l’approche, il ne l’aide pas.",
+   "2": "Tout courant dans la bobine en fait un électro-aimant, avec un nord et un sud.",
+   "3": "Le sens du courant induit est fixé par la loi de Lenz."
+  },
+  "methode_flash": "Lenz : approche → répulsion ; éloignement → attraction.",
+  "temps_cible": 45,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loi de Lenz : le courant induit s'oppose à la cause",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-lenz/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0040",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "loi de Lenz",
+   "sens du courant induit"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On approche le pôle nord d’un aimant d’une face d’une bobine fermée, puis on l’éloigne. Pendant l’éloignement, par rapport à l’approche, que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le courant induit change de sens et la bobine attire l’aimant",
+   "Le courant induit garde le même sens et la bobine repousse encore l’aimant",
+   "Aucun courant n’est induit quand on éloigne l’aimant",
+   "Le courant change de sens et la bobine repousse l’aimant"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L’aimant s’éloigne : la bobine s’y oppose en le retenant.",
+   "Elle présente un pôle sud face au nord de l’aimant : attraction.",
+   "Cela correspond à un courant de sens opposé."
+  ],
+  "pourquoi": {
+   "1": "La variation du flux a changé de signe : le courant induit aussi.",
+   "2": "Éloigner fait varier le flux autant qu’approcher : il y a induction.",
+   "3": "Repousser accélérerait l’éloignement : ce serait contraire à la loi de Lenz."
+  },
+  "methode_flash": "Le courant induit freine toujours le mouvement qui le crée.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "La loi de Lenz : le courant induit s'oppose à la cause",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-lenz/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ph-p6-0041",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "induction électromagnétique",
+   "tension induite"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On fait passer un aimant à travers une bobine reliée à un voltmètre. On considère :<br>I. Plus l’aimant va vite, plus la tension induite est grande.<br>II. Avec deux fois plus de spires, la tension induite est plus grande.<br>III. Si l’aimant et la bobine se déplacent ensemble à la même vitesse, une tension est induite.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I seulement",
+   "I, II et III",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : variation de flux plus rapide → tension plus grande : vrai.",
+   "II : plus de spires → plus de tension : vrai.",
+   "III : pas de mouvement relatif, pas de variation : faux."
+  ],
+  "pourquoi": {
+   "1": "II est vrai : chaque spire contribue à la tension induite.",
+   "2": "III est faux : sans mouvement relatif, le flux à travers la bobine ne varie pas.",
+   "3": "I est vrai (variation plus rapide) et III faux."
+  },
+  "methode_flash": "Tension induite ↑ avec la vitesse de variation, le nombre de spires et la force de l’aimant.",
+  "temps_cible": 55,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant traverse une bobine : la tension induite",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-aimant-bobine/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0042",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "induction électromagnétique",
+   "tension induite",
+   "lecture de graphe"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Un aimant tombe à travers une bobine verticale reliée à un enregistreur de tension. Il entre dans la bobine, la traverse et en ressort en allant de plus en plus vite. Quel graphe représente le mieux la tension induite ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 280' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14' role='img'><rect width='360' height='280' fill='#fff'/><text x='16' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>1</text><line x1='30' y1='84' x2='173' y2='84' stroke='#222' stroke-width='1.6'/><polygon points='180,84 173,80.8 173,87.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='134' x2='30' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='30,34 26.9,41 33.1,41' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='77' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>u</text><polyline points='30,84 32.3,84 34.5,84 36.8,84 39.1,84 41.3,84 43.6,84 45.9,84 48.1,84 50.4,83.9 52.7,83.9 54.9,83.7 57.2,83.4 59.5,82.9 61.7,82.1 64,80.8 66.3,78.8 68.5,76.2 70.8,72.7 73.1,68.7 75.3,64.4 77.6,60.2 79.9,56.6 82.1,54.2 84.4,53.4 86.7,54.2 88.9,56.6 91.2,60.2 93.5,64.4 95.7,68.7 98,72.7 100.3,76.2 102.5,78.8 104.8,80.8 107.1,82.1 109.3,82.9 111.6,83.4 113.9,83.7 116.1,83.9 118.4,83.9 120.7,84 122.9,84 125.2,84 127.5,84 129.7,84 132,84 134.3,84 136.5,84 138.8,84 141.1,84 143.3,84 145.6,84 147.9,84 150.1,84 152.4,84 154.7,84 156.9,84 159.2,84 161.5,84 163.7,84 166,84' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='34' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>2</text><line x1='205' y1='84' x2='348' y2='84' stroke='#222' stroke-width='1.6'/><polygon points='355,84 348,80.8 348,87.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='134' x2='205' y2='41' stroke='#222' stroke-width='1.6'/><polygon points='205,34 201.8,41 208.2,41' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='77' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='38' font-size='13' text-anchor='start' fill='#222' font-style='italic'>u</text><polyline points='205,84 207.3,84 209.5,84 211.8,84 214.1,84 216.3,84 218.6,84 220.9,83.9 223.1,83.7 225.4,83.4 227.7,82.8 229.9,81.6 232.2,79.8 234.5,77.3 236.7,74.1 239,70.6 241.3,67.4 243.5,65 245.8,64.2 248.1,65 250.3,67.4 252.6,70.6 254.9,74.1 257.1,77.3 259.4,79.8 261.7,81.6 263.9,82.8 266.2,83.4 268.5,83.7 270.7,83.9 273,84 275.3,84 277.5,84 279.8,84 282.1,84 284.3,84 286.6,84.1 288.9,84.5 291.1,85.7 293.4,88.8 295.7,95 297.9,104 300.2,113.1 302.5,118 304.7,115.9 307,107.9 309.3,98.3 311.5,90.9 313.8,86.6 316.1,84.8 318.3,84.2 320.6,84 322.9,84 325.1,84 327.4,84 329.7,84 331.9,84 334.2,84 336.5,84 338.7,84 341,84' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='16' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>3</text><line x1='30' y1='219' x2='173' y2='219' stroke='#222' stroke-width='1.6'/><polygon points='180,219 173,215.8 173,222.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='30' y1='269' x2='30' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='30,169 26.9,176 33.1,176' fill='#222' stroke='#222' stroke-width='1'/><text x='176' y='212' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='36' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>u</text><polyline points='30,197.4 32.3,197.4 34.5,197.4 36.8,197.4 39.1,197.4 41.3,197.4 43.6,197.4 45.9,197.4 48.1,197.4 50.4,197.4 52.7,197.4 54.9,197.4 57.2,197.4 59.5,197.4 61.7,197.4 64,197.4 66.3,197.4 68.5,197.4 70.8,197.4 73.1,197.4 75.3,197.4 77.6,197.4 79.9,197.4 82.1,197.4 84.4,197.4 86.7,197.4 88.9,197.4 91.2,197.4 93.5,197.4 95.7,197.4 98,197.4 100.3,197.4 102.5,197.4 104.8,197.4 107.1,197.4 109.3,197.4 111.6,197.4 113.9,197.4 116.1,197.4 118.4,197.4 120.7,197.4 122.9,197.4 125.2,197.4 127.5,197.4 129.7,197.4 132,197.4 134.3,197.4 136.5,197.4 138.8,197.4 141.1,197.4 143.3,197.4 145.6,197.4 147.9,197.4 150.1,197.4 152.4,197.4 154.7,197.4 156.9,197.4 159.2,197.4 161.5,197.4 163.7,197.4 166,197.4' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/><text x='191' y='169' font-size='15' text-anchor='start' fill='#C8641E' font-weight='bold'>4</text><line x1='205' y1='219' x2='348' y2='219' stroke='#222' stroke-width='1.6'/><polygon points='355,219 348,215.8 348,222.2' fill='#222' stroke='#222' stroke-width='1'/><line x1='205' y1='269' x2='205' y2='176' stroke='#222' stroke-width='1.6'/><polygon points='205,169 201.8,176 208.2,176' fill='#222' stroke='#222' stroke-width='1'/><text x='351' y='212' font-size='13' text-anchor='end' fill='#222' font-style='italic'>t</text><text x='211' y='173' font-size='13' text-anchor='start' fill='#222' font-style='italic'>u</text><polyline points='205,219 207.3,213.4 209.5,208 211.8,203.1 214.1,198.9 216.3,195.6 218.6,193.3 220.9,192.1 223.1,192.1 225.4,193.3 227.7,195.6 229.9,198.9 232.2,203.1 234.5,208 236.7,213.4 239,219 241.3,224.6 243.5,230 245.8,234.9 248.1,239.1 250.3,242.4 252.6,244.7 254.9,245.9 257.1,245.9 259.4,244.7 261.7,242.4 263.9,239.1 266.2,234.9 268.5,230 270.7,224.6 273,219 275.3,213.4 277.5,208 279.8,203.1 282.1,198.9 284.3,195.6 286.6,193.3 288.9,192.1 291.1,192.1 293.4,193.3 295.7,195.6 297.9,198.9 300.2,203.1 302.5,208 304.7,213.4 307,219 309.3,224.6 311.5,230 313.8,234.9 316.1,239.1 318.3,242.4 320.6,244.7 322.9,245.9 325.1,245.9 327.4,244.7 329.7,242.4 331.9,239.1 334.2,234.9 336.5,230 338.7,224.6 341,219' fill='none' stroke='#1D6FD6' stroke-width='2.5' stroke-linejoin='round'/></svg>",
+   "alt": "Quatre graphes de la tension en fonction du temps : 1, une seule bosse positive ; 2, une bosse positive large puis une bosse négative plus haute et plus étroite ; 3, tension constante ; 4, sinusoïde régulière."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Graphe 1",
+   "Graphe 2",
+   "Graphe 3",
+   "Graphe 4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Entrée : le flux augmente, tension d’un signe.",
+   "Sortie : le flux diminue, tension de signe opposé ; l’aimant va plus vite, l’impulsion est plus haute et plus courte.",
+   "C’est le graphe 2."
+  ],
+  "pourquoi": {
+   "0": "Une seule impulsion oublie la sortie de l’aimant : le flux diminue alors, la tension change de signe.",
+   "2": "Une tension constante demanderait une variation de flux régulière et sans fin.",
+   "3": "Une sinusoïde régulière correspond à une rotation continue (alternateur), pas à un passage unique."
+  },
+  "methode_flash": "Entrée et sortie d’un aimant : deux impulsions de signes opposés.",
+  "temps_cible": 70,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant traverse une bobine : la tension induite",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-aimant-bobine/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0043",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "alternateur",
+   "fréquence",
+   "tension alternative"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un alternateur, une bobine tourne à vitesse constante dans un champ magnétique, à raison de 50 tours par seconde. Quelle tension obtient-on à ses bornes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une tension continue",
+   "Une tension alternative de fréquence 50 Hz",
+   "Une tension alternative de fréquence 100 Hz",
+   "Aucune tension, car le champ est constant"
+  ],
+  "bonne": 1,
+  "correction": [
+   "En tournant, la bobine voit son flux varier périodiquement.",
+   "Un cycle de tension par tour.",
+   "Tension alternative à 50 Hz."
+  ],
+  "pourquoi": {
+   "0": "Le flux augmente puis diminue à chaque tour : la tension change de signe.",
+   "2": "La tension fait un cycle complet (positif puis négatif) par tour : 50 tours/s donnent 50 Hz.",
+   "3": "Le champ est constant, mais le flux à travers la bobine qui tourne varie."
+  },
+  "methode_flash": "Alternateur : fréquence de la tension = fréquence de rotation.",
+  "temps_cible": 40,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Spire tournante : flux, tension et alternateur",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-alternateur/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0044",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "transformateur",
+   "induction",
+   "courant continu"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On branche le primaire d’un transformateur sur une batterie (tension continue) et on attend quelques secondes. Qu’observe-t-on aux bornes du secondaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une tension continue plus faible",
+   "Une tension alternative",
+   "Aucune tension",
+   "La même tension qu’au primaire"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le transformateur fonctionne par induction : il faut un flux qui varie.",
+   "En continu, le flux est constant (après la mise sous tension).",
+   "Aucune tension au secondaire."
+  ],
+  "pourquoi": {
+   "0": "Un courant continu crée un flux constant : il n’induit rien au secondaire.",
+   "1": "Rien n’alterne au primaire : la batterie donne un courant constant.",
+   "3": "Il n’y a aucun contact électrique entre primaire et secondaire : seul un flux variable transmet l’énergie."
+  },
+  "methode_flash": "Transformateur : seulement en alternatif.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0045",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "courants de Foucault",
+   "freinage par induction",
+   "loi de Lenz"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une plaque de cuivre pleine, accrochée comme un pendule, oscille entre les pôles d’un aimant en U : elle s’arrête très vite. On la remplace par une plaque identique découpée en peigne (fentes verticales). Que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle est beaucoup moins freinée",
+   "Elle est freinée de la même façon",
+   "Elle est encore plus freinée",
+   "Elle est attirée et reste collée à l’aimant"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Dans la plaque pleine, de grands courants induits (de Foucault) freinent le mouvement (Lenz).",
+   "Les fentes empêchent ces courants de circuler en grandes boucles.",
+   "Le freinage devient beaucoup plus faible."
+  ],
+  "pourquoi": {
+   "1": "Les fentes coupent les boucles où circulent les courants induits : le freinage diminue.",
+   "2": "Moins de matière conductrice continue, donc des courants induits plus faibles.",
+   "3": "Le cuivre n’est pas attiré par un aimant : seuls les courants induits le freinent quand il bouge."
+  },
+  "methode_flash": "Couper les chemins des courants induits réduit le freinage.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant dans un tube de cuivre : la chute ralentie",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-aimant-tube/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ph-p6-0046",
+  "matiere": "physique",
+  "chapitre": "P6",
+  "notions": [
+   "courants de Foucault",
+   "freinage par induction"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un aimant tombe lentement dans un tube de cuivre, freiné par les courants induits. On recommence avec un tube identique mais fendu sur toute sa longueur. Comment tombe l’aimant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Aussi lentement, la fente est trop fine pour compter",
+   "Encore plus lentement, la fente concentre le champ",
+   "Il reste bloqué près de la fente",
+   "Plus vite, car les courants induits autour du tube sont interrompus"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les courants induits tournent autour du tube, dans le cuivre.",
+   "Une fente sur toute la longueur coupe ces boucles.",
+   "Freinage beaucoup plus faible : l’aimant tombe plus vite."
+  ],
+  "pourquoi": {
+   "0": "Une seule fente suffit à couper les boucles de courant qui font le tour du tube.",
+   "1": "La fente ne concentre rien : elle empêche le courant de tourner.",
+   "2": "Le cuivre n’attire pas l’aimant ; il ne le freine que par induction."
+  },
+  "methode_flash": "Pas de boucle conductrice fermée → peu de courant induit.",
+  "temps_cible": 50,
+  "ressources": [
+   {
+    "type": "simulation",
+    "titre": "Un aimant dans un tube de cuivre : la chute ralentie",
+    "url": "https://sfascienceforall-cell.github.io/simulation-test/secondaire/physique/6e/p6-c03-aimant-tube/"
+   }
+  ],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

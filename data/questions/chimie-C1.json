@@ -1,0 +1,1359 @@
+[
+ {
+  "id": "ch-c1-0001",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "composition du noyau",
+   "ion"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "L'ion potassium <sup>39</sup>K<sup>+</sup> (Z = 19) contient :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "19 protons, 20 neutrons, 19 électrons",
+   "19 protons, 39 neutrons, 18 électrons",
+   "19 protons, 20 neutrons, 20 électrons",
+   "19 protons, 20 neutrons, 18 électrons"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Protons : Z = 19.",
+   "Neutrons : N = A − Z = 39 − 19 = 20.",
+   "Électrons : l'ion + a perdu 1 électron, donc 19 − 1 = 18."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié la charge + : un cation a perdu un électron.",
+   "1": "Tu as pris le nombre de masse A pour le nombre de neutrons ; N = A − Z.",
+   "2": "Tu as ajouté un électron : la charge + signifie un électron en moins."
+  },
+  "methode_flash": "N = A − Z ; ion n+ : n électrons en moins, ion n− : n électrons en plus.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0002",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "nombre de masse",
+   "neutrons"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Combien de neutrons contient le noyau de fer-56 ? Lis le numéro atomique du fer dans le tableau périodique.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "26",
+   "30",
+   "56",
+   "82"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le tableau donne Z(Fe) = 26.",
+   "N = A − Z = 56 − 26 = 30 neutrons."
+  ],
+  "pourquoi": {
+   "0": "C'est le nombre de protons (Z), pas de neutrons.",
+   "2": "C'est le nombre de masse A = protons + neutrons.",
+   "3": "Tu as additionné A et Z au lieu de les soustraire."
+  },
+  "methode_flash": "« Fer-56 » donne A ; le tableau donne Z ; N = A − Z.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0003",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "isotopes"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le carbone-12 et le carbone-14 sont deux isotopes. Ils diffèrent par :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "leur nombre d'électrons de valence",
+   "la charge de leur noyau",
+   "leur nombre de neutrons",
+   "leur nombre de protons"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Des isotopes ont le même Z (même élément) mais un A différent.",
+   "Ici 6 protons dans les deux cas ; N = 6 pour le carbone-12 et N = 8 pour le carbone-14.",
+   "Ils diffèrent donc par leur nombre de neutrons."
+  ],
+  "pourquoi": {
+   "0": "Les atomes neutres ont le même nombre d'électrons, donc la même valence.",
+   "1": "La charge du noyau vient des protons : elle est la même (+6).",
+   "3": "Même élément = même Z : ils ont tous deux 6 protons."
+  },
+  "methode_flash": "Isotopes : même Z, A différent, donc N différent.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0004",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "masse atomique moyenne",
+   "isotopes",
+   "abondance"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le cuivre naturel contient environ 70 % de <sup>63</sup>Cu et 30 % de <sup>65</sup>Cu. Quelle est sa masse atomique moyenne (en u) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "63,0",
+   "63,6",
+   "64,0",
+   "64,4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Masse moyenne = Σ (abondance × masse).",
+   "0,70 × 63 + 0,30 × 65 = 44,1 + 19,5 = 63,6 u.",
+   "La moyenne est plus proche de 63, l'isotope le plus abondant."
+  ],
+  "pourquoi": {
+   "0": "Tu as gardé seulement la masse de l'isotope majoritaire.",
+   "2": "Tu as fait la moyenne simple sans tenir compte des abondances.",
+   "3": "Tu as inversé les abondances : l'isotope 63 est le plus abondant."
+  },
+  "methode_flash": "La masse moyenne est toujours plus proche de l'isotope le plus abondant.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0005",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "masse atomique moyenne",
+   "abondance isotopique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Le bore naturel est un mélange de <sup>10</sup>B et de <sup>11</sup>B. Sa masse atomique moyenne vaut 10,8 u. Quel est le pourcentage de bore-10 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 %",
+   "20 %",
+   "50 %",
+   "80 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Soit x la fraction de bore-10 : 10x + 11(1 − x) = 10,8.",
+   "11 − x = 10,8, donc x = 0,2.",
+   "Il y a 20 % de bore-10 (et 80 % de bore-11)."
+  ],
+  "pourquoi": {
+   "0": "Tu as lu l'écart 10,8 − 10 = 0,8 comme « 8 % » : cet écart donne en réalité la fraction de bore-11 (80 %).",
+   "2": "Avec 50 % de chaque, la masse moyenne serait 10,5 u.",
+   "3": "C'est le pourcentage de bore-11 : 10,8 est plus proche de 11, donc le bore-11 domine."
+  },
+  "methode_flash": "Masse moyenne entre deux isotopes : la distance à chaque masse donne la proportion de l'autre.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c1-0006",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "configuration électronique en couches",
+   "cation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la répartition des électrons en couches de l'ion magnésium Mg<sup>2+</sup> (Z = 12) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "K² L⁸",
+   "K² L⁸ M²",
+   "K² L⁶ M²",
+   "K² L⁸ M⁴"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Mg neutre : 12 électrons, K² L⁸ M².",
+   "Mg²⁺ a perdu les 2 électrons externes : il en reste 10.",
+   "Configuration : K² L⁸, comme le néon."
+  ],
+  "pourquoi": {
+   "1": "C'est l'atome neutre : l'ion 2+ a perdu ses 2 électrons de la couche M.",
+   "2": "L'atome perd ses électrons de la couche la plus externe (M), pas de la couche L.",
+   "3": "Tu as ajouté 2 électrons : la charge 2+ signifie 2 électrons en moins."
+  },
+  "methode_flash": "Un métal perd ses électrons de la dernière couche et prend la configuration du gaz noble précédent.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c1-0007",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "période",
+   "groupe",
+   "électrons de valence"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un atome possède 3 couches électroniques occupées et 5 électrons sur sa couche externe. De quel élément s'agit-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "l'azote (N)",
+   "le vanadium (V)",
+   "l'aluminium (Al)",
+   "le phosphore (P)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "3 couches occupées : période 3.",
+   "5 électrons externes : colonne 15 (groupe VA).",
+   "Période 3, colonne 15 : K² L⁸ M⁵, Z = 15, le phosphore."
+  ],
+  "pourquoi": {
+   "0": "L'azote a bien 5 électrons de valence, mais seulement 2 couches (période 2).",
+   "1": "Le vanadium est dans la colonne 5, mais en période 4 : il a 4 couches occupées.",
+   "2": "L'aluminium est en période 3 mais n'a que 3 électrons de valence."
+  },
+  "methode_flash": "Nombre de couches = période ; électrons externes = colonne (groupe A).",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0008",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "famille chimique",
+   "groupe"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel élément a des propriétés chimiques semblables à celles de l'oxygène ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le soufre (S)",
+   "le néon (Ne)",
+   "l'azote (N)",
+   "le fluor (F)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les propriétés chimiques dépendent des électrons de valence.",
+   "Les éléments d'une même colonne en ont le même nombre : O et S en ont 6 (colonne 16).",
+   "C'est donc le soufre."
+  ],
+  "pourquoi": {
+   "1": "Le néon est un gaz noble de la période 2, chimiquement inerte.",
+   "2": "L'azote est voisin de l'oxygène dans la même période, pas dans la même famille.",
+   "3": "Le fluor est dans la même période (2) que l'oxygène, mais dans la colonne 17."
+  },
+  "methode_flash": "Même colonne = même nombre d'électrons de valence = propriétés semblables.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0009",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "électronégativité",
+   "évolution dans le tableau"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Sans regarder les valeurs, classe ces éléments par électronégativité <b>croissante</b> : C, N, O, Si.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Si < O < N < C",
+   "C < N < O < Si",
+   "Si < C < N < O",
+   "O < N < C < Si"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Dans une période, l'électronégativité augmente de gauche à droite : C < N < O.",
+   "Dans une colonne, elle diminue de haut en bas : Si (période 3) < C (période 2).",
+   "Ordre : Si < C < N < O."
+  ],
+  "pourquoi": {
+   "0": "Dans la période 2, l'électronégativité augmente de C à O, pas l'inverse.",
+   "1": "Le silicium est sous le carbone : l'électronégativité diminue en descendant une colonne.",
+   "3": "C'est l'ordre décroissant : l'électronégativité augmente vers la droite d'une période."
+  },
+  "methode_flash": "Électronégativité : elle monte vers le fluor (en haut à droite), gaz nobles exclus.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0010",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "rayon atomique",
+   "évolution dans le tableau"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Classe ces atomes par rayon atomique <b>croissant</b> : Na, Cl, K.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Na < K < Cl",
+   "K < Na < Cl",
+   "Na < Cl < K",
+   "Cl < Na < K"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Na et Cl sont dans la période 3 : plus de protons pour le même nombre de couches attirent davantage les électrons, donc Cl est plus petit que Na.",
+   "K est sous Na : une couche en plus, il est plus grand.",
+   "Ordre : Cl < Na < K."
+  ],
+  "pourquoi": {
+   "0": "Le chlore, à droite de la période 3, est le plus petit des trois.",
+   "1": "C'est l'ordre décroissant.",
+   "2": "Tu as classé par Z : dans une période, le rayon diminue quand Z augmente."
+  },
+  "methode_flash": "Rayon : il grandit en descendant une colonne et diminue vers la droite d'une période.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0011",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "ion monoatomique",
+   "règle de l'octet"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel ion l'aluminium (Z = 13) forme-t-il le plus facilement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Al⁺",
+   "Al³⁻",
+   "Al³⁺",
+   "Al⁵⁻"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Al : K² L⁸ M³, 3 électrons externes.",
+   "En perdant ces 3 électrons, il atteint la configuration du néon.",
+   "Il forme l'ion Al³⁺."
+  ],
+  "pourquoi": {
+   "0": "L'aluminium a 3 électrons externes (K² L⁸ M³) ; il les perd tous les trois.",
+   "1": "Le signe est inversé : perdre 3 électrons donne une charge positive.",
+   "3": "Gagner 5 électrons coûte bien plus que d'en perdre 3 : un métal perd ses électrons."
+  },
+  "methode_flash": "Métal de la colonne n (1, 2 ou 13) : il perd ses électrons externes et forme un cation.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0012",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "ions isoélectroniques",
+   "gaz noble"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Lequel de ces ions possède le même nombre d'électrons que le néon (Z = 10) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "K⁺",
+   "S²⁻",
+   "Cl⁻",
+   "O²⁻"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Compte les électrons : Z − charge.",
+   "O²⁻ : 8 + 2 = 10 ; Cl⁻, K⁺ et S²⁻ : 18.",
+   "Seul O²⁻ a 10 électrons, comme le néon."
+  ],
+  "pourquoi": {
+   "0": "K⁺ a 19 − 1 = 18 électrons, comme l'argon.",
+   "1": "S²⁻ a 16 + 2 = 18 électrons : le soufre est dans la même colonne que O, mais une période plus bas.",
+   "2": "Cl⁻ a 17 + 1 = 18 électrons, comme l'argon."
+  },
+  "methode_flash": "Électrons d'un ion = Z − (charge) : un ion 2− en a 2 de plus que son Z.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c1-0013",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "radioactivité α"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une particule α est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "un noyau d'hélium",
+   "un électron éjecté du noyau",
+   "un neutron isolé",
+   "un photon de très haute énergie"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La particule α est le noyau ⁴₂He.",
+   "Elle contient 2 protons et 2 neutrons (A = 4, Z = 2)."
+  ],
+  "pourquoi": {
+   "1": "C'est la particule β⁻.",
+   "2": "Un neutron n'a pas de charge et n'est pas la particule α ; α porte la charge 2+.",
+   "3": "C'est le rayonnement γ."
+  },
+  "methode_flash": "α = ⁴₂He ; β⁻ = électron ; γ = photon.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0014",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "désintégration α",
+   "conservation de A et Z"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le radon-222 (Z = 86) émet une particule α. Quel noyau obtient-on ? Aide-toi du tableau périodique.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "²¹⁸₈₄Po",
+   "²¹⁸₈₅At",
+   "²²²₈₄Po",
+   "²¹⁸₈₆Rn"
+  ],
+  "bonne": 0,
+  "correction": [
+   "α = ⁴₂He : A diminue de 4 et Z de 2.",
+   "A = 222 − 4 = 218 ; Z = 86 − 2 = 84.",
+   "Z = 84 : c'est le polonium, ²¹⁸₈₄Po."
+  ],
+  "pourquoi": {
+   "1": "La particule α emporte 2 protons, pas un seul.",
+   "2": "Le nombre de masse diminue de 4, il ne reste pas 222.",
+   "3": "Le nombre de protons diminue aussi de 2 : ce n'est plus du radon."
+  },
+  "methode_flash": "α : A − 4, Z − 2 ; β⁻ : A inchangé, Z + 1.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0015",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "désintégration β⁻",
+   "datation au carbone 14"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le carbone-14 (Z = 6) se désintègre par émission β⁻. Quel noyau se forme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "¹⁴₅B",
+   "¹⁰₄Be",
+   "¹³₆C",
+   "¹⁴₇N"
+  ],
+  "bonne": 3,
+  "correction": [
+   "β⁻ : un neutron devient un proton et un électron est émis.",
+   "A reste 14 ; Z passe de 6 à 7.",
+   "Z = 7 : azote, ¹⁴₇N."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait comme si un proton se transformait en neutron (cas β⁺).",
+   "1": "C'est le bilan d'une désintégration α, pas β⁻.",
+   "2": "Tu as cru que le noyau éjecte un neutron (A − 1) : en β⁻, le neutron devient un proton, A reste 14 et Z passe à 7."
+  },
+  "methode_flash": "β⁻ : le noyau garde A et gagne un proton (Z + 1).",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c1-0016",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "demi-vie",
+   "iode 131",
+   "médecine nucléaire"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "L'iode-131, utilisé pour traiter la thyroïde, a une demi-vie de 8 jours. Quel pourcentage des noyaux d'iode-131 injectés reste-t-il 24 jours plus tard ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0 %",
+   "12,5 %",
+   "25 %",
+   "87,5 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "24 jours / 8 jours = 3 demi-vies.",
+   "100 % → 50 % → 25 % → 12,5 %.",
+   "Il reste 12,5 % des noyaux."
+  ],
+  "pourquoi": {
+   "0": "La décroissance n'est pas linéaire : on divise par 2 à chaque demi-vie, sans jamais atteindre 0.",
+   "2": "24 jours font 3 demi-vies, pas 2.",
+   "3": "C'est le pourcentage de noyaux qui se sont désintégrés."
+  },
+  "methode_flash": "n demi-vies : il reste (1/2)ⁿ, soit 50 %, 25 %, 12,5 %, 6,25 %…",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0017",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "demi-vie",
+   "activité",
+   "technétium 99m"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Le graphe montre l'activité d'une dose de technétium-99m injectée pour une scintigraphie. Quelle sera l'activité de cette dose 30 heures après l'injection ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='56' y1='196.0' x2='344' y2='196.0' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='200.0' text-anchor='end' font-size='12' fill='#333'>0</text><line x1='56' y1='173.5' x2='344' y2='173.5' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='177.5' text-anchor='end' font-size='12' fill='#333'>100</text><line x1='56' y1='151.0' x2='344' y2='151.0' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='155.0' text-anchor='end' font-size='12' fill='#333'>200</text><line x1='56' y1='128.5' x2='344' y2='128.5' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='132.5' text-anchor='end' font-size='12' fill='#333'>300</text><line x1='56' y1='106.0' x2='344' y2='106.0' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='110.0' text-anchor='end' font-size='12' fill='#333'>400</text><line x1='56' y1='83.5' x2='344' y2='83.5' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='87.5' text-anchor='end' font-size='12' fill='#333'>500</text><line x1='56' y1='61.0' x2='344' y2='61.0' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='65.0' text-anchor='end' font-size='12' fill='#333'>600</text><line x1='56' y1='38.5' x2='344' y2='38.5' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='42.5' text-anchor='end' font-size='12' fill='#333'>700</text><line x1='56' y1='16.0' x2='344' y2='16.0' stroke='#d9d9d9' stroke-width='1'/><text x='50' y='20.0' text-anchor='end' font-size='12' fill='#333'>800</text><line x1='56.0' y1='16' x2='56.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><text x='56.0' y='212' text-anchor='middle' font-size='12' fill='#333'>0</text><line x1='92.0' y1='16' x2='92.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><line x1='128.0' y1='16' x2='128.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><text x='128.0' y='212' text-anchor='middle' font-size='12' fill='#333'>6</text><line x1='164.0' y1='16' x2='164.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><line x1='200.0' y1='16' x2='200.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><text x='200.0' y='212' text-anchor='middle' font-size='12' fill='#333'>12</text><line x1='236.0' y1='16' x2='236.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><line x1='272.0' y1='16' x2='272.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><text x='272.0' y='212' text-anchor='middle' font-size='12' fill='#333'>18</text><line x1='308.0' y1='16' x2='308.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><line x1='344.0' y1='16' x2='344.0' y2='196' stroke='#d9d9d9' stroke-width='1'/><text x='344.0' y='212' text-anchor='middle' font-size='12' fill='#333'>24</text><line x1='56' y1='196' x2='344' y2='196' stroke='#222' stroke-width='1.5'/><line x1='56' y1='16' x2='56' y2='196' stroke='#222' stroke-width='1.5'/><polyline points='56.0,16.0 59.0,21.1 62.0,26.1 65.0,30.9 68.0,35.6 71.0,40.2 74.0,44.6 77.0,48.9 80.0,53.1 83.0,57.2 86.0,61.2 89.0,65.0 92.0,68.7 95.0,72.3 98.0,75.9 101.0,79.3 104.0,82.6 107.0,85.8 110.0,89.0 113.0,92.0 116.0,95.0 119.0,97.9 122.0,100.6 125.0,103.4 128.0,106.0 131.0,108.6 134.0,111.1 137.0,113.5 140.0,115.8 143.0,118.1 146.0,120.3 149.0,122.5 152.0,124.6 155.0,126.6 158.0,128.6 161.0,130.5 164.0,132.4 167.0,134.2 170.0,135.9 173.0,137.6 176.0,139.3 179.0,140.9 182.0,142.5 185.0,144.0 188.0,145.5 191.0,146.9 194.0,148.3 197.0,149.7 200.0,151.0 203.0,152.3 206.0,153.5 209.0,154.7 212.0,155.9 215.0,157.1 218.0,158.2 221.0,159.2 224.0,160.3 227.0,161.3 230.0,162.3 233.0,163.2 236.0,164.2 239.0,165.1 242.0,166.0 245.0,166.8 248.0,167.7 251.0,168.5 254.0,169.2 257.0,170.0 260.0,170.7 263.0,171.5 266.0,172.2 269.0,172.8 272.0,173.5 275.0,174.1 278.0,174.8 281.0,175.4 284.0,176.0 287.0,176.5 290.0,177.1 293.0,177.6 296.0,178.1 299.0,178.7 302.0,179.1 305.0,179.6 308.0,180.1 311.0,180.5 314.0,181.0 317.0,181.4 320.0,181.8 323.0,182.2 326.0,182.6 329.0,183.0 332.0,183.4 335.0,183.7 338.0,184.1 341.0,184.4 344.0,184.8' fill='none' stroke='#B4551F' stroke-width='2.5'/><text x='200.0' y='230' text-anchor='middle' font-size='13' fill='#222'>temps (h)</text><text x='14' y='106.0' text-anchor='middle' font-size='13' fill='#222' transform='rotate(-90 14 106.0)'>activité (Bq)</text></svg>",
+   "alt": "Courbe de décroissance radioactive : l'activité vaut 800 Bq à t = 0, 400 Bq à 6 h, 200 Bq à 12 h, 100 Bq à 18 h et 50 Bq à 24 h."
+  },
+  "texte_long": null,
+  "propositions": [
+   "0 Bq",
+   "25 Bq",
+   "50 Bq",
+   "160 Bq"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sur le graphe, l'activité passe de 800 Bq à 400 Bq en 6 h : la demi-vie vaut 6 h.",
+   "30 h = 5 demi-vies.",
+   "800 / 2⁵ = 800 / 32 = 25 Bq."
+  ],
+  "pourquoi": {
+   "0": "La courbe se rapproche de l'axe sans l'atteindre : l'activité est divisée par 2 toutes les 6 h.",
+   "2": "Tu as compté 4 demi-vies au lieu de 5 (50 Bq est la valeur à 24 h).",
+   "3": "Tu as divisé 800 par le nombre de demi-vies (5) au lieu de diviser 5 fois par 2."
+  },
+  "methode_flash": "Lis d'abord la demi-vie (temps pour passer de A₀ à A₀/2), puis divise par 2 autant de fois qu'il y a de demi-vies.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0018",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "demi-vie",
+   "décroissance radioactive"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un échantillon radioactif a perdu 75 % de ses noyaux radioactifs en 10 minutes. Quelle est sa demi-vie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 min",
+   "7,5 min",
+   "13,3 min",
+   "20 min"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Perdre 75 %, c'est garder 25 % = 1/4 = (1/2)².",
+   "2 demi-vies se sont écoulées en 10 min.",
+   "Demi-vie = 10 / 2 = 5 min."
+  ],
+  "pourquoi": {
+   "1": "Tu as calculé 75 % de 10 min : la décroissance n'est pas proportionnelle au temps.",
+   "2": "Tu as divisé 10 min par 0,75 : cela n'a pas de sens physique.",
+   "3": "Après une demi-vie, il resterait 50 % ; il reste ici 25 %, donc 2 demi-vies se sont écoulées en 10 min, pas 1 en 20 min."
+  },
+  "methode_flash": "Transforme « il reste x % » en puissance de 1/2 : 50 % = 1, 25 % = 2, 12,5 % = 3 demi-vies.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0019",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "rayonnement γ"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lors d'une émission γ seule, le noyau :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "garde le même numéro atomique et perd 1 en nombre de masse",
+   "perd 4 unités de masse et 2 unités de numéro atomique",
+   "garde le même nombre de masse et le même numéro atomique",
+   "garde le même nombre de masse et gagne 1 en numéro atomique"
+  ],
+  "bonne": 2,
+  "correction": [
+   "γ est un rayonnement électromagnétique (photons) sans masse ni charge.",
+   "Le noyau perd seulement de l'énergie : A et Z ne changent pas."
+  ],
+  "pourquoi": {
+   "0": "C'est l'émission d'un neutron, pas un rayonnement γ.",
+   "1": "C'est l'émission α.",
+   "3": "C'est l'émission β⁻."
+  },
+  "methode_flash": "γ : seulement de l'énergie, rien ne change dans A et Z.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0020",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "pouvoir de pénétration",
+   "radioactivité α β γ"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Quelles affirmations sont exactes ?<br>I. Le rayonnement γ est le plus pénétrant des trois rayonnements α, β, γ.<br>II. Une feuille de papier suffit à arrêter les particules α.<br>III. Une émission β⁻ augmente de 1 le nombre de masse du noyau.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "II seulement",
+   "I et II seulement",
+   "I et III seulement"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I vraie : γ traverse la matière bien plus que β et α.",
+   "II vraie : α, lourde et chargée 2+, est arrêtée par une feuille de papier ou quelques cm d'air.",
+   "III fausse : en β⁻, un neutron devient un proton, A reste le même et Z augmente de 1.",
+   "Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "III est fausse : en β⁻, A ne change pas ; c'est Z qui augmente de 1.",
+   "1": "I est vraie aussi : il faut du plomb ou du béton pour atténuer γ.",
+   "3": "II est vraie (α est arrêtée par une feuille de papier) et III est fausse."
+  },
+  "methode_flash": "Pénétration : α (papier) < β (aluminium) < γ (plomb, béton).",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0021",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "électrons de valence"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Combien d'électrons de valence possède un atome de chlore (Z = 17) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "7",
+   "8",
+   "17"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Cl : 17 électrons répartis K² L⁸ M⁷.",
+   "La couche externe (M) contient 7 électrons de valence."
+  ],
+  "pourquoi": {
+   "0": "Il manque 1 électron au chlore pour compléter son octet, mais il en a 7 sur la couche externe.",
+   "2": "8 électrons, c'est l'octet atteint par l'ion Cl⁻, pas l'atome.",
+   "3": "C'est le nombre total d'électrons, pas ceux de la couche externe."
+  },
+  "methode_flash": "Éléments des colonnes 13 à 18 : électrons de valence = numéro de colonne − 10.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0022",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "isotopes de l'hydrogène",
+   "deutérium",
+   "tritium"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On compare l'hydrogène ¹H, le deutérium ²H et le tritium ³H. Quelles affirmations sont exactes ?<br>I. Ils ont pratiquement les mêmes propriétés chimiques.<br>II. Le tritium possède 3 neutrons.<br>III. Les trois atomes neutres ont le même nombre d'électrons.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "III seulement",
+   "I, II et III",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Tous ont Z = 1 : 1 proton et, neutres, 1 électron (III vraie).",
+   "Mêmes électrons, donc mêmes propriétés chimiques (I vraie).",
+   "Tritium : N = 3 − 1 = 2 neutrons (II fausse). Réponse : I et III seulement."
+  ],
+  "pourquoi": {
+   "1": "I est vraie aussi : les propriétés chimiques dépendent des électrons, identiques ici.",
+   "2": "II est fausse : le tritium a 3 − 1 = 2 neutrons.",
+   "3": "II est fausse (2 neutrons) et I est vraie."
+  },
+  "methode_flash": "Les isotopes ont la même chimie : seule la masse du noyau change.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0023",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "ion",
+   "nombre de masse",
+   "composition du noyau"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un ion X²⁻ possède 18 électrons et 16 neutrons. Quel est le nombre de masse de X ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30",
+   "32",
+   "34",
+   "36"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'ion 2− a gagné 2 électrons : Z = 18 − 2 = 16 (c'est le soufre).",
+   "A = Z + N = 16 + 16 = 32."
+  ],
+  "pourquoi": {
+   "0": "Tu as retranché la charge deux fois : 18 − 2 = 16 protons, pas 14.",
+   "2": "Tu as additionné électrons et neutrons : un ion 2− a 2 électrons de plus que de protons.",
+   "3": "Tu as compté 20 protons en ajoutant la charge au lieu de la retrancher."
+  },
+  "methode_flash": "Anion n− : Z = électrons − n ; cation n+ : Z = électrons + n.",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0024",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "énergie d'ionisation",
+   "évolution dans le tableau"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Lequel de ces atomes perd le plus facilement un électron (énergie de première ionisation la plus faible) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Mg",
+   "Li",
+   "Na",
+   "K"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En descendant une colonne, l'électron externe est sur une couche plus éloignée, moins attiré.",
+   "Vers la gauche d'une période, l'attraction du noyau diminue aussi.",
+   "K, en bas à gauche parmi ces quatre, perd le plus facilement un électron."
+  ],
+  "pourquoi": {
+   "0": "Mg est à droite de Na dans la période 3 : il retient mieux ses électrons que Na, et donc que K.",
+   "1": "Li est en haut de la colonne 1 : son électron externe est proche du noyau, donc plus retenu.",
+   "2": "Na est au-dessus de K dans la colonne 1 : son électron externe est plus proche du noyau."
+  },
+  "methode_flash": "Énergie d'ionisation : faible en bas à gauche (métaux alcalins), forte en haut à droite.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0025",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "position dans le tableau",
+   "ions",
+   "électronégativité"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le schéma montre la position de quatre éléments X, Y, Z et W dans le tableau périodique (les colonnes 3 à 12 ne sont pas représentées). Quelle affirmation est exacte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 380 130' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='380' height='130' fill='#ffffff'/><text x='81.0' y='18' text-anchor='middle' font-size='12' fill='#555'>1</text><text x='119.0' y='18' text-anchor='middle' font-size='12' fill='#555'>2</text><text x='157.0' y='18' text-anchor='middle' font-size='12' fill='#555'>13</text><text x='195.0' y='18' text-anchor='middle' font-size='12' fill='#555'>14</text><text x='233.0' y='18' text-anchor='middle' font-size='12' fill='#555'>15</text><text x='271.0' y='18' text-anchor='middle' font-size='12' fill='#555'>16</text><text x='309.0' y='18' text-anchor='middle' font-size='12' fill='#555'>17</text><text x='347.0' y='18' text-anchor='middle' font-size='12' fill='#555'>18</text><text x='52' y='45.0' text-anchor='end' font-size='12' fill='#555'>période 2</text><rect x='62' y='26' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='100' y='26' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='138' y='26' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='176' y='26' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='214' y='26' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='252' y='26' width='38' height='30' fill='#f6e3d6' stroke='#999' stroke-width='1'/><text x='271.0' y='46.0' text-anchor='middle' font-size='15' font-weight='bold' fill='#9c4519'>Y</text><rect x='290' y='26' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='328' y='26' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><text x='52' y='75.0' text-anchor='end' font-size='12' fill='#555'>période 3</text><rect x='62' y='56' width='38' height='30' fill='#f6e3d6' stroke='#999' stroke-width='1'/><text x='81.0' y='76.0' text-anchor='middle' font-size='15' font-weight='bold' fill='#9c4519'>X</text><rect x='100' y='56' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='138' y='56' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='176' y='56' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='214' y='56' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='252' y='56' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='290' y='56' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='328' y='56' width='38' height='30' fill='#f6e3d6' stroke='#999' stroke-width='1'/><text x='347.0' y='76.0' text-anchor='middle' font-size='15' font-weight='bold' fill='#9c4519'>W</text><text x='52' y='105.0' text-anchor='end' font-size='12' fill='#555'>période 4</text><rect x='62' y='86' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='100' y='86' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='138' y='86' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='176' y='86' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='214' y='86' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='252' y='86' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/><rect x='290' y='86' width='38' height='30' fill='#f6e3d6' stroke='#999' stroke-width='1'/><text x='309.0' y='106.0' text-anchor='middle' font-size='15' font-weight='bold' fill='#9c4519'>Z</text><rect x='328' y='86' width='38' height='30' fill='#f2f2f2' stroke='#999' stroke-width='1'/></svg>",
+   "alt": "Extrait du tableau périodique (colonnes 1, 2 et 13 à 18, périodes 2 à 4). X est en période 3, colonne 1 ; Y en période 2, colonne 16 ; Z en période 4, colonne 17 ; W en période 3, colonne 18."
+  },
+  "texte_long": null,
+  "propositions": [
+   "X forme facilement l'ion X⁻",
+   "Z est plus électronégatif que Y",
+   "Y forme facilement l'ion Y²⁻",
+   "W forme facilement l'ion W²⁺"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Y : colonne 16, 6 électrons de valence ; il en gagne 2 pour l'octet : Y²⁻ (comme O²⁻).",
+   "X (colonne 1) forme X⁺ ; W (colonne 18) est un gaz noble ; Y (période 2) est plus électronégatif que Z (période 4).",
+   "Seule l'affirmation sur Y est exacte."
+  ],
+  "pourquoi": {
+   "0": "X est en colonne 1 : il perd son électron externe et forme X⁺.",
+   "1": "Y est en haut à droite (période 2) ; Z est 2 périodes plus bas : l'électronégativité diminue en descendant.",
+   "3": "W est en colonne 18 : c'est un gaz noble, il ne forme pas d'ion."
+  },
+  "methode_flash": "Colonnes 1, 2, 13 : cations 1+, 2+, 3+ ; colonnes 15, 16, 17 : anions 3−, 2−, 1− ; colonne 18 : pas d'ion.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0026",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "désintégration β⁻",
+   "cobalt 60",
+   "radiothérapie"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Le cobalt-60 (Z = 27), longtemps utilisé en radiothérapie, émet un électron β⁻ puis un rayonnement γ. Combien de neutrons contient le noyau formé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "28",
+   "32",
+   "33",
+   "34"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Cobalt-60 : 27 protons et 33 neutrons.",
+   "β⁻ : un neutron devient un proton ; γ ne change rien.",
+   "Noyau formé : nickel-60 avec 28 protons et 60 − 28 = 32 neutrons."
+  ],
+  "pourquoi": {
+   "0": "28 est le numéro atomique du noyau formé (le nickel), pas son nombre de neutrons.",
+   "2": "C'est le nombre de neutrons du cobalt-60 : en β⁻, un neutron devient un proton.",
+   "3": "Tu as ajouté un neutron : en β⁻, le noyau en perd un, transformé en proton."
+  },
+  "methode_flash": "β⁻ : N − 1 et Z + 1, A constant.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0027",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "classement périodique",
+   "numéro atomique"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Dans le tableau périodique actuel, les éléments sont rangés par ordre croissant de :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "leur numéro atomique Z",
+   "leur électronégativité",
+   "leur masse atomique",
+   "leur nombre de neutrons"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chaque case correspond à un Z (nombre de protons).",
+   "Les éléments se suivent avec Z = 1, 2, 3…"
+  ],
+  "pourquoi": {
+   "1": "L'électronégativité varie dans le tableau, mais ne sert pas à le construire.",
+   "2": "C'était l'idée de départ de Mendeleïev ; on range aujourd'hui par Z (Ar et K, par exemple, sont « inversés » en masse).",
+   "3": "Le nombre de neutrons varie d'un isotope à l'autre : il ne peut pas servir au classement."
+  },
+  "methode_flash": "Une case = un Z ; une ligne = une couche ; une colonne = un nombre d'électrons de valence.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0028",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "période",
+   "couches électroniques"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le sodium, le magnésium et le chlore sont dans la même période. Qu'ont-ils en commun ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "le même nombre de neutrons",
+   "le même nombre d'électrons de valence",
+   "des propriétés chimiques semblables",
+   "le même nombre de couches électroniques occupées"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Na : K² L⁸ M¹ ; Mg : K² L⁸ M² ; Cl : K² L⁸ M⁷.",
+   "Tous ont 3 couches occupées : c'est la période 3."
+  ],
+  "pourquoi": {
+   "0": "Le nombre de neutrons n'a pas de lien avec la période.",
+   "1": "Ça, c'est le point commun des éléments d'une même colonne.",
+   "2": "Na (métal) et Cl (non-métal) ont des propriétés très différentes."
+  },
+  "methode_flash": "Période = nombre de couches ; colonne = nombre d'électrons externes.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0029",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "structure de l'atome",
+   "ordres de grandeur"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le diamètre d'un noyau vaut environ 10<sup>−15</sup> m et celui de l'atome environ 10<sup>−10</sup> m. Si le noyau avait la taille d'une bille de 1 cm, quel serait le diamètre de l'atome ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 m",
+   "100 m",
+   "1 km",
+   "100 km"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Rapport atome/noyau : 10⁻¹⁰ / 10⁻¹⁵ = 10⁵.",
+   "1 cm × 10⁵ = 10⁵ cm = 10³ m.",
+   "L'atome mesurerait 1 km : il est presque vide."
+  ],
+  "pourquoi": {
+   "0": "Tu as utilisé un rapport de 10³ au lieu de 10⁵.",
+   "1": "Tu as utilisé un rapport de 10⁴ au lieu de 10⁵.",
+   "3": "Tu as converti 10⁵ cm en 100 km : 10⁵ cm = 10³ m = 1 km."
+  },
+  "methode_flash": "Diviser des puissances de 10 : on soustrait les exposants.",
+  "temps_cible": 80,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c1-0030",
+  "matiere": "chimie",
+  "chapitre": "C1",
+  "notions": [
+   "configuration électronique",
+   "sous-couches",
+   "électrons de valence"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un atome a la configuration 1s² 2s² 2p⁶ 3s² 3p⁴. Combien a-t-il d'électrons de valence et dans quelle période est-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 électrons de valence, période 2",
+   "16 électrons de valence, période 3",
+   "6 électrons de valence, période 3",
+   "4 électrons de valence, période 3"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La couche la plus externe est n = 3 : période 3.",
+   "Électrons sur n = 3 : 3s² + 3p⁴ = 6.",
+   "C'est le soufre : 6 électrons de valence, période 3."
+  ],
+  "pourquoi": {
+   "0": "La couche externe est n = 3 : la période est 3.",
+   "1": "16 est le nombre total d'électrons (Z), pas les électrons de valence.",
+   "3": "Tu n'as compté que la sous-couche 3p ; la couche de valence n = 3 comprend aussi 3s²."
+  },
+  "methode_flash": "Électrons de valence = électrons de la couche n la plus élevée (s + p).",
+  "temps_cible": 110,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

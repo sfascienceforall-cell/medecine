@@ -1,0 +1,5736 @@
+[
+ {
+  "id": "ma-m1-0001",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances",
+   "exposant fractionnaire",
+   "exposant négatif"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Pour p = 2 et q = 3, que vaut le nombre ( (4p<sup>−3</sup>q)<sup>2</sup> ÷ (25q<sup>4</sup>p<sup>−2</sup>) )<sup>−1/2</sup> ? Simplifie d'abord l'expression littérale.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15/16",
+   "225",
+   "1/15",
+   "15"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Intérieur : 16p⁻⁶q² ÷ (25q⁴p⁻²) = (16/25)·p⁻⁴·q⁻².",
+   "Exposant −1/2 : (16/25)^(−1/2) = 5/4 ; (p⁻⁴)^(−1/2) = p² ; (q⁻²)^(−1/2) = q. L'expression vaut (5/4)·p²·q.",
+   "Pour p = 2 et q = 3 : (5/4) × 4 × 3 = 15."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe sur l'exposant de p : à l'intérieur on a p⁻⁶ ÷ p⁻² = p⁻⁴, et (p⁻⁴)^(−1/2) = p² (et non p⁻²).",
+   "1": "Tu as appliqué l'exposant −1 au lieu de −1/2 : (25/16)·p⁴·q² oublie la racine carrée.",
+   "2": "Tu as pris la racine carrée (exposant +1/2) sans inverser : (4/5)·p⁻²·q⁻¹ ; l'exposant −1/2 inverse aussi le résultat."
+  },
+  "methode_flash": "Simplifie d'abord l'intérieur, puis multiplie chaque exposant par la puissance extérieure ; un exposant négatif inverse la fraction.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-77a7193cc7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0002",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances",
+   "exposant fractionnaire",
+   "exposant négatif"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que vaut le nombre (27/8)<sup>−2/3</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9/4",
+   "4/9",
+   "16/81",
+   "−9/4"
+  ],
+  "bonne": 1,
+  "correction": [
+   "(27/8)^(−2/3) = (8/27)^(2/3).",
+   "Racine cubique de 8/27 : 2/3 ; au carré : 4/9."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé (27/8)^(2/3) : le signe moins de l'exposant impose ensuite de prendre l'inverse.",
+   "2": "Tu as élevé au carré une fois de trop : la racine cubique de 8/27 vaut 2/3, et (2/3)² = 4/9 ; 16/81 = (2/3)⁴.",
+   "3": "Un exposant négatif ne rend pas le nombre négatif : il donne l'inverse."
+  },
+  "methode_flash": "a^(m/n) : racine n-ième d'abord (nombre plus petit), puissance m ensuite ; le signe moins inverse.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-77a7193cc7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0003",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances",
+   "règles de calcul"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 1,
+  "enonce": "Soit a un réel strictement positif. On considère les égalités :<br>I. (a<sup>2</sup>)<sup>3</sup> = a<sup>5</sup><br>II. a<sup>−2</sup> · a<sup>5</sup> = a<sup>3</sup><br>III. (2a)<sup>3</sup> = 6a<sup>3</sup><br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "II et III seulement",
+   "II seulement",
+   "Aucune des trois"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : (a²)³ = a^(2·3) = a⁶, fausse.",
+   "II : a⁻²·a⁵ = a^(−2+5) = a³, vraie.",
+   "III : (2a)³ = 2³·a³ = 8a³, fausse. Seule II est vraie."
+  ],
+  "pourquoi": {
+   "0": "I est fausse : une puissance de puissance multiplie les exposants, (a²)³ = a⁶.",
+   "1": "III est fausse : le 2 est aussi élevé au cube, (2a)³ = 8a³.",
+   "3": "II est vraie : pour un produit de même base, on additionne les exposants, −2 + 5 = 3."
+  },
+  "methode_flash": "Produit : on additionne les exposants ; puissance de puissance : on les multiplie ; (ab)ⁿ = aⁿbⁿ.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-77a7193cc7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0004",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "équation du premier degré"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Chaque soir, Noé colle une carte postale dans son album. Sa cousine Inès a lancé la même collection 8 jours après lui, au même rythme. Il y a 3 jours, Noé avait trois fois plus de cartes qu'Inès. Combien de cartes Inès a-t-elle ce soir (carte du soir comprise) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15",
+   "7",
+   "4",
+   "12"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Ce soir : Noé a n cartes, Inès en a n − 8.",
+   "Il y a 3 jours : n − 3 = 3(n − 8 − 3), donc n − 3 = 3n − 33 et n = 15.",
+   "Inès a donc 15 − 8 = 7 cartes ce soir (vérification : il y a 3 jours, 12 = 3 × 4)."
+  ],
+  "pourquoi": {
+   "0": "C'est le nombre de cartes de Noé ce soir, pas celui d'Inès.",
+   "2": "C'est le nombre de cartes d'Inès il y a 3 jours : la question porte sur ce soir.",
+   "3": "C'est le nombre de cartes de Noé il y a 3 jours."
+  },
+  "methode_flash": "Pose l'inconnue « aujourd'hui », retire le même délai aux deux personnes, puis relis bien qui est demandé.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9c21115556"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0005",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "équation du premier degré"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Une mère a 28 ans de plus que sa fille. Dans 4 ans, l'âge de la mère sera le triple de celui de sa fille. Si d est l'âge actuel de la fille, quelle équation traduit cette situation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3(d + 28) = d + 4",
+   "d + 32 = 3d + 4",
+   "d + 32 = 3(d + 4)",
+   "d + 28 = 3d"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Âge de la mère aujourd'hui : d + 28 ; dans 4 ans : d + 32.",
+   "Âge de la fille dans 4 ans : d + 4.",
+   "Équation : d + 32 = 3(d + 4) (on trouve d = 10)."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé les rôles : c'est l'âge de la mère qui vaut le triple de celui de la fille.",
+   "1": "Le triple porte sur tout l'âge futur de la fille : 3(d + 4) = 3d + 12, pas 3d + 4.",
+   "3": "Tu as oublié d'ajouter les 4 ans aux deux âges."
+  },
+  "methode_flash": "« Dans k ans » : ajoute k à CHAQUE âge, puis mets des parenthèses autour de ce qui est multiplié.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9c21115556"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0006",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "équation du premier degré"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Aujourd'hui, Paul a trois fois l'âge de son fils. Il y a 6 ans, il avait cinq fois l'âge que son fils avait alors. Quel est l'âge actuel de Paul ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12 ans",
+   "30 ans",
+   "45 ans",
+   "36 ans"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Fils : f ans ; Paul : 3f ans.",
+   "Il y a 6 ans : 3f − 6 = 5(f − 6), soit 3f − 6 = 5f − 30, donc f = 12.",
+   "Paul a 3 × 12 = 36 ans."
+  ],
+  "pourquoi": {
+   "0": "C'est l'âge du fils : on demande celui de Paul.",
+   "1": "C'est l'âge de Paul il y a 6 ans.",
+   "2": "Tu as retiré 6 ans à l'âge du fils mais pas à celui de Paul : 3f = 5(f − 6) donne f = 15."
+  },
+  "methode_flash": "Dans un problème d'âges, le décalage s'applique à tout le monde.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9c21115556"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0007",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "modélisation",
+   "proportionnalité à un produit",
+   "part fixe"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une salle des fêtes se loue ainsi : un forfait de nettoyage fixe, plus un montant proportionnel à la fois au nombre d'invités et au nombre d'heures de location. Pour 50 invités pendant 4 heures, la location coûte 380 € ; pour 50 invités pendant 6 heures, elle coûte 520 €. Que vaut le forfait de nettoyage ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "140 €",
+   "240 €",
+   "100 €",
+   "0 €"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Prix = F + k·(invités)·(heures). Entre les deux locations, seules 2 heures changent : 520 − 380 = 140 € pour 50 × 2 = 100 « invités-heures », donc k = 1,40 €.",
+   "Pour 50 invités et 4 h : part variable = 1,40 × 50 × 4 = 280 €.",
+   "Forfait : F = 380 − 280 = 100 €."
+  ],
+  "pourquoi": {
+   "0": "140 € est le coût des 2 heures supplémentaires, pas le forfait.",
+   "1": "Tu as pris 140 € pour la part variable des 4 heures : 140 € ne correspond qu'aux 2 heures d'écart, la part variable des 4 heures vaut 280 €.",
+   "3": "Le prix n'est pas proportionnel à la durée (380/4 = 95 € par heure, 520/6 ≈ 86,7 €) : il y a bien une part fixe."
+  },
+  "methode_flash": "Avec une part fixe, compare deux situations : la différence élimine le forfait et donne le tarif variable.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1bede4aa96"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0008",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "modélisation",
+   "proportionnalité inverse"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le temps T nécessaire pour vider un bassin est proportionnel au volume V d'eau et inversement proportionnel au nombre n de pompes utilisées. Avec k une constante positive, quelle formule convient ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "T = k·V/n",
+   "T = k·n/V",
+   "T = k/(V·n)",
+   "T = k·V·n"
+  ],
+  "bonne": 0,
+  "correction": [
+   "T proportionnel à V : V au numérateur.",
+   "T inversement proportionnel à n : n au dénominateur.",
+   "Donc T = k·V/n."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé les deux dépendances : un bassin plus grand doit demander plus de temps.",
+   "2": "Le temps doit augmenter avec le volume : V doit être au numérateur.",
+   "3": "Avec un produit, ajouter des pompes allongerait la vidange : « inversement proportionnel » demande de diviser par n."
+  },
+  "methode_flash": "Proportionnel : au numérateur ; inversement proportionnel : au dénominateur.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1bede4aa96"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0009",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité à un produit",
+   "coefficient multiplicateur"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un traiteur facture un forfait fixe plus une part proportionnelle à la fois au nombre de convives et au nombre de plats servis. Pour une autre fête, il y a deux fois plus de convives et trois fois plus de plats. Par combien la part proportionnelle est-elle multipliée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Par 5",
+   "On ne peut pas savoir sans le forfait",
+   "Par 6",
+   "Par 3"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Part proportionnelle : k·N·P.",
+   "Avec 2N convives et 3P plats : k·(2N)·(3P) = 6·k·N·P.",
+   "Elle est multipliée par 6."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné les facteurs 2 et 3 : pour un produit, les coefficients se multiplient.",
+   "1": "Le forfait ne touche que la facture totale, pas la part proportionnelle demandée.",
+   "3": "Tu n'as gardé que le plus grand facteur : les deux grandeurs changent en même temps."
+  },
+  "methode_flash": "Si une grandeur vaut k·A·B, multiplier A par α et B par β la multiplie par α·β.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1bede4aa96"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0010",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité",
+   "proportionnalité à un écart"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un club sportif verse à ses bénévoles une prime proportionnelle au nombre d'heures prestées au-delà d'un certain seuil. Lucas, qui a presté 80 heures, a reçu 120 € ; Sarah, qui a presté 60 heures, a reçu 80 €. Quel est ce seuil ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "40 heures",
+   "20 heures",
+   "0 heure",
+   "60 heures"
+  ],
+  "bonne": 1,
+  "correction": [
+   "20 heures de plus (80 − 60) rapportent 40 € de plus (120 − 80) : 2 € par heure au-delà du seuil.",
+   "Lucas : 120 € correspondent à 120/2 = 60 heures au-delà du seuil.",
+   "Seuil : 80 − 60 = 20 heures."
+  ],
+  "pourquoi": {
+   "0": "40 est l'écart entre les primes en euros, pas un nombre d'heures.",
+   "2": "Une prime proportionnelle aux heures totales donnerait le même tarif horaire aux deux : or 120/80 = 1,5 € et 80/60 ≈ 1,33 €. Il y a donc un seuil.",
+   "3": "60 h, ce sont les heures de Sarah (ou les heures de Lucas au-delà du seuil), pas le seuil lui-même."
+  },
+  "methode_flash": "Avec un seuil, compare deux personnes : l'écart des primes divisé par l'écart des heures donne le tarif, puis remonte au seuil.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2fc611ea23"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0011",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité à un écart",
+   "lecture de graphe",
+   "seuil"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 3,
+  "enonce": "Une école de musique verse une prime proportionnelle à l'écart entre la note obtenue (sur 20) et une note seuil s. Le graphique montre une partie de la droite qui donne la prime selon la note. Que vaut la note seuil s ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='320' height='250' fill='#ffffff'/><line x1='40' y1='200.0' x2='300' y2='200.0' stroke='#333' stroke-width='1.5'/><line x1='40' y1='200.0' x2='40' y2='5.0' stroke='#333' stroke-width='1.5'/><line x1='40' y1='200.0' x2='40' y2='20.0' stroke='#e2e2e2'/><text x='40' y='217.0' text-anchor='middle' font-size='12'>10</text><line x1='90' y1='200.0' x2='90' y2='20.0' stroke='#e2e2e2'/><text x='90' y='217.0' text-anchor='middle' font-size='12'>12</text><line x1='140' y1='200.0' x2='140' y2='20.0' stroke='#e2e2e2'/><text x='140' y='217.0' text-anchor='middle' font-size='12'>14</text><line x1='190' y1='200.0' x2='190' y2='20.0' stroke='#e2e2e2'/><text x='190' y='217.0' text-anchor='middle' font-size='12'>16</text><line x1='240' y1='200.0' x2='240' y2='20.0' stroke='#e2e2e2'/><text x='240' y='217.0' text-anchor='middle' font-size='12'>18</text><line x1='290' y1='200.0' x2='290' y2='20.0' stroke='#e2e2e2'/><text x='290' y='217.0' text-anchor='middle' font-size='12'>20</text><line x1='40' y1='200.0' x2='290' y2='200.0' stroke='#e2e2e2'/><text x='34' y='204.0' text-anchor='end' font-size='12'>0</text><line x1='40' y1='170.0' x2='290' y2='170.0' stroke='#e2e2e2'/><text x='34' y='174.0' text-anchor='end' font-size='12'>4</text><line x1='40' y1='140.0' x2='290' y2='140.0' stroke='#e2e2e2'/><text x='34' y='144.0' text-anchor='end' font-size='12'>8</text><line x1='40' y1='110.0' x2='290' y2='110.0' stroke='#e2e2e2'/><text x='34' y='114.0' text-anchor='end' font-size='12'>12</text><line x1='40' y1='80.0' x2='290' y2='80.0' stroke='#e2e2e2'/><text x='34' y='84.0' text-anchor='end' font-size='12'>16</text><line x1='40' y1='50.0' x2='290' y2='50.0' stroke='#e2e2e2'/><text x='34' y='54.0' text-anchor='end' font-size='12'>20</text><line x1='40' y1='20.0' x2='290' y2='20.0' stroke='#e2e2e2'/><text x='34' y='24.0' text-anchor='end' font-size='12'>24</text><line x1='90' y1='140.0' x2='290' y2='20.0' stroke='#7A3FC9' stroke-width='3'/><circle cx='140' cy='110.0' r='5' fill='#7A3FC9'/><circle cx='240' cy='50.0' r='5' fill='#7A3FC9'/><text x='290' y='236.0' text-anchor='end' font-size='12'>note sur 20</text><text x='48' y='9.0' font-size='12'>prime (€)</text></svg>",
+   "alt": "Graphique : la prime en euros (de 0 à 24) en fonction de la note sur 20 (axe gradué de 10 à 20). Une droite passe par les points (14 ; 12) et (18 ; 20) ; seule la partie entre les notes 12 et 20 est tracée."
+  },
+  "texte_long": null,
+  "propositions": [
+   "8",
+   "12",
+   "6",
+   "10"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Points lus : (14 ; 12) et (18 ; 20) : 4 points de plus donnent 8 € de plus, soit 2 € par point.",
+   "La prime s'annule quand on recule de 12/2 = 6 points depuis 14.",
+   "Seuil : s = 14 − 6 = 8."
+  ],
+  "pourquoi": {
+   "1": "12 est seulement le début de la partie tracée : prolonge la droite jusqu'à une prime nulle.",
+   "2": "6 est le nombre de points dont il faut reculer depuis 14 (12 € à 2 € par point), pas la note seuil : 14 − 6 = 8.",
+   "3": "Tu as lu l'origine de l'axe horizontal : il ne commence pas à 0 et ne montre pas où la prime s'annule."
+  },
+  "methode_flash": "Proportionnel à (x − s) : la droite coupe l'axe horizontal en x = s ; trouve la pente puis recule jusqu'à zéro.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2fc611ea23"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0012",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité à un écart",
+   "piège du seuil"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une compagnie aérienne fait payer un supplément proportionnel au nombre de kilogrammes de bagage au-delà de 20 kg. Ta valise passe de 23 kg à 29 kg. Par combien ton supplément est-il multiplié ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Par 29/23",
+   "Par 6",
+   "Par 2",
+   "Par 3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Excédent avant : 23 − 20 = 3 kg ; après : 29 − 20 = 9 kg.",
+   "Rapport : 9/3 = 3.",
+   "Le supplément est multiplié par 3."
+  ],
+  "pourquoi": {
+   "0": "Le supplément n'est pas proportionnel à la masse totale mais à l'excédent au-delà de 20 kg.",
+   "1": "6 kg est l'augmentation de masse, pas le facteur multiplicatif.",
+   "2": "Tu as comparé l'augmentation (6 kg) à l'excédent de départ (3 kg) : c'est l'excédent final qu'il faut diviser par l'initial."
+  },
+  "methode_flash": "Avec un seuil, compare toujours les écarts au seuil, jamais les valeurs totales.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2fc611ea23"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0013",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "fractions rationnelles",
+   "dénominateur commun",
+   "simplification"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Pour tout réel x différent de 0, −1 et −2, à quoi est égale la somme 1/(x(x + 1)) + 1/((x + 1)(x + 2)) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2/(x(x + 1)(x + 2))",
+   "1/(x(x + 1)²(x + 2))",
+   "1/(x(x + 2))",
+   "2/(x(x + 2))"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Dénominateur commun : x(x + 1)(x + 2).",
+   "Numérateur : (x + 2) + x = 2x + 2 = 2(x + 1).",
+   "On simplifie par (x + 1) : 2/(x(x + 2))."
+  ],
+  "pourquoi": {
+   "0": "Le numérateur n'est pas 2 mais 2x + 2 : après simplification par (x + 1), il reste 2/(x(x + 2)).",
+   "1": "Tu as multiplié les deux fractions au lieu de les additionner.",
+   "2": "Le numérateur commun vaut (x + 2) + x = 2x + 2 = 2(x + 1) : tu as perdu le facteur 2."
+  },
+  "methode_flash": "Pour additionner des fractions, réduis au même dénominateur, puis factorise le numérateur pour simplifier.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d92add5b25"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0014",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "fractions rationnelles",
+   "identité remarquable",
+   "signe"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Pour a ≠ b, à quoi est égale la fraction (a<sup>2</sup> − b<sup>2</sup>)/(b − a) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "a + b",
+   "−(a + b)",
+   "b − a",
+   "a − b"
+  ],
+  "bonne": 1,
+  "correction": [
+   "a² − b² = (a − b)(a + b) et b − a = −(a − b).",
+   "On simplifie par (a − b) : −(a + b)."
+  ],
+  "pourquoi": {
+   "0": "b − a = −(a − b) : en simplifiant par (a − b), il reste un signe moins.",
+   "2": "Tu as divisé a² − b² par (b − a) comme s'il valait (b − a)² : a² − b² = (a − b)(a + b).",
+   "3": "Tu as confondu b − a avec a + b : (a − b)(a + b)/(a + b) donnerait a − b, mais le dénominateur est b − a = −(a − b)."
+  },
+  "methode_flash": "b − a = −(a − b) : repère ce signe caché avant de simplifier.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d92add5b25"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0015",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation rationnelle",
+   "conditions d'existence"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'équation x/(x − 2) − 2/(x − 2) = 1 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "ℝ",
+   "{2}",
+   "ℝ \\ {2}",
+   "∅"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Condition : x ≠ 2.",
+   "x/(x − 2) − 2/(x − 2) = (x − 2)/(x − 2) = 1 pour tout x ≠ 2.",
+   "Solutions : ℝ \\ {2}."
+  ],
+  "pourquoi": {
+   "0": "Pour x = 2, les fractions ne sont pas définies : 2 doit être exclu.",
+   "1": "2 est justement la seule valeur interdite.",
+   "3": "Le membre de gauche vaut (x − 2)/(x − 2) = 1 pour tout x ≠ 2 : l'égalité est vraie partout où elle est définie."
+  },
+  "methode_flash": "Écris d'abord les conditions d'existence ; une identité vraie partout reste limitée au domaine.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d92add5b25"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0016",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système 2×2",
+   "combinaison des équations"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "À la papeterie, 5 stylos et 3 cahiers coûtent 11 €, tandis que 3 stylos et 5 cahiers coûtent 13 €. Combien coûtent ensemble un stylo et un cahier ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1 €",
+   "4 €",
+   "3 €",
+   "2 €"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On additionne les deux achats : 8 stylos et 8 cahiers coûtent 24 €.",
+   "Un stylo et un cahier coûtent donc 24/8 = 3 €."
+  ],
+  "pourquoi": {
+   "0": "1 € est le prix d'un stylo seul.",
+   "1": "Tu as divisé 11 + 13 = 24 par 6 au lieu de 8 : en additionnant, on obtient 8 stylos et 8 cahiers.",
+   "3": "2 € est le prix d'un cahier seul."
+  },
+  "methode_flash": "Coefficients croisés (a, b) et (b, a) : additionne pour obtenir x + y, soustrais pour obtenir x − y.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2cd0f318ec"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0017",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "identité remarquable a² − b²"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Deux réels x et y vérifient x + y = 6 et x − y = 1/2. Que vaut x<sup>2</sup> − y<sup>2</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "12",
+   "36",
+   "6,5"
+  ],
+  "bonne": 0,
+  "correction": [
+   "x² − y² = (x + y)(x − y).",
+   "Donc x² − y² = 6 × 1/2 = 3."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé 6 par 1/2 : il faut multiplier.",
+   "2": "36 est (x + y)², pas x² − y².",
+   "3": "Tu as additionné x + y et x − y au lieu de les multiplier."
+  },
+  "methode_flash": "a² − b² = (a + b)(a − b) : souvent, on n'a pas besoin de connaître a et b.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2cd0f318ec"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0018",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système 2×2",
+   "combinaison des équations"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le couple (x ; y) est solution du système { 7x + 4y = 26 ; 4x + 7y = 18 }. Que vaut x − y ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8/3",
+   "8/11",
+   "8",
+   "4"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On soustrait la 2e équation de la 1re : 3x − 3y = 8.",
+   "Donc x − y = 8/3."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé par 11 (la somme des coefficients) : en soustrayant, le coefficient restant est 7 − 4 = 3.",
+   "2": "En soustrayant on obtient 3x − 3y = 8 : il faut encore diviser par 3.",
+   "3": "4 est la valeur de x + y (obtenue en additionnant), pas de x − y."
+  },
+  "methode_flash": "Soustraire deux équations à coefficients croisés donne directement (a − b)(x − y).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2cd0f318ec"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0019",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "système 2×2"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Ton employeur rembourse une partie de ton abonnement de train : en 2e classe, il te reste 3 € à payer par mois. L'abonnement en 1re classe coûte le triple, mais l'employeur rembourse exactement le même montant : il te reste alors 21 € à payer. Combien l'employeur te rembourse-t-il chaque mois ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9 €",
+   "6 €",
+   "27 €",
+   "18 €"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Avec G le prix en 2e classe et R le remboursement : G − R = 3 et 3G − R = 21.",
+   "En soustrayant : 2G = 18, donc G = 9 €.",
+   "Remboursement : R = 9 − 3 = 6 €."
+  ],
+  "pourquoi": {
+   "0": "9 € est le prix de l'abonnement en 2e classe, pas le remboursement.",
+   "2": "27 € est le prix de l'abonnement en 1re classe.",
+   "3": "18 € est l'écart de prix entre les deux abonnements (c'est aussi 21 − 3), pas le remboursement."
+  },
+  "methode_flash": "Écris « prix − remboursement = reste à payer » pour chaque cas, puis soustrais les deux équations.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d1fb55ab23"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0020",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "pourcentage",
+   "équation du premier degré"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Pour une monture de lunettes standard au prix M, la mutuelle rembourse 60 % du prix. Une monture design coûte 80 € de plus, et la mutuelle rembourse exactement le même montant que pour la standard. Avec la design, tu paies trois fois plus qu'avec la standard. Que vaut M ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "80 €",
+   "100 €",
+   "120 €",
+   "200 €"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Standard : tu paies 0,4M. Design : tu paies (M + 80) − 0,6M = 0,4M + 80.",
+   "Équation : 0,4M + 80 = 3 × 0,4M = 1,2M, donc 0,8M = 80.",
+   "M = 100 €."
+  ],
+  "pourquoi": {
+   "0": "80 € est la différence de prix entre les montures.",
+   "2": "120 € est ce que tu paies pour la monture design, pas le prix M.",
+   "3": "Tu as écrit « deux fois plus » : 0,4M + 80 = 0,8M donne 200 ; l'énoncé dit trois fois plus."
+  },
+  "methode_flash": "Écris le reste à payer de chaque option avec la même inconnue, puis traduis « trois fois plus » par × 3.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d1fb55ab23"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0021",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Pour une sortie au musée, le prix est de H euros par élève ; l'école en prend une partie à sa charge et il te reste 6 € à payer. Pour un séjour à la mer, le prix est trois fois plus élevé et l'école paie 1,5 fois ce qu'elle payait pour le musée ; il te reste 30 € à payer. Quelle équation permet de trouver H ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3H − 1,5(H − 6) = 30",
+   "3(H − 6) − 1,5H = 30",
+   "3H − 1,5(H + 6) = 30",
+   "3H − 1,5H − 6 = 30"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Part de l'école pour le musée : H − 6.",
+   "Pour le séjour : prix 3H, part de l'école 1,5(H − 6).",
+   "Reste à payer : 3H − 1,5(H − 6) = 30 (on trouve H = 14)."
+  ],
+  "pourquoi": {
+   "1": "Tu as appliqué « trois fois » à ce que tu paies au lieu du prix.",
+   "2": "La part de l'école pour le musée est H − 6 (prix moins ce que tu paies), pas H + 6.",
+   "3": "Le facteur 1,5 porte sur toute la part H − 6 : il faut des parenthèses."
+  },
+  "methode_flash": "Part prise en charge = prix − reste à payer ; un facteur appliqué à cette part s'applique à toute l'expression.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d1fb55ab23"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0022",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système 2×2",
+   "substitution"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le couple de réels (x ; y) vérifie à la fois 3x − 2y = 12 et x + 4y = −10. Que vaut 2x − y ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−1",
+   "1",
+   "−7",
+   "7"
+  ],
+  "bonne": 3,
+  "correction": [
+   "De la 2e équation : x = −10 − 4y. Dans la 1re : −30 − 12y − 2y = 12, donc y = −3.",
+   "Puis x = −10 + 12 = 2.",
+   "2x − y = 4 − (−3) = 7."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris x = −2 : avec y = −3, x = −10 − 4y donne x = 2.",
+   "1": "Tu as pris y = 3 au lieu de −3 : −14y = 42 donne y = −3.",
+   "2": "Tu as inversé les signes de x et de y : la solution est x = 2 et y = −3."
+  },
+  "methode_flash": "Résous par la variable de coefficient 1 (substitution), vérifie le couple dans les deux équations, puis calcule.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-dcd5b49dd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0023",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système 2×2",
+   "interprétation graphique",
+   "équation de droite"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Les droites d₁ et d₂ du graphique représentent les deux équations d'un système. Quel est ce système ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 300 225' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='300' height='225' fill='#ffffff'/><line x1='26' y1='224' x2='26' y2='8' stroke='#e6e6e6'/><line x1='50' y1='224' x2='50' y2='8' stroke='#e6e6e6'/><line x1='74' y1='224' x2='74' y2='8' stroke='#e6e6e6'/><line x1='98' y1='224' x2='98' y2='8' stroke='#e6e6e6'/><line x1='122' y1='224' x2='122' y2='8' stroke='#e6e6e6'/><line x1='146' y1='224' x2='146' y2='8' stroke='#e6e6e6'/><line x1='170' y1='224' x2='170' y2='8' stroke='#e6e6e6'/><line x1='194' y1='224' x2='194' y2='8' stroke='#e6e6e6'/><line x1='218' y1='224' x2='218' y2='8' stroke='#e6e6e6'/><line x1='242' y1='224' x2='242' y2='8' stroke='#e6e6e6'/><line x1='26' y1='224' x2='242' y2='224' stroke='#e6e6e6'/><line x1='26' y1='200' x2='242' y2='200' stroke='#e6e6e6'/><line x1='26' y1='176' x2='242' y2='176' stroke='#e6e6e6'/><line x1='26' y1='152' x2='242' y2='152' stroke='#e6e6e6'/><line x1='26' y1='128' x2='242' y2='128' stroke='#e6e6e6'/><line x1='26' y1='104' x2='242' y2='104' stroke='#e6e6e6'/><line x1='26' y1='80' x2='242' y2='80' stroke='#e6e6e6'/><line x1='26' y1='56' x2='242' y2='56' stroke='#e6e6e6'/><line x1='26' y1='32' x2='242' y2='32' stroke='#e6e6e6'/><line x1='26' y1='8' x2='242' y2='8' stroke='#e6e6e6'/><line x1='26' y1='200' x2='242' y2='200' stroke='#333' stroke-width='1.5'/><line x1='50' y1='224' x2='50' y2='8' stroke='#333' stroke-width='1.5'/><text x='98' y='216' text-anchor='middle' font-size='12'>2</text><text x='146' y='216' text-anchor='middle' font-size='12'>4</text><text x='194' y='216' text-anchor='middle' font-size='12'>6</text><text x='44' y='156' text-anchor='end' font-size='12'>2</text><text x='44' y='108' text-anchor='end' font-size='12'>4</text><text x='44' y='60' text-anchor='end' font-size='12'>6</text><text x='238' y='194' font-size='13' text-anchor='end'>x</text><text x='56' y='20' font-size='13'>y</text><line x1='26' y1='200' x2='194' y2='32' stroke='#7A3FC9' stroke-width='3'/><line x1='50' y1='32' x2='134.0' y2='200' stroke='#d06a1a' stroke-width='3'/><text x='198' y='46' fill='#7A3FC9' font-weight='bold'>d₁</text><text x='58.4' y='36' fill='#d06a1a' font-weight='bold'>d₂</text></svg>",
+   "alt": "Repère quadrillé. La droite d₁ passe par (−1 ; 0), (0 ; 1) et (6 ; 7). La droite d₂ passe par (0 ; 7) et (3,5 ; 0). Elles se coupent en (2 ; 3)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "{ y = x + 1 ; y = −2x + 7 }",
+   "{ y = x − 1 ; y = −2x + 7 }",
+   "{ y = x + 1 ; y = 2x + 7 }",
+   "{ y = x + 1 ; y = −x + 7 }"
+  ],
+  "bonne": 0,
+  "correction": [
+   "d₁ passe par (0 ; 1) et monte de 1 par unité : y = x + 1.",
+   "d₂ passe par (0 ; 7) et (2 ; 3) : pente (3 − 7)/2 = −2, donc y = −2x + 7.",
+   "Vérification : les deux droites se coupent en (2 ; 3), solution du système { y = x + 1 ; y = −2x + 7 }."
+  ],
+  "pourquoi": {
+   "1": "d₁ coupe l'axe des y en 1 (et non −1) : son ordonnée à l'origine est +1.",
+   "2": "d₂ descend : sa pente est négative.",
+   "3": "d₂ descend de 4 unités quand x augmente de 2 (de (0 ; 7) à (2 ; 3)) : sa pente est −2, pas −1."
+  },
+  "methode_flash": "Pour une droite : lis l'ordonnée à l'origine, puis la pente = variation de y / variation de x.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dcd5b49dd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0024",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système 2×2",
+   "combinaison des équations",
+   "fractions"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Le couple (x ; y) vérifie x/2 + y/3 = 4 et x/2 − y/3 = 0. Que vaut x + y ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20",
+   "4",
+   "20/3",
+   "10"
+  ],
+  "bonne": 3,
+  "correction": [
+   "En additionnant : x = 4. En soustrayant : 2y/3 = 4, donc y = 6.",
+   "x + y = 4 + 6 = 10."
+  ],
+  "pourquoi": {
+   "0": "En additionnant, x/2 + x/2 = x : on obtient x = 4, et non x/2 = 4 (qui donne x = 8, puis y = 12 et x + y = 20).",
+   "1": "4 est la valeur de x seul (2 · x/2 = 4 donne x = 4).",
+   "2": "En isolant y dans 2y/3 = 4, tu as multiplié par 2/3 au lieu de 3/2 : y = 6, pas 8/3."
+  },
+  "methode_flash": "Additionne et soustrais les équations pour éliminer une inconnue d'un coup.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-dcd5b49dd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0025",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "fractions étagées",
+   "calcul algébrique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On pose E(x) = 3 − 2/(1 − 1/(1 + 1/x)) pour tout réel x où cette expression est définie. Pour quelle valeur de x a-t-on E(x) = 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = 5/2",
+   "x = −1/3",
+   "Aucune valeur de x",
+   "x = 1/2"
+  ],
+  "bonne": 3,
+  "correction": [
+   "1 + 1/x = (x + 1)/x, donc 1/(1 + 1/x) = x/(x + 1).",
+   "1 − x/(x + 1) = 1/(x + 1), et 2 ÷ (1/(x + 1)) = 2(x + 1) : E(x) = 3 − 2(x + 1) = 1 − 2x.",
+   "E(x) = 0 ⇔ x = 1/2, valeur pour laquelle E est bien définie."
+  ],
+  "pourquoi": {
+   "0": "Erreur de signe : 3 − 2(x + 1) = 3 − 2x − 2 = 1 − 2x, et non 5 − 2x.",
+   "1": "Tu t'es arrêté à 1/(x + 1) au lieu de l'inverser : 2 ÷ (1/(x + 1)) = 2(x + 1).",
+   "2": "x = 1/2 n'annule aucun dénominateur : 1 + 2 = 3, puis 1 − 1/3 = 2/3 ≠ 0. Elle convient."
+  },
+  "methode_flash": "Une fraction étagée se simplifie de l'intérieur vers l'extérieur ; vérifie ensuite que la solution ne rend aucun étage impossible.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-910a623b84"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0026",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "fractions étagées",
+   "fractions numériques"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que vaut 1 + 1/(2 + 1/(3 + 1/2)) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "13/11",
+   "7/16",
+   "23/7",
+   "23/16"
+  ],
+  "bonne": 3,
+  "correction": [
+   "3 + 1/2 = 7/2, et 1/(7/2) = 2/7.",
+   "2 + 2/7 = 16/7, et 1/(16/7) = 7/16.",
+   "1 + 7/16 = 23/16."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as pas inversé 7/2 : 1/(7/2) = 2/7, puis 2 + 2/7 = 16/7.",
+   "1": "Tu as oublié d'ajouter le 1 du début.",
+   "2": "Tu as oublié d'inverser 16/7 au dernier étage : 1/(16/7) = 7/16."
+  },
+  "methode_flash": "Commence par l'étage le plus bas ; inverser une fraction, c'est échanger numérateur et dénominateur.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-910a623b84"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0027",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "fractions",
+   "quotient de fractions"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Pour a et b réels non nuls et distincts, à quoi est égal le quotient (1/a + 1/b) ÷ (1/a − 1/b) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(a + b)/(b − a)",
+   "(b − a)/(a + b)",
+   "(a + b)/(a − b)",
+   "−1"
+  ],
+  "bonne": 0,
+  "correction": [
+   "1/a + 1/b = (a + b)/(ab) et 1/a − 1/b = (b − a)/(ab).",
+   "Le quotient vaut (a + b)/(b − a) (les ab se simplifient)."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé le quotient : c'est la somme qui est au numérateur.",
+   "2": "1/a − 1/b = (b − a)/(ab), et non (a − b)/(ab) : attention à l'ordre.",
+   "3": "Tu as simplifié terme à terme : on ne simplifie pas une somme comme un produit."
+  },
+  "methode_flash": "Mets chaque étage au même dénominateur, puis simplifie le dénominateur commun.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-910a623b84"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0028",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racine d'un carré",
+   "valeur absolue",
+   "identité remarquable"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Pour tout réel x ≤ −1, à quoi est égale l'expression √(4x<sup>2</sup> + 4x + 1) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2x + 1",
+   "2x − 1",
+   "−2x − 1",
+   "1 − 2x"
+  ],
+  "bonne": 2,
+  "correction": [
+   "4x² + 4x + 1 = (2x + 1)², donc l'expression vaut |2x + 1|.",
+   "Pour x ≤ −1, on a 2x + 1 ≤ −1 < 0.",
+   "Donc |2x + 1| = −(2x + 1) = −2x − 1."
+  ],
+  "pourquoi": {
+   "0": "Pour x = −1, l'expression vaut √1 = 1 alors que 2x + 1 = −1 : une racine carrée n'est jamais négative.",
+   "1": "4x² + 4x + 1 = (2x + 1)², pas (2x − 1)² : regarde le signe du terme 4x.",
+   "3": "1 − 2x = −(2x − 1) : tu as pris la valeur absolue de 2x − 1 au lieu de 2x + 1."
+  },
+  "methode_flash": "√(a²) = |a| ; pour enlever la valeur absolue, regarde le signe de a sur l'intervalle donné.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-e8e994eb14"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0029",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racine d'un carré",
+   "valeur absolue"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Que vaut √(x<sup>2</sup> + 10x + 25) + √(x<sup>2</sup> − 2x + 1) pour x = −5 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6",
+   "−6",
+   "16",
+   "36"
+  ],
+  "bonne": 0,
+  "correction": [
+   "x² + 10x + 25 = (x + 5)² et x² − 2x + 1 = (x − 1)².",
+   "L'expression vaut |x + 5| + |x − 1|.",
+   "Pour x = −5 : 0 + 6 = 6."
+  ],
+  "pourquoi": {
+   "1": "Tu as remplacé √((x − 1)²) par x − 1 = −6 : une racine carrée est toujours positive, elle vaut |x − 1| = 6.",
+   "2": "Tu as pris la racine de chaque terme (√x² + √25…) : √(a + b) n'est pas √a + √b.",
+   "3": "Tu as oublié la racine du second terme : (x − 1)² = 36, mais sa racine vaut 6."
+  },
+  "methode_flash": "Reconnais les carrés parfaits, remplace chaque racine par une valeur absolue, puis calcule.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-e8e994eb14"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0030",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "propriétés des radicaux"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On considère les affirmations :<br>I. Pour tout réel x, √(x<sup>2</sup>) = x.<br>II. √(9 + 16) = 7.<br>III. Pour tous réels a et b avec b ≥ 0, √(a<sup>2</sup>b) = |a|√b.<br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "III seulement",
+   "I et III seulement",
+   "Aucune des trois",
+   "II et III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : faux si x < 0, car √(x²) = |x|.",
+   "II : √25 = 5 ≠ 3 + 4, faux.",
+   "III : √(a²b) = √(a²)√b = |a|√b, vrai. Seule III est vraie."
+  ],
+  "pourquoi": {
+   "1": "I est fausse pour x négatif : √((−3)²) = 3 et non −3.",
+   "2": "III est vraie : √(a²b) = √(a²)·√b = |a|√b.",
+   "3": "II est fausse : √(9 + 16) = √25 = 5 ; la racine d'une somme n'est pas la somme des racines."
+  },
+  "methode_flash": "La racine se distribue sur un produit, jamais sur une somme ; √(x²) = |x|.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-e8e994eb14"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0031",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inégalités",
+   "fonction inverse",
+   "nombres négatifs"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Soient a et b deux réels tels que a < b < 0. Quelle affirmation est nécessairement vraie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/a > 1/b",
+   "a² < b²",
+   "a/b < 1",
+   "−a < −b"
+  ],
+  "bonne": 0,
+  "correction": [
+   "a et b sont négatifs, donc ab > 0.",
+   "On divise a < b par ab > 0 : a/(ab) < b/(ab), soit 1/b < 1/a.",
+   "Donc 1/a > 1/b (exemple : a = −3, b = −1 : −1/3 > −1)."
+  ],
+  "pourquoi": {
+   "1": "a est plus loin de 0 que b (exemple : a = −3, b = −1) : a² = 9 > b² = 1.",
+   "2": "a et b ont le même signe et |a| > |b| : a/b > 1 (exemple : −3/−1 = 3).",
+   "3": "Multiplier par −1 renverse l'inégalité : a < b donne −a > −b."
+  },
+  "methode_flash": "Pour comparer, teste un exemple chiffré ; diviser par un nombre positif garde le sens, par un négatif le renverse.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-489cbe950e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0032",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "comparaison de nombres",
+   "puissances",
+   "racine carrée"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Soit x un réel tel que 0 < x < 1. Quel est le classement correct, du plus petit au plus grand ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x² < x < √x < 1/x",
+   "√x < x < x² < 1/x",
+   "x < x² < √x < 1/x",
+   "1/x < x² < x < √x"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Exemple : x = 0,25.",
+   "x² = 0,0625 ; x = 0,25 ; √x = 0,5 ; 1/x = 4.",
+   "Ordre : x² < x < √x < 1/x."
+  ],
+  "pourquoi": {
+   "1": "Entre 0 et 1, la racine carrée rend le nombre plus grand (√0,25 = 0,5).",
+   "2": "Entre 0 et 1, élever au carré rend le nombre plus petit (0,5² = 0,25).",
+   "3": "1/x est supérieur à 1 quand 0 < x < 1 (1/0,5 = 2) : c'est le plus grand."
+  },
+  "methode_flash": "Entre 0 et 1, le carré rapetisse, la racine agrandit et l'inverse dépasse 1 : vérifie avec x = 1/4.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-489cbe950e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0033",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inégalités",
+   "règles de calcul"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Soient a et b deux réels quelconques tels que a > b. Quelle inégalité est toujours vraie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1/a < 1/b",
+   "a² > b²",
+   "a − 3 > b − 3",
+   "−2a > −2b"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Ajouter ou retirer un même nombre ne change pas le sens d'une inégalité.",
+   "Donc a − 3 > b − 3 est toujours vraie ; les trois autres admettent des contre-exemples."
+  ],
+  "pourquoi": {
+   "0": "Faux si a et b sont de signes contraires : 2 > −1 mais 1/2 > −1.",
+   "1": "Faux si les nombres sont négatifs : −1 > −4 mais 1 < 16.",
+   "3": "Multiplier par un nombre négatif renverse le sens : −2a < −2b."
+  },
+  "methode_flash": "Addition : le sens se garde ; multiplication par un négatif : il se renverse ; carré et inverse : il faut connaître les signes.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-489cbe950e"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0034",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentage",
+   "factorisation",
+   "coefficient multiplicateur"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Ton salaire net est égal à ton salaire brut diminué des retenues. L'an prochain, ton salaire brut augmentera de 3 %. De combien le montant des retenues doit-il augmenter pour que ton salaire net augmente, lui aussi, d'exactement 3 % ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De 0 %",
+   "De 6 %",
+   "De 3 %",
+   "Cela dépend du montant des retenues"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On veut : 1,03·B − R' = 1,03·(B − R) = 1,03·B − 1,03·R.",
+   "Donc R' = 1,03·R : les retenues doivent augmenter de 3 %.",
+   "Réponse : de 3 %, quel que soit leur montant."
+  ],
+  "pourquoi": {
+   "0": "Si les retenues ne bougent pas, le net augmente de plus de 3 % : 1,03·B − R est plus grand que 1,03·(B − R).",
+   "1": "On n'additionne pas les pourcentages : il faut que chaque montant soit multiplié par le même coefficient 1,03.",
+   "3": "La condition 1,03·B − R' = 1,03·(B − R) donne R' = 1,03·R, quel que soit R."
+  },
+  "methode_flash": "Une différence est multipliée par un coefficient exactement quand ses deux termes le sont.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0bf73a0b55"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0035",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentage",
+   "taux d'évolution"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Un repas au restaurant scolaire coûte 12 € ; la commune en paie 4 € et l'élève le reste. Le prix du repas augmente de 10 % et l'aide de la commune augmente de 25 %. Comment évolue la somme payée par l'élève ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle augmente de 10 %",
+   "Elle augmente de 2,5 %",
+   "Elle diminue de 15 %",
+   "Elle augmente de 0,2 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Avant : 12 − 4 = 8 €.",
+   "Après : 12 × 1,1 − 4 × 1,25 = 13,20 − 5 = 8,20 €.",
+   "Hausse : 0,20/8 = 0,025, soit +2,5 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié que l'aide augmente aussi : seul le prix du repas augmente de 10 %.",
+   "2": "Tu as soustrait les pourcentages (10 − 25) : ils portent sur des montants différents.",
+   "3": "La hausse est de 0,20 €, mais il faut la rapporter aux 8 € payés avant : 0,2/8 = 2,5 %."
+  },
+  "methode_flash": "Calcule les montants avant et après, puis (après − avant)/avant ; ne combine jamais directement des pourcentages de bases différentes.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0bf73a0b55"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0036",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentage",
+   "TVA",
+   "coefficient multiplicateur"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le prix TVA comprise d'un article s'obtient en ajoutant 21 % de TVA à son prix hors TVA. Si le prix hors TVA augmente de 10 %, de combien augmente le prix TVA comprise ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De 10 %",
+   "De 2,1 %",
+   "De 31 %",
+   "De 12,1 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Prix TVA comprise = 1,21 × prix hors TVA.",
+   "Nouveau prix : 1,21 × (1,10 × HT) = 1,10 × (1,21 × HT).",
+   "Le prix TVA comprise augmente aussi de 10 %."
+  ],
+  "pourquoi": {
+   "1": "2,1 % est 10 % de 21 % : ce n'est pas l'évolution du prix.",
+   "2": "Tu as additionné la TVA et la hausse : la TVA était déjà comprise dans l'ancien prix.",
+   "3": "La hausse vaut 0,1 × 1,21 × HT = 0,121 × HT, mais il faut la rapporter au prix TVA comprise (1,21 × HT) et non au prix hors TVA : 0,121/1,21 = 10 %."
+  },
+  "methode_flash": "Les coefficients multiplicateurs commutent : l'ordre « TVA puis hausse » ou « hausse puis TVA » ne change rien.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0bf73a0b55"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0037",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "identité remarquable",
+   "radicaux imbriqués"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Que vaut le nombre √(7 − 4√3) + √3 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2√3 − 2",
+   "2",
+   "√7",
+   "2 + 2√3"
+  ],
+  "bonne": 1,
+  "correction": [
+   "(2 − √3)² = 4 − 4√3 + 3 = 7 − 4√3.",
+   "2 − √3 > 0, donc √(7 − 4√3) = 2 − √3.",
+   "√(7 − 4√3) + √3 = 2 − √3 + √3 = 2."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris √(7 − 4√3) = √3 − 2, qui est négatif ; une racine carrée est toujours positive.",
+   "2": "Tu as écrit √(7 − 4√3) = √7 − √3 : la racine d'une différence n'est pas la différence des racines.",
+   "3": "(2 + √3)² = 7 + 4√3 : c'est (2 − √3)² qui vaut 7 − 4√3."
+  },
+  "methode_flash": "Pour √(A − B√c), cherche un carré (a − b√c)² puis garde la version positive.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5d4774ae22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0038",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "rationalisation",
+   "identité remarquable"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelle est l'écriture de 1/(√5 − √2) sans racine au dénominateur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(√5 − √2)/3",
+   "√5 + √2",
+   "(√5 + √2)/3",
+   "(√5 + √2)/7"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On multiplie haut et bas par le conjugué √5 + √2.",
+   "Dénominateur : (√5)² − (√2)² = 5 − 2 = 3.",
+   "Résultat : (√5 + √2)/3."
+  ],
+  "pourquoi": {
+   "0": "On multiplie par le conjugué √5 + √2, pas par √5 − √2.",
+   "1": "Tu as oublié le dénominateur 5 − 2 = 3 après multiplication par le conjugué.",
+   "3": "(√5 − √2)(√5 + √2) = 5 − 2 = 3 : tu as additionné 5 et 2."
+  },
+  "methode_flash": "Pour supprimer √a − √b au dénominateur, multiplie par √a + √b : le dénominateur devient a − b.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5d4774ae22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0039",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "identité remarquable"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour quelle valeur du réel a a-t-on √(a + 2√6) = √2 + √3 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "a = 5",
+   "a = 6",
+   "a = 1",
+   "a = 13"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les deux membres sont positifs : on peut élever au carré.",
+   "(√2 + √3)² = 2 + 3 + 2√6 = 5 + 2√6.",
+   "Donc a = 5."
+  ],
+  "pourquoi": {
+   "1": "Tu as confondu a avec le nombre sous la racine du double produit.",
+   "2": "Tu as fait 3 − 2 : le carré d'une somme additionne les carrés.",
+   "3": "Tu as additionné 2² et 3² au lieu de (√2)² et (√3)²."
+  },
+  "methode_flash": "(√p + √q)² = p + q + 2√(pq) : c'est la clé de tous les radicaux imbriqués.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5d4774ae22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0040",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "identité remarquable",
+   "carré nul"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Deux réels a et b vérifient (a + b)<sup>2</sup> = 2(a<sup>2</sup> + b<sup>2</sup>). Que peut-on en conclure à coup sûr ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "a = 0 ou b = 0",
+   "a = b = 0",
+   "a = −b",
+   "a = b"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On développe : a² + 2ab + b² = 2a² + 2b².",
+   "Donc 0 = a² − 2ab + b² = (a − b)².",
+   "Un carré est nul seulement si son contenu est nul : a = b."
+  ],
+  "pourquoi": {
+   "0": "Avec a = 1 et b = 0 : (1)² = 1 alors que 2(1 + 0) = 2. Ce n'est pas la bonne condition.",
+   "1": "C'est une solution, mais pas la seule : a = b = 3 convient aussi (36 = 2 × 18).",
+   "2": "Avec a = −b, le membre de gauche vaut 0 mais celui de droite vaut 4a², non nul si a ≠ 0."
+  },
+  "methode_flash": "Ramène tout d'un côté et reconnais un carré parfait : (…)² = 0 impose (…) = 0.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-fe9babe00a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0041",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation produit nul",
+   "factorisation"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'équation x<sup>2</sup> = 3x ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{3}",
+   "{−3 ; 3}",
+   "{0}",
+   "{0 ; 3}"
+  ],
+  "bonne": 3,
+  "correction": [
+   "x² − 3x = 0, soit x(x − 3) = 0.",
+   "Produit nul : x = 0 ou x = 3."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par x sans vérifier que x ≠ 0 : tu as perdu la solution x = 0.",
+   "1": "Tu as confondu avec x² = 9.",
+   "2": "x = 3 convient aussi : 3² = 9 = 3 × 3."
+  },
+  "methode_flash": "Ne divise jamais par une expression qui peut être nulle : factorise et utilise le produit nul.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fe9babe00a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0042",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation produit nul",
+   "factorisation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des solutions réelles de (2x − 1)(x + 3) = (2x − 1)(5 − x) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{1}",
+   "{1/2 ; −3 ; 5}",
+   "{−1/2 ; 1}",
+   "{1/2 ; 1}"
+  ],
+  "bonne": 3,
+  "correction": [
+   "On ramène tout à gauche : (2x − 1)[(x + 3) − (5 − x)] = 0.",
+   "Soit (2x − 1)(2x − 2) = 0.",
+   "Solutions : x = 1/2 ou x = 1."
+  ],
+  "pourquoi": {
+   "0": "Tu as simplifié par (2x − 1), qui peut être nul : x = 1/2 est aussi solution.",
+   "1": "Tu as annulé chaque facteur séparément : on doit d'abord tout ramener d'un côté et factoriser.",
+   "2": "2x − 1 = 0 donne x = 1/2, pas −1/2."
+  },
+  "methode_flash": "Facteur commun des deux côtés : passe tout à gauche, mets-le en évidence, puis produit nul.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-fe9babe00a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0043",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité à un produit",
+   "règle de trois"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "La quantité totale d'un antibiotique donnée pendant un traitement est proportionnelle à la masse du patient et à la durée du traitement. Un patient de 60 kg traité 5 jours reçoit 1 500 mg au total. Combien recevra un patient de 80 kg traité 3 jours ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "environ 3 333 mg",
+   "1 200 mg",
+   "2 000 mg",
+   "900 mg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Dose = k × masse × durée : k = 1 500/(60 × 5) = 5 mg par kg et par jour.",
+   "Nouveau patient : 5 × 80 × 3 = 1 200 mg."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé le rapport des durées : un traitement plus court donne moins, il faut × 3/5.",
+   "2": "Tu as seulement tenu compte de la masse (× 80/60) : la durée passe aussi de 5 à 3 jours.",
+   "3": "Tu as seulement tenu compte de la durée (× 3/5) : la masse passe aussi de 60 à 80 kg."
+  },
+  "methode_flash": "Proportionnel à deux grandeurs : multiplie par les deux rapports (ici 4/3 et 3/5), ou calcule la constante.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c33174f635"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0044",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "modélisation",
+   "proportionnalité à un produit"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "L'énergie Q qu'il faut fournir pour chauffer de l'eau est proportionnelle à la masse m d'eau et à l'élévation de température Δθ. Avec k une constante positive, quelle formule convient ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Q = k·m/Δθ",
+   "Q = k·(m + Δθ)",
+   "Q = m + k·Δθ",
+   "Q = k·m·Δθ"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Q doit doubler si m double (Δθ fixé) et doubler si Δθ double (m fixée).",
+   "Seul le produit convient : Q = k·m·Δθ."
+  ],
+  "pourquoi": {
+   "0": "L'énergie augmente avec Δθ : il ne faut pas diviser par Δθ.",
+   "1": "Avec une somme, doubler la masse ne doublerait pas l'énergie.",
+   "2": "La masse n'est pas une part fixe : Q doit être proportionnelle à m."
+  },
+  "methode_flash": "Test rapide : double une grandeur, l'autre fixée ; la formule doit doubler.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c33174f635"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0045",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "modélisation",
+   "proportionnalité inverse au carré"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "L'éclairement E reçu d'une lampe est proportionnel à sa puissance P et inversement proportionnel au carré de la distance d. Avec k une constante positive, quelle formule convient ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "E = k·P·d²",
+   "E = k·P/d²",
+   "E = k·P/d",
+   "E = k·d²/P"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Proportionnel à P : P au numérateur.",
+   "Inversement proportionnel à d² : d² au dénominateur.",
+   "E = k·P/d²."
+  ],
+  "pourquoi": {
+   "0": "Avec d² au numérateur, s'éloigner de la lampe augmenterait l'éclairement.",
+   "2": "« Inversement proportionnel au carré » : il faut diviser par d², pas par d.",
+   "3": "Tu as inversé : E augmente avec P et diminue quand d augmente."
+  },
+  "methode_flash": "« Inversement proportionnel au carré de d » se lit « divisé par d² ».",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c33174f635"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0046",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances",
+   "exposant négatif",
+   "signe"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Combien des quatre nombres suivants sont strictement négatifs : −3<sup>2</sup> ; (−3)<sup>2</sup> ; −3<sup>−2</sup> ; (−3)<sup>−3</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "4",
+   "2",
+   "3"
+  ],
+  "bonne": 3,
+  "correction": [
+   "−3² = −9 (négatif) ; (−3)² = 9 (positif).",
+   "−3⁻² = −1/9 (négatif) ; (−3)⁻³ = −1/27 (négatif).",
+   "Trois nombres sont négatifs."
+  ],
+  "pourquoi": {
+   "0": "−3² = −9 : sans parenthèses, l'exposant ne porte que sur 3, le signe moins reste devant.",
+   "1": "(−3)² = 9 est positif : un carré n'est jamais négatif.",
+   "2": "(−3)⁻³ = 1/(−27) est négatif : une puissance impaire d'un négatif reste négative."
+  },
+  "methode_flash": "Sans parenthèses, l'exposant ne touche pas le signe ; un exposant négatif inverse, il ne change jamais le signe.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2df9e4d6f2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0047",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances",
+   "exposant négatif",
+   "comparaison"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Quel est le classement correct, du plus petit au plus grand, des nombres 10<sup>−2</sup>, 2<sup>−5</sup>, 3<sup>−3</sup> et 5<sup>−2</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10⁻² < 2⁻⁵ < 3⁻³ < 5⁻²",
+   "5⁻² < 3⁻³ < 2⁻⁵ < 10⁻²",
+   "10⁻² < 5⁻² < 3⁻³ < 2⁻⁵",
+   "2⁻⁵ < 3⁻³ < 5⁻² < 10⁻²"
+  ],
+  "bonne": 0,
+  "correction": [
+   "10⁻² = 1/100 ; 2⁻⁵ = 1/32 ; 3⁻³ = 1/27 ; 5⁻² = 1/25.",
+   "Même numérateur 1 : plus le dénominateur est grand, plus la fraction est petite.",
+   "Ordre : 10⁻² < 2⁻⁵ < 3⁻³ < 5⁻²."
+  ],
+  "pourquoi": {
+   "1": "Tu as classé les dénominateurs 25, 27, 32, 100 au lieu des fractions : plus le dénominateur est grand, plus le nombre est petit.",
+   "2": "5⁻² = 1/25 est le plus grand des quatre (plus petit dénominateur).",
+   "3": "Tu as classé selon l'exposant seul (−5 < −3 < −2) sans tenir compte de la base."
+  },
+  "methode_flash": "Écris chaque puissance négative comme 1/(nombre) puis compare les dénominateurs, dans l'autre sens.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2df9e4d6f2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0048",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances",
+   "exposant négatif"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que vaut (−2)<sup>−2</sup> + (−2)<sup>−3</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−1/8",
+   "−3/8",
+   "3/8",
+   "1/8"
+  ],
+  "bonne": 3,
+  "correction": [
+   "(−2)⁻² = 1/(−2)² = 1/4.",
+   "(−2)⁻³ = 1/(−2)³ = −1/8.",
+   "Somme : 1/4 − 1/8 = 1/8."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé les deux signes : (−2)⁻² = +1/4 (exposant pair) et (−2)⁻³ = −1/8 (exposant impair), d'où 1/4 − 1/8 = 1/8.",
+   "1": "Tu as rendu les deux termes négatifs : (−2)⁻² = +1/4.",
+   "2": "(−2)⁻³ = −1/8 est négatif (puissance impaire) : on soustrait 1/8."
+  },
+  "methode_flash": "Exposant pair : résultat positif ; impair : il garde le signe de la base.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2df9e4d6f2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0049",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité",
+   "conversion d'unités"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour préparer 2 L d'une solution de rinçage, on utilise 120 mL de concentré, le reste étant de l'eau. Quelle quantité de concentré faut-il pour préparer 600 mL de cette solution ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "400 mL",
+   "0,36 L",
+   "72 mL",
+   "36 mL"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pour 1 L : 120/2 = 60 mL de concentré.",
+   "Pour 0,6 L : 60 × 0,6 = 36 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as inversé le rapport : pour moins de solution, il faut moins de concentré.",
+   "1": "Erreur de conversion : 36 mL = 0,036 L.",
+   "2": "Tu as multiplié 120 par 0,6 sans diviser par 2 : la recette est donnée pour 2 L, pas pour 1 L."
+  },
+  "methode_flash": "Ramène à l'unité (1 L), puis multiplie ; vérifie que le résultat est plus petit si la quantité diminue.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4935db7fa1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0050",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité inverse"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Six robinets identiques remplissent une cuve en 40 minutes. Combien de temps faut-il à huit de ces robinets ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 min",
+   "53 min 20 s",
+   "38 min",
+   "30 min"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le temps est inversement proportionnel au nombre de robinets : n × T est constant.",
+   "6 × 40 = 240, donc T = 240/8 = 30 min."
+  ],
+  "pourquoi": {
+   "0": "Ajouter 2 robinets ne divise pas le temps par 2 : il faudrait doubler le nombre de robinets.",
+   "1": "Tu as fait une règle de trois directe : avec plus de robinets, la cuve se remplit plus vite.",
+   "2": "Tu as retiré 1 minute par robinet ajouté : le temps n'évolue pas ainsi."
+  },
+  "methode_flash": "Proportionnalité inverse : c'est le produit des deux grandeurs qui reste constant.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4935db7fa1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0051",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportions",
+   "partage proportionnel"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Un sirop se prépare avec du concentré et de l'eau dans le rapport 2 : 5 (2 volumes de concentré pour 5 volumes d'eau). Quel volume de concentré contient 350 mL de sirop ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "140 mL",
+   "70 mL",
+   "100 mL",
+   "250 mL"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Au total : 2 + 5 = 7 parts ; une part = 350/7 = 50 mL.",
+   "Concentré : 2 parts, soit 100 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé 2/5 de 350 : le concentré représente 2 parts sur 2 + 5 = 7, soit 2/7.",
+   "1": "70 mL est une part sur 5 : il y a 7 parts au total.",
+   "3": "250 mL est le volume d'eau, pas de concentré."
+  },
+  "methode_flash": "Un rapport a : b découpe le total en a + b parts égales.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4935db7fa1"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0052",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "part fixe",
+   "proportionnalité à un produit"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une navette d'aéroport facture un forfait de 20 € plus une part proportionnelle à la fois au nombre de passagers et au nombre de kilomètres. Pour 2 passagers sur 30 km, la course coûte 50 €. Combien coûtera-t-elle pour 3 passagers sur 40 km ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "65 €",
+   "60 €",
+   "100 €",
+   "80 €"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Part variable pour 2 passagers et 30 km : 50 − 20 = 30 €, donc k = 30/(2 × 30) = 0,5 € par passager et par km.",
+   "Nouvelle part variable : 0,5 × 3 × 40 = 60 €.",
+   "Prix : 20 + 60 = 80 €."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as fait varier que le nombre de passagers (× 3/2) : la distance change aussi.",
+   "1": "Soit tu n'as fait varier que la distance, soit tu as oublié d'ajouter le forfait : 60 € est seulement la part variable.",
+   "2": "Tu as appliqué la proportionnalité au prix total, forfait compris : le forfait de 20 € ne change pas."
+  },
+  "methode_flash": "Retire la part fixe avant toute règle de trois, puis rajoute-la à la fin.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4fa3f30cd7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0053",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité à un produit",
+   "lecture de tableau"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "La quantité d'eau emportée par un groupe de randonneurs est proportionnelle à la fois au nombre de randonneurs et au nombre de jours de marche. Le tableau donne trois expéditions. Combien de jours dure la troisième ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 170' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='320' height='170' fill='#ffffff'/><rect x='15' y='20' width='110' height='32' fill='#efeaf8' stroke='#555' stroke-width='1'/><text x='70.0' y='41.0' text-anchor='middle' font-weight='bold'>Randonneurs</text><rect x='125' y='20' width='80' height='32' fill='#efeaf8' stroke='#555' stroke-width='1'/><text x='165.0' y='41.0' text-anchor='middle' font-weight='bold'>Jours</text><rect x='205' y='20' width='100' height='32' fill='#efeaf8' stroke='#555' stroke-width='1'/><text x='255.0' y='41.0' text-anchor='middle' font-weight='bold'>Eau (L)</text><rect x='15' y='52' width='110' height='32' fill='#efeaf8' stroke='#555' stroke-width='1'/><text x='70.0' y='73.0' text-anchor='middle' font-weight='bold'>2</text><rect x='125' y='52' width='80' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='165.0' y='73.0' text-anchor='middle'>3</text><rect x='205' y='52' width='100' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='255.0' y='73.0' text-anchor='middle'>18</text><rect x='15' y='84' width='110' height='32' fill='#efeaf8' stroke='#555' stroke-width='1'/><text x='70.0' y='105.0' text-anchor='middle' font-weight='bold'>4</text><rect x='125' y='84' width='80' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='165.0' y='105.0' text-anchor='middle'>5</text><rect x='205' y='84' width='100' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='255.0' y='105.0' text-anchor='middle'>60</text><rect x='15' y='116' width='110' height='32' fill='#efeaf8' stroke='#555' stroke-width='1'/><text x='70.0' y='137.0' text-anchor='middle' font-weight='bold'>3</text><rect x='125' y='116' width='80' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='165.0' y='137.0' text-anchor='middle'>?</text><rect x='205' y='116' width='100' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='255.0' y='137.0' text-anchor='middle'>36</text></svg>",
+   "alt": "Tableau à trois colonnes : randonneurs, jours, eau en litres. Ligne 1 : 2 randonneurs, 3 jours, 18 L. Ligne 2 : 4 randonneurs, 5 jours, 60 L. Ligne 3 : 3 randonneurs, nombre de jours inconnu, 36 L."
+  },
+  "texte_long": null,
+  "propositions": [
+   "12 jours",
+   "6 jours",
+   "2 jours",
+   "4 jours"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ligne 1 : 18 = k × 2 × 3, donc k = 3 L par randonneur et par jour (ligne 2 : 3 × 4 × 5 = 60, cohérent).",
+   "Ligne 3 : 36 = 3 × 3 × j, donc j = 4 jours."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 36 par 3 randonneurs en oubliant qu'une personne boit 3 L par jour.",
+   "1": "Tu as divisé 36 par 2 × 3 (les nombres de la 1re ligne) au lieu de diviser par la consommation de 3 randonneurs.",
+   "2": "Tu as comparé 36 L aux 18 L de la 1re ligne sans tenir compte du nombre de randonneurs."
+  },
+  "methode_flash": "Calcule la constante sur une ligne complète, vérifie-la sur une autre, puis utilise-la.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4fa3f30cd7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0054",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité à un produit",
+   "coefficient multiplicateur"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le coût d'un chantier est proportionnel au nombre d'ouvriers et à la durée des travaux. Si le nombre d'ouvriers double, de combien faut-il réduire la durée pour que le coût reste le même ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De 50 %",
+   "De 25 %",
+   "De 100 %",
+   "De 200 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Coût = k × N × T.",
+   "Si N devient 2N, il faut T/2 pour garder k × N × T.",
+   "Diviser par 2, c'est réduire de 50 %."
+  ],
+  "pourquoi": {
+   "1": "Avec −25 %, le coût serait multiplié par 2 × 0,75 = 1,5 : il augmenterait.",
+   "2": "Réduire de 100 % ramènerait la durée à zéro : il faut la diviser par 2, soit −50 %.",
+   "3": "Une réduction ne peut pas dépasser 100 % ; il faut diviser la durée par 2."
+  },
+  "methode_flash": "Doubler puis diviser par 2 : la réduction correspondante est de 50 %, pas de 100 %.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4fa3f30cd7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0055",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "système",
+   "second degré"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un groupe d'amis loue un minibus pour 120 € et partage la somme en parts égales. S'ils avaient été deux de plus, chacun aurait payé 5 € de moins. Combien chaque ami paie-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 €",
+   "24 €",
+   "30 €",
+   "15 €"
+  ],
+  "bonne": 0,
+  "correction": [
+   "n amis, part p : n·p = 120 et (n + 2)(p − 5) = 120.",
+   "En développant : −5n + 2p − 10 = 0, donc p = (5n + 10)/2 ; avec n·p = 120 : n² + 2n − 48 = 0, soit n = 6.",
+   "p = 120/6 = 20 € (vérification : 8 × 15 = 120)."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé 120 par 5 : le 5 est une différence de prix, pas un nombre de personnes.",
+   "2": "Tu as pris deux amis de moins au lieu de deux de plus : 30 € est la part de 4 amis ; on cherche n tel que (n + 2)(p − 5) = 120.",
+   "3": "15 € est la part qu'aurait payée chacun avec deux amis de plus (8 personnes)."
+  },
+  "methode_flash": "Deux inconnues (nombre et prix) et deux produits égaux au total ; teste vite les diviseurs du total.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-6657849bbe"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0056",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "second degré"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Des élèves se partagent à parts égales le prix d'un cadeau de 60 €. Si trois élèves de plus avaient participé, la part de chacun aurait baissé de 1 €. Quelle équation vérifie la part p (en euros) de chaque élève ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "p² − 3p − 20 = 0",
+   "p² + p − 20 = 0",
+   "p² − p − 60 = 0",
+   "p² − p − 20 = 0"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Nombre d'élèves : n = 60/p. Condition : (60/p + 3)(p − 1) = 60.",
+   "On développe : 60 − 60/p + 3p − 3 = 60, soit 3p − 3 − 60/p = 0.",
+   "On multiplie par p/3 : p² − p − 20 = 0 (p = 5 € pour 12 élèves)."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé le terme en p² par 3 mais pas le terme en p.",
+   "1": "Erreur de signe : cette équation donne p = 4, mais 15 × 4 ≠ 18 × 3 ; la bonne donne p = 5.",
+   "2": "Tu n'as pas divisé par 3 le terme constant : de 3p − 3 − 60/p = 0, on tire p² − p − 20 = 0."
+  },
+  "methode_flash": "Exprime une inconnue en fonction de l'autre grâce au total, puis multiplie pour chasser le dénominateur.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6657849bbe"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0057",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système",
+   "somme et produit"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un enclos rectangulaire a une aire de 60 m² et un périmètre de 32 m. De combien sa longueur dépasse-t-elle sa largeur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "16 m",
+   "10 m",
+   "6 m",
+   "4 m"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Longueur L et largeur l : L + l = 16 et L × l = 60.",
+   "Deux nombres de somme 16 et de produit 60 : 10 et 6.",
+   "Différence : 10 − 6 = 4 m."
+  ],
+  "pourquoi": {
+   "0": "16 m est la somme longueur + largeur (demi-périmètre).",
+   "1": "10 m est la longueur.",
+   "2": "6 m est la largeur, pas la différence entre longueur et largeur."
+  },
+  "methode_flash": "Somme S et produit P connus : cherche deux nombres simples qui conviennent (ou résous t² − St + P = 0).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-6657849bbe"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0058",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "identité remarquable",
+   "racine d'un carré",
+   "valeur absolue"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Pour quels réels x a-t-on √(9x<sup>4</sup> − 12x<sup>2</sup> + 4) = 3x<sup>2</sup> − 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Pour x² ≥ 2/3",
+   "Pour tout réel x",
+   "Pour x ≥ 2/3",
+   "Pour x² ≤ 2/3"
+  ],
+  "bonne": 0,
+  "correction": [
+   "9x⁴ − 12x² + 4 = (3x²)² − 2·(3x²)·2 + 2² = (3x² − 2)², donc l'expression vaut |3x² − 2|.",
+   "|A| = A exactement quand A ≥ 0.",
+   "Il faut 3x² − 2 ≥ 0, soit x² ≥ 2/3."
+  ],
+  "pourquoi": {
+   "1": "Pour x = 0, l'expression vaut √4 = 2 mais 3x² − 2 = −2 : l'égalité est fausse.",
+   "2": "La condition porte sur x², pas sur x : x = −1 convient (x² = 1 ≥ 2/3), alors que x = 0,7 ne convient pas (x² = 0,49).",
+   "3": "C'est l'inverse : quand x² < 2/3, 3x² − 2 est négatif, alors qu'une racine carrée est positive."
+  },
+  "methode_flash": "Après avoir reconnu un carré, demande-toi si son contenu peut être négatif : si oui, valeur absolue.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-50a73d90c5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0059",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racine d'un carré",
+   "valeur absolue",
+   "inéquation"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pour quels réels x a-t-on √(x<sup>2</sup> − 8x + 16) = 4 − x ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Pour tout réel x",
+   "Uniquement pour x = 4",
+   "Pour tout x ≤ 4",
+   "Pour tout x ≥ 4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "x² − 8x + 16 = (x − 4)², donc l'expression vaut |x − 4| = |4 − x|.",
+   "|4 − x| = 4 − x exactement quand 4 − x ≥ 0.",
+   "Donc pour tout x ≤ 4."
+  ],
+  "pourquoi": {
+   "0": "Pour x = 10, la racine vaut 6 mais 4 − x = −6.",
+   "1": "x = 0 convient aussi : √16 = 4 = 4 − 0.",
+   "3": "Pour x = 5, la racine vaut 1 mais 4 − x = −1 : une racine ne peut pas être négative."
+  },
+  "methode_flash": "|A| = A si A ≥ 0 et |A| = −A si A ≤ 0 : l'égalité impose une condition de signe.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-50a73d90c5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0060",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "identité remarquable",
+   "factorisation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la forme factorisée de 25a<sup>2</sup> − 30ab + 9b<sup>2</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(5a − 3b)²",
+   "(5a − 3b)(5a + 3b)",
+   "(25a − 9b)²",
+   "(5a + 3b)²"
+  ],
+  "bonne": 0,
+  "correction": [
+   "25a² = (5a)² et 9b² = (3b)².",
+   "Double produit : 2 × 5a × 3b = 30ab, avec un signe moins.",
+   "Donc 25a² − 30ab + 9b² = (5a − 3b)²."
+  ],
+  "pourquoi": {
+   "1": "Ce produit vaut 25a² − 9b², sans terme en ab.",
+   "2": "On prend les racines : √(25a²) = 5a et √(9b²) = 3b.",
+   "3": "Le double produit est négatif (−30ab) : c'est le carré d'une différence."
+  },
+  "methode_flash": "Repère deux carrés et vérifie le double produit : son signe donne (a + b)² ou (a − b)².",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-50a73d90c5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0061",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentages successifs",
+   "coefficient multiplicateur"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Un vélo est déjà soldé à −20 %. Lors d'une journée spéciale, le magasin veut afficher une réduction totale de 40 % par rapport au prix de départ. Quelle remise supplémentaire doit-il accorder sur le prix soldé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 %",
+   "25 %",
+   "50 %",
+   "60 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Coefficient voulu : 1 − 0,40 = 0,60 ; coefficient déjà appliqué : 0,80.",
+   "Remise supplémentaire de coefficient c : 0,80 × c = 0,60, donc c = 0,75.",
+   "Remise de 1 − 0,75 = 25 % sur le prix soldé."
+  ],
+  "pourquoi": {
+   "0": "Tu as soustrait les pourcentages (40 − 20) : la seconde remise porte sur un prix déjà réduit.",
+   "2": "Tu as rapporté les 40 % du prix de départ au prix soldé (0,40/0,80) : il faut seulement passer de 0,80 à 0,60, soit 0,20/0,80.",
+   "3": "60 % est la part du prix de départ qu'il reste à payer, pas la remise."
+  },
+  "methode_flash": "Évolutions successives : multiplie les coefficients (1 ± taux), jamais les taux eux-mêmes.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-7eaf7c0d89"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0062",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentages successifs",
+   "coefficient multiplicateur"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Le prix d'un abonnement augmente de 20 %, puis, l'année suivante, il baisse de 20 %. Par rapport au prix de départ, que s'est-il passé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il a baissé de 2 %",
+   "Il n'a pas changé",
+   "Il a baissé de 4 %",
+   "Il a augmenté de 4 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Coefficient global : 1,20 × 0,80 = 0,96.",
+   "0,96 = 1 − 0,04 : baisse de 4 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé 0,2 × 0,2 = 0,02 : en fait 0,2² = 0,04, et le coefficient global 1,2 × 0,8 = 0,96 donne une baisse de 4 %.",
+   "1": "La baisse de 20 % porte sur un prix plus élevé : elle retire plus que la hausse n'a ajouté.",
+   "3": "1,2 × 0,8 = 0,96 < 1 : le prix final est plus bas que le prix de départ."
+  },
+  "methode_flash": "Une hausse puis une baisse de même taux t donnent toujours une baisse de t² (ici 0,2² = 4 %).",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7eaf7c0d89"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0063",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentage réciproque",
+   "coefficient multiplicateur"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Après une baisse de 20 %, de quel pourcentage un prix doit-il augmenter pour revenir à sa valeur de départ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 %",
+   "25 %",
+   "16,7 %",
+   "80 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Après la baisse, le prix est multiplié par 0,8.",
+   "Pour revenir au départ : coefficient 1/0,8 = 1,25.",
+   "Il faut une hausse de 25 %."
+  ],
+  "pourquoi": {
+   "0": "Une hausse de 20 % porte sur le prix réduit, plus petit : 0,8 × 1,2 = 0,96, on n'y est pas.",
+   "2": "16,7 % est la baisse qui compense une hausse de 20 % : c'est le cas inverse.",
+   "3": "0,8 est le coefficient de la baisse, pas le taux de la hausse cherchée."
+  },
+  "methode_flash": "Pour annuler un coefficient c, il faut le coefficient 1/c.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-7eaf7c0d89"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0064",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en équation",
+   "système d'équations"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Deux classes A et B comptent ensemble 60 élèves. Si 5 élèves de A passaient dans B, la classe B aurait deux fois plus d'élèves que la classe A. Combien d'élèves la classe A compte-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20",
+   "35",
+   "25",
+   "15"
+  ],
+  "bonne": 2,
+  "correction": [
+   "A + B = 60 et B + 5 = 2(A − 5).",
+   "Donc B = 2A − 15 et A + 2A − 15 = 60, soit A = 25.",
+   "Vérification : B = 35 ; après le transfert, 20 et 40 : c'est bien le double."
+  ],
+  "pourquoi": {
+   "0": "20 est l'effectif de A après le départ des 5 élèves, pas l'effectif actuel.",
+   "1": "35 est l'effectif de la classe B.",
+   "3": "Tu as fait passer les élèves de B vers A : l'énoncé dit l'inverse."
+  },
+  "methode_flash": "Un transfert de k : on retire k d'un côté ET on ajoute k de l'autre.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9b44e4c662"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0065",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système d'équations",
+   "mise en équation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une tirelire contient 34 pièces : des pièces de 2 € et des pièces de 50 cents, pour un total de 41 €. Combien y a-t-il de pièces de 50 cents ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "17",
+   "24",
+   "18",
+   "16"
+  ],
+  "bonne": 2,
+  "correction": [
+   "x pièces de 2 € et y de 0,50 € : x + y = 34 et 2x + 0,5y = 41.",
+   "Si les 34 pièces valaient 0,50 € : 17 €. Il manque 24 €, et chaque pièce de 2 € ajoute 1,50 € : x = 16.",
+   "y = 34 − 16 = 18."
+  ],
+  "pourquoi": {
+   "0": "Tu as supposé autant de pièces de chaque sorte : 17 × 2 + 17 × 0,5 = 42,50 € ≠ 41 €.",
+   "1": "24 € est le supplément apporté par les pièces de 2 € (41 − 17), pas un nombre de pièces.",
+   "3": "16 est le nombre de pièces de 2 €."
+  },
+  "methode_flash": "Méthode de la « fausse supposition » : suppose tout du même type, puis corrige avec l'écart par pièce.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9b44e4c662"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0066",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système d'équations"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Dans un parking, il y a 30 véhicules (des voitures et des motos) et 96 roues au total. Combien y a-t-il de motos ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12",
+   "18",
+   "24",
+   "15"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Si les 30 véhicules étaient des motos : 60 roues. Il en manque 36.",
+   "Chaque voiture ajoute 2 roues : 18 voitures.",
+   "Motos : 30 − 18 = 12."
+  ],
+  "pourquoi": {
+   "1": "18 est le nombre de voitures.",
+   "2": "96/4 = 24 suppose qu'il n'y a que des voitures, et dépasse même le nombre de véhicules.",
+   "3": "Tu as supposé moitié voitures, moitié motos : cela ferait 90 roues, pas 96."
+  },
+  "methode_flash": "Suppose tout du même type, l'écart divisé par la différence unitaire donne l'autre type.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9b44e4c662"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0067",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "proportionnalité",
+   "équation du premier degré",
+   "lecture de tableau"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Un déshumidificateur consomme 0,2 kWh par heure en mode silencieux et 0,5 kWh par heure en mode turbo. Le tableau donne ses heures de fonctionnement sur trois jours ; la durée t en mode turbo du mercredi n'a pas été notée. Sur les trois jours, l'appareil a consommé 8 kWh. Que vaut t ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 140' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='350' height='140' fill='#ffffff'/><rect x='5' y='20' width='120' height='32' fill='#e8f1ec' stroke='#555' stroke-width='1'/><text x='65.0' y='41.0' text-anchor='middle' font-weight='bold'></text><rect x='125' y='20' width='70' height='32' fill='#e8f1ec' stroke='#555' stroke-width='1'/><text x='160.0' y='41.0' text-anchor='middle' font-weight='bold'>Lundi</text><rect x='195' y='20' width='70' height='32' fill='#e8f1ec' stroke='#555' stroke-width='1'/><text x='230.0' y='41.0' text-anchor='middle' font-weight='bold'>Mardi</text><rect x='265' y='20' width='80' height='32' fill='#e8f1ec' stroke='#555' stroke-width='1'/><text x='305.0' y='41.0' text-anchor='middle' font-weight='bold'>Mercredi</text><rect x='5' y='52' width='120' height='32' fill='#e8f1ec' stroke='#555' stroke-width='1'/><text x='65.0' y='73.0' text-anchor='middle' font-weight='bold'>Silencieux (h)</text><rect x='125' y='52' width='70' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='160.0' y='73.0' text-anchor='middle'>6</text><rect x='195' y='52' width='70' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='230.0' y='73.0' text-anchor='middle'>9</text><rect x='265' y='52' width='80' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='305.0' y='73.0' text-anchor='middle'>5</text><rect x='5' y='84' width='120' height='32' fill='#e8f1ec' stroke='#555' stroke-width='1'/><text x='65.0' y='105.0' text-anchor='middle' font-weight='bold'>Turbo (h)</text><rect x='125' y='84' width='70' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='160.0' y='105.0' text-anchor='middle'>2</text><rect x='195' y='84' width='70' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='230.0' y='105.0' text-anchor='middle'>1</text><rect x='265' y='84' width='80' height='32' fill='#ffffff' stroke='#555' stroke-width='1'/><text x='305.0' y='105.0' text-anchor='middle' font-style='italic'>t</text></svg>",
+   "alt": "Tableau : en colonnes lundi, mardi, mercredi ; en lignes les heures en mode silencieux et en mode turbo. Silencieux : 6, 9, 5. Turbo : 2, 1, t."
+  },
+  "texte_long": null,
+  "propositions": [
+   "8 h",
+   "5 h",
+   "13 h",
+   "1 h"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Mode silencieux : 6 + 9 + 5 = 20 h, soit 20 × 0,2 = 4 kWh.",
+   "Il reste 8 − 4 = 4 kWh pour le mode turbo, soit 4/0,5 = 8 h de turbo au total.",
+   "Lundi et mardi en comptent déjà 2 + 1 = 3 h, donc t = 8 − 3 = 5 h."
+  ],
+  "pourquoi": {
+   "0": "8 h est la durée totale en mode turbo sur les trois jours : retire les 3 h du lundi et du mardi.",
+   "2": "Tu as oublié la consommation en mode silencieux : 8/0,5 = 16 h, puis 16 − 3 = 13 h.",
+   "3": "Tu as confondu kWh et heures : les 4 kWh restants correspondent à 4/0,5 = 8 h de turbo, pas à 4 h."
+  },
+  "methode_flash": "Calcule d'abord ce que consomme la partie connue, puis convertis le reste en durée avec le bon taux.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2454741a35"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0068",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système d'équations",
+   "mise en équation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Un taxi facture 2 € par km de jour et 3 € par km de nuit. Une course de 20 km, commencée le soir et finie la nuit, a coûté 46 €. Combien de kilomètres ont été parcourus au tarif de nuit ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "6 km",
+   "14 km",
+   "15 km",
+   "10 km"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Tout au tarif de jour : 20 × 2 = 40 €. Il reste 6 € à expliquer.",
+   "Chaque km de nuit coûte 1 € de plus : 6 km de nuit."
+  ],
+  "pourquoi": {
+   "1": "14 km est la distance parcourue au tarif de jour.",
+   "2": "46/3 ≈ 15 suppose que toute la course est au tarif de nuit.",
+   "3": "Avec 10 km à chaque tarif, la course coûterait 50 €, pas 46 €."
+  },
+  "methode_flash": "Pars du cas « tout au tarif bas » : l'excédent divisé par l'écart de tarif donne la part au tarif haut.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2454741a35"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0069",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "moyenne pondérée",
+   "proportionnalité"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Sur un trajet de 300 km, une voiture roule 100 km en ville, où elle consomme 9 L aux 100 km, et le reste sur route, où elle consomme 4,5 L aux 100 km. Quelle est sa consommation moyenne sur le trajet ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "18 L aux 100 km",
+   "7,5 L aux 100 km",
+   "6,75 L aux 100 km",
+   "6 L aux 100 km"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Ville : 9 L ; route : 2 × 4,5 = 9 L ; total 18 L pour 300 km.",
+   "Aux 100 km : 18/3 = 6 L."
+  ],
+  "pourquoi": {
+   "0": "18 L est la consommation totale sur 300 km, pas aux 100 km.",
+   "1": "Tu as inversé les poids : c'est la route (200 km) qui pèse le plus.",
+   "2": "Tu as fait la moyenne simple de 9 et 4,5 : la route compte deux fois plus de kilomètres."
+  },
+  "methode_flash": "Une moyenne de taux se pondère par les distances : calcule la quantité totale puis divise.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2454741a35"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0070",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "prix unitaire",
+   "pourcentage",
+   "référence d'un pourcentage"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une grande bouteille de jus de 1 L coûte 1,60 € ; une petite bouteille de 20 cL du même jus coûte 0,40 €. Pour avoir 1 L de jus, combien de pour cent économises-tu en achetant une grande bouteille plutôt que cinq petites ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "80 %",
+   "40 %",
+   "20 %",
+   "25 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Cinq petites bouteilles (1 L) coûtent 5 × 0,40 = 2 €.",
+   "Économie : 2 − 1,60 = 0,40 €, à rapporter au prix de référence, 2 €.",
+   "0,40/2 = 20 % d'économie."
+  ],
+  "pourquoi": {
+   "0": "1,60/2 = 80 % est le rapport des prix : tu paies 80 % du prix, tu économises donc 20 %.",
+   "1": "Tu as confondu l'économie en euros (0,40 €) avec un pourcentage.",
+   "3": "Tu as rapporté l'économie au prix de la grande bouteille (0,40/1,60) : la référence est ce que tu aurais payé, 2 €."
+  },
+  "methode_flash": "Ramène au même volume, puis divise l'écart par la valeur de référence (le prix que tu aurais payé).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-126a32221c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0071",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentage",
+   "référence d'un pourcentage"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le prix d'un article A est 20 % plus élevé que celui d'un article B. De combien le prix de B est-il inférieur à celui de A ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De 20 %",
+   "D'environ 16,7 %",
+   "De 80 %",
+   "D'environ 83,3 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Si B = 100, alors A = 120.",
+   "Écart : 20, rapporté à A : 20/120 = 1/6 ≈ 16,7 %."
+  ],
+  "pourquoi": {
+   "0": "Les 20 % sont calculés sur B ; pour comparer à A, on divise l'écart par le prix de A, qui est plus grand.",
+   "2": "Tu as fait 100 − 20 : 80 % n'est ni l'écart (≈ 16,7 %) ni la part de A que représente B (100/120 ≈ 83,3 %).",
+   "3": "83,3 % est la part de A que représente B, pas l'écart."
+  },
+  "methode_flash": "Change la référence, change le pourcentage : un écart fixe se divise par la valeur de référence.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-126a32221c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0072",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "prix unitaire",
+   "pourcentage"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un supermarché propose « 8 yaourts pour le prix de 6 ». De quel pourcentage le prix d'un yaourt baisse-t-il grâce à cette offre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12,5 %",
+   "25 %",
+   "75 %",
+   "33 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour un même prix P : avant P/6 par yaourt, après P/8.",
+   "Rapport : (P/8)/(P/6) = 6/8 = 0,75.",
+   "Le prix unitaire baisse de 25 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté un seul yaourt offert sur 8 (1/8 = 12,5 %) : il y en a deux.",
+   "2": "75 % est la part du prix qui reste à payer par yaourt (6/8), pas la baisse.",
+   "3": "Tu as rapporté les 2 yaourts gratuits aux 6 payés : la baisse du prix unitaire se calcule sur les 8 yaourts."
+  },
+  "methode_flash": "« n pour le prix de m » : le prix unitaire est multiplié par m/n.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-126a32221c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0073",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système linéaire 2×2",
+   "système homogène",
+   "nombre de solutions"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "On fixe quatre réels p, q, r et s, tous différents de 0, et on étudie les couples de réels (x ; y) tels que px + qy = 0 et rx + sy = 0. Voici trois affirmations.<br>I. Le couple (0 ; 0) convient toujours.<br>II. Si le couple (x ; y) convient, le couple (3x ; 3y) convient aussi.<br>III. Il y a toujours exactement un couple qui convient.<br>Lesquelles sont vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : p·0 + q·0 = 0 et r·0 + s·0 = 0 : (0 ; 0) convient toujours.",
+   "II : p(3x) + q(3y) = 3(px + qy) = 0, de même pour l'autre équation : vraie.",
+   "III : fausse quand les équations sont proportionnelles (infinité de solutions). Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "II est vraie aussi : p(3x) + q(3y) = 3(px + qy) = 0, et de même pour la seconde équation.",
+   "2": "III est fausse : x + y = 0 et 2x + 2y = 0 (p = q = 1, r = s = 2) ont une infinité de solutions communes.",
+   "3": "III est fausse : si les deux équations sont proportionnelles, il y a une infinité de solutions."
+  },
+  "methode_flash": "Quand tous les seconds membres sont nuls, (0 ; 0) est solution et tout multiple d'une solution est encore solution.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-06e3af26da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0074",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système linéaire 2×2",
+   "paramètre",
+   "infinité de solutions"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour quelle valeur du réel m le système { 2x + my = 4 ; x + 3y = 2 } admet-il une infinité de solutions ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "m = 3",
+   "m = 6",
+   "m = −6",
+   "m = 3/2"
+  ],
+  "bonne": 1,
+  "correction": [
+   "La 1re équation a un second membre double (4 = 2 × 2) et un coefficient de x double.",
+   "Les deux équations sont équivalentes si 2x + my = 2(x + 3y), soit m = 6.",
+   "Pour m = 6, il y a une infinité de solutions ; sinon, une seule."
+  ],
+  "pourquoi": {
+   "0": "Tu as recopié le coefficient de y de la 2e équation : il faut la multiplier par 2 pour obtenir la 1re.",
+   "2": "Erreur de signe : 2 × (x + 3y) = 2x + 6y.",
+   "3": "Tu as divisé au lieu de multiplier : la 1re équation est le double de la 2e."
+  },
+  "methode_flash": "Infinité de solutions : une équation est un multiple de l'autre, second membre compris.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-06e3af26da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0075",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système linéaire 2×2",
+   "paramètre",
+   "système impossible"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Pour quelles valeurs du réel k le système { x − 2y = 3 ; −2x + 4y = k } n'a-t-il aucune solution ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Uniquement pour k = −6",
+   "Uniquement pour k = 6",
+   "Pour tout k ≠ −6",
+   "Pour aucune valeur de k"
+  ],
+  "bonne": 2,
+  "correction": [
+   "−2 × (x − 2y) = −2x + 4y : les membres de gauche sont proportionnels.",
+   "Si k = −2 × 3 = −6, les équations sont équivalentes (infinité de solutions).",
+   "Si k ≠ −6, elles se contredisent : aucune solution."
+  ],
+  "pourquoi": {
+   "0": "Pour k = −6, la 2e équation est −2 fois la 1re : il y a une infinité de solutions, pas zéro.",
+   "1": "−2 × 3 = −6 : c'est k = −6 qui rend les équations équivalentes ; et k = 6 n'est pas la seule valeur sans solution.",
+   "3": "Les membres de gauche sont proportionnels (droites parallèles) : si les seconds membres ne suivent pas, il n'y a aucune solution."
+  },
+  "methode_flash": "Membres de gauche proportionnels : droites parallèles ; confondues si les seconds membres suivent, sinon disjointes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-06e3af26da"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0076",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système de trois équations",
+   "moyenne arithmétique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On pose trois sacs de farine sur une balance. Si on ajoutait un sac identique au premier, la balance indiquerait 20 kg ; si on ajoutait plutôt un sac identique au deuxième, 25 kg ; et un sac identique au troisième, 27 kg. Quelle est la masse du sac le plus lourd ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "18 kg",
+   "9 kg",
+   "3 kg",
+   "7 kg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Avec S = a + b + c : S + a = 20, S + b = 25, S + c = 27.",
+   "En additionnant : 4S = 72, donc S = 18 kg (a = 2, b = 7, c = 9).",
+   "Le plus lourd est le troisième : c = 27 − 18 = 9 kg."
+  ],
+  "pourquoi": {
+   "0": "18 kg est la masse totale des trois sacs.",
+   "2": "Tu as divisé 20 + 25 + 27 = 72 par 3 au lieu de 4 : chaque sac apparaît 4 fois dans la somme des trois pesées.",
+   "3": "7 kg est la masse du deuxième sac."
+  },
+  "methode_flash": "Système « symétrique » : additionne toutes les équations pour obtenir la somme des inconnues, puis soustrais.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-bbd5bf45b4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0077",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "moyenne arithmétique",
+   "équation du premier degré"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Tes trois premières notes sur 20 sont 11, 12 et 15. Quelle note dois-tu obtenir au quatrième test pour que la moyenne des quatre notes soit exactement 13 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "13",
+   "12,7",
+   "14",
+   "16"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Pour une moyenne de 13 sur 4 notes, il faut un total de 4 × 13 = 52.",
+   "Total actuel : 11 + 12 + 15 = 38.",
+   "Note nécessaire : 52 − 38 = 14."
+  ],
+  "pourquoi": {
+   "0": "Une 4e note de 13 donne une moyenne de 51/4 = 12,75 : les trois premières sont en moyenne sous 13.",
+   "1": "12,7 est environ la moyenne des trois premières notes.",
+   "3": "Tu as compensé les notes sous 13 (2 + 1) mais oublié que le 15 dépasse déjà de 2."
+  },
+  "methode_flash": "Moyenne visée × nombre de notes = total nécessaire ; la note manquante est la différence.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bbd5bf45b4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0078",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système de trois équations",
+   "somme des équations"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On pèse trois boîtes A, B et C deux à deux : A et B ensemble pèsent 7 kg, B et C ensemble 9 kg, A et C ensemble 10 kg. Combien pèse la boîte C ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4 kg",
+   "6 kg",
+   "26 kg",
+   "13 kg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Somme des trois pesées : 2(A + B + C) = 26, donc A + B + C = 13.",
+   "C = 13 − (A + B) = 13 − 7 = 6 kg."
+  ],
+  "pourquoi": {
+   "0": "4 kg est la masse de la boîte A.",
+   "2": "26 kg est la somme des trois pesées : chaque boîte y est comptée deux fois.",
+   "3": "13 kg est la masse des trois boîtes ensemble."
+  },
+  "methode_flash": "Pesées deux à deux : la somme compte chaque objet deux fois ; divise par 2 puis retire une paire.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-bbd5bf45b4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0079",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "radicaux imbriqués",
+   "élévation au carré",
+   "identités remarquables"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Que vaut le nombre √(5 + √21) − √(5 − √21) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "√6",
+   "√10",
+   "√14",
+   "0"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le nombre est positif ; on calcule son carré : (5 + √21) + (5 − √21) − 2√((5 + √21)(5 − √21)).",
+   "(5 + √21)(5 − √21) = 25 − 21 = 4, donc le carré vaut 10 − 2 × 2 = 6.",
+   "Le nombre vaut √6."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié le double produit en élevant au carré.",
+   "2": "Erreur de signe : le carré d'une différence retranche le double produit, 10 − 4 = 6.",
+   "3": "Les deux racines ne sont pas égales : la première est plus grande que la seconde."
+  },
+  "methode_flash": "Pour une somme ou une différence de radicaux conjugués, élève au carré : le produit sous la racine se simplifie.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4f3d4ccc56"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0080",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "identités remarquables",
+   "expressions conjuguées"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On pose x = √3 + √2 et y = √3 − √2. Que vaut x<sup>2</sup> + y<sup>2</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "12",
+   "8",
+   "10"
+  ],
+  "bonne": 3,
+  "correction": [
+   "x² = 3 + 2 + 2√6 = 5 + 2√6 et y² = 5 − 2√6.",
+   "Somme : les termes en √6 s'annulent, x² + y² = 10."
+  ],
+  "pourquoi": {
+   "0": "1 est le produit xy = 3 − 2.",
+   "1": "12 est (x + y)² = (2√3)².",
+   "2": "8 est (x − y)² = (2√2)²."
+  },
+  "methode_flash": "Avec des conjugués, les doubles produits s'annulent dans x² + y² et le produit vaut une différence de carrés.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4f3d4ccc56"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0081",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "identité remarquable a² − b²"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour tout réel a ≥ 0, que vaut (√(a + 1) + √a)(√(a + 1) − √a) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2a + 1",
+   "−1",
+   "1",
+   "2a + 1 + 2√(a² + a)"
+  ],
+  "bonne": 2,
+  "correction": [
+   "(u + v)(u − v) = u² − v².",
+   "Ici : (a + 1) − a = 1."
+  ],
+  "pourquoi": {
+   "0": "2a + 1 est la somme des carrés (a + 1) + a ; ici on a une différence de carrés.",
+   "1": "Le premier carré est (a + 1), le second a : (a + 1) − a = +1.",
+   "3": "C'est le carré (√(a + 1) + √a)², pas le produit des conjugués."
+  },
+  "methode_flash": "Produit de conjugués : différence des carrés, les racines disparaissent.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4f3d4ccc56"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0082",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentages successifs",
+   "TVA",
+   "coefficient multiplicateur"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans un pays où la TVA est de 25 %, le prix affiché d'un article est son prix hors TVA augmenté de la TVA. Pendant les soldes, quelle réduction sur le prix affiché te fait payer exactement le prix hors TVA ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25 %",
+   "80 %",
+   "20 %",
+   "0,8 %"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Prix affiché : 1,25 × (prix hors TVA).",
+   "On veut c × 1,25 = 1, donc c = 1/1,25 = 0,8.",
+   "Payer 80 % du prix affiché, c'est une réduction de 20 %."
+  ],
+  "pourquoi": {
+   "0": "Une baisse de 25 % après une hausse de 25 % ne ramène pas au départ : 1,25 × 0,75 = 0,9375.",
+   "1": "80 % est la part du prix affiché que tu paies, pas la réduction.",
+   "3": "Tu as confondu le coefficient 0,8 avec un pourcentage : payer 0,8 fois le prix, c'est une réduction de 20 %."
+  },
+  "methode_flash": "Pour annuler une hausse de t %, il faut le coefficient 1/(1 + t) : après +25 %, il faut −20 %.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4b520bd854"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0083",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "TVA",
+   "pourcentage réciproque"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un téléphone coûte 242 € TVA comprise, avec une TVA de 21 %. Quel est son prix hors TVA ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "191,18 €",
+   "200 €",
+   "292,82 €",
+   "221 €"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Prix TVA comprise = 1,21 × prix hors TVA.",
+   "Prix hors TVA = 242/1,21 = 200 €."
+  ],
+  "pourquoi": {
+   "0": "Tu as retiré 21 % du prix TVA comprise : la TVA est calculée sur le prix hors TVA, il faut diviser par 1,21.",
+   "2": "Tu as ajouté la TVA une deuxième fois au lieu de la retirer.",
+   "3": "Tu as retiré 21 € au lieu de 21 %."
+  },
+  "methode_flash": "Pour retirer une TVA de t %, divise par (1 + t) ; ne retire jamais t % du prix final.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4b520bd854"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0084",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentages successifs",
+   "coefficient multiplicateur"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Le loyer d'un kot augmente de 10 %, puis de 20 % l'année suivante. Quelle est l'augmentation totale sur les deux ans ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "32 %",
+   "30 %",
+   "132 %",
+   "2 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Coefficient global : 1,10 × 1,20 = 1,32.",
+   "Augmentation totale : 32 %."
+  ],
+  "pourquoi": {
+   "1": "Tu as additionné les taux : la deuxième hausse s'applique à un loyer déjà augmenté.",
+   "2": "1,32 est le coefficient global ; l'augmentation est de 32 %.",
+   "3": "2 % est le produit des taux (0,1 × 0,2) : il faut multiplier les coefficients 1,1 et 1,2."
+  },
+  "methode_flash": "Taux successifs : (1 + t₁)(1 + t₂) − 1, et non t₁ + t₂.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4b520bd854"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0085",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "modélisation d'un bénéfice",
+   "distributivité",
+   "mise en équation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un food-truck paie chaque mois un emplacement fixe E. Chaque menu vendu rapporte 11 € et coûte 4 € d'ingrédients. Chaque jour d'ouverture coûte C en carburant, et chacun des n employés coûte S par jour. Quel est le bénéfice du mois, pour J jours d'ouverture et M menus vendus ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "7M − J(E + C + nS)",
+   "11M − E − J(C + nS)",
+   "7M − E − JC − nS",
+   "7M − E − J(C + nS)"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Marge sur les menus : (11 − 4)M = 7M.",
+   "Coûts : E (une fois) + J·C (carburant) + J·n·S (salaires).",
+   "Bénéfice : 7M − E − J(C + nS)."
+  ],
+  "pourquoi": {
+   "0": "L'emplacement E est payé une fois par mois : il ne doit pas être multiplié par J.",
+   "1": "Tu as oublié les 4 € d'ingrédients par menu : chaque menu ne rapporte que 11 − 4 = 7 €.",
+   "2": "Les salaires sont payés chaque jour : ils coûtent n × S × J, pas seulement n × S."
+  },
+  "methode_flash": "Classe chaque coût : fixe, par unité vendue ou par jour ; seuls les coûts « par jour » se multiplient par J.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d001ce56e3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0086",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "modélisation",
+   "fonction affine"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un abonnement de téléphone coûte 15 € par mois, plus 0,10 € par SMS au-delà des 100 premiers SMS. Pour un mois où tu envoies n SMS (n > 100), combien paies-tu ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "5 + 0,1n",
+   "15 + 0,1n",
+   "25 + 0,1n",
+   "0,1(n − 85)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "SMS payants : n − 100.",
+   "Prix : 15 + 0,1(n − 100) = 15 + 0,1n − 10 = 5 + 0,1n."
+  ],
+  "pourquoi": {
+   "1": "Tu as fait payer tous les SMS : les 100 premiers sont compris dans le forfait.",
+   "2": "Erreur de signe : 15 + 0,1(n − 100) = 15 + 0,1n − 10.",
+   "3": "Tu as mis le forfait de 15 € dans la parenthèse : il ne doit pas être multiplié par 0,1."
+  },
+  "methode_flash": "Un tarif « au-delà de k unités » fait intervenir (n − k) ; développe ensuite proprement.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d001ce56e3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0087",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "seuil de rentabilité",
+   "équation du premier degré"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour un concert, les frais fixes s'élèvent à 3 000 € et chaque spectateur entraîne 5 € de frais de sécurité. Le billet coûte 25 €. À partir de combien de spectateurs l'organisateur ne perd-il plus d'argent ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100",
+   "120",
+   "150",
+   "600"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chaque spectateur rapporte 25 − 5 = 20 € net.",
+   "Il faut couvrir 3 000 € : 3 000/20 = 150 spectateurs."
+  ],
+  "pourquoi": {
+   "0": "Tu as ajouté les 5 € au prix du billet au lieu de les retirer.",
+   "1": "Tu as divisé 3 000 par 25 en oubliant les 5 € de frais par spectateur.",
+   "3": "Tu as divisé 3 000 par 5 : chaque spectateur rapporte 25 − 5 = 20 €."
+  },
+  "methode_flash": "Seuil de rentabilité = frais fixes / marge par unité.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d001ce56e3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0088",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation à paramètre",
+   "équation du premier degré"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Pour quelle(s) valeur(s) du réel m l'équation (m − 2)x = m<sup>2</sup> − 4, d'inconnue réelle x, admet-elle une infinité de solutions ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "m = 2 et m = −2",
+   "Uniquement m = −2",
+   "Uniquement m = 2",
+   "Aucune valeur de m"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Si m ≠ 2 : on divise par m − 2 et x = (m² − 4)/(m − 2) = m + 2 (une seule solution).",
+   "Si m = 2 : 0 · x = 0, vrai pour tout x.",
+   "Infinité de solutions uniquement pour m = 2."
+  ],
+  "pourquoi": {
+   "0": "m² − 4 s'annule pour ±2, mais il faut aussi que le coefficient m − 2 soit nul : seul m = 2 convient.",
+   "1": "Pour m = −2, l'équation devient −4x = 0 : une seule solution, x = 0.",
+   "3": "Pour m = 2, l'équation devient 0 · x = 0 : tout réel x est solution."
+  },
+  "methode_flash": "Pour ax = b : a ≠ 0 donne une solution ; a = 0 et b = 0 une infinité ; a = 0 et b ≠ 0 aucune.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-35678de30f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0089",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation bicarrée",
+   "factorisation",
+   "changement de variable"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Combien de solutions réelles l'équation x<sup>4</sup> + 3x<sup>2</sup> + 2 = 0 possède-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une seule",
+   "Quatre",
+   "Aucune",
+   "Deux"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On pose u = x² ≥ 0 : u² + 3u + 2 = 0, soit (u + 1)(u + 2) = 0.",
+   "u = −1 ou u = −2 : impossible pour un carré.",
+   "Aucune solution réelle (d'ailleurs x⁴ + 3x² + 2 ≥ 2 > 0)."
+  ],
+  "pourquoi": {
+   "0": "x = 0 n'est pas solution : 0 + 0 + 2 = 2 ≠ 0.",
+   "1": "Il y aurait 4 solutions si les deux valeurs de u étaient positives ; ici elles sont négatives.",
+   "3": "Avec u = x², on trouve u = −1 ou u = −2 : un carré ne peut pas être négatif, donc aucun x ne convient."
+  },
+  "methode_flash": "Une somme de termes positifs et d'une constante positive ne s'annule jamais : regarde les signes avant de calculer.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-35678de30f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0090",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation à paramètre"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pour quelles valeurs du réel k l'équation kx = k, d'inconnue réelle x, admet-elle exactement une solution ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Uniquement pour k = 0",
+   "Pour tout k ≠ 0",
+   "Pour toute valeur de k",
+   "Uniquement pour k = 1"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Si k ≠ 0, on divise par k : x = 1, solution unique.",
+   "Si k = 0 : 0 · x = 0, infinité de solutions.",
+   "Exactement une solution pour tout k ≠ 0."
+  ],
+  "pourquoi": {
+   "0": "Pour k = 0, l'équation devient 0 = 0 : tout réel est solution, pas une seule.",
+   "2": "Pour k = 0, il y a une infinité de solutions.",
+   "3": "k = 1 donne bien une solution (x = 1), mais toute autre valeur non nulle aussi."
+  },
+  "methode_flash": "Avant de diviser par un paramètre, traite à part le cas où il est nul.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-35678de30f"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0091",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mélange",
+   "moyenne pondérée",
+   "équation du premier degré"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Pour ses semis, une jardinière veut 300 mL d'engrais liquide dilué à 3 %. Elle mélange un engrais dilué à 1 % et un engrais dilué à 6 %. Quel volume d'engrais à 6 % doit-elle utiliser ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "120 mL",
+   "180 mL",
+   "150 mL",
+   "100 mL"
+  ],
+  "bonne": 0,
+  "correction": [
+   "v mL à 6 % et (300 − v) mL à 1 % : 6v + 1 × (300 − v) = 3 × 300.",
+   "5v + 300 = 900, donc v = 120 mL."
+  ],
+  "pourquoi": {
+   "1": "180 mL est le volume d'engrais à 1 %.",
+   "2": "À volumes égaux, on obtiendrait (1 + 6)/2 = 3,5 % : il faut un peu plus d'engrais à 1 %.",
+   "3": "Tu as divisé l'écart 3 − 1 = 2 par 6 au lieu de l'écart total 6 − 1 = 5 : v = 2/5 de 300 mL."
+  },
+  "methode_flash": "Règle des écarts : la part de l'engrais le plus concentré vaut (cible − faible)/(fort − faible), ici (3 − 1)/(6 − 1) = 2/5 de 300 mL.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c573a61a65"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0092",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mélange",
+   "moyenne pondérée"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un torréfacteur veut 10 kg d'un mélange de café vendu 12 €/kg en mélangeant un café à 15 €/kg et un café à 10 €/kg, sans changer la recette totale. Combien de kilogrammes de café à 15 €/kg doit-il mettre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 kg",
+   "5 kg",
+   "4 kg",
+   "6 kg"
+  ],
+  "bonne": 2,
+  "correction": [
+   "x kg à 15 € et (10 − x) kg à 10 € : 15x + 10(10 − x) = 120.",
+   "5x + 100 = 120, donc x = 4 kg."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 120 € par 15 €/kg comme s'il n'y avait que du café cher.",
+   "1": "À parts égales, le prix serait 12,50 €/kg : il faut moins de café cher.",
+   "3": "6 kg est la masse de café à 10 €/kg."
+  },
+  "methode_flash": "Mélange : (quantité × prix) s'additionne ; la cible est plus proche du composant le plus abondant.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c573a61a65"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0093",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "dilution",
+   "proportionnalité"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel volume d'eau faut-il ajouter à 60 mL d'une solution à 5 % pour obtenir une solution à 2 % ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "180 mL",
+   "24 mL",
+   "90 mL",
+   "150 mL"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La quantité de soluté ne change pas : 60 × 5 % = 3 mL (ou 3 g).",
+   "Volume final à 2 % : 3/0,02 = 150 mL.",
+   "Eau à ajouter : 150 − 60 = 90 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié 60 par 3 (la différence 5 − 2) : le facteur de dilution est 5/2.",
+   "1": "Tu as multiplié 60 par 2/5 : pour diluer, le volume doit augmenter, il faut multiplier par 5/2.",
+   "3": "150 mL est le volume final : il faut retirer les 60 mL de départ."
+  },
+  "methode_flash": "Dilution : concentration × volume reste constant ; n'oublie pas de soustraire le volume de départ.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c573a61a65"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0094",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système de trois équations",
+   "mélange"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un salon de thé compose 40 kg d'un mélange vendu 13 €/kg avec trois thés à 8 €, 12 € et 20 € le kilo. Il met autant de thé à 8 € que de thé à 20 €. Quelle masse de thé à 12 € utilise-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 kg",
+   "environ 13,3 kg",
+   "20 kg",
+   "37,5 kg"
+  ],
+  "bonne": 2,
+  "correction": [
+   "a + b + c = 40, 8a + 12b + 20c = 40 × 13 = 520 et a = c.",
+   "Donc b = 40 − 2c et 28c + 12(40 − 2c) = 520, soit 4c = 40 et c = 10.",
+   "Thé à 12 € : b = 40 − 20 = 20 kg."
+  ],
+  "pourquoi": {
+   "0": "10 kg est la masse de thé à 8 € (et aussi celle de thé à 20 €).",
+   "1": "Trois parts égales donneraient un prix moyen de (8 + 12 + 20)/3 ≈ 13,3 €/kg, pas 13 €/kg.",
+   "3": "Tu as écrit b = 40 − c en oubliant le thé à 8 € : la masse totale est a + b + c = 2c + b."
+  },
+  "methode_flash": "Remplace d'abord la relation simple (a = c), puis la somme : il reste une équation à une inconnue.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1b2b7a5761"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0095",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mélange",
+   "pourcentage",
+   "équation du premier degré"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un artisan dispose de 30 kg d'un alliage contenant 40 % de cuivre. Quelle masse d'un alliage à 70 % de cuivre doit-il y ajouter pour obtenir un alliage à 50 % de cuivre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "30 kg",
+   "10 kg",
+   "60 kg",
+   "15 kg"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Cuivre : 0,4 × 30 + 0,7x = 0,5 × (30 + x).",
+   "12 + 0,7x = 15 + 0,5x, donc 0,2x = 3 et x = 15 kg."
+  ],
+  "pourquoi": {
+   "0": "À masses égales, on obtiendrait (40 + 70)/2 = 55 % de cuivre, pas 50 %.",
+   "1": "Tu as pris (50 − 40)/(70 − 40) × 30 : ce rapport (1/3) est la part de l'alliage à 70 % dans le mélange FINAL (1/3 de 45 kg = 15 kg), pas une fraction des 30 kg de départ.",
+   "2": "Tu as inversé la règle des écarts : l'alliage à 70 % est plus loin de 50 % (écart 20) que celui à 40 % (écart 10), il en faut moins."
+  },
+  "methode_flash": "Écris la conservation de la quantité de l'élément (ici le cuivre) avant et après le mélange.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1b2b7a5761"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0096",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système de trois équations",
+   "mise en équation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Un maraîcher vend des cagettes de légumes à 6 €, 9 € et 12 €. Un samedi, il a vendu 150 cagettes pour 1 290 €, avec deux fois plus de cagettes à 6 € que de cagettes à 12 €. Avec a, b et c les nombres de cagettes à 6 €, 9 € et 12 €, quel système traduit la situation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{ a + b + c = 150 ; 6a + 9b + 12c = 1 290 ; c = 2a }",
+   "{ a + b + c = 1 290 ; 6a + 9b + 12c = 150 ; a = 2c }",
+   "{ a + b + c = 150 ; 6a + 9b + 12c = 1 290 ; a = 2c }",
+   "{ a + b + c = 150 ; 6a + 9b + 12c = 1 290 ; a = c + 2 }"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Nombre de cagettes : a + b + c = 150.",
+   "Recette : 6a + 9b + 12c = 1 290.",
+   "« Deux fois plus de cagettes à 6 € qu'à 12 € » : a = 2c (on trouve a = 40, b = 90, c = 20)."
+  ],
+  "pourquoi": {
+   "0": "« Deux fois plus de cagettes à 6 € » : c'est a qui est le double de c.",
+   "1": "Tu as échangé le nombre de cagettes et la recette.",
+   "3": "« Deux fois plus » est un rapport (× 2), pas un écart de 2 cagettes."
+  },
+  "methode_flash": "« Deux fois plus de X que de Y » s'écrit X = 2Y : le « que » désigne la grandeur multipliée par 2.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1b2b7a5761"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0097",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentages",
+   "proportion"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "L'abonnement annuel à la piscine communale coûte 80 € ; la commune en paie 75 % et la famille le reste. L'an prochain, l'abonnement augmente de 15 %, mais la commune augmente son aide pour que la famille paie toujours le même montant. De combien de pour cent l'aide de la commune augmente-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "15 %",
+   "12 %",
+   "environ 78 %",
+   "20 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Avant : la commune paie 75 % de 80 € = 60 €, la famille 20 €.",
+   "Après : prix 80 × 1,15 = 92 € ; la famille paie toujours 20 €, la commune 72 €.",
+   "Hausse de l'aide : (72 − 60)/60 = 12/60 = 20 %."
+  ],
+  "pourquoi": {
+   "0": "15 % est la hausse du prix : l'aide doit absorber toute la hausse de 12 €, ce qui représente une part plus grande de l'aide (60 €) que du prix (80 €).",
+   "1": "12 € est la hausse de l'aide en euros, pas en pourcentage : 12/60 = 20 %.",
+   "2": "72/92 ≈ 78 % est la part du nouveau prix payée par la commune, pas la hausse de son aide."
+  },
+  "methode_flash": "Calcule les montants en euros avant de revenir aux pourcentages, et divise toujours par la valeur de départ.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-66ae227763"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0098",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "taux d'évolution",
+   "remboursement fixe"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Pour une séance de kiné à 50 €, ta mutuelle rembourse un montant fixe de 30 €. Le prix de la séance augmente de 20 %, le remboursement reste de 30 €. De combien augmente la somme qui reste à ta charge ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De 10 %",
+   "De 33 %",
+   "De 20 %",
+   "De 50 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Avant : 50 − 30 = 20 €. Après : 60 − 30 = 30 €.",
+   "Hausse : 10 € sur 20 €, soit 50 %."
+  ],
+  "pourquoi": {
+   "0": "10 € est la hausse en euros ; en pourcentage, il faut la diviser par 20 €.",
+   "1": "Tu as rapporté la hausse de 10 € à ce que tu paies après (30 €) : on la rapporte à ce que tu payais avant (20 €).",
+   "2": "Le remboursement ne suit pas la hausse : toute l'augmentation (10 €) retombe sur les 20 € que tu payais."
+  },
+  "methode_flash": "Quand une partie fixe ne bouge pas, le pourcentage d'évolution du reste est amplifié.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-66ae227763"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0099",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentage de pourcentage",
+   "lecture de graphique"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Le diagramme donne la répartition par âge des patients d'un service. Parmi les patients de plus de 50 ans, 25 % sont diabétiques. Quel pourcentage de l'ensemble des patients du service représentent les diabétiques de plus de 50 ans ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 330 210' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='330' height='210' fill='#ffffff'/><path d='M100,105 L100,30 A75,75 0 1,1 55.9,165.7 Z' fill='#b9a0e6' stroke='#fff' stroke-width='2'/><path d='M100,105 L55.9,165.7 A75,75 0 0,1 100,30 Z' fill='#f2c58f' stroke='#fff' stroke-width='2'/><text x='140' y='123' text-anchor='middle' font-weight='bold'>60 %</text><text x='60' y='97' text-anchor='middle' font-weight='bold'>40 %</text><rect x='192' y='80' width='14' height='14' fill='#b9a0e6'/><text x='212' y='92' font-size='13'>plus de 50 ans</text><rect x='192' y='110' width='14' height='14' fill='#f2c58f'/><text x='212' y='122' font-size='13'>50 ans ou moins</text></svg>",
+   "alt": "Diagramme circulaire des patients d'un service : 60 % ont plus de 50 ans, 40 % ont 50 ans ou moins."
+  },
+  "texte_long": null,
+  "propositions": [
+   "15 %",
+   "85 %",
+   "25 %",
+   "35 %"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les plus de 50 ans représentent 60 % des patients (diagramme).",
+   "25 % de 60 % = 0,25 × 0,60 = 0,15.",
+   "Soit 15 % de l'ensemble des patients."
+  ],
+  "pourquoi": {
+   "1": "Tu as additionné 60 et 25 : il faut prendre 25 % DES 60 %.",
+   "2": "25 % est la part des diabétiques parmi les plus de 50 ans seulement, pas dans tout le service.",
+   "3": "Tu as soustrait 25 de 60 : un pourcentage d'un pourcentage se multiplie."
+  },
+  "methode_flash": "« p % de q % » = p/100 × q % : un pourcentage d'une partie se multiplie par la part de cette partie.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-66ae227763"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0100",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système linéaire 2×2",
+   "nombre de solutions",
+   "combinaison des équations"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Les réels a, b et c sont non nuls. Quel couple de réels (x ; y) vérifie à la fois ax + by = c et ax − by = c ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "(c/a ; 0)",
+   "(0 ; c/b)",
+   "(c/a ; c/b)",
+   "(a/c ; 0)"
+  ],
+  "bonne": 0,
+  "correction": [
+   "En additionnant : 2ax = 2c, donc x = c/a (a ≠ 0).",
+   "En soustrayant : 2by = 0, donc y = 0 (b ≠ 0).",
+   "Le couple cherché est (c/a ; 0), et c'est le seul."
+  ],
+  "pourquoi": {
+   "1": "Pour (0 ; c/b), la seconde équation donne −c, pas c.",
+   "2": "Pour (c/a ; c/b), la première équation donne c + c = 2c, pas c.",
+   "3": "Tu as inversé le quotient : ax = c donne x = c/a."
+  },
+  "methode_flash": "Coefficients opposés sur une inconnue : additionne ET soustrais, chaque inconnue est isolée.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0def127c43"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0101",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système linéaire 2×2",
+   "nombre de solutions"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Combien de solutions le système { 2x − y = 1 ; −6x + 3y = −3 } admet-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une infinité",
+   "Aucune",
+   "Une seule : (0 ; −1)",
+   "Exactement deux"
+  ],
+  "bonne": 0,
+  "correction": [
+   "−3 × (2x − y) = −6x + 3y et −3 × 1 = −3 : la 2e équation est la 1re multipliée par −3.",
+   "Les deux droites sont confondues : une infinité de solutions (tous les couples avec y = 2x − 1)."
+  ],
+  "pourquoi": {
+   "1": "La 2e équation est −3 fois la 1re, second membre compris : elles ne se contredisent pas.",
+   "2": "(0 ; −1) est bien solution, mais (1 ; 1) aussi : les deux équations sont équivalentes.",
+   "3": "Un système linéaire n'a jamais exactement deux solutions : c'est 0, 1 ou une infinité."
+  },
+  "methode_flash": "Avant de résoudre, regarde si une équation est un multiple de l'autre.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0def127c43"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0102",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système linéaire 2×2",
+   "inéquations",
+   "valeur absolue"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Le couple (x ; y) est solution du système { x + y = s ; x − y = d }, où s et d sont des réels. À quelle condition x et y sont-ils tous les deux strictement positifs ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "s > 0",
+   "s > |d|",
+   "s > d",
+   "s > 0 et d > 0"
+  ],
+  "bonne": 1,
+  "correction": [
+   "x = (s + d)/2 et y = (s − d)/2.",
+   "x > 0 ⇔ s > −d et y > 0 ⇔ s > d.",
+   "Les deux à la fois : s > d et s > −d, c'est-à-dire s > |d|."
+  ],
+  "pourquoi": {
+   "0": "Avec s = 1 et d = 5 : y = −2 est négatif.",
+   "2": "Avec s = 1 et d = −5 : x = −2 est négatif, alors que s > d.",
+   "3": "d peut être négatif : avec s = 5 et d = −2, on a x = 1,5 et y = 3,5, tous deux positifs."
+  },
+  "methode_flash": "s > d et s > −d se résument en s > |d|.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0def127c43"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0103",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation irrationnelle",
+   "conditions d'existence",
+   "solutions parasites"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'équation √(x + 3) = x − 3 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{1 ; 6}",
+   "{6}",
+   "∅",
+   "{1}"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Condition : x − 3 ≥ 0, donc x ≥ 3 (une racine est positive).",
+   "Au carré : x + 3 = x² − 6x + 9, soit x² − 7x + 6 = 0, donc x = 1 ou x = 6.",
+   "Seul x = 6 respecte x ≥ 3 : S = {6}."
+  ],
+  "pourquoi": {
+   "0": "x = 1 vient de l'élévation au carré : √4 = 2 mais 1 − 3 = −2. C'est une solution parasite.",
+   "2": "x = 6 convient : √9 = 3 = 6 − 3.",
+   "3": "x = 1 ne vérifie pas l'équation de départ (2 ≠ −2) ; x = 6 la vérifie (3 = 3)."
+  },
+  "methode_flash": "Élever au carré peut ajouter des solutions : pose la condition de signe ou vérifie chaque candidat.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-d863583e41"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0104",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation irrationnelle",
+   "domaine de définition"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Combien de solutions réelles l'équation √(x − 5) = √(2 − x) admet-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une infinité",
+   "Une : x = 3,5",
+   "Deux",
+   "Aucune"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Conditions : x − 5 ≥ 0 (x ≥ 5) et 2 − x ≥ 0 (x ≤ 2).",
+   "Aucun réel ne vérifie les deux : le domaine est vide.",
+   "L'équation n'a aucune solution."
+  ],
+  "pourquoi": {
+   "0": "Le domaine est vide : il faudrait à la fois x ≥ 5 et x ≤ 2.",
+   "1": "En élevant au carré, on trouve x = 3,5, mais √(3,5 − 5) n'existe pas : 3,5 est hors du domaine.",
+   "2": "Après élévation au carré, l'équation est du premier degré : au plus un candidat, et il n'est pas valable."
+  },
+  "methode_flash": "Commence toujours par le domaine : s'il est vide, inutile de calculer.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d863583e41"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0105",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation irrationnelle",
+   "changement de variable"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'équation x + √x = 6 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{4 ; 9}",
+   "{9}",
+   "{4}",
+   "{2}"
+  ],
+  "bonne": 2,
+  "correction": [
+   "On pose u = √x ≥ 0 : u² + u − 6 = 0, soit (u + 3)(u − 2) = 0.",
+   "u = 2 (u = −3 est rejeté).",
+   "x = u² = 4 ; vérification : 4 + 2 = 6."
+  ],
+  "pourquoi": {
+   "0": "Avec u = √x, la valeur u = −3 est à rejeter car u ≥ 0 : 9 n'est pas solution.",
+   "1": "9 vient de √x = −3, impossible : une racine carrée n'est jamais négative (9 + 3 = 12 ≠ 6).",
+   "3": "2 est la valeur de √x ; on demande x = 2² = 4."
+  },
+  "methode_flash": "Changement de variable u = √x : n'oublie pas la contrainte u ≥ 0, puis reviens à x.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-d863583e41"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0106",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système d'équations",
+   "mise en équation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Un fleuriste vend des bouquets à 15 €, 20 € et 30 €. Cette semaine, il en a vendu 60 pour 1 250 €, et il a vendu 10 bouquets à 20 € de plus que de bouquets à 30 €. Combien de bouquets à 15 € a-t-il vendus ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20",
+   "25",
+   "15",
+   "30"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Avec c bouquets à 30 € : b = c + 10 et a = 60 − b − c = 50 − 2c.",
+   "Recette : 15(50 − 2c) + 20(c + 10) + 30c = 950 + 20c = 1 250, donc c = 15.",
+   "b = 25 et a = 50 − 30 = 20 bouquets à 15 €."
+  ],
+  "pourquoi": {
+   "1": "25 est le nombre de bouquets à 20 €.",
+   "2": "15 est le nombre de bouquets à 30 €.",
+   "3": "Tu as écrit b = c − 10 : « 10 de plus que » signifie b = c + 10."
+  },
+  "methode_flash": "Exprime tout en fonction d'une seule inconnue grâce à la relation donnée, puis relis ce qui est demandé.",
+  "temps_cible": 120,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ab82dfea5a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0107",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "système d'équations"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Pour un match de volley, 120 places ont été vendues, les unes à 12 €, les autres à 18 €, pour une recette de 1 680 €. Combien de places à 12 € ont été vendues ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "140",
+   "40",
+   "80",
+   "60"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Si les 120 places étaient à 12 € : 1 440 €. Il manque 240 €.",
+   "Chaque place à 18 € ajoute 6 € : 240/6 = 40 places à 18 €.",
+   "Places à 12 € : 120 − 40 = 80."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé 1 680 par 12 comme si toutes les places étaient à 12 € ; c'est plus que les 120 places vendues.",
+   "1": "40 est le nombre de places à 18 €.",
+   "3": "Avec 60 places de chaque sorte, la recette serait 1 800 €."
+  },
+  "methode_flash": "Fausse supposition : tout au tarif bas, puis l'écart divisé par la différence de tarif.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ab82dfea5a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ma-m1-0108",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "moyenne pondérée",
+   "pourcentage"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un club vend des places à 8 € et à 12 €. Le prix moyen d'une place vendue est de 9,50 €. Quelle part des places vendues étaient à 8 € ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "environ 79 %",
+   "62,5 %",
+   "50 %",
+   "37,5 %"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Proportion p à 8 € : 8p + 12(1 − p) = 9,5.",
+   "12 − 4p = 9,5, donc p = 2,5/4 = 0,625.",
+   "62,5 % des places étaient à 8 €."
+  ],
+  "pourquoi": {
+   "0": "Tu as calculé 9,50/12 : ce rapport ne donne pas une proportion de places.",
+   "2": "À parts égales, le prix moyen serait 10 €, pas 9,50 €.",
+   "3": "37,5 % est la part des places à 12 €."
+  },
+  "methode_flash": "Moyenne pondérée de deux valeurs : la proportion de la première vaut (valeur 2 − moyenne)/(valeur 2 − valeur 1).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ab82dfea5a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0109",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inéquation du premier degré"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quelles sont les solutions réelles de l'inéquation −3x + 5 > 2x − 10 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x < 3",
+   "x < 1",
+   "x > 3",
+   "x < −3"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On regroupe : −3x − 2x > −10 − 5, soit −5x > −15.",
+   "On divise par −5 (négatif) : le sens change, x < 3."
+  ],
+  "pourquoi": {
+   "1": "Erreur sur la constante : en passant 5 à droite, on obtient −10 − 5 = −15, pas −5.",
+   "2": "En divisant par −5, il faut changer le sens de l'inégalité.",
+   "3": "−15/(−5) = +3 : le quotient de deux négatifs est positif."
+  },
+  "methode_flash": "Diviser ou multiplier par un nombre négatif renverse le sens de l'inégalité.",
+  "temps_cible": 35,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0110",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inéquation quotient",
+   "tableau de signes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'inéquation (x − 1)/(x + 2) ≤ 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−∞ ; −2[ ∪ [1 ; +∞[",
+   "[−2 ; 1]",
+   "]−2 ; 1]",
+   "]−∞ ; 1]"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le numérateur s'annule en 1, le dénominateur en −2 (valeur interdite).",
+   "Tableau de signes : quotient positif sur ]−∞ ; −2[, négatif sur ]−2 ; 1[, nul en 1, positif ensuite.",
+   "Solutions : ]−2 ; 1]."
+  ],
+  "pourquoi": {
+   "0": "C'est l'ensemble où le quotient est positif ou nul : tu as inversé les signes.",
+   "1": "−2 annule le dénominateur : le quotient n'y est pas défini, ce bord est exclu.",
+   "3": "Pour x < −2, numérateur et dénominateur sont tous deux négatifs : le quotient est positif."
+  },
+  "methode_flash": "Inéquation quotient : tableau de signes, et les zéros du dénominateur sont toujours exclus.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0111",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inéquations",
+   "intervalles",
+   "droite graduée"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Sur la droite graduée, l'ensemble surligné est celui des solutions d'une inéquation. Un rond vide signifie que le bord est exclu, un rond plein qu'il est inclus. De quelle inéquation s'agit-il ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 120' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='14'><rect width='320' height='120' fill='#ffffff'/><line x1='20' y1='70' x2='305' y2='70' stroke='#333' stroke-width='1.5'/><polygon points='305,65 315,70 305,75' fill='#333'/><line x1='40' y1='62' x2='40' y2='78' stroke='#333'/><text x='40' y='100' text-anchor='middle' font-size='13'>−3</text><line x1='68' y1='62' x2='68' y2='78' stroke='#333'/><text x='68' y='100' text-anchor='middle' font-size='13'>−2</text><line x1='96' y1='62' x2='96' y2='78' stroke='#333'/><text x='96' y='100' text-anchor='middle' font-size='13'>−1</text><line x1='124' y1='62' x2='124' y2='78' stroke='#333'/><text x='124' y='100' text-anchor='middle' font-size='13'>0</text><line x1='152' y1='62' x2='152' y2='78' stroke='#333'/><text x='152' y='100' text-anchor='middle' font-size='13'>1</text><line x1='180' y1='62' x2='180' y2='78' stroke='#333'/><text x='180' y='100' text-anchor='middle' font-size='13'>2</text><line x1='208' y1='62' x2='208' y2='78' stroke='#333'/><text x='208' y='100' text-anchor='middle' font-size='13'>3</text><line x1='236' y1='62' x2='236' y2='78' stroke='#333'/><text x='236' y='100' text-anchor='middle' font-size='13'>4</text><line x1='264' y1='62' x2='264' y2='78' stroke='#333'/><text x='264' y='100' text-anchor='middle' font-size='13'>5</text><line x1='292' y1='62' x2='292' y2='78' stroke='#333'/><text x='292' y='100' text-anchor='middle' font-size='13'>6</text><line x1='96' y1='70' x2='236' y2='70' stroke='#7A3FC9' stroke-width='6'/><circle cx='96' cy='70' r='7' fill='#ffffff' stroke='#7A3FC9' stroke-width='3'/><circle cx='236' cy='70' r='7' fill='#7A3FC9'/></svg>",
+   "alt": "Droite graduée de −3 à 6. Le segment de −1 à 4 est surligné ; un rond vide (bord exclu) en −1 et un rond plein (bord inclus) en 4."
+  },
+  "texte_long": null,
+  "propositions": [
+   "−1 < 2x − 1 ≤ 4",
+   "−3 < 2x + 1 ≤ 9",
+   "−3 < 2x − 1 ≤ 7",
+   "−3 ≤ 2x − 1 < 7"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'ensemble dessiné est ]−1 ; 4] (−1 exclu, 4 inclus).",
+   "−3 < 2x − 1 ≤ 7 ⇔ −2 < 2x ≤ 8 ⇔ −1 < x ≤ 4.",
+   "C'est donc −3 < 2x − 1 ≤ 7."
+  ],
+  "pourquoi": {
+   "0": "Tu as recopié les bornes du dessin sans transformer : cette inéquation donne ]0 ; 2,5].",
+   "1": "Cette inéquation donne ]−2 ; 4] : la borne gauche ne correspond pas.",
+   "3": "Cette double inéquation donne [−1 ; 4[ : les bords inclus et exclus sont inversés."
+  },
+  "methode_flash": "Résous chaque proposition (même opération sur les trois membres) et compare les bornes ET les crochets.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0112",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "valeur absolue",
+   "inéquation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'inéquation |2x − 3| < 5 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]−∞ ; 4[",
+   "]1 ; 4[",
+   "]−4 ; 1[",
+   "]−1 ; 4["
+  ],
+  "bonne": 3,
+  "correction": [
+   "|A| < 5 ⇔ −5 < A < 5, donc −5 < 2x − 3 < 5.",
+   "On ajoute 3 : −2 < 2x < 8 ; on divise par 2 : −1 < x < 4."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as gardé que 2x − 3 < 5 : |A| < 5 impose aussi A > −5.",
+   "1": "Erreur dans −5 < 2x − 3 : on obtient 2x > −2, donc x > −1, et non x > 1.",
+   "2": "Erreur de signe : c'est l'ensemble des solutions de |2x + 3| < 5."
+  },
+  "methode_flash": "|A| < k (k > 0) équivaut à −k < A < k : une seule double inéquation.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0113",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "valeur absolue",
+   "distance",
+   "équation"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'équation |x − 2| = |x + 4| ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{−1 ; 3}",
+   "{−1}",
+   "∅",
+   "{1}"
+  ],
+  "bonne": 1,
+  "correction": [
+   "|x − a| est la distance entre x et a : on cherche les x à égale distance de 2 et de −4.",
+   "C'est le milieu : (2 + (−4))/2 = −1.",
+   "Vérification : |−3| = |3|. S = {−1}."
+  ],
+  "pourquoi": {
+   "0": "3 vient de −(x + 4) écrit −x + 4 : l'opposé de x + 4 est −x − 4.",
+   "2": "Tu n'as considéré que le cas x − 2 = x + 4 (impossible) ; il faut aussi x − 2 = −(x + 4).",
+   "3": "Tu as inversé les signes : |x − 2| est la distance à 2 (pas à −2) et |x + 4| la distance à −4 (pas à 4) ; le milieu de −2 et 4 vaut 1."
+  },
+  "methode_flash": "|x − a| = |x − b| (a ≠ b) a une seule solution : le milieu (a + b)/2.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0114",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "notation scientifique",
+   "puissances de 10"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que vaut (6 · 10<sup>−4</sup> × 5 · 10<sup>7</sup>) ÷ (3 · 10<sup>2</sup>) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10¹⁰",
+   "10²",
+   "10⁶",
+   "10¹"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Nombres : 6 × 5 / 3 = 10.",
+   "Puissances : 10^(−4 + 7 − 2) = 10¹.",
+   "Résultat : 10 × 10¹ = 10²."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié le signe moins de 10⁻⁴ : −4 + 7 − 2 = 1, puis × 10 donne 10².",
+   "2": "Tu as additionné l'exposant du dénominateur au lieu de le soustraire.",
+   "3": "6 × 5 / 3 = 10 et non 1 : il faut ajouter ce facteur 10 à la puissance obtenue."
+  },
+  "methode_flash": "Sépare les nombres et les puissances de 10 ; au dénominateur, l'exposant se soustrait.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0115",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "fractions numériques",
+   "division de fractions"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Que vaut (2/3 − 1/4) ÷ (5/6) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25/72",
+   "1/2",
+   "2",
+   "−6/5"
+  ],
+  "bonne": 1,
+  "correction": [
+   "2/3 − 1/4 = 8/12 − 3/12 = 5/12.",
+   "Diviser par 5/6, c'est multiplier par 6/5 : (5/12) × (6/5) = 6/12 = 1/2."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par 5/6 au lieu de multiplier par son inverse 6/5.",
+   "2": "Tu as inversé le résultat final : (5/12) × (6/5) = 1/2.",
+   "3": "Tu as soustrait numérateurs et dénominateurs séparément ((2 − 1)/(3 − 4)) : il faut un dénominateur commun."
+  },
+  "methode_flash": "Diviser par une fraction, c'est multiplier par son inverse ; pour additionner, réduis au même dénominateur.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0116",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "rationalisation",
+   "expression conjuguée"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle est l'écriture simplifiée de 6/(3 − √3), sans racine au dénominateur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3 + √3",
+   "6 + 2√3",
+   "3 − √3",
+   "(3 + √3)/2"
+  ],
+  "bonne": 0,
+  "correction": [
+   "On multiplie haut et bas par 3 + √3.",
+   "Dénominateur : 9 − 3 = 6 ; numérateur : 6(3 + √3).",
+   "Résultat : 6(3 + √3)/6 = 3 + √3."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé 6(3 + √3) par 3 au lieu de 6.",
+   "2": "On multiplie par le conjugué 3 + √3 : c'est lui qui apparaît au numérateur.",
+   "3": "Le dénominateur vaut 3² − (√3)² = 9 − 3 = 6, pas 9 + 3 = 12."
+  },
+  "methode_flash": "(a − √b)(a + √b) = a² − b : le conjugué fait disparaître la racine.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0117",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "pourcentage",
+   "points de pourcentage",
+   "taux d'évolution"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans une région, le taux de vaccination contre la grippe des plus de 65 ans passe de 8 % à 10 % en un an. De quel pourcentage ce taux a-t-il augmenté ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De 2 %",
+   "De 125 %",
+   "De 20 %",
+   "De 25 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Écart : 10 − 8 = 2 points de pourcentage.",
+   "Augmentation relative : 2/8 = 0,25, soit 25 %."
+  ],
+  "pourquoi": {
+   "0": "Le taux a gagné 2 points de pourcentage, mais l'augmentation relative est 2/8 = 25 %.",
+   "1": "1,25 est le coefficient multiplicateur ; l'augmentation est de 25 %.",
+   "2": "Tu as divisé l'écart par la valeur finale (2/10) : on divise par la valeur de départ."
+  },
+  "methode_flash": "Différence de deux pourcentages = des « points » ; évolution relative = écart / valeur de départ.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0118",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation rationnelle",
+   "conditions d'existence",
+   "simplification"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'équation (x<sup>2</sup> − 4)/(x − 2) = 4 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "{−2√2 ; 2√2}",
+   "{−2 ; 2}",
+   "∅",
+   "{2}"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Condition : x ≠ 2.",
+   "Pour x ≠ 2 : (x − 2)(x + 2)/(x − 2) = x + 2 = 4, donc x = 2.",
+   "Cette valeur est interdite : aucune solution."
+  ],
+  "pourquoi": {
+   "0": "Tu as écrit x² − 4 = 4 en oubliant de multiplier le second membre par (x − 2).",
+   "1": "Ce sont les valeurs qui annulent le numérateur ; elles ne rendent pas le quotient égal à 4.",
+   "3": "Après simplification on trouve x + 2 = 4, donc x = 2 ; mais 2 annule le dénominateur : il est exclu."
+  },
+  "methode_flash": "Note les valeurs interdites AVANT de simplifier et vérifie le candidat à la fin.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0119",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inéquation produit",
+   "tableau de signes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quel est l'ensemble des solutions réelles de l'inéquation (x − 3)(2 − x) > 0 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "]3 ; +∞[",
+   "]2 ; 3[",
+   "[2 ; 3]",
+   "]−∞ ; 2[ ∪ ]3 ; +∞["
+  ],
+  "bonne": 1,
+  "correction": [
+   "Racines : x = 3 et x = 2.",
+   "(x − 3)(2 − x) = −(x − 2)(x − 3) : positif strictement entre les racines.",
+   "Solutions : ]2 ; 3[."
+  ],
+  "pourquoi": {
+   "0": "Pour x > 3, (x − 3) > 0 mais (2 − x) < 0 : le produit est négatif.",
+   "2": "L'inégalité est stricte : en 2 et en 3, le produit vaut 0, qui n'est pas > 0.",
+   "3": "Le facteur (2 − x) a un coefficient de x négatif : le produit est négatif à l'extérieur des racines."
+  },
+  "methode_flash": "Fais un tableau de signes facteur par facteur, ou teste une valeur dans chaque intervalle (x = 2,5 donne 0,25 > 0).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0120",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances de 10",
+   "conversion d'unités",
+   "notation scientifique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Le volume d'un globule rouge vaut environ 90 µm³. Quel est ce volume en litres ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9 · 10⁻² L",
+   "9 · 10⁻¹⁴ L",
+   "9 · 10⁻²⁰ L",
+   "9 · 10⁻¹⁷ L"
+  ],
+  "bonne": 1,
+  "correction": [
+   "1 µm = 10⁻⁶ m, donc 1 µm³ = 10⁻¹⁸ m³ = 10⁻¹⁵ L (car 1 m³ = 10³ L).",
+   "90 µm³ = 90 · 10⁻¹⁵ L = 9 · 10⁻¹⁴ L."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as pas élevé au cube : 1 µm = 10⁻⁶ m, donc 1 µm³ = 10⁻¹⁸ m³.",
+   "2": "Pour passer des m³ aux litres, on multiplie par 1 000 (1 m³ = 10³ L), on ne divise pas.",
+   "3": "Tu t'es arrêté aux m³ : 1 m³ = 1 000 L, il faut encore multiplier par 10³."
+  },
+  "methode_flash": "Une unité de volume se convertit avec le CUBE du facteur de longueur ; 1 dm³ = 1 L.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0121",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "puissances",
+   "ordre de grandeur"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une bactérie se divise en deux toutes les 20 minutes. En partant d'une seule bactérie, combien y en a-t-il à peu près au bout de 10 heures (sans mort ni manque de nourriture) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Environ 10⁶",
+   "Environ 60",
+   "Environ 10¹⁰",
+   "Environ 10⁹"
+  ],
+  "bonne": 3,
+  "correction": [
+   "10 heures = 600 min = 30 périodes de 20 min : il y a 2³⁰ bactéries.",
+   "2¹⁰ = 1 024 ≈ 10³, donc 2³⁰ = (2¹⁰)³ ≈ 10⁹."
+  ],
+  "pourquoi": {
+   "0": "2¹⁰ ≈ 10³, donc 2³⁰ = (2¹⁰)³ ≈ 10⁹ : tu as multiplié l'exposant 3 par 2 au lieu de 3.",
+   "1": "Tu as multiplié 2 par 30 au lieu d'élever 2 à la puissance 30 : chaque division double le nombre.",
+   "2": "Tu as approché 2³ = 8 par 10, ce qui est trop grossier : 2¹⁰ = 1 024 ≈ 10³ est bien meilleur."
+  },
+  "methode_flash": "Retiens 2¹⁰ = 1 024 ≈ 10³ : c'est l'outil de base pour estimer les puissances de 2.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0122",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inéquation du premier degré"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelles sont les solutions réelles de l'inéquation −x/3 ≥ 2 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x ≥ 6",
+   "x ≤ −6",
+   "x ≥ −6",
+   "x ≤ −2/3"
+  ],
+  "bonne": 1,
+  "correction": [
+   "On multiplie les deux membres par −3 (négatif) : le sens change.",
+   "x ≤ −6."
+  ],
+  "pourquoi": {
+   "0": "Le signe moins doit passer dans la solution : x = 6 donne −2, qui n'est pas ≥ 2.",
+   "2": "En multipliant par −3, il faut renverser le sens de l'inégalité.",
+   "3": "Tu as divisé 2 par 3 au lieu de multiplier par 3."
+  },
+  "methode_flash": "Vérifie avec une valeur : x = −9 donne 3 ≥ 2, x = 0 donne 0 ≥ 2 (faux).",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0123",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "racines carrées",
+   "nombres décimaux"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Que vaut √0,0009 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,003",
+   "0,03",
+   "0,3",
+   "0,0003"
+  ],
+  "bonne": 1,
+  "correction": [
+   "0,0009 = 9 · 10⁻⁴.",
+   "√(9 · 10⁻⁴) = 3 · 10⁻² = 0,03 (vérification : 0,03² = 0,0009)."
+  ],
+  "pourquoi": {
+   "0": "0,003² = 0,000009 : il y a trop de zéros. La racine divise par 2 le nombre de décimales.",
+   "2": "0,3² = 0,09 : il n'y a pas assez de décimales.",
+   "3": "Tu as gardé les zéros tels quels : 0,0003² = 0,00000009."
+  },
+  "methode_flash": "Écris le nombre comme a · 10^(2k) : sa racine vaut √a · 10^k.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0124",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "inéquation du second degré",
+   "valeur absolue"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Quelles sont les solutions réelles de l'inéquation x<sup>2</sup> > 9 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x < −3 ou x > 3",
+   "−3 < x < 3",
+   "x > 3",
+   "x > −3"
+  ],
+  "bonne": 0,
+  "correction": [
+   "x² > 9 ⇔ |x| > 3.",
+   "Donc x < −3 ou x > 3."
+  ],
+  "pourquoi": {
+   "1": "C'est l'ensemble des solutions de x² < 9 : tu as inversé l'inégalité.",
+   "2": "Tu as oublié les nombres négatifs : (−4)² = 16 > 9.",
+   "3": "x = 0 vérifie x > −3, mais 0² = 0 n'est pas > 9."
+  },
+  "methode_flash": "x² > k² (k > 0) ⇔ |x| > k : deux morceaux, à gauche et à droite.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0125",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "valeur absolue",
+   "propriétés"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Pour tous réels a et b, on considère :<br>I. |a + b| ≤ |a| + |b|<br>II. |a − b| = |a| − |b|<br>III. |ab| = |a| · |b|<br>Lesquelles sont toujours vraies ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I, II et III",
+   "I seulement",
+   "III seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vraie (inégalité triangulaire ; égalité si a et b ont le même signe).",
+   "II : fausse (a = 2, b = 5 : 3 ≠ −3).",
+   "III : vraie. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "1": "II est fausse : avec a = 2 et b = 5, |a − b| = 3 mais |a| − |b| = −3.",
+   "2": "III est vraie : la valeur absolue se distribue sur un produit (|−2 × 3| = 6 = 2 × 3).",
+   "3": "I est vraie (inégalité triangulaire) : |a + b| ne dépasse jamais |a| + |b|."
+  },
+  "methode_flash": "La valeur absolue se distribue sur les produits et les quotients, jamais sur les sommes ou les différences.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0126",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "mise en inéquation",
+   "inéquation du premier degré"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une salle de sport propose deux formules : 8 € par séance, ou un abonnement de 60 € plus 3 € par séance. À partir de combien de séances l'abonnement devient-il strictement plus avantageux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "8 séances",
+   "20 séances",
+   "12 séances",
+   "13 séances"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Abonnement moins cher : 60 + 3n < 8n.",
+   "60 < 5n, donc n > 12.",
+   "Le plus petit entier qui convient : 13 séances."
+  ],
+  "pourquoi": {
+   "0": "Tu as comparé 60 € à 8 € par séance en oubliant les 3 € par séance de l'abonnement (60/8 = 7,5).",
+   "1": "Tu as divisé 60 par 3 : c'est l'écart de prix par séance (8 − 3 = 5 €) qui compte.",
+   "2": "Pour 12 séances, les deux formules coûtent 96 € : l'abonnement n'est pas encore strictement moins cher."
+  },
+  "methode_flash": "Écris l'inéquation « coût A < coût B », résous, puis prends le premier entier qui convient.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ma-m1-0127",
+  "matiere": "maths",
+  "chapitre": "M1",
+  "notions": [
+   "équation du premier degré",
+   "fractions",
+   "dénominateur commun"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle est la solution réelle de l'équation (x − 1)/3 − (x + 2)/4 = 1 ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "x = 10",
+   "x = 22",
+   "x = −23",
+   "x = 11"
+  ],
+  "bonne": 1,
+  "correction": [
+   "On multiplie tout par 12 : 4(x − 1) − 3(x + 2) = 12.",
+   "4x − 4 − 3x − 6 = 12, soit x − 10 = 12.",
+   "x = 22."
+  ],
+  "pourquoi": {
+   "0": "Le signe moins devant la 2e fraction porte sur tout le numérateur : −3(x + 2) = −3x − 6.",
+   "2": "Tu as échangé les multiplicateurs : (x − 1)/3 se multiplie par 4 pour passer au dénominateur 12.",
+   "3": "Tu as oublié de multiplier le second membre 1 par 12."
+  },
+  "methode_flash": "Multiplie CHAQUE terme par le dénominateur commun et mets des parenthèses autour des numérateurs.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

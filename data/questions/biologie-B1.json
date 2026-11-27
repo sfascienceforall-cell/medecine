@@ -1,0 +1,3771 @@
+[
+ {
+  "id": "bi-b1-0001",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "mitochondrie",
+   "ribosomes mitochondriaux",
+   "crêtes"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "À propos de la mitochondrie d'une cellule de foie, quelle affirmation est exacte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle libère dans le cytosol le dioxygène qu'elle produit.",
+   "Sa membrane interne est lisse, sans aucun repli.",
+   "Elle est absente des cellules des plantes à fleurs.",
+   "Elle fabrique elle-même quelques-unes de ses protéines."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La mitochondrie possède son propre ADN et ses propres ribosomes.",
+   "Elle traduit donc elle-même quelques protéines (les autres sont importées du cytosol).",
+   "Réponse : elle fabrique une partie de ses protéines."
+  ],
+  "pourquoi": {
+   "0": "La mitochondrie consomme le O₂ ; c'est le chloroplaste qui en libère.",
+   "1": "La membrane interne forme des crêtes, des replis qui augmentent sa surface.",
+   "2": "Les cellules végétales respirent aussi : elles ont des mitochondries en plus des chloroplastes."
+  },
+  "methode_flash": "Mitochondrie = 2 membranes (l'interne en crêtes) + ADN + ribosomes : une « ancienne bactérie ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4df99818ed"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0002",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "endosymbiose",
+   "mitochondrie",
+   "ADN circulaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Quel fait est un argument en faveur de l'idée que les mitochondries descendent de bactéries englobées par une cellule ancestrale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elles ont un ADN circulaire et des ribosomes de type bactérien.",
+   "Elles sont entourées d'une seule membrane, comme les lysosomes.",
+   "Elles se trouvent dans presque toutes les cellules eucaryotes.",
+   "Elles produisent l'essentiel de l'ATP utilisé par la cellule."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Théorie de l'endosymbiose : une cellule ancestrale a englobé une bactérie.",
+   "Indices : ADN circulaire, ribosomes de type bactérien, double membrane, division autonome.",
+   "Réponse : ADN circulaire et ribosomes de type bactérien."
+  ],
+  "pourquoi": {
+   "1": "C'est faux : elles ont deux membranes, ce qui est justement un indice d'englobement.",
+   "2": "Être répandu ne dit rien de l'origine de l'organite.",
+   "3": "Le cytosol en produit aussi (glycolyse) : ce n'est pas un indice d'origine bactérienne."
+  },
+  "methode_flash": "Endosymbiose : ADN circulaire + ribosomes bactériens + 2 membranes (mitochondrie et chloroplaste).",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4df99818ed"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0003",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "crêtes mitochondriales",
+   "chaîne respiratoire",
+   "surface membranaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "La membrane interne de la mitochondrie est très repliée (crêtes). À quoi servent ces replis ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À laisser entrer le glucose dans la matrice.",
+   "À agrandir la surface portant la chaîne respiratoire.",
+   "À ranger et protéger l'ADN propre de la mitochondrie.",
+   "À permettre à la mitochondrie de se déplacer."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La chaîne respiratoire et l'ATP synthase sont dans la membrane interne.",
+   "Plus de surface = plus de ces protéines = plus d'ATP produit.",
+   "Réponse : augmenter la surface de la membrane interne."
+  ],
+  "pourquoi": {
+   "0": "Le glucose n'entre pas dans la mitochondrie : il est d'abord dégradé en pyruvate dans le cytosol.",
+   "2": "L'ADN mitochondrial est dans la matrice, pas rangé dans les crêtes.",
+   "3": "Le déplacement des organites dépend du cytosquelette, pas des crêtes."
+  },
+  "methode_flash": "Replis = surface : crêtes (mitochondrie), microvillosités (intestin), même logique.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4df99818ed"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0004",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "double membrane",
+   "organites",
+   "enveloppe nucléaire"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une cellule de feuille, on repère six structures : noyau, vacuole, chloroplaste, appareil de Golgi, mitochondrie, ribosome. Combien d'entre elles sont limitées par deux membranes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Deux membranes : noyau (enveloppe nucléaire), chloroplaste et mitochondrie.",
+   "Une seule membrane : vacuole (tonoplaste) et appareil de Golgi ; aucune membrane : ribosome.",
+   "Réponse : 3."
+  ],
+  "pourquoi": {
+   "0": "Tu n'as compté que la mitochondrie, en oubliant le chloroplaste et l'enveloppe du noyau.",
+   "1": "Tu as oublié que l'enveloppe du noyau est faite de deux membranes.",
+   "3": "Tu as compté la vacuole ou le Golgi, qui n'ont qu'une membrane."
+  },
+  "methode_flash": "Double membrane : seulement 3 compartiments, « M-C-N » (mitochondrie, chloroplaste, noyau).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-832e83912a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0005",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "structures sans membrane",
+   "ribosome",
+   "centrosome",
+   "nucléole"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle série ne contient que des structures cellulaires dépourvues de toute membrane ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ribosome, centrosome, nucléole.",
+   "Ribosome, lysosome, centrosome.",
+   "Nucléole, vacuole, ribosome.",
+   "Centrosome, peroxysome, nucléole."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Sans membrane : ribosomes (ARN + protéines), centrosome (centrioles), nucléole (zone du noyau).",
+   "Lysosome, vacuole, peroxysome : vésicules à une membrane.",
+   "Réponse : ribosome, centrosome, nucléole."
+  ],
+  "pourquoi": {
+   "1": "Le lysosome est une vésicule limitée par une membrane.",
+   "2": "La vacuole est limitée par une membrane.",
+   "3": "Le peroxysome est limité par une membrane."
+  },
+  "methode_flash": "Le nucléole est dans le noyau mais n'a pas de membrane propre.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-832e83912a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0006",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "double membrane",
+   "mitochondrie",
+   "chloroplaste"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Dans une cellule de feuille, une molécule de CO₂ produite dans la matrice d'une mitochondrie diffuse jusqu'au stroma d'un chloroplaste de la même cellule. Combien de membranes traverse-t-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Sortie de la mitochondrie : membrane interne puis externe = 2.",
+   "Entrée dans le chloroplaste : membrane externe puis interne = 2.",
+   "Total : 2 + 2 = 4 membranes."
+  ],
+  "pourquoi": {
+   "0": "Tu as compté une seule membrane par organite ; chacun en a deux.",
+   "2": "La molécule ne quitte pas la cellule : la membrane plasmique n'est pas traversée.",
+   "3": "Tu as compté chaque feuillet de la bicouche comme une membrane."
+  },
+  "methode_flash": "Mitochondrie et chloroplaste : 2 membranes chacun ; une bicouche = une membrane.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-832e83912a"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0007",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "réticulum endoplasmique granuleux",
+   "enveloppe nucléaire",
+   "lumière du réticulum"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une protéine destinée à être sécrétée est déversée, pendant sa synthèse, à l'intérieur des citernes du réticulum endoplasmique granuleux. Avec quel espace cet intérieur communique-t-il directement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le cytosol qui entoure le réticulum.",
+   "L'espace entre les deux membranes du noyau.",
+   "La matrice des mitochondries voisines.",
+   "Le nucléoplasme, à l'intérieur du noyau."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La membrane du réticulum granuleux prolonge la membrane externe de l'enveloppe nucléaire.",
+   "L'intérieur des citernes est donc dans le prolongement de l'espace entre les deux membranes nucléaires.",
+   "Réponse : l'espace entre les deux membranes de l'enveloppe nucléaire."
+  ],
+  "pourquoi": {
+   "0": "Le cytosol est de l'autre côté de la membrane du réticulum, là où sont fixés les ribosomes.",
+   "2": "Les mitochondries ne font pas partie du système endomembranaire.",
+   "3": "Le nucléoplasme est sous la membrane interne ; la lumière du réticulum ne s'ouvre pas sur lui."
+  },
+  "methode_flash": "Réticulum = prolongement de la membrane externe du noyau : sa lumière = espace périnucléaire.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-3384180e22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0008",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "réticulum endoplasmique granuleux",
+   "ribosomes liés"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Où sont situés les ribosomes du réticulum endoplasmique granuleux ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Entre les deux feuillets de sa membrane.",
+   "Dans la lumière de ses citernes.",
+   "Dans le nucléole, d'où ils ne sortent jamais.",
+   "Sur la face de sa membrane tournée vers le cytosol."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les ribosomes « granuleux » sont accrochés à l'extérieur des citernes, côté cytosol.",
+   "Ils glissent la protéine en cours de synthèse à travers la membrane, vers la lumière.",
+   "Réponse : sur la face cytosolique."
+  ],
+  "pourquoi": {
+   "0": "Un ribosome est une grosse particule : il ne se loge pas au cœur d'une bicouche.",
+   "1": "La protéine entre dans la lumière, mais le ribosome reste dehors, côté cytosol.",
+   "2": "Le nucléole fabrique les sous-unités, qui sortent ensuite du noyau pour travailler."
+  },
+  "methode_flash": "Ribosome dehors, protéine dedans : c'est ce qui donne l'aspect granuleux.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3384180e22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0009",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "ribosomes libres",
+   "nucléole",
+   "cellule sécrétrice"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Lis les affirmations suivantes.<br>I. Toutes les protéines d'une cellule sont fabriquées par le réticulum endoplasmique granuleux.<br>II. Les sous-unités des ribosomes sont assemblées dans le nucléole.<br>III. Une cellule qui sécrète beaucoup d'enzymes digestives est riche en réticulum endoplasmique granuleux.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I, II et III",
+   "I et III seulement",
+   "II et III seulement"
+  ],
+  "bonne": 3,
+  "correction": [
+   "I : faux, les ribosomes libres fabriquent les protéines qui restent dans le cytosol, le noyau, les mitochondries.",
+   "II : vrai, l'ARN ribosomique est fabriqué et associé aux protéines dans le nucléole.",
+   "III : vrai, les protéines sécrétées passent par le réticulum granuleux. Réponse : II et III."
+  ],
+  "pourquoi": {
+   "0": "I est faux : les protéines du cytosol, du noyau ou des mitochondries sont faites par des ribosomes libres.",
+   "1": "I est faux : beaucoup de protéines sont fabriquées par des ribosomes libres.",
+   "2": "I est faux (ribosomes libres) et II est vrai (le nucléole assemble les sous-unités)."
+  },
+  "methode_flash": "Protéine exportée → réticulum granuleux ; protéine qui reste dans le cytosol → ribosome libre.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-3384180e22"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0010",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "procaryote",
+   "nucléoïde",
+   "ribosomes"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une bactérie du yaourt (un lactobacille) possède :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "des ribosomes et un chromosome, sans organite membranaire",
+   "un noyau, des ribosomes et des mitochondries",
+   "un chromosome dans un noyau, mais pas de ribosomes",
+   "des ribosomes et des mitochondries, mais pas de noyau"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Procaryote : ADN libre dans le cytoplasme (nucléoïde), pas de noyau.",
+   "Pas d'organite membranaire, mais des ribosomes pour fabriquer ses protéines.",
+   "Réponse : ribosomes et chromosome, sans organite membranaire."
+  ],
+  "pourquoi": {
+   "1": "Une bactérie est procaryote : ni noyau ni mitochondries.",
+   "2": "Pas de noyau chez les procaryotes, et toute cellule a des ribosomes.",
+   "3": "Les mitochondries sont des organites membranaires, absents des procaryotes."
+  },
+  "methode_flash": "Toute cellule a membrane, cytoplasme, ADN et ribosomes ; le procaryote n'a rien de plus.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4bdc4477bc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0011",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "procaryote",
+   "eucaryote",
+   "ribosomes"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle structure trouve-t-on à la fois chez une bactérie et dans une cellule humaine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le réticulum endoplasmique.",
+   "Les ribosomes.",
+   "L'enveloppe nucléaire.",
+   "Les lysosomes."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Bactérie : pas d'organites membranaires.",
+   "Les ribosomes (sans membrane) existent dans toutes les cellules.",
+   "Réponse : les ribosomes."
+  ],
+  "pourquoi": {
+   "0": "Organite membranaire : propre aux eucaryotes.",
+   "2": "Les bactéries n'ont pas de noyau, donc pas d'enveloppe nucléaire.",
+   "3": "Organites membranaires : absents des bactéries."
+  },
+  "methode_flash": "Commun à toutes les cellules : membrane plasmique, cytoplasme, ADN, ribosomes.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4bdc4477bc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0012",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "eucaryote",
+   "enveloppe nucléaire",
+   "critère de classement"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Au microscope électronique, tu observes une cellule inconnue. Quel indice suffit à lui seul pour affirmer qu'elle est eucaryote ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La présence de ribosomes dans son cytoplasme.",
+   "La présence d'une enveloppe autour de son ADN.",
+   "La présence d'une paroi autour de la membrane.",
+   "La présence d'ADN."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Eucaryote signifie « vrai noyau » : l'ADN est enfermé dans une enveloppe nucléaire.",
+   "Paroi, ribosomes et ADN existent aussi chez les bactéries.",
+   "Réponse : l'enveloppe nucléaire."
+  ],
+  "pourquoi": {
+   "0": "Les procaryotes ont aussi des ribosomes.",
+   "2": "Les bactéries ont aussi une paroi : cela ne permet pas de trancher.",
+   "3": "Toutes les cellules ont de l'ADN."
+  },
+  "methode_flash": "Cherche le critère qui n'existe QUE chez un des deux groupes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4bdc4477bc"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0013",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "génome viral",
+   "parasite obligatoire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle affirmation sur le virus de la grippe est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Son génome est de l'ARN seulement, sans ADN.",
+   "Il fabrique ses protéines avec ses propres ribosomes.",
+   "Il produit lui-même l'ATP dont il a besoin.",
+   "Il se multiplie dans le sang, hors de toute cellule."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un virus = un acide nucléique (ADN ou ARN, jamais les deux) dans une capside de protéines.",
+   "Celui de la grippe a un génome à ARN.",
+   "Réponse : un seul type d'acide nucléique, de l'ARN."
+  ],
+  "pourquoi": {
+   "1": "Un virus n'a pas de ribosomes : il utilise ceux de la cellule infectée.",
+   "2": "Un virus n'a aucun métabolisme : l'énergie vient de la cellule infectée.",
+   "3": "Un virus ne peut se multiplier qu'à l'intérieur d'une cellule vivante."
+  },
+  "methode_flash": "Virus : ADN OU ARN, capside, pas de ribosomes, pas de métabolisme.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-f31a9e2b45"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0014",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "capside"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel élément se retrouve chez tous les virus ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un cytoplasme avec des enzymes.",
+   "Une membrane plasmique de phospholipides.",
+   "Une paroi rigide de peptidoglycane.",
+   "Une capside protéique autour du génome."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Structure minimale d'un virus : génome + capside protéique.",
+   "L'enveloppe lipidique n'existe que chez certains virus.",
+   "Réponse : la capside."
+  ],
+  "pourquoi": {
+   "0": "Pas de cytoplasme chez les virus.",
+   "1": "Un virus n'est pas une cellule ; certains ont une enveloppe volée à l'hôte, mais pas tous.",
+   "2": "C'est un élément de la paroi des bactéries."
+  },
+  "methode_flash": "Virus nu = génome + capside ; virus enveloppé = en plus une enveloppe prise à l'hôte.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f31a9e2b45"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0015",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "antibiotiques",
+   "ribosomes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un antibiotique bloque les ribosomes des bactéries. Pourquoi est-il inutile contre un rhume, causé par un virus ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les ribosomes du virus sont trop différents de ceux des bactéries.",
+   "La paroi du virus empêche l'antibiotique d'entrer.",
+   "Le virus n'a pas de ribosomes : il utilise ceux de la cellule humaine.",
+   "Le virus est une cellule eucaryote, comme nos cellules."
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'antibiotique vise une cible bactérienne (ici les ribosomes bactériens).",
+   "Le virus n'a pas cette cible : il fait traduire ses protéines par les ribosomes de l'hôte.",
+   "Réponse : pas de ribosomes viraux à bloquer."
+  ],
+  "pourquoi": {
+   "0": "Un virus n'a aucun ribosome.",
+   "1": "Les virus n'ont pas de paroi.",
+   "3": "Un virus n'est pas une cellule du tout."
+  },
+  "methode_flash": "Antibiotique = contre les bactéries ; inutile contre les virus.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-f31a9e2b45"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0016",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "bactéries",
+   "procaryotes",
+   "nucléoïde"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle affirmation sur le staphylocoque, une bactérie, est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Son ADN est enfermé dans une enveloppe nucléaire.",
+   "Son chromosome circulaire baigne dans le cytoplasme.",
+   "Sa paroi rigide est faite de cellulose.",
+   "Il respire grâce à de petites mitochondries."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Bactérie = procaryote : pas de noyau, pas d'organite membranaire.",
+   "Son ADN est un chromosome circulaire, dans une zone du cytoplasme sans membrane (le nucléoïde).",
+   "Réponse : un chromosome circulaire libre dans le cytoplasme."
+  ],
+  "pourquoi": {
+   "0": "Pas d'enveloppe nucléaire chez un procaryote.",
+   "2": "La cellulose est la paroi des végétaux ; la paroi bactérienne contient du peptidoglycane.",
+   "3": "Un procaryote n'a pas de mitochondries : sa chaîne respiratoire est dans sa membrane plasmique."
+  },
+  "methode_flash": "Bactérie : 1 cellule, 0 noyau, chromosome circulaire, paroi de peptidoglycane.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-da9eefe7ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b1-0017",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "paroi bactérienne",
+   "peptidoglycane",
+   "membrane plasmique"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Où se trouve le peptidoglycane d'une bactérie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans ses ribosomes.",
+   "Dans sa membrane plasmique, entre les phospholipides.",
+   "Autour de son ADN, dans le nucléoïde.",
+   "Dans sa paroi, à l'extérieur de la membrane plasmique."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La paroi bactérienne (rigide) entoure la membrane plasmique.",
+   "C'est elle qui contient le peptidoglycane (cible de la pénicilline).",
+   "Réponse : dans la paroi."
+  ],
+  "pourquoi": {
+   "0": "Les ribosomes sont faits d'ARN et de protéines.",
+   "1": "Piège classique : la membrane est faite de lipides et de protéines ; le peptidoglycane forme la paroi.",
+   "2": "L'ADN bactérien n'est entouré d'aucune enveloppe."
+  },
+  "methode_flash": "Membrane = lipides + protéines ; paroi = peptidoglycane (bactérie) ou cellulose (plante).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-da9eefe7ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0018",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "scissiparité",
+   "croissance bactérienne"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une bactérie se divise par scissiparité toutes les 20 minutes. En partant d'une seule bactérie, combien en as-tu après 2 heures, si rien ne limite la croissance ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "12",
+   "32",
+   "64",
+   "128"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Nombre de divisions : 120 min ÷ 20 min = 6.",
+   "Chaque division double l'effectif : 2⁶.",
+   "2⁶ = 64 bactéries."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié le nombre de divisions par 2 au lieu de doubler à chaque division.",
+   "1": "Tu as compté 5 divisions au lieu de 6 (120 min ÷ 20 min = 6).",
+   "3": "Tu as compté 7 divisions : 2 h = 120 min, soit 6 périodes de 20 min."
+  },
+  "methode_flash": "N = N₀ × 2ⁿ avec n = durée ÷ temps de génération.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-da9eefe7ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0019",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "centrosome",
+   "microtubules",
+   "fuseau de division"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel est le rôle principal du centrosome dans une cellule humaine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Organiser les microtubules, dont ceux du fuseau.",
+   "Assembler les protéines destinées à la membrane.",
+   "Fabriquer les sous-unités des ribosomes.",
+   "Produire l'ATP nécessaire à la division."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le centrosome est le centre organisateur des microtubules.",
+   "En division, les deux centrosomes forment les pôles du fuseau.",
+   "Réponse : organiser les microtubules."
+  ],
+  "pourquoi": {
+   "1": "C'est le rôle du réticulum granuleux et du Golgi.",
+   "2": "C'est le rôle du nucléole, dans le noyau.",
+   "3": "L'ATP vient surtout des mitochondries."
+  },
+  "methode_flash": "Centrosome → microtubules → fuseau ; nucléole → ribosomes : ne confonds pas.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-108a2d80a4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0020",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "centrosome",
+   "centrioles"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans une cellule animale, de quoi est formé le centrosome ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "D'un amas d'ARN et de protéines ribosomiques.",
+   "D'une paire de chromatides sœurs.",
+   "De deux membranes emboîtées l'une dans l'autre.",
+   "De deux centrioles disposés à angle droit."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Centrosome = 2 centrioles (cylindres de microtubules) à angle droit.",
+   "Ils baignent dans un matériel protéique d'où partent les microtubules.",
+   "Réponse : deux centrioles perpendiculaires."
+  ],
+  "pourquoi": {
+   "0": "C'est la description d'un ribosome ou du nucléole.",
+   "1": "Les chromatides sont des parties des chromosomes, dans le noyau.",
+   "2": "Le centrosome n'a aucune membrane."
+  },
+  "methode_flash": "Centriole = petit cylindre de microtubules ; 2 centrioles = 1 centrosome.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-108a2d80a4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0021",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "microtubules",
+   "fuseau de division",
+   "cytosquelette"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On traite des cellules en culture avec une substance qui empêche l'assemblage des microtubules. Quelle conséquence observe-t-on chez les cellules qui entrent en division ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La production d'ATP s'arrête aussitôt.",
+   "La membrane plasmique se désagrège rapidement.",
+   "Pas de fuseau : les chromosomes ne sont pas séparés.",
+   "L'ADN n'est plus copié avant la division."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le fuseau de division est fait de microtubules organisés par les centrosomes.",
+   "Sans microtubules, pas de fuseau : les chromatides ne peuvent pas être tirées vers les pôles.",
+   "Réponse : pas de fuseau, pas de séparation des chromosomes."
+  ],
+  "pourquoi": {
+   "0": "L'ATP vient des mitochondries et de la glycolyse, pas des microtubules.",
+   "1": "La membrane est faite de lipides et de protéines ; elle ne dépend pas des microtubules.",
+   "3": "La copie de l'ADN se fait par des enzymes dans le noyau, sans microtubules."
+  },
+  "methode_flash": "Microtubules = rails du fuseau : sans eux, la division bloque en métaphase.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-108a2d80a4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0022",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "mitochondrie",
+   "ATP",
+   "respiration cellulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans une cellule musculaire qui travaille en présence de dioxygène, quel compartiment fournit la plus grande partie de l'ATP ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le noyau.",
+   "La mitochondrie.",
+   "Le cytosol, par la glycolyse.",
+   "Le lysosome."
+  ],
+  "bonne": 1,
+  "correction": [
+   "En présence de O₂, le glucose est oxydé complètement.",
+   "L'essentiel de l'ATP vient de la chaîne respiratoire, dans la membrane interne de la mitochondrie.",
+   "Réponse : la mitochondrie."
+  ],
+  "pourquoi": {
+   "0": "Le noyau abrite l'ADN ; il ne produit pas l'ATP de la cellule.",
+   "2": "La glycolyse ne donne que 2 ATP par glucose, bien moins que la mitochondrie.",
+   "3": "Le lysosome digère ; il ne produit pas d'ATP."
+  },
+  "methode_flash": "Glycolyse : 2 ATP par glucose ; respiration complète (avec la mitochondrie) : une trentaine d'ATP.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-ceeb35dfd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0023",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "ATP",
+   "chloroplaste",
+   "mitochondrie",
+   "cellule végétale"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Dans une cellule de feuille éclairée, quels organites produisent de l'ATP ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les mitochondries et les chloroplastes.",
+   "Les chloroplastes et la vacuole.",
+   "Seulement les chloroplastes.",
+   "Seulement les mitochondries."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chloroplaste : ATP produit à la lumière, utilisé pour fabriquer des glucides.",
+   "Mitochondrie : ATP produit par la respiration, utilisé par toute la cellule.",
+   "Réponse : mitochondries et chloroplastes."
+  ],
+  "pourquoi": {
+   "1": "La vacuole stocke de l'eau et des substances ; elle ne produit pas d'ATP.",
+   "2": "Une cellule de feuille respire aussi, jour et nuit : ses mitochondries font de l'ATP.",
+   "3": "Le chloroplaste fabrique aussi de l'ATP pendant la phase lumineuse."
+  },
+  "methode_flash": "Une plante respire toujours : mitochondries actives même à la lumière.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ceeb35dfd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0024",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "mitochondrie",
+   "besoins en énergie",
+   "cellule cardiaque"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Les cellules du muscle cardiaque contiennent beaucoup plus de mitochondries que les cellules de la couche superficielle de la peau. Quelle explication est la plus juste ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le cœur doit stocker beaucoup d'ADN.",
+   "Les mitochondries se contractent pour faire battre le cœur.",
+   "Les cellules du cœur ne font pas de glycolyse.",
+   "Le cœur a besoin d'une grande quantité d'ATP, en continu."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le nombre de mitochondries suit les besoins en ATP.",
+   "Le cœur se contracte sans arrêt : besoin d'ATP énorme et continu.",
+   "Réponse : grande dépense d'énergie."
+  ],
+  "pourquoi": {
+   "0": "Le nombre de mitochondries n'est pas lié au stockage de l'ADN.",
+   "1": "La contraction vient des protéines du muscle (actine, myosine), alimentées en ATP.",
+   "2": "Toutes les cellules font la glycolyse."
+  },
+  "methode_flash": "Beaucoup de mitochondries = grosse consommation d'ATP (cœur, muscles, spermatozoïde).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-ceeb35dfd4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0025",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "transport actif",
+   "gradient de concentration"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "On mesure l'entrée d'une substance dans une cellule de l'intestin. Quelle observation prouve, à elle seule, qu'il s'agit d'un transport actif ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle passe par une protéine de la membrane.",
+   "Elle continue d'entrer alors qu'elle est déjà plus concentrée dedans.",
+   "C'est une petite molécule qui se dissout dans les lipides.",
+   "Elle entre plus vite quand l'écart de concentration grandit."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un transport passif suit toujours le gradient : du plus concentré vers le moins concentré.",
+   "Une entrée qui continue contre le gradient demande de l'énergie.",
+   "Réponse : elle entre alors qu'elle est déjà plus concentrée à l'intérieur."
+  ],
+  "pourquoi": {
+   "0": "La diffusion facilitée passe aussi par une protéine : ce n'est pas la preuve d'une dépense d'énergie.",
+   "2": "Une petite molécule liposoluble traverse la bicouche par diffusion simple.",
+   "3": "C'est le comportement typique d'une diffusion, qui suit le gradient."
+  },
+  "methode_flash": "Contre le gradient = actif (énergie) ; dans le sens du gradient = passif.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-2397c494a2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0026",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "pompe sodium-potassium",
+   "ATP",
+   "transport actif"
+  ],
+  "type": "definition",
+  "niveau": 3,
+  "enonce": "À chaque cycle, la pompe sodium-potassium de la membrane plasmique :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "fait sortir 2 Na⁺ et entrer 3 K⁺ sans utiliser d'ATP",
+   "fait sortir 3 Na⁺ et entrer 2 K⁺ en produisant 1 ATP",
+   "fait sortir 3 Na⁺ et entrer 2 K⁺ en utilisant 1 ATP",
+   "fait entrer 3 Na⁺ et sortir 2 K⁺ en utilisant 1 ATP"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Na⁺ est plus concentré dehors, K⁺ plus concentré dedans.",
+   "La pompe maintient ces écarts contre les gradients : elle hydrolyse 1 ATP par cycle.",
+   "Réponse : 3 Na⁺ dehors, 2 K⁺ dedans, 1 ATP consommé."
+  ],
+  "pourquoi": {
+   "0": "Nombres inversés, et c'est un transport actif qui consomme de l'ATP.",
+   "1": "La pompe consomme de l'ATP, elle n'en produit pas.",
+   "3": "Sens inversé : le Na⁺ est rejeté dehors, le K⁺ ramené dedans."
+  },
+  "methode_flash": "« Sodium dehors, potassium dedans » : 3 sortent, 2 entrent, 1 ATP.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2397c494a2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0027",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "diffusion simple",
+   "diffusion facilitée",
+   "transport actif"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Le dioxygène traverse la membrane plasmique par diffusion simple.<br>II. La diffusion facilitée consomme de l'ATP.<br>III. Un transport actif peut déplacer un ion de la zone la moins concentrée vers la plus concentrée.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai, petite molécule non polaire.",
+   "II : faux, la diffusion facilitée suit le gradient, sans ATP.",
+   "III : vrai, c'est la définition du transport actif. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "1": "II est faux : la diffusion facilitée est passive (aucune énergie).",
+   "2": "II est faux et I est vrai : O₂, petit et non polaire, traverse la bicouche seul.",
+   "3": "II est faux : une protéine aide le passage, mais sans dépense d'énergie."
+  },
+  "methode_flash": "Passif (simple ou facilité) = sens du gradient ; actif = contre le gradient.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-2397c494a2"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0028",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "spécificité d'hôte",
+   "récepteurs membranaires"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le virus de l'hépatite B infecte surtout les cellules du foie. Qu'est-ce qui explique ce choix ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il ne peut entrer que dans des cellules sans noyau.",
+   "Il se fixe sur un récepteur propre à ces cellules.",
+   "Il choisit les cellules dont la paroi est la plus fine.",
+   "Seules les cellules du foie possèdent des ribosomes."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour entrer, un virus doit s'accrocher à une molécule précise de la membrane de la cellule.",
+   "Seules les cellules qui portent ce récepteur peuvent être infectées.",
+   "Réponse : reconnaissance protéine virale – récepteur."
+  ],
+  "pourquoi": {
+   "0": "Les cellules du foie ont un noyau ; ce critère n'explique rien.",
+   "2": "Les cellules animales n'ont pas de paroi.",
+   "3": "Toutes les cellules ont des ribosomes."
+  },
+  "methode_flash": "Spécificité d'un virus = clé (protéine virale) + serrure (récepteur de l'hôte).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9a7b432573"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0029",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "ordres de grandeur"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel est l'ordre de grandeur de la taille d'un virus courant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100 nm",
+   "1 mm",
+   "10 µm",
+   "0,1 nm"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Atome ≈ 0,1 nm ; protéine ≈ 10 nm ; virus ≈ 20 à 300 nm.",
+   "Bactérie ≈ 1 µm ; cellule humaine ≈ 10 à 30 µm.",
+   "Réponse : environ 100 nm."
+  ],
+  "pourquoi": {
+   "1": "C'est la taille d'un grain de sable : visible à l'œil nu.",
+   "2": "C'est la taille d'une cellule humaine.",
+   "3": "C'est la taille d'un atome."
+  },
+  "methode_flash": "Échelle : atome 0,1 nm < protéine 10 nm < virus 100 nm < bactérie 1 µm < cellule 10 µm.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9a7b432573"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0030",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "parasite obligatoire",
+   "métabolisme"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pourquoi ne peut-on pas multiplier un virus dans un simple bouillon nutritif, comme on le fait pour une bactérie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est trop gros pour absorber les nutriments.",
+   "Il a besoin de lumière pour fabriquer sa nourriture.",
+   "Le sucre contenu dans le bouillon le détruit aussitôt.",
+   "Il ne peut se multiplier que dans une cellule vivante."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un virus n'a ni ribosomes ni enzymes du métabolisme.",
+   "Il ne se reproduit qu'en détournant la machinerie d'une cellule hôte.",
+   "Réponse : parasite obligatoire d'une cellule vivante."
+  ],
+  "pourquoi": {
+   "0": "Un virus est bien plus petit qu'une bactérie ; il n'absorbe rien.",
+   "1": "Les virus ne font pas de photosynthèse ; ils ne se nourrissent pas.",
+   "2": "Le sucre n'est pas toxique pour les virus ; le problème est l'absence de cellule."
+  },
+  "methode_flash": "Virus = parasite intracellulaire obligatoire : on le cultive sur des cellules vivantes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9a7b432573"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0031",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "cellule animale",
+   "cellule végétale",
+   "organites"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 1,
+  "enonce": "Compare une cellule de foie et une cellule de feuille.<br>I. Les deux possèdent un appareil de Golgi.<br>II. Seule la cellule de feuille possède des mitochondries.<br>III. Seule la cellule de feuille est entourée d'une paroi.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III seulement",
+   "I et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai, le Golgi existe dans les deux cellules.",
+   "II : faux, la cellule de foie a aussi des mitochondries (elle respire).",
+   "III : vrai, la paroi est propre à la cellule végétale. Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "III est vrai aussi : la cellule animale n'a pas de paroi.",
+   "1": "II est faux : toutes les cellules eucaryotes ont des mitochondries ; et I est vrai.",
+   "3": "II est faux : la cellule de foie a aussi des mitochondries."
+  },
+  "methode_flash": "Végétal = animal + paroi + chloroplastes + grande vacuole.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-73ac416dab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0032",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "paroi pectocellulosique",
+   "cellule végétale"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle structure trouve-t-on dans une cellule de feuille mais jamais dans une cellule humaine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La paroi pectocellulosique.",
+   "Les mitochondries.",
+   "L'appareil de Golgi.",
+   "Le réticulum endoplasmique lisse."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La cellule humaine n'a pas de paroi : seulement une membrane plasmique.",
+   "La cellule végétale a une paroi rigide de cellulose et de pectine.",
+   "Réponse : la paroi."
+  ],
+  "pourquoi": {
+   "1": "Les deux types de cellules respirent : mitochondries dans les deux.",
+   "2": "Le Golgi existe dans les deux.",
+   "3": "Le réticulum lisse existe dans les deux."
+  },
+  "methode_flash": "Paroi et chloroplastes : signatures de la cellule végétale.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-73ac416dab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0033",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "cellule végétale",
+   "cellule animale",
+   "organites"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le schéma montre une cellule végétale. Parmi les structures numérotées, lesquelles retrouve-t-on aussi dans une cellule de muscle humain ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 242' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='340' height='242' fill='#ffffff'/><rect x='40' y='20' width='240' height='190' rx='14' fill='#e9e1c4' stroke='#7d6b33' stroke-width='7'/><rect x='50' y='30' width='220' height='170' rx='10' fill='#fbf8ec' stroke='#4a4a4a' stroke-width='1.4'/><path d='M 110 60 Q 150 45 205 60 Q 245 80 235 125 Q 225 170 170 172 Q 110 175 100 135 Q 88 90 110 60 Z' fill='#dcebf7' stroke='#4a7aa8' stroke-width='1.4'/><circle cx='78' cy='160' r='19' fill='#d9cdee' stroke='#5b4a8a' stroke-width='1.6'/><circle cx='82' cy='157' r='6' fill='#7c68b0'/><g transform='rotate(-20 85 62)'><ellipse cx='85' cy='62' rx='20' ry='10' fill='#9fd38a' stroke='#3c7a2a' stroke-width='1.5'/><rect x='72' y='57' width='6' height='10' fill='#4f9a3a'/><rect x='82' y='57' width='6' height='10' fill='#4f9a3a'/><rect x='92' y='57' width='6' height='10' fill='#4f9a3a'/></g><g transform='rotate(15 245 175)'><ellipse cx='245' cy='175' rx='20' ry='10' fill='#9fd38a' stroke='#3c7a2a' stroke-width='1.5'/><rect x='232' y='170' width='6' height='10' fill='#4f9a3a'/><rect x='242' y='170' width='6' height='10' fill='#4f9a3a'/><rect x='252' y='170' width='6' height='10' fill='#4f9a3a'/></g><g transform='rotate(30 250 55)'><ellipse cx='250' cy='55' rx='20' ry='10' fill='#9fd38a' stroke='#3c7a2a' stroke-width='1.5'/><rect x='237' y='50' width='6' height='10' fill='#4f9a3a'/><rect x='247' y='50' width='6' height='10' fill='#4f9a3a'/><rect x='257' y='50' width='6' height='10' fill='#4f9a3a'/></g><g transform='rotate(0 150 186)'><ellipse cx='150' cy='186' rx='16' ry='7' fill='#f4c99a' stroke='#a8642a' stroke-width='1.5'/><polyline points='139.0,182.0 142.7,190.0 146.3,182.0 150.0,190.0 153.7,182.0 157.3,190.0 161.0,182.0' fill='none' stroke='#a8642a' stroke-width='1.2'/></g><g transform='rotate(80 240 112)'><ellipse cx='240' cy='112' rx='15' ry='7' fill='#f4c99a' stroke='#a8642a' stroke-width='1.5'/><polyline points='230.0,108.0 233.3,116.0 236.7,108.0 240.0,116.0 243.3,108.0 246.7,116.0 250.0,108.0' fill='none' stroke='#a8642a' stroke-width='1.2'/></g><line x1='280' y1='30' x2='304' y2='30' stroke='#222' stroke-width='1'/><circle cx='316' cy='30' r='10' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='316' y='34.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>1</text><line x1='270' y1='150' x2='304' y2='150' stroke='#222' stroke-width='1'/><circle cx='316' cy='150' r='10' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='316' y='154.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>2</text><line x1='170' y1='110' x2='170' y2='110' stroke='#222' stroke-width='1'/><circle cx='170' cy='112' r='10' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='170' y='116.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>3</text><line x1='85' y1='62' x2='20' y2='62' stroke='#222' stroke-width='1'/><circle cx='14' cy='62' r='9' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='14' y='66.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>4</text><line x1='78' y1='160' x2='20' y2='160' stroke='#222' stroke-width='1'/><circle cx='14' cy='160' r='9' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='14' y='164.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>5</text><line x1='150' y1='186' x2='150' y2='226' stroke='#222' stroke-width='1'/><circle cx='162' cy='228' r='9' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='162' y='232.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>6</text></svg>",
+   "alt": "Schéma d'une cellule végétale avec six structures numérotées : 1 la couche épaisse la plus externe, 2 la fine limite juste à l'intérieur de cette couche, 3 un grand compartiment central clair, 4 des organites verts ovales à empilements, 5 une grosse structure ronde avec un point foncé, 6 de petits organites ovales orangés à replis internes."
+  },
+  "texte_long": null,
+  "propositions": [
+   "3, 5 et 6",
+   "2, 5 et 6",
+   "1, 2 et 5",
+   "2, 4 et 6"
+  ],
+  "bonne": 1,
+  "correction": [
+   "1 paroi, 2 membrane plasmique, 3 vacuole, 4 chloroplaste, 5 noyau, 6 mitochondrie.",
+   "Propres au végétal : paroi, grande vacuole, chloroplastes.",
+   "Réponse : 2, 5 et 6 (membrane, noyau, mitochondrie)."
+  ],
+  "pourquoi": {
+   "0": "3 est la grande vacuole centrale, typique de la cellule végétale.",
+   "2": "1 est la paroi : absente des cellules animales.",
+   "3": "4 est un chloroplaste : absent des cellules animales."
+  },
+  "methode_flash": "Repère d'abord ce qui est propre au végétal, le reste est commun.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-73ac416dab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0034",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "voie de sécrétion",
+   "appareil de Golgi",
+   "marquage radioactif"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Des cellules qui sécrètent des anticorps sont mises 3 minutes en présence d'un acide aminé marqué (radioactif), puis on remplace celui-ci par sa forme non marquée. On mesure la radioactivité de trois compartiments : réticulum endoplasmique granuleux, appareil de Golgi et vésicules de sécrétion. Quelle courbe correspond à l'appareil de Golgi ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 250' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='350' height='250' fill='#ffffff'/><line x1='56' y1='196.0' x2='330' y2='196.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='200.0' text-anchor='end' font-size='12' fill='#333'>0</text><line x1='56' y1='160.0' x2='330' y2='160.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='164.0' text-anchor='end' font-size='12' fill='#333'>20</text><line x1='56' y1='124.0' x2='330' y2='124.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='128.0' text-anchor='end' font-size='12' fill='#333'>40</text><line x1='56' y1='88.0' x2='330' y2='88.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='92.0' text-anchor='end' font-size='12' fill='#333'>60</text><line x1='56' y1='52.0' x2='330' y2='52.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='56.0' text-anchor='end' font-size='12' fill='#333'>80</text><line x1='56' y1='16.0' x2='330' y2='16.0' stroke='#e0e0e0' stroke-width='1'/><text x='50' y='20.0' text-anchor='end' font-size='12' fill='#333'>100</text><line x1='56.0' y1='16' x2='56.0' y2='196' stroke='#e0e0e0' stroke-width='1'/><text x='56.0' y='212' text-anchor='middle' font-size='12' fill='#333'>0</text><line x1='101.7' y1='16' x2='101.7' y2='196' stroke='#e0e0e0' stroke-width='1'/><text x='101.7' y='212' text-anchor='middle' font-size='12' fill='#333'>15</text><line x1='147.3' y1='16' x2='147.3' y2='196' stroke='#e0e0e0' stroke-width='1'/><text x='147.3' y='212' text-anchor='middle' font-size='12' fill='#333'>30</text><line x1='193.0' y1='16' x2='193.0' y2='196' stroke='#e0e0e0' stroke-width='1'/><text x='193.0' y='212' text-anchor='middle' font-size='12' fill='#333'>45</text><line x1='238.7' y1='16' x2='238.7' y2='196' stroke='#e0e0e0' stroke-width='1'/><text x='238.7' y='212' text-anchor='middle' font-size='12' fill='#333'>60</text><line x1='284.3' y1='16' x2='284.3' y2='196' stroke='#e0e0e0' stroke-width='1'/><text x='284.3' y='212' text-anchor='middle' font-size='12' fill='#333'>75</text><line x1='330.0' y1='16' x2='330.0' y2='196' stroke='#e0e0e0' stroke-width='1'/><text x='330.0' y='212' text-anchor='middle' font-size='12' fill='#333'>90</text><line x1='56' y1='196' x2='330' y2='196' stroke='#222' stroke-width='1.5'/><line x1='56' y1='16' x2='56' y2='196' stroke='#222' stroke-width='1.5'/><text x='193.0' y='230' text-anchor='middle' font-size='13' fill='#222'>temps après le marquage (min)</text><text x='14' y='106.0' text-anchor='middle' font-size='13' fill='#222' transform='rotate(-90 14 106.0)'>radioactivité (%)</text><polyline points='59.0,47.5 60.6,50.6 62.1,53.6 63.6,56.5 65.1,59.4 66.7,62.2 68.2,64.9 69.7,67.6 71.2,70.2 72.7,72.8 74.3,75.3 75.8,77.7 77.3,80.1 78.8,82.4 80.4,84.7 81.9,87.0 83.4,89.2 84.9,91.3 86.4,93.4 88.0,95.4 89.5,97.4 91.0,99.4 92.5,101.3 94.1,103.2 95.6,105.0 97.1,106.8 98.6,108.5 100.1,110.2 101.7,111.9 103.2,113.5 104.7,115.1 106.2,116.7 107.8,118.2 109.3,119.7 110.8,121.1 112.3,122.6 113.8,124.0 115.4,125.3 116.9,126.7 118.4,128.0 119.9,129.2 121.5,130.5 123.0,131.7 124.5,132.9 126.0,134.0 127.5,135.2 129.1,136.3 130.6,137.4 132.1,138.5 133.6,139.5 135.2,140.5 136.7,141.5 138.2,142.5 139.7,143.4 141.2,144.4 142.8,145.3 144.3,146.2 145.8,147.0 147.3,147.9 148.9,148.7 150.4,149.5 151.9,150.3 153.4,151.1 154.9,151.8 156.5,152.6 158.0,153.3 159.5,154.0 161.0,154.7 162.6,155.4 164.1,156.1 165.6,156.7 167.1,157.3 168.6,158.0 170.2,158.6 171.7,159.2 173.2,159.7 174.7,160.3 176.3,160.9 177.8,161.4 179.3,161.9 180.8,162.4 182.3,163.0 183.9,163.4 185.4,163.9 186.9,164.4 188.4,164.9 190.0,165.3 191.5,165.8 193.0,166.2 194.5,166.6 196.0,167.0 197.6,167.4 199.1,167.8 200.6,168.2 202.1,168.6 203.7,169.0 205.2,169.3 206.7,169.7 208.2,170.0 209.7,170.4 211.3,170.7 212.8,171.0 214.3,171.3 215.8,171.6 217.4,171.9 218.9,172.2 220.4,172.5 221.9,172.8 223.4,173.1 225.0,173.4 226.5,173.6 228.0,173.9 229.5,174.1 231.1,174.4 232.6,174.6 234.1,174.8 235.6,175.1 237.1,175.3 238.7,175.5 240.2,175.7 241.7,175.9 243.2,176.2 244.8,176.4 246.3,176.6 247.8,176.7 249.3,176.9 250.8,177.1 252.4,177.3 253.9,177.5 255.4,177.6 256.9,177.8 258.5,178.0 260.0,178.1 261.5,178.3 263.0,178.4 264.5,178.6 266.1,178.7 267.6,178.9 269.1,179.0 270.6,179.2 272.2,179.3 273.7,179.4 275.2,179.6 276.7,179.7 278.2,179.8 279.8,179.9 281.3,180.0 282.8,180.2 284.3,180.3 285.9,180.4 287.4,180.5 288.9,180.6 290.4,180.7 291.9,180.8 293.5,180.9 295.0,181.0 296.5,181.1 298.0,181.2 299.6,181.3 301.1,181.4 302.6,181.4 304.1,181.5 305.6,181.6 307.2,181.7 308.7,181.8 310.2,181.8 311.7,181.9 313.3,182.0 314.8,182.1 316.3,182.1 317.8,182.2 319.3,182.3 320.9,182.3 322.4,182.4 323.9,182.5 325.4,182.5 327.0,182.6 328.5,182.6 330.0,182.7' fill='none' stroke='#2f6db0' stroke-width='2.5'/><polyline points='59.0,195.7 60.6,195.4 62.1,194.9 63.6,194.4 65.1,193.7 66.7,192.9 68.2,192.1 69.7,191.2 71.2,190.2 72.7,189.1 74.3,187.9 75.8,186.7 77.3,185.5 78.8,184.2 80.4,182.8 81.9,181.5 83.4,180.0 84.9,178.6 86.4,177.1 88.0,175.6 89.5,174.0 91.0,172.5 92.5,170.9 94.1,169.3 95.6,167.8 97.1,166.2 98.6,164.5 100.1,162.9 101.7,161.3 103.2,159.7 104.7,158.1 106.2,156.4 107.8,154.8 109.3,153.2 110.8,151.6 112.3,150.0 113.8,148.4 115.4,146.9 116.9,145.3 118.4,143.7 119.9,142.2 121.5,140.7 123.0,139.1 124.5,137.6 126.0,136.1 127.5,134.7 129.1,133.2 130.6,131.8 132.1,130.3 133.6,128.9 135.2,127.5 136.7,126.1 138.2,124.8 139.7,123.4 141.2,122.1 142.8,120.8 144.3,119.5 145.8,118.2 147.3,117.0 148.9,115.7 150.4,114.5 151.9,113.3 153.4,112.2 154.9,111.0 156.5,109.8 158.0,108.7 159.5,107.6 161.0,106.5 162.6,105.4 164.1,104.4 165.6,103.4 167.1,102.3 168.6,101.3 170.2,100.3 171.7,99.4 173.2,98.4 174.7,97.5 176.3,96.6 177.8,95.7 179.3,94.8 180.8,93.9 182.3,93.1 183.9,92.2 185.4,91.4 186.9,90.6 188.4,89.8 190.0,89.0 191.5,88.3 193.0,87.5 194.5,86.8 196.0,86.0 197.6,85.3 199.1,84.6 200.6,84.0 202.1,83.3 203.7,82.6 205.2,82.0 206.7,81.4 208.2,80.8 209.7,80.2 211.3,79.6 212.8,79.0 214.3,78.4 215.8,77.8 217.4,77.3 218.9,76.8 220.4,76.2 221.9,75.7 223.4,75.2 225.0,74.7 226.5,74.2 228.0,73.8 229.5,73.3 231.1,72.8 232.6,72.4 234.1,72.0 235.6,71.5 237.1,71.1 238.7,70.7 240.2,70.3 241.7,69.9 243.2,69.5 244.8,69.1 246.3,68.8 247.8,68.4 249.3,68.1 250.8,67.7 252.4,67.4 253.9,67.0 255.4,66.7 256.9,66.4 258.5,66.1 260.0,65.8 261.5,65.5 263.0,65.2 264.5,64.9 266.1,64.6 267.6,64.3 269.1,64.1 270.6,63.8 272.2,63.6 273.7,63.3 275.2,63.1 276.7,62.8 278.2,62.6 279.8,62.4 281.3,62.1 282.8,61.9 284.3,61.7 285.9,61.5 287.4,61.3 288.9,61.1 290.4,60.9 291.9,60.7 293.5,60.5 295.0,60.3 296.5,60.1 298.0,59.9 299.6,59.8 301.1,59.6 302.6,59.4 304.1,59.3 305.6,59.1 307.2,58.9 308.7,58.8 310.2,58.6 311.7,58.5 313.3,58.4 314.8,58.2 316.3,58.1 317.8,57.9 319.3,57.8 320.9,57.7 322.4,57.6 323.9,57.4 325.4,57.3 327.0,57.2 328.5,57.1 330.0,57.0' fill='none' stroke='#1E8A5A' stroke-width='2.5' stroke-dasharray='7 4'/><polyline points='59.0,189.9 60.6,187.2 62.1,184.7 63.6,182.3 65.1,180.1 66.7,178.1 68.2,176.2 69.7,174.4 71.2,172.8 72.7,171.4 74.3,170.0 75.8,168.7 77.3,167.6 78.8,166.6 80.4,165.6 81.9,164.8 83.4,164.0 84.9,163.3 86.4,162.7 88.0,162.2 89.5,161.7 91.0,161.3 92.5,161.0 94.1,160.7 95.6,160.5 97.1,160.3 98.6,160.2 100.1,160.1 101.7,160.0 103.2,160.0 104.7,160.0 106.2,160.1 107.8,160.2 109.3,160.3 110.8,160.4 112.3,160.6 113.8,160.8 115.4,161.0 116.9,161.3 118.4,161.5 119.9,161.8 121.5,162.1 123.0,162.4 124.5,162.7 126.0,163.0 127.5,163.4 129.1,163.7 130.6,164.1 132.1,164.4 133.6,164.8 135.2,165.2 136.7,165.6 138.2,166.0 139.7,166.3 141.2,166.7 142.8,167.1 144.3,167.5 145.8,167.9 147.3,168.3 148.9,168.8 150.4,169.2 151.9,169.6 153.4,170.0 154.9,170.4 156.5,170.8 158.0,171.2 159.5,171.6 161.0,172.0 162.6,172.4 164.1,172.8 165.6,173.1 167.1,173.5 168.6,173.9 170.2,174.3 171.7,174.7 173.2,175.0 174.7,175.4 176.3,175.8 177.8,176.1 179.3,176.5 180.8,176.8 182.3,177.2 183.9,177.5 185.4,177.9 186.9,178.2 188.4,178.5 190.0,178.9 191.5,179.2 193.0,179.5 194.5,179.8 196.0,180.1 197.6,180.4 199.1,180.7 200.6,181.0 202.1,181.3 203.7,181.6 205.2,181.9 206.7,182.2 208.2,182.4 209.7,182.7 211.3,183.0 212.8,183.2 214.3,183.5 215.8,183.7 217.4,184.0 218.9,184.2 220.4,184.4 221.9,184.7 223.4,184.9 225.0,185.1 226.5,185.3 228.0,185.6 229.5,185.8 231.1,186.0 232.6,186.2 234.1,186.4 235.6,186.6 237.1,186.8 238.7,187.0 240.2,187.2 241.7,187.3 243.2,187.5 244.8,187.7 246.3,187.9 247.8,188.0 249.3,188.2 250.8,188.4 252.4,188.5 253.9,188.7 255.4,188.8 256.9,189.0 258.5,189.1 260.0,189.3 261.5,189.4 263.0,189.6 264.5,189.7 266.1,189.8 267.6,190.0 269.1,190.1 270.6,190.2 272.2,190.3 273.7,190.5 275.2,190.6 276.7,190.7 278.2,190.8 279.8,190.9 281.3,191.0 282.8,191.1 284.3,191.2 285.9,191.3 287.4,191.4 288.9,191.5 290.4,191.6 291.9,191.7 293.5,191.8 295.0,191.9 296.5,192.0 298.0,192.1 299.6,192.2 301.1,192.3 302.6,192.3 304.1,192.4 305.6,192.5 307.2,192.6 308.7,192.6 310.2,192.7 311.7,192.8 313.3,192.9 314.8,192.9 316.3,193.0 317.8,193.1 319.3,193.1 320.9,193.2 322.4,193.2 323.9,193.3 325.4,193.4 327.0,193.4 328.5,193.5 330.0,193.5' fill='none' stroke='#B4551F' stroke-width='3' stroke-dasharray='2 3'/><text x='74.26666666666667' y='61' font-size='14' font-weight='bold' fill='#2f6db0'>a</text><text x='311.73333333333335' y='50' font-size='14' font-weight='bold' fill='#1E8A5A'>b</text><text x='127.24995740084567' y='154' font-size='14' font-weight='bold' fill='#B4551F'>c</text></svg>",
+   "alt": "Graphe de la radioactivité (%) en fonction du temps (0 à 90 min) dans trois compartiments. Courbe a : maximale au début (environ 82 %), elle décroît ensuite régulièrement (environ 19 % à 40 min, 7 % à 90 min). Courbe c : part de 0, passe par un maximum d'environ 20 % vers 15 min puis redescend presque à 0. Courbe b : nulle au début, elle monte lentement et atteint environ 77 % à 90 min."
+  },
+  "texte_long": null,
+  "propositions": [
+   "La courbe a",
+   "La courbe b",
+   "La courbe c",
+   "Aucune : le Golgi ne participe pas à la sécrétion."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Ordre du trajet : réticulum granuleux → Golgi → vésicules de sécrétion.",
+   "Premier marqué (a) = réticulum ; marqué en dernier (b) = vésicules.",
+   "Le Golgi est un passage : radioactivité qui monte puis redescend, courbe c."
+  ],
+  "pourquoi": {
+   "0": "a est maximale tout de suite : c'est le premier compartiment, le réticulum granuleux.",
+   "1": "b monte en dernier et s'accumule : ce sont les vésicules de sécrétion.",
+   "3": "Les protéines sécrétées passent toutes par le Golgi."
+  },
+  "methode_flash": "Pic transitoire = compartiment de passage ; accumulation finale = destination.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-c4b197eea4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0035",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "voie de sécrétion",
+   "réticulum endoplasmique",
+   "exocytose"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Une cellule du pancréas sécrète une hormone de nature protéique. Quel trajet suit cette protéine ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Réticulum lisse → réticulum granuleux → Golgi → noyau",
+   "Noyau → réticulum granuleux → lysosome → membrane plasmique",
+   "Réticulum granuleux → Golgi → vésicule → membrane plasmique",
+   "Golgi → réticulum granuleux → vésicule → membrane plasmique"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Synthèse sur les ribosomes du réticulum granuleux.",
+   "Maturation et tri dans le Golgi, emballage en vésicules.",
+   "Exocytose à la membrane plasmique."
+  ],
+  "pourquoi": {
+   "0": "Le réticulum lisse ne porte pas de ribosomes, et la protéine ne va pas au noyau.",
+   "1": "Le noyau fournit l'ARNm, pas la protéine, et le lysosome n'est pas une étape de sécrétion.",
+   "3": "Ordre inversé : la protéine naît dans le réticulum, puis passe au Golgi."
+  },
+  "methode_flash": "Sécrétion : REG → Golgi → vésicule → exocytose.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c4b197eea4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0036",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "marquage radioactif",
+   "pulse-chase",
+   "démarche expérimentale"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans une expérience de marquage, on fournit à des cellules un acide aminé radioactif pendant quelques minutes seulement, puis un large excès du même acide aminé non radioactif. Pourquoi ce second apport ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Pour enlever la radioactivité déjà présente dans les organites.",
+   "Pour accélérer la fabrication des protéines.",
+   "Pour tuer les cellules et figer leurs organites.",
+   "Pour ne suivre que les protéines faites pendant le marquage."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pendant le marquage, les protéines fabriquées deviennent radioactives.",
+   "Ensuite, les nouvelles protéines ne sont plus marquées : seul le premier lot est suivi.",
+   "Réponse : suivre une « vague » de protéines dans la cellule."
+  ],
+  "pourquoi": {
+   "0": "Il n'efface pas la radioactivité des protéines déjà faites.",
+   "1": "Le but n'est pas la vitesse mais le marquage d'un lot précis.",
+   "2": "L'acide aminé non radioactif n'est pas toxique ; les cellules continuent de vivre."
+  },
+  "methode_flash": "Marquer un court moment, puis « chasser » : on suit une cohorte de molécules.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-c4b197eea4"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0037",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "mitochondrie",
+   "respiration",
+   "cellule végétale"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "Dans une cellule de racine de carotte (sans chloroplastes), quelle affirmation est exacte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle n'a pas de mitochondries, car c'est une cellule végétale.",
+   "Ses mitochondries consomment du dioxygène et rejettent du CO₂.",
+   "Ses mitochondries fabriquent ses grains d'amidon de réserve.",
+   "Ses mitochondries ne fonctionnent qu'à la lumière."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Toute cellule végétale vivante respire grâce à ses mitochondries.",
+   "La respiration consomme du O₂ et rejette du CO₂.",
+   "Réponse : O₂ consommé, CO₂ rejeté."
+  ],
+  "pourquoi": {
+   "0": "Les cellules végétales ont des mitochondries : elles respirent.",
+   "2": "L'amidon est fabriqué et stocké dans des plastes (amyloplastes), pas dans les mitochondries.",
+   "3": "La respiration a lieu jour et nuit, à la lumière comme à l'obscurité."
+  },
+  "methode_flash": "Mitochondrie : prend O₂, rejette CO₂ ; chloroplaste : l'inverse.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-530696f382"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0038",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "mitochondrie",
+   "ADN mitochondrial",
+   "division des mitochondries"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes sur les mitochondries.<br>I. Elles possèdent un ADN circulaire.<br>II. Elles se multiplient par division dans la cellule.<br>III. Elles fixent le CO₂ de l'air.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I et III seulement",
+   "II et III seulement",
+   "I seulement"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai, ADN circulaire propre.",
+   "II : vrai, les mitochondries se divisent (elles ne sont pas fabriquées de zéro).",
+   "III : faux, elles rejettent du CO₂. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "1": "III est faux : fixer le CO₂ est le rôle du chloroplaste.",
+   "2": "III est faux et I est vrai (ADN circulaire, comme les bactéries).",
+   "3": "II est vrai aussi : une mitochondrie se divise en deux, comme une bactérie."
+  },
+  "methode_flash": "Mitochondrie = ancienne bactérie : ADN circulaire, ribosomes, division.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-530696f382"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0039",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "ADN mitochondrial",
+   "hérédité maternelle",
+   "ovocyte"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "L'ADN mitochondrial d'un enfant provient presque uniquement de sa mère. Quelle explication est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'ADN mitochondrial est porté par le chromosome X.",
+   "Le spermatozoïde ne contient pas d'ADN.",
+   "Le noyau de la mère fabrique toutes les mitochondries de l'enfant.",
+   "Les mitochondries de l'embryon viennent du cytoplasme de l'ovocyte."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les mitochondries naissent par division de mitochondries préexistantes.",
+   "L'ovocyte apporte tout le cytoplasme de la cellule-œuf, et donc ses mitochondries.",
+   "Réponse : elles viennent de l'ovocyte."
+  ],
+  "pourquoi": {
+   "0": "L'ADN mitochondrial est dans la mitochondrie, pas dans un chromosome du noyau.",
+   "1": "Le spermatozoïde apporte un noyau avec 23 chromosomes.",
+   "2": "Les mitochondries ne sont pas fabriquées par le noyau : elles naissent de la division de mitochondries existantes."
+  },
+  "methode_flash": "Cytoplasme de l'œuf = cytoplasme de l'ovocyte → mitochondries maternelles.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-530696f382"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0040",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "nombre de membranes",
+   "organites"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle association « compartiment – nombre de membranes qui le limitent » est correcte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Lysosome – 2",
+   "Noyau – 1",
+   "Mitochondrie – 2",
+   "Ribosome – 1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Deux membranes : mitochondrie, chloroplaste, noyau.",
+   "Une membrane : réticulum, Golgi, lysosome, vacuole, peroxysome. Aucune : ribosome, centrosome.",
+   "Réponse : mitochondrie – 2."
+  ],
+  "pourquoi": {
+   "0": "Le lysosome est une vésicule à une seule membrane.",
+   "1": "L'enveloppe nucléaire compte deux membranes.",
+   "3": "Le ribosome n'a aucune membrane."
+  },
+  "methode_flash": "Classe les structures en 0, 1 ou 2 membranes : c'est un classique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-eec189cde5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0041",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "chloroplaste",
+   "thylakoïdes"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "À l'intérieur de sa double enveloppe, le chloroplaste contient un troisième système de membranes, en piles de sacs aplatis. Comment s'appelle-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les citernes",
+   "Les thylakoïdes",
+   "Les crêtes",
+   "Les saccules"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le chloroplaste a deux membranes d'enveloppe.",
+   "Dedans, les thylakoïdes (empilés en granums) portent la chlorophylle.",
+   "Réponse : les thylakoïdes."
+  ],
+  "pourquoi": {
+   "0": "Ce mot désigne les compartiments du réticulum endoplasmique.",
+   "2": "Les crêtes sont les replis de la membrane interne de la mitochondrie.",
+   "3": "Ce mot désigne les sacs aplatis de l'appareil de Golgi."
+  },
+  "methode_flash": "Crêtes → mitochondrie ; thylakoïdes → chloroplaste ; saccules → Golgi ; citernes → réticulum.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-eec189cde5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0042",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "enveloppe nucléaire",
+   "pores nucléaires"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Les pores nucléaires permettent les échanges entre le noyau et le cytosol. Que traversent-ils ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La paroi de la cellule.",
+   "La membrane plasmique.",
+   "Seulement la membrane externe du noyau.",
+   "Les deux membranes de l'enveloppe nucléaire."
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'enveloppe nucléaire est formée de deux membranes.",
+   "Aux pores, les deux membranes se rejoignent : un passage direct s'ouvre.",
+   "Réponse : les deux membranes de l'enveloppe."
+  ],
+  "pourquoi": {
+   "0": "La paroi n'a rien à voir avec le noyau.",
+   "1": "Les pores nucléaires sont dans l'enveloppe du noyau, pas à la surface de la cellule.",
+   "2": "Un pore relie le nucléoplasme au cytosol : il traverse les deux membranes."
+  },
+  "methode_flash": "Pores nucléaires : sortie des ARNm, entrée des protéines du noyau.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-eec189cde5"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0043",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "osmose",
+   "membrane semi-perméable",
+   "tube en U"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Que vas-tu observer quelques heures plus tard dans le tube en U du schéma ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 284' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='350' height='284' fill='#ffffff'/><path d='M 40 50 L 40 200 Q 40 236 76 236 L 274 236 Q 310 236 310 200 L 310 50' fill='none' stroke='#333' stroke-width='2'/><path d='M 130 50 L 130 180 Q 130 194 144 194 L 206 194 Q 220 194 220 180 L 220 50' fill='none' stroke='#333' stroke-width='2'/><path d='M 41 90 L 41 200 Q 41 235 76 235 L 175 235 L 175 195 L 144 195 Q 129 195 129 180 L 129 90 Z' fill='#f3d9b1'/><path d='M 175 235 L 274 235 Q 309 235 309 200 L 309 90 L 221 90 L 221 180 Q 221 195 206 195 L 175 195 Z' fill='#e4f0fa'/><line x1='41' y1='90' x2='129' y2='90' stroke='#8a5a1a' stroke-width='1.5'/><line x1='221' y1='90' x2='309' y2='90' stroke='#2f6db0' stroke-width='1.5'/><line x1='175' y1='193' x2='175' y2='237' stroke='#222' stroke-width='3' stroke-dasharray='4 3'/><text x='85' y='38' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>gauche</text><text x='265' y='38' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>droite</text><text x='85' y='130' text-anchor='middle' font-size='12' fill='#222'>saccharose</text><text x='85' y='146' text-anchor='middle' font-size='12' fill='#222'>0,4 mol/L</text><text x='265' y='130' text-anchor='middle' font-size='12' fill='#222'>saccharose</text><text x='265' y='146' text-anchor='middle' font-size='12' fill='#222'>0,1 mol/L</text><text x='175' y='256' text-anchor='middle' font-size='12' fill='#222'>membrane perméable à l'eau seulement</text><text x='175' y='274' text-anchor='middle' font-size='12' fill='#555'>(niveaux égaux au départ)</text></svg>",
+   "alt": "Tube en U. Branche gauche : solution de saccharose à 0,4 mol/L. Branche droite : solution de saccharose à 0,1 mol/L. Les deux solutions sont séparées en bas du tube par une membrane perméable à l'eau seulement. Au départ, les niveaux sont égaux."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Rien ne bouge, car le saccharose ne traverse pas la membrane.",
+   "Le saccharose passe à droite jusqu'à égalité des concentrations.",
+   "Le niveau monte à gauche : l'eau passe de droite à gauche.",
+   "Le niveau monte à droite : l'eau passe de gauche à droite."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Seule l'eau traverse la membrane.",
+   "L'eau se déplace vers le côté le plus concentré en soluté (gauche, 0,4 mol/L).",
+   "Le volume augmente à gauche : le niveau y monte."
+  ],
+  "pourquoi": {
+   "0": "Justement : seule l'eau peut bouger, et elle le fait.",
+   "1": "La membrane ne laisse pas passer le saccharose.",
+   "3": "L'eau va vers la solution la plus concentrée en soluté, pas vers la plus diluée."
+  },
+  "methode_flash": "Osmose : l'eau va vers le plus concentré en soluté (« l'eau suit le soluté »).",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-5d33fb3b89"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0044",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "osmose",
+   "hémolyse",
+   "milieu hypotonique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Des globules rouges sont placés dans de l'eau distillée. Que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ils gonflent puis éclatent (hémolyse).",
+   "Ils se ratatinent, car leur eau sort.",
+   "Ils gonflent, puis leur paroi les empêche d'éclater.",
+   "Rien, car leur membrane est imperméable à l'eau."
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'eau distillée est moins concentrée que le cytoplasme : milieu hypotonique.",
+   "L'eau entre dans les globules rouges, qui gonflent.",
+   "Sans paroi, ils éclatent : hémolyse."
+  ],
+  "pourquoi": {
+   "1": "C'est ce qui arrive dans un milieu plus concentré (hypertonique).",
+   "2": "Les cellules animales n'ont pas de paroi.",
+   "3": "La membrane laisse passer l'eau (aquaporines)."
+  },
+  "methode_flash": "Hypotonique : l'eau entre (animal → éclate ; végétal → turgescent).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5d33fb3b89"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0045",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "plasmolyse",
+   "cellule végétale",
+   "milieu hypertonique"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Un fragment d'épiderme d'oignon est plongé dans une solution très concentrée de saccharose. Au microscope, tu observes :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "la paroi qui se rétracte en restant collée à la membrane",
+   "la vacuole qui rétrécit, la membrane décollée de la paroi",
+   "la cellule qui éclate, comme un globule rouge",
+   "la vacuole qui gonfle et la paroi qui se déchire"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le milieu est plus concentré que la vacuole : hypertonique.",
+   "L'eau sort de la vacuole, le contenu de la cellule se rétracte.",
+   "La paroi rigide reste en place : plasmolyse."
+  ],
+  "pourquoi": {
+   "0": "La paroi est rigide : elle garde sa forme, et la membrane s'en détache.",
+   "2": "Dans un milieu concentré, l'eau sort : la cellule perd du volume.",
+   "3": "C'est l'inverse : la vacuole perd son eau."
+  },
+  "methode_flash": "Hypertonique : plasmolyse chez la plante, ratatinement chez l'animal.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-5d33fb3b89"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0046",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "procaryote",
+   "métabolisme"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle activité une bactérie réalise-t-elle par elle-même, mais qu'un virus ne peut jamais réaliser ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Porter une information génétique.",
+   "Être reconnue par nos anticorps.",
+   "Se fixer sur une cellule cible.",
+   "Produire elle-même son ATP."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un virus a un génome et une capside qui peut se fixer sur une cellule et être reconnue par des anticorps.",
+   "Mais il n'a aucun métabolisme (ni ribosomes, ni production d'énergie) : il dépend de la cellule hôte.",
+   "Réponse : produire son propre ATP."
+  ],
+  "pourquoi": {
+   "0": "Les virus ont aussi un génome (ADN ou ARN).",
+   "1": "Les protéines de la capside ou de l'enveloppe d'un virus sont reconnues par les anticorps.",
+   "2": "Un virus se fixe sur un récepteur de sa cellule cible pour y entrer."
+  },
+  "methode_flash": "Ce qui manque à TOUT virus : ribosomes, cytoplasme, métabolisme.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-9f65af951c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b1-0047",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus enveloppé",
+   "enzymes virales",
+   "ribosomes"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Certains virus sont entourés d'une enveloppe faite de lipides de la cellule hôte.<br>II. Certains virus transportent des enzymes dans leur capside.<br>III. Les virus possèdent quelques ribosomes.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "II et III seulement",
+   "I seulement",
+   "I, II et III"
+  ],
+  "bonne": 0,
+  "correction": [
+   "I : vrai, virus enveloppés (grippe, VIH).",
+   "II : vrai, certains virus emportent des enzymes.",
+   "III : faux, jamais de ribosomes. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "1": "III est faux : aucun virus n'a de ribosomes.",
+   "2": "II est vrai aussi : le VIH, par exemple, emporte une enzyme qui copie son ARN en ADN.",
+   "3": "III est faux : un virus n'a jamais de ribosomes."
+  },
+  "methode_flash": "Virus : parfois des lipides, parfois des enzymes, jamais de ribosomes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9f65af951c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0048",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "virus",
+   "critères du vivant",
+   "ribosomes"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un échantillon, une particule contient de l'ADN, des protéines et une enveloppe de lipides, mais aucun ribosome. De quoi s'agit-il le plus probablement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "D'une cellule eucaryote.",
+   "D'une bactérie.",
+   "D'un virus enveloppé.",
+   "D'une mitochondrie isolée."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Toute cellule (et toute mitochondrie) contient des ribosomes.",
+   "Une particule sans ribosomes mais avec ADN, protéines et lipides : virus à enveloppe.",
+   "Réponse : un virus enveloppé."
+  ],
+  "pourquoi": {
+   "0": "Une cellule eucaryote possède des milliers de ribosomes.",
+   "1": "Une bactérie possède toujours des ribosomes.",
+   "3": "La mitochondrie possède ses propres ribosomes."
+  },
+  "methode_flash": "Pas de ribosome = pas une cellule.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-9f65af951c"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0049",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "acides nucléiques",
+   "compartiments cellulaires",
+   "peroxysome"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Dans une cellule de feuille, combien de ces compartiments contiennent de l'ARN : noyau, chloroplaste, mitochondrie, peroxysome, cytosol ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "bonne": 2,
+  "correction": [
+   "De l'ARN partout où l'on transcrit ou traduit : noyau (ARN fabriqués), chloroplaste et mitochondrie (ADN et ribosomes propres), cytosol (ARNm, ribosomes).",
+   "Le peroxysome n'a ni ADN ni ribosomes.",
+   "Réponse : 4."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié que le chloroplaste et la mitochondrie ont leurs propres ARN et ribosomes.",
+   "1": "Tu as oublié un des quatre : souvent le chloroplaste, ou le cytosol, plein de ribosomes et d'ARNm.",
+   "3": "Le peroxysome ne contient pas d'acide nucléique."
+  },
+  "methode_flash": "ADN : noyau + mitochondrie + chloroplaste ; ARN : en plus le cytosol, partout où il y a des ribosomes.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-a98c851290"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 3
+ },
+ {
+  "id": "bi-b1-0050",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "ADN",
+   "mitochondrie",
+   "chloroplaste",
+   "noyau"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans quels compartiments d'une cellule de feuille trouve-t-on de l'ADN ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Noyau seulement.",
+   "Noyau, mitochondries et chloroplastes.",
+   "Noyau et mitochondries seulement.",
+   "Noyau, chloroplastes et ribosomes."
+  ],
+  "bonne": 1,
+  "correction": [
+   "ADN nucléaire dans le noyau.",
+   "ADN circulaire dans les mitochondries et les chloroplastes.",
+   "Réponse : noyau, mitochondries, chloroplastes."
+  ],
+  "pourquoi": {
+   "0": "Mitochondries et chloroplastes ont aussi leur propre ADN.",
+   "2": "Le chloroplaste a aussi son ADN (même origine par endosymbiose).",
+   "3": "Les ribosomes contiennent de l'ARN, pas de l'ADN ; et tu as oublié les mitochondries."
+  },
+  "methode_flash": "Les organites à double membrane ont tous de l'ADN.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a98c851290"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0051",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "nucléole",
+   "ARN ribosomique"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Quel est le rôle du nucléole ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Traduire les ARNm en protéines.",
+   "Détruire les ARN usés ou défectueux.",
+   "Copier l'ADN avant la division.",
+   "Produire les sous-unités des ribosomes."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le nucléole est une zone dense du noyau, sans membrane.",
+   "On y transcrit l'ARN ribosomique, qui s'associe à des protéines.",
+   "Réponse : fabrication des sous-unités des ribosomes."
+  ],
+  "pourquoi": {
+   "0": "La traduction se fait sur les ribosomes, dans le cytoplasme.",
+   "1": "Ce n'est pas son rôle : il produit de l'ARN.",
+   "2": "La copie de l'ADN a lieu dans tout le noyau, pendant la phase S, pas spécialement dans le nucléole."
+  },
+  "methode_flash": "Nucléole = usine à ribosomes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-a98c851290"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0052",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "chromatine",
+   "histones",
+   "interphase"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle affirmation sur la chromatine d'une cellule en interphase est exacte ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle est faite d'ADN enroulé autour de protéines, les histones.",
+   "Elle est aussi condensée qu'un chromosome en métaphase.",
+   "Elle est faite d'ARN et de lipides.",
+   "Elle se trouve dans le cytosol, autour du noyau."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Chromatine = ADN + protéines (histones), dans le noyau.",
+   "Elle existe en permanence ; elle se condense seulement à la division.",
+   "Réponse : ADN enroulé autour des histones."
+  ],
+  "pourquoi": {
+   "1": "En interphase, elle est bien plus dispersée qu'en division.",
+   "2": "La chromatine contient de l'ADN et des protéines.",
+   "3": "La chromatine est dans le noyau."
+  },
+  "methode_flash": "Chromatine (interphase) et chromosome (division) : même ADN, condensation différente.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-28aed099ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0053",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "euchromatine",
+   "hétérochromatine",
+   "transcription"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Dans le noyau, où se trouvent surtout les gènes en train d'être transcrits ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans la chromatine peu condensée (euchromatine).",
+   "Dans la chromatine très condensée (hétérochromatine).",
+   "Uniquement dans le nucléole.",
+   "Dans les pores nucléaires."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La transcription demande que l'ADN soit accessible.",
+   "La chromatine décondensée (euchromatine) est accessible.",
+   "Réponse : l'euchromatine."
+  ],
+  "pourquoi": {
+   "1": "Trop compacte : les enzymes de transcription y accèdent mal.",
+   "2": "Le nucléole transcrit l'ARN ribosomique, mais pas l'essentiel des autres gènes.",
+   "3": "Les pores sont des passages, pas le lieu de la transcription."
+  },
+  "methode_flash": "Décondensée = active ; condensée = silencieuse.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-28aed099ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0054",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "chromatine",
+   "condensation",
+   "mitose"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Que devient la chromatine quand la cellule entre en mitose ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle disparaît, l'ADN étant libéré nu dans le cytosol.",
+   "Elle quitte le noyau par les pores nucléaires.",
+   "Elle se condense en chromosomes bien visibles.",
+   "Elle se forme à partir de l'ARN du nucléole."
+  ],
+  "bonne": 2,
+  "correction": [
+   "En mitose, la chromatine se compacte fortement.",
+   "Chaque molécule d'ADN devient un chromosome visible.",
+   "Réponse : condensation en chromosomes."
+  ],
+  "pourquoi": {
+   "0": "L'ADN reste associé aux histones, encore plus compacté.",
+   "1": "L'ADN ne sort pas par les pores ; c'est l'enveloppe qui se désorganise.",
+   "3": "La chromatine existe déjà ; elle est faite d'ADN, pas d'ARN."
+  },
+  "methode_flash": "Plus c'est condensé, plus c'est visible, moins c'est transcrit.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-28aed099ab"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0055",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "ordres de grandeur",
+   "échelle du vivant"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Range ces objets du plus petit au plus grand : bactérie, molécule d'eau, cellule du foie, virus de la grippe, anticorps. Lequel arrive en 3<sup>e</sup> position ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'anticorps",
+   "La bactérie",
+   "La cellule du foie",
+   "Le virus de la grippe"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Eau ≈ 0,3 nm ; anticorps ≈ 10 nm ; virus de la grippe ≈ 100 nm.",
+   "Bactérie ≈ 2 µm ; cellule du foie ≈ 25 µm.",
+   "Ordre : eau, anticorps, virus, bactérie, cellule : le 3e est le virus de la grippe."
+  ],
+  "pourquoi": {
+   "0": "L'anticorps (≈ 10 nm) est 2e : il est plus petit que le virus.",
+   "1": "La bactérie (≈ 2 µm) est 4e : elle est plus grande qu'un virus.",
+   "2": "La cellule du foie (≈ 25 µm) est la plus grande : 5e."
+  },
+  "methode_flash": "Facteur 10 à 100 entre chaque niveau : molécule, protéine, virus, bactérie, cellule eucaryote.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-0783a716a7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0056",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "grossissement",
+   "microscope optique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une cellule de 20 µm de diamètre est observée au microscope avec un grossissement de 500. Quelle est la taille de son image ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,1 mm",
+   "1 mm",
+   "1 cm",
+   "10 cm"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Taille de l'image = taille réelle × grossissement.",
+   "20 µm × 500 = 10 000 µm.",
+   "10 000 µm = 10 mm = 1 cm."
+  ],
+  "pourquoi": {
+   "0": "Tu as mal converti : 10 000 µm = 10 mm (1 mm = 1 000 µm), pas 0,1 mm.",
+   "1": "Tu t'es trompé d'un facteur 10 : 20 µm × 500 = 10 000 µm.",
+   "3": "Tu as converti 10 000 µm en 100 mm ; or 10 000 µm = 10 mm."
+  },
+  "methode_flash": "1 mm = 1 000 µm ; image = objet × grossissement.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0783a716a7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0057",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "microscope optique",
+   "pouvoir séparateur",
+   "ribosome"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Le microscope optique ne distingue pas les détails plus petits qu'environ 0,2 µm. Lequel de ces objets ne peux-tu pas y voir ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une bactérie (≈ 2 µm)",
+   "Un ribosome (≈ 25 nm)",
+   "Un noyau (≈ 6 µm)",
+   "Un chloroplaste (≈ 5 µm)"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Convertis : 0,2 µm = 200 nm.",
+   "Le ribosome (25 nm) est 8 fois plus petit que cette limite.",
+   "Réponse : le ribosome, visible seulement au microscope électronique."
+  ],
+  "pourquoi": {
+   "0": "2 µm est 10 fois plus grand que 0,2 µm : visible.",
+   "2": "6 µm est largement au-dessus de la limite : visible.",
+   "3": "5 µm est au-dessus de la limite : visible."
+  },
+  "methode_flash": "Optique : jusqu'à ≈ 0,2 µm ; ribosomes, virus et membranes : microscope électronique.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-0783a716a7"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0058",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "mitochondries",
+   "eucaryotes",
+   "procaryotes"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Un colorant se fixe seulement sur les mitochondries. Tu l'appliques à quatre préparations. Laquelle ne montre aucune trace de colorant ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Des levures de boulanger.",
+   "Des bactéries du yaourt.",
+   "Des cellules de feuille.",
+   "Des cellules de foie."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les mitochondries sont des organites des eucaryotes.",
+   "Levure (champignon), cellule de feuille et cellule de foie sont eucaryotes ; la bactérie est procaryote.",
+   "Réponse : les bactéries du yaourt."
+  ],
+  "pourquoi": {
+   "0": "La levure est un champignon, donc un eucaryote : elle a des mitochondries.",
+   "2": "La cellule de feuille respire aussi : elle a des mitochondries en plus des chloroplastes.",
+   "3": "La cellule de foie est riche en mitochondries."
+  },
+  "methode_flash": "Mitochondries chez tous les eucaryotes (animaux, plantes, champignons), jamais ailleurs.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-4a4dddc4fe"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0059",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "globule rouge",
+   "mitochondries",
+   "glycolyse"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quelle cellule humaine ne contient aucune mitochondrie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le neurone.",
+   "Le spermatozoïde.",
+   "La cellule musculaire.",
+   "Le globule rouge mature."
+  ],
+  "bonne": 3,
+  "correction": [
+   "En mûrissant, le globule rouge perd son noyau et ses organites.",
+   "Il produit son ATP uniquement par glycolyse, dans le cytosol.",
+   "Réponse : le globule rouge mature."
+  ],
+  "pourquoi": {
+   "0": "Le neurone consomme beaucoup d'ATP : il a de nombreuses mitochondries.",
+   "1": "Sa pièce intermédiaire est remplie de mitochondries qui alimentent le flagelle.",
+   "2": "Elle en a énormément."
+  },
+  "methode_flash": "Globule rouge : ni noyau ni mitochondries, ATP par glycolyse seulement.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4a4dddc4fe"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0060",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "chloroplaste",
+   "mitochondrie",
+   "cyanobactérie",
+   "algue"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Chez lequel de ces organismes trouve-t-on à la fois des mitochondries et des chloroplastes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un ver de terre, un animal.",
+   "Un champignon de Paris.",
+   "Une algue verte unicellulaire.",
+   "Une cyanobactérie photosynthétique."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Chloroplastes : seulement chez les eucaryotes photosynthétiques (plantes, algues).",
+   "Ces eucaryotes ont aussi des mitochondries.",
+   "Réponse : l'algue verte unicellulaire."
+  ],
+  "pourquoi": {
+   "0": "Animal : mitochondries, mais pas de chloroplastes.",
+   "1": "Il a des mitochondries, mais pas de chloroplastes.",
+   "3": "Elle fait la photosynthèse, mais c'est un procaryote : aucun organite."
+  },
+  "methode_flash": "Photosynthèse ≠ chloroplaste : la cyanobactérie fait la photosynthèse sans chloroplaste.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-4a4dddc4fe"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0061",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "enveloppe nucléaire",
+   "réticulum endoplasmique"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Des deux membranes qui entourent le noyau, la plus externe se continue directement avec :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "la membrane du réticulum granuleux",
+   "la membrane plasmique",
+   "la membrane externe des mitochondries",
+   "la membrane de l'appareil de Golgi"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le réticulum granuleux naît de la membrane externe du noyau.",
+   "Les ribosomes couvrent aussi cette membrane externe.",
+   "Réponse : la membrane du réticulum granuleux."
+  ],
+  "pourquoi": {
+   "1": "La membrane plasmique n'est pas reliée en continu au noyau.",
+   "2": "Les mitochondries ne font pas partie du système endomembranaire.",
+   "3": "Le Golgi est relié au réticulum par des vésicules, pas par une membrane continue."
+  },
+  "methode_flash": "Noyau et réticulum granuleux : une seule membrane continue.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-14708a84e3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0062",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "vésicules de transport",
+   "appareil de Golgi",
+   "réticulum endoplasmique"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Comment une protéine passe-t-elle du réticulum endoplasmique à l'appareil de Golgi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "En passant par les pores nucléaires.",
+   "En traversant librement le cytosol, sans emballage.",
+   "Par un canal continu qui relie leurs deux membranes.",
+   "Dans des vésicules qui vont du réticulum au Golgi."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une vésicule se détache du réticulum avec la protéine.",
+   "Elle fusionne ensuite avec la face d'entrée du Golgi.",
+   "Réponse : transport par vésicules."
+  ],
+  "pourquoi": {
+   "0": "Les pores relient noyau et cytosol, pas réticulum et Golgi.",
+   "1": "Une protéine destinée à la sécrétion reste toujours enfermée dans des membranes.",
+   "2": "Réticulum et Golgi ne sont pas en continuité : ils échangent par vésicules."
+  },
+  "methode_flash": "Entre compartiments séparés : on voyage en vésicule.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-14708a84e3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0063",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "système endomembranaire"
+  ],
+  "type": "definition",
+  "niveau": 3,
+  "enonce": "Quel ensemble forme le système endomembranaire d'une cellule animale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Mitochondries, lysosomes et ribosomes.",
+   "Enveloppe nucléaire, réticulum, Golgi, lysosomes.",
+   "Ribosomes, centrosome et microtubules.",
+   "Mitochondries, noyau et membrane plasmique."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le système endomembranaire regroupe les membranes reliées en continu ou par vésicules.",
+   "Il comprend l'enveloppe nucléaire, le réticulum, le Golgi, les lysosomes, les vésicules (et la membrane plasmique).",
+   "Les mitochondries et chloroplastes en sont exclus."
+  ],
+  "pourquoi": {
+   "0": "Mitochondries (autonomes) et ribosomes (sans membrane) n'en font pas partie.",
+   "2": "Ces structures n'ont pas de membrane.",
+   "3": "Les mitochondries n'appartiennent pas au système endomembranaire."
+  },
+  "methode_flash": "Endomembranes = tout ce qui échange par vésicules ; mitochondries et chloroplastes à part.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-14708a84e3"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0064",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "ribosomes",
+   "procaryotes",
+   "réticulum granuleux"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lis les affirmations suivantes.<br>I. Une bactérie possède des ribosomes, mais pas de réticulum endoplasmique.<br>II. Les ribosomes fixés au réticulum granuleux fabriquent notamment les protéines destinées à être sécrétées.<br>III. Un ribosome est entouré d'une membrane qui le sépare du cytosol.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "II et III seulement",
+   "I et II seulement",
+   "I, II et III"
+  ],
+  "bonne": 2,
+  "correction": [
+   "I : vrai, les ribosomes existent chez tous les êtres cellulaires ; le réticulum est propre aux eucaryotes.",
+   "II : vrai, la protéine entre dans le réticulum pendant sa synthèse.",
+   "III : faux, le ribosome (ARN + protéines) n'a pas de membrane. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "II est vrai aussi : c'est la voie des protéines sécrétées.",
+   "1": "I est vrai et III est faux : un ribosome n'a aucune membrane.",
+   "3": "III est faux : le ribosome n'est pas un compartiment entouré de membrane."
+  },
+  "methode_flash": "Ribosome = ARN + protéines, sans membrane, présent dans toutes les cellules.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-1df8855df0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0065",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "polysome",
+   "traduction"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Qu'appelle-t-on un polysome (ou polyribosome) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un ARNm lu en même temps par plusieurs ribosomes.",
+   "Un stock de ribosomes rangé dans le nucléole.",
+   "Un ribosome formé de nombreuses sous-unités identiques.",
+   "Une vésicule remplie de ribosomes."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Plusieurs ribosomes s'engagent l'un après l'autre sur le même ARNm.",
+   "Ils produisent plusieurs copies de la même protéine en même temps.",
+   "Réponse : ARNm + plusieurs ribosomes."
+  ],
+  "pourquoi": {
+   "1": "Ce n'est pas un stock : c'est une chaîne de ribosomes en train de traduire.",
+   "2": "Un ribosome n'a que deux sous-unités, de tailles différentes.",
+   "3": "Les ribosomes ne sont pas emballés en vésicules."
+  },
+  "methode_flash": "Polysome = un ARNm, plusieurs ribosomes, plusieurs protéines identiques.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1df8855df0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0066",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "bicouche lipidique",
+   "diffusion simple",
+   "perméabilité"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le cœur de la double couche de phospholipides repousse l'eau. Quelle molécule passe donc le plus facilement à travers, sans aide ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Une protéine.",
+   "Le glucose.",
+   "L'ion Na⁺.",
+   "Le dioxygène O₂."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le cœur de la membrane repousse ce qui est chargé ou très polaire.",
+   "Les petites molécules non polaires (O₂, CO₂) passent par diffusion simple.",
+   "Réponse : le dioxygène."
+  ],
+  "pourquoi": {
+   "0": "Bien trop grosse : elle entre ou sort par endocytose ou exocytose.",
+   "1": "Molécule polaire assez grosse : il lui faut un transporteur.",
+   "2": "Un ion chargé est repoussé par le cœur hydrophobe : il lui faut un canal ou une pompe."
+  },
+  "methode_flash": "Petit + non polaire = passe seul ; ion ou grosse molécule polaire = besoin d'une protéine.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-1df8855df0"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0067",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "chloroplaste",
+   "photosynthèse",
+   "fixation du CO₂"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On éclaire une algue verte en présence de CO₂ dont le carbone est radioactif (<sup>14</sup>C). Où retrouves-tu d'abord ce carbone radioactif ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Dans la matrice des mitochondries, qui absorbent le CO₂.",
+   "Dans l'ADN de son noyau.",
+   "Dans des glucides formés dans le stroma du chloroplaste.",
+   "Dans la chlorophylle des thylakoïdes, qui capte le CO₂."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le CO₂ est fixé pendant le cycle de Calvin, dans le stroma du chloroplaste.",
+   "Le carbone fixé se retrouve d'abord dans les glucides (sucres) produits.",
+   "Réponse : dans des glucides du stroma."
+  ],
+  "pourquoi": {
+   "0": "Les mitochondries rejettent du CO₂, elles ne le fixent pas.",
+   "1": "L'ADN n'est pas le premier produit de la fixation du CO₂ : il faudrait de nombreuses étapes.",
+   "3": "La chlorophylle capte la lumière, pas le CO₂."
+  },
+  "methode_flash": "Lumière captée dans les thylakoïdes ; CO₂ fixé en sucres dans le stroma.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "remodelee",
+   "modele": "f-902a345e3b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0068",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "chloroplaste",
+   "photosynthèse",
+   "ATP"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Que produit un chloroplaste éclairé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De l'ATP seulement, sans aucun glucide.",
+   "Du dioxygène, de l'ATP et des glucides.",
+   "Du CO₂ et de l'eau, à partir de glucose.",
+   "De la cellulose qu'il dépose dans la paroi."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Phase lumineuse : O₂ libéré, ATP et transporteurs réduits formés.",
+   "Fixation du CO₂ : ces molécules servent à produire des glucides.",
+   "Réponse : O₂, ATP et glucides."
+  ],
+  "pourquoi": {
+   "0": "L'ATP produit sert justement à fabriquer des glucides.",
+   "2": "C'est le bilan de la respiration, pas de la photosynthèse.",
+   "3": "La cellulose est assemblée à la membrane plasmique, pas dans le chloroplaste."
+  },
+  "methode_flash": "Chloroplaste : lumière + CO₂ + H₂O → glucides + O₂ (l'ATP est un intermédiaire).",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-902a345e3b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0069",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "amidon",
+   "plastes",
+   "transport des glucides"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Les cellules d'un tubercule de pomme de terre, sous terre, contiennent beaucoup d'amidon dans des plastes sans chlorophylle. D'où vient le glucose de cet amidon ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Des feuilles, qui l'ont fabriqué puis exporté par la sève.",
+   "Du sol, d'où il est absorbé par les racines.",
+   "De la photosynthèse réalisée dans le tubercule.",
+   "Des mitochondries du tubercule, qui le fabriquent."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le glucose est produit par photosynthèse dans les feuilles éclairées.",
+   "Il voyage dans la sève (sous forme de saccharose) jusqu'aux organes de réserve.",
+   "Le tubercule le stocke en amidon."
+  ],
+  "pourquoi": {
+   "1": "Les racines absorbent de l'eau et des ions minéraux, pas du glucose.",
+   "2": "Sans lumière et sans chlorophylle, le tubercule ne fait pas de photosynthèse.",
+   "3": "Les mitochondries dégradent le glucose, elles n'en fabriquent pas."
+  },
+  "methode_flash": "Feuilles = source de sucres ; tubercules, graines, racines = organes de stockage.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "variante",
+   "modele": "f-902a345e3b"
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "bi-b1-0070",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "lysosome",
+   "digestion intracellulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quel organite contient des enzymes digestives qui fonctionnent en milieu acide ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le chloroplaste.",
+   "Le ribosome.",
+   "Le lysosome.",
+   "Le centrosome."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le lysosome est une vésicule (une membrane) remplie d'enzymes digestives.",
+   "Son intérieur est acide (pH ≈ 5) : ses enzymes y travaillent le mieux.",
+   "Réponse : le lysosome."
+  ],
+  "pourquoi": {
+   "0": "Le chloroplaste fait la photosynthèse.",
+   "1": "Le ribosome fabrique des protéines ; il ne digère rien et n'a pas de membrane.",
+   "3": "Le centrosome organise les microtubules."
+  },
+  "methode_flash": "Lysosome = « estomac » de la cellule.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0071",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "diffusion facilitée",
+   "transport passif",
+   "protéine de transport"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Le glucose entre dans un globule rouge grâce à une protéine de transport, du plus concentré vers le moins concentré, sans dépense d'ATP. Ce mode de passage est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "une diffusion facilitée",
+   "une endocytose",
+   "un transport actif",
+   "une diffusion simple"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Sens du gradient + pas d'ATP : transport passif.",
+   "Une protéine aide le passage : diffusion facilitée.",
+   "Réponse : diffusion facilitée."
+  ],
+  "pourquoi": {
+   "1": "L'endocytose enferme des substances dans une vésicule ; ici, c'est une protéine de transport.",
+   "2": "Pas de dépense d'énergie et passage dans le sens du gradient : ce n'est pas actif.",
+   "3": "En diffusion simple, la molécule traverse la bicouche seule, sans protéine."
+  },
+  "methode_flash": "Passif sans protéine = simple ; passif avec protéine = facilitée ; contre le gradient = actif.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0072",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "phagocytose",
+   "endocytose"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un globule blanc entoure une bactérie avec des replis de sa membrane, puis l'enferme dans une vésicule. Comment appelle-t-on ce mécanisme ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La diffusion facilitée.",
+   "La phagocytose.",
+   "L'osmose.",
+   "L'exocytose."
+  ],
+  "bonne": 1,
+  "correction": [
+   "La cellule englobe une grosse particule dans une vésicule formée par sa membrane.",
+   "C'est une endocytose ; pour une particule solide, on parle de phagocytose.",
+   "Réponse : phagocytose."
+  ],
+  "pourquoi": {
+   "0": "La diffusion facilitée fait passer de petites molécules par des protéines, pas une bactérie entière.",
+   "2": "L'osmose concerne le passage de l'eau à travers une membrane.",
+   "3": "L'exocytose fait sortir le contenu d'une vésicule ; ici, quelque chose entre."
+  },
+  "methode_flash": "Endo = entrer, exo = sortir ; phago = « manger » une particule.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0073",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "exocytose",
+   "vésicules de sécrétion",
+   "membrane plasmique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Lors de l'exocytose d'une hormone, la vésicule de sécrétion fusionne avec la membrane plasmique. Quelle conséquence a cette fusion sur la membrane plasmique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Sa surface diminue, car la vésicule emporte un morceau de membrane.",
+   "Elle se perce et le cytosol s'écoule dehors.",
+   "Elle devient une double membrane à cet endroit.",
+   "Sa surface augmente, car la membrane de la vésicule s'y ajoute."
+  ],
+  "bonne": 3,
+  "correction": [
+   "La membrane de la vésicule fusionne avec la membrane plasmique.",
+   "Le contenu sort ; la membrane de la vésicule devient une partie de la membrane plasmique.",
+   "Réponse : la surface augmente (l'endocytose la reprend ensuite)."
+  ],
+  "pourquoi": {
+   "0": "C'est ce qui se passe lors de l'endocytose, pas de l'exocytose.",
+   "1": "La fusion ne crée pas de trou : seul le contenu de la vésicule sort.",
+   "2": "Les bicouches fusionnent en une seule membrane continue."
+  },
+  "methode_flash": "Exocytose ajoute de la membrane, endocytose en retire : équilibre.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0074",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "mosaïque fluide",
+   "membrane plasmique",
+   "protéines membranaires"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Lis les affirmations suivantes sur la membrane plasmique.<br>I. Les phospholipides peuvent se déplacer latéralement dans leur feuillet.<br>II. Certaines protéines traversent toute l'épaisseur de la bicouche.<br>III. Les glucides de la membrane sont tournés vers le cytosol.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I seulement",
+   "I et II seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "I : vrai, la membrane est fluide.",
+   "II : vrai, protéines transmembranaires (canaux, pompes, récepteurs).",
+   "III : faux, les glucides sont sur la face externe. Réponse : I et II."
+  ],
+  "pourquoi": {
+   "0": "II est vrai aussi : canaux et pompes traversent toute la bicouche.",
+   "2": "III est faux et I est vrai (la membrane est fluide).",
+   "3": "III est faux : les glucides (glycocalyx) sont tournés vers l'extérieur."
+  },
+  "methode_flash": "Mosaïque fluide : lipides mobiles, protéines enchâssées, sucres dehors.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0075",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "tonicité",
+   "osmose",
+   "milieu hypotonique"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Le cytoplasme d'une cellule animale a une concentration totale en solutés équivalente à 0,3 mol/L. On la place dans une solution de glucose à 0,1 mol/L. Que se passe-t-il ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le milieu est hypotonique : l'eau entre et la cellule gonfle.",
+   "Le milieu est hypotonique : l'eau sort et la cellule rétrécit.",
+   "Le milieu est isotonique : rien ne change.",
+   "Le milieu est hypertonique : l'eau sort et la cellule rétrécit."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Extérieur 0,1 mol/L < intérieur 0,3 mol/L : le milieu est hypotonique.",
+   "L'eau va vers le compartiment le plus concentré : elle entre.",
+   "Réponse : la cellule gonfle (et peut éclater)."
+  ],
+  "pourquoi": {
+   "1": "Bon mot, mauvais sens : l'eau va vers le plus concentré, donc vers la cellule.",
+   "2": "Isotonique voudrait dire 0,3 mol/L de part et d'autre.",
+   "3": "0,1 mol/L est MOINS concentré que 0,3 mol/L : le milieu est hypotonique."
+  },
+  "methode_flash": "Hypo- = moins concentré dehors → l'eau entre ; hyper- = plus concentré dehors → l'eau sort.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0076",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "isotonie",
+   "osmolarité",
+   "dissociation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Le chlorure de sodium NaCl se dissocie entièrement dans l'eau (Na⁺ + Cl⁻), le glucose non. Quelle solution est isotonique à une solution de glucose à 0,3 mol/L ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "NaCl à 0,15 mol/L",
+   "Glucose à 0,15 mol/L",
+   "NaCl à 0,3 mol/L",
+   "NaCl à 0,6 mol/L"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'osmose dépend du nombre total de particules dissoutes.",
+   "Glucose 0,3 mol/L → 0,3 mol/L de particules.",
+   "NaCl donne 2 ions : 0,3 ÷ 2 = 0,15 mol/L de NaCl."
+  ],
+  "pourquoi": {
+   "1": "Le glucose ne se dissocie pas : il faudrait 0,3 mol/L de glucose.",
+   "2": "Tu as oublié la dissociation : 0,3 mol/L de NaCl donne 0,6 mol/L de particules.",
+   "3": "Tu as multiplié par 2 au lieu de diviser : cela donne 1,2 mol/L de particules."
+  },
+  "methode_flash": "Compte les particules : NaCl × 2, CaCl₂ × 3, glucose × 1.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0077",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "rapport surface/volume",
+   "taille des cellules"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On modélise une cellule par un cube. Si la longueur de son côté double, que devient son rapport surface/volume ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il double.",
+   "Il est divisé par 4.",
+   "Il ne change pas.",
+   "Il est divisé par 2."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Surface = 6a², volume = a³, donc surface/volume = 6/a.",
+   "Si a double, 6/a est divisé par 2 (surface × 4, volume × 8).",
+   "Réponse : divisé par 2."
+  ],
+  "pourquoi": {
+   "0": "La surface est multipliée par 4 et le volume par 8 : le rapport diminue.",
+   "1": "Le rapport vaut 6/a : doubler a le divise par 2, pas par 4.",
+   "2": "Surface et volume n'augmentent pas au même rythme."
+  },
+  "methode_flash": "Plus une cellule grossit, moins elle a de surface d'échange par unité de volume.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0078",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "appareil de Golgi",
+   "organites",
+   "cellule animale"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "Sur le schéma de cellule animale, quel numéro désigne l'appareil de Golgi ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 350 240' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif' font-size='13' role='img'><rect x='0' y='0' width='350' height='240' fill='#ffffff'/><path d='M 60 40 Q 170 5 290 45 Q 340 120 285 195 Q 170 235 70 195 Q 15 120 60 40 Z' fill='#fdf3ea' stroke='#4a4a4a' stroke-width='1.6'/><circle cx='120' cy='115' r='36' fill='#d9cdee' stroke='#5b4a8a' stroke-width='2.2'/><circle cx='126' cy='110' r='10' fill='#7c68b0'/><path d='M 165 101 Q 185 93 205 101 Q 225 109 240 101' fill='none' stroke='#3f6f9a' stroke-width='2.2'/><circle cx='168' cy='97' r='2' fill='#1d3b57'/><circle cx='181' cy='99' r='2' fill='#1d3b57'/><circle cx='194' cy='97' r='2' fill='#1d3b57'/><circle cx='207' cy='99' r='2' fill='#1d3b57'/><circle cx='220' cy='97' r='2' fill='#1d3b57'/><circle cx='233' cy='99' r='2' fill='#1d3b57'/><path d='M 165 115 Q 185 107 205 115 Q 225 123 240 115' fill='none' stroke='#3f6f9a' stroke-width='2.2'/><circle cx='168' cy='111' r='2' fill='#1d3b57'/><circle cx='181' cy='113' r='2' fill='#1d3b57'/><circle cx='194' cy='111' r='2' fill='#1d3b57'/><circle cx='207' cy='113' r='2' fill='#1d3b57'/><circle cx='220' cy='111' r='2' fill='#1d3b57'/><circle cx='233' cy='113' r='2' fill='#1d3b57'/><path d='M 165 129 Q 185 121 205 129 Q 225 137 240 129' fill='none' stroke='#3f6f9a' stroke-width='2.2'/><circle cx='168' cy='125' r='2' fill='#1d3b57'/><circle cx='181' cy='127' r='2' fill='#1d3b57'/><circle cx='194' cy='125' r='2' fill='#1d3b57'/><circle cx='207' cy='127' r='2' fill='#1d3b57'/><circle cx='220' cy='125' r='2' fill='#1d3b57'/><circle cx='233' cy='127' r='2' fill='#1d3b57'/><path d='M 175 170 Q 205 158 235 170' fill='none' stroke='#b0602a' stroke-width='4' stroke-linecap='round'/><path d='M 177 178 Q 205 166 233 178' fill='none' stroke='#b0602a' stroke-width='4' stroke-linecap='round'/><path d='M 179 186 Q 205 174 231 186' fill='none' stroke='#b0602a' stroke-width='4' stroke-linecap='round'/><path d='M 181 194 Q 205 182 229 194' fill='none' stroke='#b0602a' stroke-width='4' stroke-linecap='round'/><circle cx='246' cy='176' r='4' fill='none' stroke='#b0602a' stroke-width='2'/><g transform='rotate(10 225 62)'><ellipse cx='225' cy='62' rx='22' ry='10' fill='#f4c99a' stroke='#a8642a' stroke-width='1.5'/><polyline points='208.0,55.0 213.7,69.0 219.3,55.0 225.0,69.0 230.7,55.0 236.3,69.0 242.0,55.0' fill='none' stroke='#a8642a' stroke-width='1.2'/></g><circle cx='92' cy='182' r='9' fill='#f2b8b8' stroke='#9a3a3a' stroke-width='1.5'/><circle cx='89' cy='180' r='1.6' fill='#9a3a3a'/><circle cx='95' cy='184' r='1.6' fill='#9a3a3a'/><circle cx='92' cy='177' r='1.6' fill='#9a3a3a'/><line x1='120' y1='79' x2='120' y2='22' stroke='#222' stroke-width='1'/><circle cx='120' cy='16' r='9' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='120' y='20.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>1</text><line x1='240' y1='101' x2='320' y2='101' stroke='#222' stroke-width='1'/><circle cx='330' cy='101' r='10' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='330' y='105.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>2</text><line x1='235' y1='186' x2='320' y2='196' stroke='#222' stroke-width='1'/><circle cx='330' cy='196' r='10' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='330' y='200.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>3</text><line x1='247' y1='62' x2='320' y2='50' stroke='#222' stroke-width='1'/><circle cx='330' cy='50' r='10' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='330' y='54.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>4</text><line x1='83' y1='182' x2='30' y2='214' stroke='#222' stroke-width='1'/><circle cx='22' cy='220' r='9' fill='#ffffff' stroke='#222' stroke-width='1.3'/><text x='22' y='224.5' text-anchor='middle' font-size='13' font-weight='bold' fill='#222'>5</text></svg>",
+   "alt": "Schéma d'une cellule animale avec cinq structures numérotées : 1 une grosse structure ronde à double contour avec un point foncé, 2 des membranes parallèles ondulées couvertes de petits grains, 3 une pile de sacs aplatis et courbés avec une petite vésicule, 4 un organite ovale à replis internes, 5 une petite vésicule ronde rosée."
+  },
+  "texte_long": null,
+  "propositions": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le Golgi : une pile de sacs aplatis et courbés, entourée de petites vésicules.",
+   "Les membranes couvertes de grains (2) sont le réticulum granuleux.",
+   "Réponse : 3."
+  ],
+  "pourquoi": {
+   "0": "1 est le noyau, avec son nucléole.",
+   "1": "2 est le réticulum endoplasmique granuleux, couvert de ribosomes.",
+   "3": "4 est une mitochondrie, avec ses crêtes."
+  },
+  "methode_flash": "Golgi = pile de « crêpes » courbées ; réticulum granuleux = membranes avec grains.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0079",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "théorie cellulaire"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Selon la théorie cellulaire, quelle affirmation est vraie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les cellules peuvent apparaître spontanément dans un milieu nutritif.",
+   "Les virus sont les plus petites cellules connues.",
+   "Toute cellule provient de la division d'une cellule préexistante.",
+   "Seuls les animaux sont faits de cellules."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Théorie cellulaire : tout être vivant est fait de cellules ; la cellule est l'unité du vivant.",
+   "Toute cellule naît d'une autre cellule.",
+   "Réponse : toute cellule provient d'une cellule préexistante."
+  ],
+  "pourquoi": {
+   "0": "C'est l'ancienne idée de génération spontanée, réfutée.",
+   "1": "Les virus ne sont pas des cellules.",
+   "3": "Tous les êtres vivants sont faits d'une ou de plusieurs cellules."
+  },
+  "methode_flash": "Cellule = unité de structure, de fonction et de reproduction du vivant.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0080",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "turgescence",
+   "vacuole",
+   "paroi"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Une plante fanée qu'on arrose redevient rigide en quelques heures. Pourquoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'eau entre dans les vacuoles, qui poussent sur la paroi.",
+   "La paroi fabrique de la cellulose supplémentaire.",
+   "Les chloroplastes produisent de l'eau en grande quantité.",
+   "L'eau remplace la membrane plasmique abîmée."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le sol arrosé est moins concentré que les cellules : l'eau entre par osmose.",
+   "Les vacuoles gonflent et poussent sur la paroi rigide.",
+   "Cette pression (turgescence) rend la plante rigide."
+  ],
+  "pourquoi": {
+   "1": "La paroi ne s'épaissit pas en quelques heures ; c'est la pression de l'eau qui joue.",
+   "2": "La photosynthèse consomme de l'eau ; elle n'en fabrique pas pour regonfler les cellules.",
+   "3": "L'eau ne remplace pas une membrane."
+  },
+  "methode_flash": "Turgescence = vacuole pleine qui pousse sur la paroi.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0081",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "aquaporines",
+   "perméabilité à l'eau"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Certaines cellules du rein laissent passer l'eau très vite à travers leur membrane. Grâce à quoi ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Des vésicules d'exocytose remplies d'eau.",
+   "Des canaux protéiques spécialisés, les aquaporines.",
+   "Des pompes qui consomment de l'ATP pour pousser l'eau.",
+   "Des trous permanents dans la bicouche."
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'eau traverse lentement la bicouche seule.",
+   "Des protéines-canaux, les aquaporines, accélèrent fortement son passage (toujours passif).",
+   "Réponse : les aquaporines."
+  ],
+  "pourquoi": {
+   "0": "L'eau ne traverse pas en masse par vésicules.",
+   "2": "L'eau suit l'osmose : son passage est passif, sans pompe.",
+   "3": "La bicouche n'a pas de trous ; ce sont des protéines-canaux."
+  },
+  "methode_flash": "Aquaporine = canal à eau ; le sens reste fixé par l'osmose.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "bi-b1-0082",
+  "matiere": "biologie",
+  "chapitre": "B1",
+  "notions": [
+   "ordres de grandeur",
+   "volume cellulaire",
+   "procaryote"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Une bactérie et une cellule de foie sont assimilées à des sphères de diamètres 2 µm et 20 µm. Combien de fois le volume de la cellule de foie est-il plus grand ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "10 fois",
+   "100 fois",
+   "1 000 fois",
+   "10 000 fois"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Rapport des diamètres : 20 ÷ 2 = 10.",
+   "Le volume d'une sphère varie comme le cube du diamètre.",
+   "10³ = 1 000."
+  ],
+  "pourquoi": {
+   "0": "C'est le rapport des diamètres ; le volume varie comme le cube du diamètre.",
+   "1": "Tu as élevé au carré (surface) au lieu du cube (volume).",
+   "3": "Le rapport des diamètres est 10 : 10³ = 1 000, pas 10⁴."
+  },
+  "methode_flash": "Longueur × k → surface × k², volume × k³.",
+  "temps_cible": 105,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "p2-r2-0001",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "corrélation et causalité",
+   "facteur de confusion"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Dans une ville, les semaines où les magasins vendent le plus de ventilateurs sont aussi celles où les médecins voient le plus d'intoxications alimentaires. Quelle est l'explication la plus plausible ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ce lien prouve que les magasins de ventilateurs vendent aussi des aliments avariés.",
+   "Les intoxications alimentaires poussent les gens à acheter des ventilateurs.",
+   "Avoir un ventilateur chez soi rend les aliments plus dangereux à manger.",
+   "La chaleur fait vendre des ventilateurs et aide les microbes à se multiplier."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Deux grandeurs qui varient ensemble ne sont pas forcément cause l'une de l'autre.",
+   "Ici, un troisième facteur, la chaleur, augmente les deux : on achète des ventilateurs, et les aliments mal conservés s'abîment plus vite.",
+   "L'explication la plus plausible est la chaleur (facteur de confusion)."
+  ],
+  "pourquoi": {
+   "0": "Rien dans les données ne parle de ce que vendent ces magasins : c'est une explication inventée.",
+   "1": "C'est une causalité inversée sans aucun mécanisme crédible.",
+   "2": "Tu transformes une corrélation en cause directe sans chercher un troisième facteur."
+  },
+  "methode_flash": "Corrélation ≠ causalité : cherche d'abord un troisième facteur commun.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r2-0002",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "groupe témoin"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Dans un essai, un groupe d'enfants reçoit un nouveau sirop contre la toux et un second groupe, semblable, ne le reçoit pas. À quoi sert le second groupe ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "À augmenter le nombre d'enfants traités pendant l'essai.",
+   "À voir ce qui se passe sans le sirop, dans les mêmes conditions, pour comparer.",
+   "À montrer que le sirop est efficace chez tous les enfants.",
+   "À remplacer les enfants du premier groupe qui abandonnent l'essai."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Beaucoup de toux guérissent seules en quelques jours.",
+   "Le groupe témoin montre l'évolution sans traitement.",
+   "L'effet du sirop est la différence entre les deux groupes."
+  ],
+  "pourquoi": {
+   "0": "Le second groupe ne reçoit justement pas le sirop.",
+   "2": "Un groupe témoin ne prouve rien d'avance : il permet de mesurer l'effet, qui peut être nul.",
+   "3": "Le groupe témoin n'est pas une réserve : il sert de point de comparaison."
+  },
+  "methode_flash": "Pas de comparaison, pas de preuve : il faut un groupe témoin.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0003",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "placebo",
+   "effet placebo"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pourquoi donne-t-on au groupe témoin un <b>placebo</b> (comprimé identique, sans substance active) plutôt que rien du tout ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que le placebo soigne la maladie aussi bien que le médicament.",
+   "Pour que les patients du groupe témoin guérissent plus vite.",
+   "Pour que l'effet « se sentir soigné » existe dans les deux groupes.",
+   "Pour diminuer le coût de l'essai pour l'hôpital."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Se sentir traité peut, à lui seul, améliorer certains symptômes (effet placebo).",
+   "Si les deux groupes prennent un comprimé, cet effet est présent des deux côtés.",
+   "La différence observée vient alors de la substance active."
+  ],
+  "pourquoi": {
+   "0": "Le placebo n'a pas de substance active : il sert de référence, pas de traitement.",
+   "1": "Le but n'est pas d'aider ce groupe, mais de rendre les deux groupes comparables.",
+   "3": "Fabriquer un placebo identique coûte de l'argent : ce n'est pas le but."
+  },
+  "methode_flash": "Placebo = même rituel sans substance active, pour isoler l'effet du médicament.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0004",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "randomisation",
+   "essai randomisé"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un essai, on <b>tire au sort</b> les patients qui recevront le nouveau traitement ou le traitement habituel. Quel est le principal intérêt de ce tirage au sort ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Laisser le médecin choisir les patients qui en ont le plus besoin.",
+   "Garantir que le nouveau traitement se montrera efficace.",
+   "Rendre les groupes comparables, même pour des facteurs non mesurés.",
+   "Supprimer l'effet placebo dans les deux groupes de patients."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Si le médecin choisit, il peut mettre sans le vouloir les patients les moins graves dans un groupe.",
+   "Le hasard répartit en moyenne tous les facteurs (âge, gravité, habitudes…), connus ou non.",
+   "Une différence de résultat peut alors être attribuée au traitement."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : le hasard empêche le médecin de choisir, ce qui créerait des groupes différents.",
+   "1": "Le tirage au sort ne favorise aucun traitement : il rend la comparaison équitable.",
+   "3": "L'effet placebo est neutralisé par l'aveugle et le placebo, pas par le tirage au sort."
+  },
+  "methode_flash": "Tirage au sort = groupes comparables = différence attribuable au traitement.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0005",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "double aveugle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un essai en <b>double aveugle</b>, ni les patients ni les médecins qui les suivent ne savent qui reçoit le vrai traitement. Quel est le principal intérêt ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Empêcher les patients de changer de groupe en cours d'essai.",
+   "Éviter que les attentes des uns et des autres faussent les résultats.",
+   "Permettre de mener l'essai avec beaucoup moins de patients.",
+   "Garantir que les deux groupes ont le même âge moyen au départ."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un patient qui se sait traité peut se sentir mieux ; un médecin qui le sait peut le juger mieux.",
+   "En cachant l'attribution aux deux, on évite ces influences.",
+   "Les résultats reflètent alors l'effet du traitement lui-même."
+  ],
+  "pourquoi": {
+   "0": "L'aveugle ne sert pas à bloquer les changements de groupe.",
+   "2": "L'aveugle ne réduit pas le nombre de patients nécessaire.",
+   "3": "C'est le rôle du tirage au sort, pas de l'aveugle."
+  },
+  "methode_flash": "Aveugle = on cache qui reçoit quoi, pour neutraliser les attentes.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0006",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "biais de sélection",
+   "échantillon"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Pour estimer le temps que les adultes passent chaque jour sur Internet, un site web propose un questionnaire à ses visiteurs. Résultat : 5 h par jour en moyenne. Quel est le principal problème ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les gens surestiment toujours leur temps d'écran.",
+   "La moyenne n'est jamais un bon indicateur.",
+   "Le nombre de réponses est forcément trop faible.",
+   "Seuls des internautes, souvent assidus, ont pu répondre."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les répondants sont des visiteurs du site : ils sont en ligne au moment de répondre.",
+   "Les personnes qui n'utilisent pas ou peu Internet n'ont presque aucune chance d'être interrogées.",
+   "C'est un biais de sélection : le résultat surestime la moyenne de tous les adultes."
+  ],
+  "pourquoi": {
+   "0": "C'est une affirmation générale, non démontrée ici ; le défaut principal est le choix des répondants.",
+   "1": "La moyenne peut être utile ; le problème vient de qui a répondu, pas du calcul.",
+   "2": "L'énoncé ne donne pas le nombre de réponses : même très nombreuses, elles resteraient biaisées."
+  },
+  "methode_flash": "Avant le résultat, demande-toi : qui a pu répondre, et qui n'a pas pu ?",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0007",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "biais du survivant",
+   "biais de sélection"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Une étude porte sur les restaurants ouverts depuis plus de 20 ans : 80 % d'entre eux ont une terrasse. Un consultant conclut : « Ouvrez une terrasse pour durer. » Quelle est la faille principale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Elle ignore les restaurants fermés, qui avaient peut-être aussi une terrasse.",
+   "Il aurait fallu étudier des restaurants ouverts depuis plus de 30 ans.",
+   "Les terrasses ne servent vraiment qu'aux beaux jours d'été.",
+   "80 % n'est pas une proportion assez élevée pour conclure."
+  ],
+  "bonne": 0,
+  "correction": [
+   "On n'a regardé que les « survivants ».",
+   "Pour savoir si la terrasse aide à durer, il faut comparer avec les restaurants qui ont fermé.",
+   "Si 80 % des restaurants fermés avaient aussi une terrasse, la terrasse n'explique rien : c'est le biais du survivant."
+  ],
+  "pourquoi": {
+   "1": "Changer la durée ne règle rien : on n'étudierait toujours que les survivants.",
+   "2": "C'est un avis sur les terrasses, pas une critique de la méthode.",
+   "3": "Même 100 % ne suffirait pas : le problème est l'absence des restaurants disparus."
+  },
+  "methode_flash": "Biais du survivant : on oublie ceux qui ont disparu avant l'étude.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0008",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "causalité inverse"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On observe que les personnes qui prennent souvent des antidouleurs ont plus souvent mal au dos que les autres. Quelle interprétation est la plus plausible ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Ce sont surtout les douleurs qui poussent à prendre des antidouleurs.",
+   "Les antidouleurs provoquent les maux de dos.",
+   "Il n'existe aucun lien entre ces deux observations.",
+   "Les antidouleurs sont inefficaces contre les maux de dos."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Une corrélation entre A et B peut venir de A ⇒ B, de B ⇒ A ou d'un troisième facteur.",
+   "Ici, avoir mal au dos est une raison évidente de prendre un antidouleur.",
+   "C'est un cas de causalité inverse."
+  ],
+  "pourquoi": {
+   "1": "Tu choisis le sens de causalité sans le justifier : le sens inverse est bien plus crédible.",
+   "2": "Il y a bien un lien statistique ; la question est son sens.",
+   "3": "Une association ne mesure pas l'efficacité : il faudrait un essai comparatif."
+  },
+  "methode_flash": "Devant un lien, teste toujours le sens inverse : B ne cause-t-il pas A ?",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0009",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "généralisation abusive",
+   "anecdote"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "« Mon arrière-grand-mère a fumé toute sa vie et a vécu jusqu'à 97 ans, donc fumer n'est pas si dangereux. » Quel est le défaut de ce raisonnement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il faudrait seulement savoir combien de cigarettes elle fumait par jour.",
+   "Il faudrait qu'elle ait dépassé 100 ans pour pouvoir conclure.",
+   "Un seul cas ne renseigne pas sur le risque moyen dans une population.",
+   "Il n'y en a pas, si l'histoire de l'arrière-grand-mère est vraie."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un risque est une fréquence : il se mesure sur un grand groupe.",
+   "Des exceptions existent toujours ; elles n'annulent pas une tendance.",
+   "C'est une généralisation abusive à partir d'un cas."
+  ],
+  "pourquoi": {
+   "0": "Ce détail ne changerait rien : on aurait toujours un seul cas.",
+   "1": "Aucun âge atteint par une seule personne ne permet de conclure sur un risque.",
+   "3": "Même vraie, une histoire isolée ne mesure pas un risque : il faut comparer des milliers de personnes."
+  },
+  "methode_flash": "Une anecdote n'est pas une statistique.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0010",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "taille d'échantillon",
+   "groupe témoin"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Une crème antirides est testée sur 6 personnes : 4 voient une amélioration. La publicité annonce : « efficace chez 67 % des utilisatrices ». Quel est le principal problème ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il aurait fallu tester la crème uniquement sur des hommes.",
+   "Le calcul est faux : 4 personnes sur 6, cela fait 75 % et non 67 %.",
+   "67 % est un taux trop faible pour faire de la publicité.",
+   "Trop peu de personnes et pas de groupe témoin : ce chiffre ne prouve rien."
+  ],
+  "bonne": 3,
+  "correction": [
+   "4 / 6 ≈ 67 % : le calcul est correct.",
+   "Mais sur 6 personnes, une seule de plus ou de moins change le résultat de 17 points.",
+   "Et sans groupe témoin, on ne sait pas combien se seraient améliorées sans crème."
+  ],
+  "pourquoi": {
+   "0": "Changer de public ne règle ni la taille de l'échantillon ni l'absence de témoin.",
+   "1": "4 / 6 = 2 / 3 ≈ 67 % : le calcul est juste, c'est la méthode qui pose problème.",
+   "2": "Le niveau du taux n'est pas la question : il n'est pas fiable."
+  },
+  "methode_flash": "Petit échantillon + pas de témoin = pourcentage sans valeur de preuve.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0011",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "risque relatif et absolu",
+   "données relatives vs absolues"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un article titre : « Ce médicament <b>double</b> le risque de caillot ! » Dans l'étude, le risque passe de 1 cas pour 10 000 personnes à 2 cas pour 10 000 personnes par an. Quelle phrase est juste ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le risque augmente de 100 cas pour 10 000 personnes par an.",
+   "Le risque augmente de 1 cas pour 10 000 personnes par an.",
+   "Le risque de caillot augmente de 2 % par an.",
+   "Une personne sur deux qui prend le médicament aura un caillot."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Risque relatif : 2 / 1 = 2, d'où le « double ».",
+   "Différence absolue : 2 − 1 = 1 cas pour 10 000 personnes par an (0,01 point de pourcentage).",
+   "Le titre est exact en relatif, mais l'augmentation absolue est très faible."
+  ],
+  "pourquoi": {
+   "0": "Tu as confondu « +100 % » (le doublement) avec « +100 cas ».",
+   "2": "Le risque final est 2 pour 10 000, soit 0,02 % : l'augmentation est de 0,01 point.",
+   "3": "« Doubler » porte sur un risque très faible : on passe de 0,01 % à 0,02 %, pas à 50 %."
+  },
+  "methode_flash": "Un « × 2 » ne veut rien dire sans le risque de départ : demande toujours les chiffres absolus.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0012",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "facteur de confusion",
+   "âge"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une ville, les personnes qui portent des lunettes de lecture ont plus souvent de l'hypertension artérielle. Quel facteur explique le mieux ce lien ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'âge, qui augmente le besoin de lunettes et le risque d'hypertension.",
+   "Les personnes hypertendues lisent davantage que les autres.",
+   "Les lunettes de lecture font monter la tension artérielle.",
+   "Le hasard : ce lien disparaîtra dans une autre ville."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La vue de près baisse avec l'âge (besoin de lunettes de lecture).",
+   "Le risque d'hypertension augmente aussi avec l'âge.",
+   "L'âge est un facteur de confusion : il crée un lien sans relation de cause."
+  ],
+  "pourquoi": {
+   "1": "Ce mécanisme est inventé et n'explique pas pourquoi elles auraient besoin de lunettes.",
+   "2": "Tu prends une corrélation pour une cause sans chercher de facteur commun.",
+   "3": "Le lien a une explication simple et attendue : il n'y a pas de raison de l'attribuer au hasard."
+  },
+  "methode_flash": "Âge, revenu, tabac, saison : les facteurs de confusion les plus fréquents.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0013",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "nuage de points",
+   "facteur de confusion"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Chaque point du graphique représente un festival de musique de l'été : le nombre de secouristes présents et le nombre de malaises soignés sur place. Quelle conclusion est la plus raisonnable ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='260' fill='#ffffff'/><line x1='52' y1='216' x2='346' y2='216' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='216' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='216' x2='52' y2='216' stroke='#222222' stroke-width='1.5'/><text x='45' y='220' font-size='12' text-anchor='end' fill='#222222'>0</text><line x1='48' y1='170.5' x2='52' y2='170.5' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='170.5' x2='346' y2='170.5' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='174.5' font-size='12' text-anchor='end' fill='#222222'>50</text><line x1='48' y1='125' x2='52' y2='125' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='125' x2='346' y2='125' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='129' font-size='12' text-anchor='end' fill='#222222'>100</text><line x1='48' y1='79.5' x2='52' y2='79.5' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='79.5' x2='346' y2='79.5' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='83.5' font-size='12' text-anchor='end' fill='#222222'>150</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='346' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>200</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Malaises soignés sur place</text><line x1='52' y1='216' x2='52' y2='220' stroke='#222222' stroke-width='1.5'/><text x='52' y='233' font-size='12' text-anchor='middle' fill='#222222'>0</text><line x1='101' y1='216' x2='101' y2='220' stroke='#222222' stroke-width='1.5'/><text x='101' y='233' font-size='12' text-anchor='middle' fill='#222222'>5</text><line x1='150' y1='216' x2='150' y2='220' stroke='#222222' stroke-width='1.5'/><text x='150' y='233' font-size='12' text-anchor='middle' fill='#222222'>10</text><line x1='199' y1='216' x2='199' y2='220' stroke='#222222' stroke-width='1.5'/><text x='199' y='233' font-size='12' text-anchor='middle' fill='#222222'>15</text><line x1='248' y1='216' x2='248' y2='220' stroke='#222222' stroke-width='1.5'/><text x='248' y='233' font-size='12' text-anchor='middle' fill='#222222'>20</text><line x1='297' y1='216' x2='297' y2='220' stroke='#222222' stroke-width='1.5'/><text x='297' y='233' font-size='12' text-anchor='middle' fill='#222222'>25</text><line x1='346' y1='216' x2='346' y2='220' stroke='#222222' stroke-width='1.5'/><text x='346' y='233' font-size='12' text-anchor='middle' fill='#222222'>30</text><text x='199' y='254' font-size='12' text-anchor='middle' fill='#222222'>Nombre de secouristes présents</text><circle cx='91.2' cy='197.8' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='110.8' cy='184.15' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='130.4' cy='179.6' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='150' cy='161.4' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='169.6' cy='152.3' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='199' cy='134.1' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='228.4' cy='125' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='248' cy='97.7' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='287.2' cy='79.5' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/><circle cx='326.4' cy='61.3' r='5' fill='#1f5f99' stroke='#103a63' stroke-width='1'/></svg>",
+   "alt": "Nuage de 10 points : en abscisse le nombre de secouristes présents (de 4 à 28), en ordonnée le nombre de malaises soignés (de 20 à 170) ; les points montent régulièrement."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Placer davantage de secouristes provoque davantage de malaises.",
+   "Un grand festival demande plus de secouristes et compte plus de malaises.",
+   "Il n'y a aucun lien entre ces deux grandeurs mesurées.",
+   "Il faudrait placer moins de secouristes pour limiter les malaises."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les points montent : plus de secouristes va avec plus de malaises (corrélation positive).",
+   "Mais on prévoit beaucoup de secouristes quand le festival attire une foule nombreuse, et une foule nombreuse compte plus de malaises.",
+   "La taille du festival est le facteur commun : elle explique les deux."
+  ],
+  "pourquoi": {
+   "0": "La corrélation est réelle, mais la taille du festival explique les deux grandeurs.",
+   "2": "Les points montent nettement de gauche à droite : il y a une forte corrélation positive.",
+   "3": "C'est la conclusion absurde d'une causalité mal interprétée."
+  },
+  "methode_flash": "Un nuage qui monte montre un lien, jamais à lui seul une cause.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r2-0014",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "facteur de confusion",
+   "gravité des cas"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Après une même opération, l'hôpital A a un taux de décès de 4 % et l'hôpital B de 2 %. L'hôpital A est le centre de référence où l'on envoie les patients les plus graves. Quelle conclusion est justifiée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'hôpital B devrait recevoir les patients les plus graves.",
+   "L'hôpital A soigne deux fois moins bien que l'hôpital B.",
+   "Les chiffres sont faux, puisque A est le centre de référence.",
+   "On ne peut pas conclure : il faut comparer des patients de même gravité."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les patients graves ont plus de risques de décéder, quel que soit l'hôpital.",
+   "A reçoit plus de cas graves : son taux brut est gonflé par la gravité.",
+   "La gravité est un facteur de confusion : il faut comparer à gravité égale."
+  ],
+  "pourquoi": {
+   "0": "Rien ne montre que B ferait mieux avec des cas graves : il n'en reçoit pas.",
+   "1": "Tu compares des taux bruts alors que les patients ne sont pas comparables.",
+   "2": "Les chiffres peuvent être exacts : c'est leur interprétation qui est en cause."
+  },
+  "methode_flash": "Avant de comparer deux taux, vérifie que les groupes sont comparables.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0015",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "essai randomisé",
+   "niveau de preuve"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pour savoir si un nouveau vaccin protège vraiment, quelle étude apporte la preuve la plus solide ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Comparer les personnes qui ont choisi de se faire vacciner aux autres.",
+   "Recueillir l'avis de médecins expérimentés.",
+   "Tirer au sort qui reçoit le vaccin ou un placebo, puis comparer les deux groupes.",
+   "Comparer le nombre de malades cette année et l'année dernière."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Il faut deux groupes comparables qui ne diffèrent que par le vaccin.",
+   "Le tirage au sort crée ces groupes ; le placebo neutralise l'effet d'attente.",
+   "C'est l'essai randomisé contrôlé."
+  ],
+  "pourquoi": {
+   "0": "Les personnes qui choisissent de se faire vacciner diffèrent souvent des autres (âge, santé, prudence).",
+   "1": "Un avis, même d'expert, n'est pas une mesure.",
+   "3": "D'une année à l'autre, l'épidémie elle-même peut changer : la comparaison n'isole pas le vaccin."
+  },
+  "methode_flash": "Preuve la plus solide : essai randomisé contre placebo, si possible en double aveugle.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0016",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "facteur de confusion",
+   "étude d'observation"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Une étude d'observation trouve que les buveurs de café ont moins de maladies du foie. Laquelle de ces situations, si elle était vraie, serait un <b>facteur de confusion</b> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les buveurs de café étaient plus nombreux dans l'étude.",
+   "Les buveurs de café boivent en moyenne moins d'alcool.",
+   "Le café contient de la caféine, un stimulant.",
+   "Le café est surtout bu le matin, au petit-déjeuner."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un facteur de confusion est lié à l'exposition (le café) et, indépendamment, au résultat (le foie).",
+   "L'alcool abîme le foie ; s'il est moins consommé par les buveurs de café, il peut expliquer le lien.",
+   "C'est donc un facteur de confusion possible."
+  ],
+  "pourquoi": {
+   "0": "Des groupes de tailles différentes ne créent pas de lien : on compare des proportions.",
+   "2": "C'est une propriété du café lui-même, pas un troisième facteur qui différencie les groupes.",
+   "3": "Ce détail ne touche ni le risque de maladie du foie ni le fait de boire du café."
+  },
+  "methode_flash": "Facteur de confusion = lié à la cause supposée ET à l'effet.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0017",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "effet placebo",
+   "groupe témoin"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique donne le pourcentage de patients migraineux qui vont mieux après un mois, dans le groupe placebo et dans le groupe traité. Quelle part de l'amélioration peut-on attribuer au traitement lui-même ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 250' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='250' fill='#ffffff'/><line x1='52' y1='216' x2='350' y2='216' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='216' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='216' x2='52' y2='216' stroke='#222222' stroke-width='1.5'/><text x='45' y='220' font-size='12' text-anchor='end' fill='#222222'>0</text><line x1='48' y1='185.667' x2='52' y2='185.667' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='185.667' x2='350' y2='185.667' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='189.667' font-size='12' text-anchor='end' fill='#222222'>10</text><line x1='48' y1='155.333' x2='52' y2='155.333' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='155.333' x2='350' y2='155.333' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='159.333' font-size='12' text-anchor='end' fill='#222222'>20</text><line x1='48' y1='125' x2='52' y2='125' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='125' x2='350' y2='125' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='129' font-size='12' text-anchor='end' fill='#222222'>30</text><line x1='48' y1='94.6667' x2='52' y2='94.6667' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='94.6667' x2='350' y2='94.6667' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='98.6667' font-size='12' text-anchor='end' fill='#222222'>40</text><line x1='48' y1='64.3333' x2='52' y2='64.3333' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='64.3333' x2='350' y2='64.3333' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='68.3333' font-size='12' text-anchor='end' fill='#222222'>50</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='350' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>60</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>% de patients améliorés</text><rect x='78.82' y='94.6667' width='95.36' height='121.333' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='126.5' y='233' font-size='13' text-anchor='middle' fill='#222222'>Placebo</text><text x='126.5' y='89.6667' font-size='12' text-anchor='middle' fill='#222222'>40</text><rect x='227.82' y='49.1667' width='95.36' height='166.833' fill='#1f5f99' stroke='none' stroke-width='0'/><text x='275.5' y='233' font-size='13' text-anchor='middle' fill='#222222'>Traitement</text><text x='275.5' y='44.1667' font-size='12' text-anchor='middle' fill='#222222'>55</text><line x1='52' y1='216' x2='350' y2='216' stroke='#222222' stroke-width='1.5'/></svg>",
+   "alt": "Diagramme en barres : placebo 40 % de patients améliorés, traitement 55 %."
+  },
+  "texte_long": null,
+  "propositions": [
+   "15 points de pourcentage",
+   "40 % des patients",
+   "55 % des patients",
+   "95 % des patients"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Sous placebo, 40 % vont mieux : c'est l'amélioration sans effet de la substance.",
+   "Sous traitement, 55 % vont mieux.",
+   "Effet propre : 55 − 40 = 15 points de pourcentage."
+  ],
+  "pourquoi": {
+   "1": "40 % est l'amélioration du groupe placebo, celle qui a lieu sans substance active.",
+   "2": "Tu oublies que 40 % des patients vont mieux même sous placebo.",
+   "3": "Additionner les deux groupes n'a pas de sens."
+  },
+  "methode_flash": "Effet du traitement = résultat traité − résultat placebo.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0018",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "régression vers la moyenne",
+   "groupe témoin"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "On recrute des patients le jour où leur tension artérielle est la plus élevée de l'année. Un mois plus tard, <b>sans aucun traitement</b>, leur tension moyenne a baissé. Comment l'expliquer le plus simplement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Des valeurs choisies car extrêmes reviennent en général vers la moyenne.",
+   "Les appareils de mesure étaient mal réglés le premier jour.",
+   "La tension artérielle de chacun diminue toujours en un mois.",
+   "Le simple fait d'avoir été recrutés a fait baisser leur tension."
+  ],
+  "bonne": 0,
+  "correction": [
+   "La tension varie d'un jour à l'autre autour d'une valeur habituelle.",
+   "En recrutant au jour du pic, on choisit des valeurs exceptionnellement hautes.",
+   "La mesure suivante est en moyenne plus proche de l'habitude : c'est la régression vers la moyenne."
+  ],
+  "pourquoi": {
+   "1": "Aucune information ne le suggère : inutile d'inventer une erreur de mesure.",
+   "2": "Rien ne fait baisser la tension de tout le monde en un mois.",
+   "3": "Un effet d'attente est possible, mais la baisse s'explique déjà par le moment choisi pour recruter."
+  },
+  "methode_flash": "Ce qu'on choisit parce que c'est extrême redevient souvent ordinaire : il faut un groupe témoin.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0019",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "biais de confirmation"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Convaincue que la pleine lune augmente le nombre d'accouchements, une sage-femme note chaque nuit de pleine lune chargée, mais ne note rien les autres nuits. Quel biais commet-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un effet placebo : sa conviction déclenche les accouchements.",
+   "Une causalité inverse : les accouchements attirent la pleine lune.",
+   "Un biais de confirmation : elle ne retient que ce qui soutient son idée.",
+   "Un biais du survivant : elle n'observe que les bébés en bonne santé."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Elle ne compte que les nuits qui confirment son idée.",
+   "Pour tester, il faudrait compter les accouchements de toutes les nuits et comparer.",
+   "Garder seulement les cas favorables, c'est le biais de confirmation."
+  ],
+  "pourquoi": {
+   "0": "L'effet placebo concerne un patient qui croit recevoir un traitement, pas un observateur.",
+   "1": "Il n'y a ici aucun sens de causalité à inverser : c'est le choix des observations qui est biaisé.",
+   "3": "Le problème n'est pas de qui a « survécu » mais de quelles nuits elle note."
+  },
+  "methode_flash": "Pour tester une idée, compte aussi les cas qui pourraient la contredire.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0020",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "échantillon représentatif",
+   "tirage au sort"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pour connaître l'avis des 800 élèves d'une école sur la cantine, on veut interroger 80 élèves. Quel échantillon est le meilleur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "80 élèves volontaires qui répondent à une affiche.",
+   "Les 80 premiers élèves arrivés à la cantine lundi.",
+   "Les 80 élèves des trois classes de dernière année.",
+   "80 élèves tirés au sort dans la liste de toute l'école."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un bon échantillon ressemble à toute la population étudiée.",
+   "Le tirage au sort dans la liste complète donne à chaque élève la même chance d'être choisi.",
+   "C'est le meilleur moyen d'éviter un biais de sélection."
+  ],
+  "pourquoi": {
+   "0": "Les volontaires sont souvent ceux qui ont un avis tranché : biais de volontariat.",
+   "1": "Ces élèves mangent à la cantine et arrivent tôt : ils ne représentent pas toute l'école.",
+   "2": "Un seul niveau d'âge ne représente pas les autres années."
+  },
+  "methode_flash": "Échantillon représentatif : tiré au hasard dans toute la population visée.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0021",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "biais de déclaration",
+   "désirabilité sociale"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans une école, tous les élèves remplissent deux questionnaires. Le premier, non anonyme et rempli devant l'infirmière scolaire : 5 % disent avoir déjà fumé. Le second, anonyme, une semaine plus tard : 20 %. Quelle explication est la plus probable ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le questionnaire anonyme a été rempli surtout par des fumeurs.",
+   "La différence est simplement due au hasard.",
+   "Beaucoup d'élèves ont commencé à fumer pendant cette semaine.",
+   "Sans anonymat, beaucoup d'élèves ont caché un comportement mal vu."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les mêmes élèves répondent, à une semaine d'intervalle.",
+   "Seule la façon de demander change : devant un adulte, on tend à donner la réponse « bien vue ».",
+   "C'est un biais de déclaration (désirabilité sociale) : le premier chiffre est sous-estimé."
+  ],
+  "pourquoi": {
+   "0": "Tous les élèves ont rempli les deux questionnaires : ce n'est pas un biais de sélection.",
+   "1": "Avec toute l'école, un écart de 15 points ne s'explique pas par le hasard.",
+   "2": "Passer de 5 % à 20 % en une semaine est invraisemblable."
+  },
+  "methode_flash": "Sur un sujet sensible, une enquête non anonyme sous-estime le comportement.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0022",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "perdus de vue",
+   "biais d'attrition"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "100 patients commencent un nouveau régime ; 40 l'abandonnent à cause d'effets indésirables. Parmi les 60 qui vont jusqu'au bout, 45 vont mieux. Le rapport annonce « 75 % de succès ». Quel est le problème ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le vrai taux de succès est de 60 %, puisque 60 patients ont terminé.",
+   "Les abandons ont été écartés : sur les 100 patients du départ, seuls 45 % vont mieux.",
+   "Le calcul est faux : 45 sur 60, cela fait 70 %.",
+   "Il n'y a pas de problème : les abandons ne comptent pas."
+  ],
+  "bonne": 1,
+  "correction": [
+   "45 / 60 = 75 % : exact, mais seulement chez ceux qui ont supporté le régime.",
+   "Les 40 abandons sont liés au régime : ce sont des échecs à prendre en compte.",
+   "Sur tous les patients du départ : 45 / 100 = 45 %."
+  ],
+  "pourquoi": {
+   "0": "60 est le nombre de patients qui ont terminé, pas le nombre de succès.",
+   "2": "45 / 60 = 3 / 4 = 75 % : le calcul est juste, c'est le choix du dénominateur qui pose problème.",
+   "3": "Les abandons sont dus au régime lui-même : les ignorer embellit le résultat."
+  },
+  "methode_flash": "Toujours se demander : combien sont partis, et pourquoi ?",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0023",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "étude écologique",
+   "facteur de confusion",
+   "conclusion justifiée"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Dans une grande ville, les quartiers qui ont le plus d'espaces verts ont moins d'obésité. Quelle conclusion est la mieux justifiée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il n'y a aucun lien, puisque ce n'est pas un essai randomisé.",
+   "L'obésité des habitants empêche la création de parcs.",
+   "Le lien est réel, mais le revenu des habitants pourrait expliquer les deux.",
+   "Créer des parcs fera baisser l'obésité dans chaque quartier."
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'étude compare des quartiers : elle montre une association.",
+   "Les quartiers aisés ont souvent plus d'espaces verts et des habitants moins touchés par l'obésité.",
+   "Le revenu est un facteur de confusion possible : on ne peut pas conclure à une cause."
+  ],
+  "pourquoi": {
+   "0": "Une étude d'observation peut montrer un lien réel ; elle ne prouve simplement pas la cause.",
+   "1": "Causalité inverse sans mécanisme crédible.",
+   "3": "Une association entre quartiers ne prouve pas qu'ajouter un parc changera le poids des habitants."
+  },
+  "methode_flash": "Observation = lien ; essai = cause. Ne confonds pas « lié à » et « causé par ».",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0024",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "antériorité et causalité",
+   "statistique trompeuse"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "« 97 % des personnes soignées aux urgences après une chute à vélo s'étaient brossé les dents le matin même. » Que penser de cette phrase ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Presque tout le monde se brosse les dents le matin : ce chiffre ne montre aucun lien.",
+   "Ce chiffre est trop élevé pour être vrai.",
+   "Il manque seulement le nombre exact de cyclistes soignés.",
+   "Le brossage des dents rend moins attentif sur la route."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pour parler de lien, il faut comparer avec les personnes qui ne sont pas tombées à vélo.",
+   "Chez elles aussi, la grande majorité s'est brossé les dents le matin.",
+   "Avoir précédé un événement n'en fait pas une cause."
+  ],
+  "pourquoi": {
+   "1": "Il est sans doute vrai, justement parce que presque tout le monde se brosse les dents le matin.",
+   "2": "Même avec ce nombre, il manque la comparaison avec les personnes qui ne sont pas tombées.",
+   "3": "Tu conclus à une cause parce qu'une chose a précédé l'autre."
+  },
+  "methode_flash": "Un pourcentage seul ne vaut rien : compare-le au même pourcentage chez les autres.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r2-0025",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "groupe témoin",
+   "évolution naturelle"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un fabricant affirme : « 85 % des enfants enrhumés qui ont pris notre sirop allaient mieux après 7 jours. » Quelle critique est la plus pertinente ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Les enfants ne peuvent jamais participer à des études médicales.",
+   "Un rhume guérit souvent seul en une semaine : il manque un groupe témoin.",
+   "Le sirop est efficace, mais seulement dans 85 % des cas.",
+   "85 % est un taux de guérison bien trop faible pour un sirop."
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un rhume dure en général moins d'une semaine.",
+   "Sans groupe témoin, on ignore combien d'enfants iraient mieux sans sirop.",
+   "Le chiffre de 85 % ne mesure donc pas l'effet du sirop."
+  ],
+  "pourquoi": {
+   "0": "Des études chez l'enfant existent, avec des règles éthiques strictes.",
+   "2": "Tu acceptes l'effet sans savoir combien d'enfants guérissent sans sirop.",
+   "3": "Le niveau du taux n'est pas le problème : il n'est comparé à rien."
+  },
+  "methode_flash": "« Ils vont mieux après le traitement » ne prouve pas « grâce au traitement ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0026",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "corrélation fortuite",
+   "tendance temporelle"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "Le graphique (données fictives) montre l'évolution, de 2016 à 2024, du nombre de trottinettes électriques louées dans une ville et du nombre de diplômés en pharmacie du pays, en indice (base 100 en 2016). Quelle conclusion est correcte ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 260' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif'><rect x='0' y='0' width='360' height='260' fill='#ffffff'/><line x1='52' y1='190' x2='346' y2='190' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='190' x2='52' y2='28' stroke='#222222' stroke-width='1.5'/><line x1='48' y1='190' x2='52' y2='190' stroke='#222222' stroke-width='1.5'/><text x='45' y='194' font-size='12' text-anchor='end' fill='#222222'>50</text><line x1='48' y1='164' x2='52' y2='164' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='164' x2='346' y2='164' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='168' font-size='12' text-anchor='end' fill='#222222'>100</text><line x1='48' y1='138' x2='52' y2='138' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='138' x2='346' y2='138' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='142' font-size='12' text-anchor='end' fill='#222222'>150</text><line x1='48' y1='112' x2='52' y2='112' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='112' x2='346' y2='112' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='116' font-size='12' text-anchor='end' fill='#222222'>200</text><line x1='48' y1='86' x2='52' y2='86' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='86' x2='346' y2='86' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='90' font-size='12' text-anchor='end' fill='#222222'>250</text><line x1='48' y1='60' x2='52' y2='60' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='60' x2='346' y2='60' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='64' font-size='12' text-anchor='end' fill='#222222'>300</text><line x1='48' y1='34' x2='52' y2='34' stroke='#222222' stroke-width='1.5'/><line x1='52' y1='34' x2='346' y2='34' stroke='#e3e3e3' stroke-width='1'/><text x='45' y='38' font-size='12' text-anchor='end' fill='#222222'>350</text><text x='50' y='22' font-size='12' text-anchor='start' fill='#222222'>Indice (base 100 en 2016)</text><line x1='66' y1='190' x2='66' y2='194' stroke='#222222' stroke-width='1.5'/><text x='66' y='208' font-size='12' text-anchor='middle' fill='#222222'>2016</text><line x1='99.25' y1='190' x2='99.25' y2='194' stroke='#222222' stroke-width='1.5'/><text x='99.25' y='208' font-size='12' text-anchor='middle' fill='#222222'></text><line x1='132.5' y1='190' x2='132.5' y2='194' stroke='#222222' stroke-width='1.5'/><text x='132.5' y='208' font-size='12' text-anchor='middle' fill='#222222'>2018</text><line x1='165.75' y1='190' x2='165.75' y2='194' stroke='#222222' stroke-width='1.5'/><text x='165.75' y='208' font-size='12' text-anchor='middle' fill='#222222'></text><line x1='199' y1='190' x2='199' y2='194' stroke='#222222' stroke-width='1.5'/><text x='199' y='208' font-size='12' text-anchor='middle' fill='#222222'>2020</text><line x1='232.25' y1='190' x2='232.25' y2='194' stroke='#222222' stroke-width='1.5'/><text x='232.25' y='208' font-size='12' text-anchor='middle' fill='#222222'></text><line x1='265.5' y1='190' x2='265.5' y2='194' stroke='#222222' stroke-width='1.5'/><text x='265.5' y='208' font-size='12' text-anchor='middle' fill='#222222'>2022</text><line x1='298.75' y1='190' x2='298.75' y2='194' stroke='#222222' stroke-width='1.5'/><text x='298.75' y='208' font-size='12' text-anchor='middle' fill='#222222'></text><line x1='332' y1='190' x2='332' y2='194' stroke='#222222' stroke-width='1.5'/><text x='332' y='208' font-size='12' text-anchor='middle' fill='#222222'>2024</text><polyline points='66.0,164.0 99.2,148.4 132.5,132.8 165.8,117.2 199.0,104.2 232.2,91.2 265.5,75.6 298.8,62.6 332.0,49.6' fill='none' stroke='#1f5f99' stroke-width='2.5'/><circle cx='66' cy='164' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='99.25' cy='148.4' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='132.5' cy='132.8' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='165.75' cy='117.2' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='199' cy='104.2' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='232.25' cy='91.2' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='265.5' cy='75.6' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='298.75' cy='62.6' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><circle cx='332' cy='49.6' r='3.5' fill='#1f5f99' stroke='#1f5f99' stroke-width='1'/><polyline points='66.0,164.0 99.2,156.2 132.5,145.8 165.8,138.0 199.0,127.6 232.2,117.2 265.5,109.4 298.8,99.0 332.0,91.2' fill='none' stroke='#c0392b' stroke-width='2.5' stroke-dasharray='6 4'/><circle cx='66' cy='164' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='99.25' cy='156.2' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='132.5' cy='145.8' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='165.75' cy='138' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='199' cy='127.6' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='232.25' cy='117.2' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='265.5' cy='109.4' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='298.75' cy='99' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><circle cx='332' cy='91.2' r='3.5' fill='#c0392b' stroke='#c0392b' stroke-width='1'/><line x1='52' y1='229' x2='74' y2='229' stroke='#1f5f99' stroke-width='3'/><text x='80' y='234' font-size='12' text-anchor='start' fill='#222222'>Trottinettes louées</text><line x1='52' y1='247' x2='74' y2='247' stroke='#c0392b' stroke-width='3' stroke-dasharray='6 4'/><text x='80' y='252' font-size='12' text-anchor='start' fill='#222222'>Diplômés en pharmacie</text></svg>",
+   "alt": "Deux courbes croissantes de 2016 à 2024 : trottinettes louées de 100 à 320, diplômés en pharmacie de 100 à 240 (indices)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Les deux courbes montent avec le temps : c'est une corrélation, pas une preuve de cause.",
+   "Louer des trottinettes donne envie d'étudier la pharmacie.",
+   "Le lien est prouvé, puisque les deux courbes ont la même forme.",
+   "Les diplômés en pharmacie sont ceux qui louent les trottinettes."
+  ],
+  "bonne": 0,
+  "correction": [
+   "Les deux courbes montent régulièrement : elles sont fortement corrélées.",
+   "Mais beaucoup de grandeurs augmentent avec le temps pour des raisons différentes.",
+   "Sans mécanisme plausible ni autre preuve, rien ne permet d'y voir un lien de cause."
+  ],
+  "pourquoi": {
+   "1": "Tu conclus à une cause à partir de deux tendances qui montent en même temps.",
+   "2": "Une même forme de courbe montre une corrélation, pas un lien de cause.",
+   "3": "Les données ne disent rien de qui loue les trottinettes."
+  },
+  "methode_flash": "Deux tendances qui montent ensemble : corrélation presque garantie, causalité non.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-r2-0027",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "biais de sélection",
+   "échantillon représentatif"
+  ],
+  "type": "raisonnement",
+  "niveau": 1,
+  "enonce": "Pour estimer la part des adultes qui font du sport chaque semaine, on interroge 500 personnes à la sortie de salles de sport. On trouve 96 %. Que penser de ce chiffre ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il est juste, mais seulement pour les hommes interrogés.",
+   "Il est fiable, car 500 personnes, c'est un grand échantillon.",
+   "Il sous-estime la vraie proportion d'adultes sportifs.",
+   "Il surestime la proportion : l'échantillon n'est pas représentatif."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les personnes interrogées viennent de faire du sport.",
+   "Les non-sportifs n'ont presque aucune chance d'être interrogés.",
+   "Le chiffre surestime fortement la proportion réelle : biais de sélection."
+  ],
+  "pourquoi": {
+   "0": "Rien n'indique le sexe des personnes interrogées ; le biais vient du lieu de l'enquête.",
+   "1": "Un grand échantillon mal choisi reste biaisé : la taille ne corrige pas la sélection.",
+   "2": "Les personnes interrogées sortent d'une salle de sport : elles sont plus sportives que la moyenne."
+  },
+  "methode_flash": "Le lieu où l'on interroge choisit déjà une partie des réponses.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0028",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "données relatives vs absolues",
+   "taux par exposition"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "En 10 ans, dans une ville, le nombre d'accidents de vélo a <b>doublé</b>, alors que le nombre total de kilomètres parcourus à vélo a été <b>multiplié par 4</b>. Comment a évolué le risque d'accident par kilomètre parcouru ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Il n'a pas changé.",
+   "Il a doublé, comme le nombre d'accidents.",
+   "Il a été divisé par 2.",
+   "Il a été multiplié par 8."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Risque par kilomètre = nombre d'accidents ÷ kilomètres parcourus.",
+   "Nouveau risque = (2 × accidents) ÷ (4 × kilomètres) = ½ × ancien risque.",
+   "Le risque par kilomètre a été divisé par 2."
+  ],
+  "pourquoi": {
+   "0": "Les accidents (× 2) augmentent moins vite que les kilomètres (× 4) : le risque change.",
+   "1": "Tu regardes le nombre absolu d'accidents sans tenir compte des kilomètres parcourus.",
+   "3": "Tu as multiplié 2 × 4 au lieu de diviser 2 par 4."
+  },
+  "methode_flash": "Un nombre de cas ne se compare qu'en le rapportant à l'exposition (habitants, kilomètres, heures).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0029",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "aveugle de l'évaluateur",
+   "mesure subjective"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Dans un essai contre l'acné, des dermatologues notent l'aspect de la peau de 0 à 10. Pourquoi est-il important qu'ils ignorent quel patient a reçu le traitement ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Parce que sinon, l'essai ne pourrait pas être randomisé.",
+   "Parce que les patients pourraient leur dire ce qu'ils ont reçu.",
+   "Pour que les patients, eux non plus, ne sachent pas ce qu'ils reçoivent.",
+   "La note est subjective et pourrait être influencée par ce qu'ils espèrent voir."
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une note « à l'œil » laisse une part d'appréciation personnelle.",
+   "Un dermatologue qui sait qu'un patient est traité peut, sans le vouloir, le noter mieux.",
+   "L'aveugle de l'évaluateur protège la mesure contre ce biais."
+  ],
+  "pourquoi": {
+   "0": "Le tirage au sort est possible même sans aveugle : ce sont deux précautions différentes.",
+   "1": "C'est une conséquence possible d'un mauvais aveugle, pas la raison pour laquelle on le fait.",
+   "2": "L'aveugle des patients et celui des évaluateurs sont deux choses distinctes."
+  },
+  "methode_flash": "Plus une mesure est subjective, plus l'évaluateur doit être « aveugle ».",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-r2-0030",
+  "matiere": "partie2",
+  "chapitre": "R2",
+  "notions": [
+   "taux vs nombre absolu",
+   "données relatives vs absolues"
+  ],
+  "type": "piege",
+  "niveau": 1,
+  "enonce": "En un an, la ville A (500 000 habitants) compte 100 cas d'une maladie et la ville B (50 000 habitants) en compte 20. Dans quelle ville la maladie est-elle la plus fréquente ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La ville A : 100 cas, contre seulement 20 pour B.",
+   "Les deux villes : environ 20 cas pour 100 000 habitants.",
+   "La ville B : 40 cas pour 100 000 habitants, contre 20 pour A.",
+   "Impossible à dire : les deux villes n'ont pas la même taille."
+  ],
+  "bonne": 2,
+  "correction": [
+   "Ville A : 100 cas pour 500 000 habitants = 20 cas pour 100 000.",
+   "Ville B : 20 cas pour 50 000 habitants = 40 cas pour 100 000.",
+   "La maladie est deux fois plus fréquente dans la ville B."
+  ],
+  "pourquoi": {
+   "0": "Tu compares des nombres absolus alors que A a dix fois plus d'habitants.",
+   "1": "Tu as bien calculé pour A, mais pas pour B : 20 cas pour 50 000, c'est 40 pour 100 000.",
+   "3": "C'est justement en rapportant au nombre d'habitants qu'on peut comparer."
+  },
+  "methode_flash": "Fréquence = cas ÷ population : compare des taux, pas des nombres.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

@@ -1,0 +1,1374 @@
+[
+ {
+  "id": "ch-c8-0001",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "oxydation",
+   "définition"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "En chimie, une oxydation est :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "une perte d'électrons",
+   "un gain d'électrons",
+   "un gain de protons H⁺",
+   "une diminution du nombre d'oxydation"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'oxydoréduction est un transfert d'électrons.",
+   "Oxydation = perte d'électrons (le nombre d'oxydation augmente) ; réduction = gain d'électrons.",
+   "Réponse : une perte d'électrons."
+  ],
+  "pourquoi": {
+   "1": "Un gain d'électrons est une réduction : tu as inversé les deux mots.",
+   "2": "Échanger des protons, c'est une réaction acide-base, pas une oxydoréduction.",
+   "3": "Quand on s'oxyde, le nombre d'oxydation augmente (on perd des charges négatives)."
+  },
+  "methode_flash": "« OPERA » : Oxydation = Perte d'Électrons, Réduction = Acquisition.",
+  "temps_cible": 25,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0002",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "oxydant",
+   "définition"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Un oxydant est une espèce chimique qui :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "cède des électrons et s'oxyde",
+   "capte des électrons et s'oxyde",
+   "cède un proton H⁺",
+   "capte des électrons et se réduit"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'oxydant oxyde son partenaire en lui prenant des électrons.",
+   "En les captant, l'oxydant lui-même est réduit.",
+   "Réponse : il capte des électrons et se réduit."
+  ],
+  "pourquoi": {
+   "0": "C'est la définition d'un réducteur.",
+   "1": "Capter des électrons, c'est se réduire : l'oxydant est réduit au cours de la réaction.",
+   "2": "C'est la définition d'un acide de Brønsted, pas d'un oxydant."
+  },
+  "methode_flash": "L'oxydant est réduit, le réducteur est oxydé.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0003",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "nombre d'oxydation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quel est le nombre d'oxydation du soufre dans l'acide sulfurique H₂SO₄ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+8",
+   "+4",
+   "+6",
+   "−2"
+  ],
+  "bonne": 2,
+  "correction": [
+   "H : +1 (× 2 = +2) ; O : −2 (× 4 = −8).",
+   "Molécule neutre : +2 + x − 8 = 0, donc x = +6.",
+   "Réponse : +6."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié les deux hydrogènes (+1 chacun) dans le bilan.",
+   "1": "+4 est le nombre d'oxydation du soufre dans H₂SO₃ ou SO₂, pas dans H₂SO₄.",
+   "3": "−2 est le nombre d'oxydation du soufre dans un sulfure (H₂S), pas quand il est lié à quatre O."
+  },
+  "methode_flash": "Somme des nombres d'oxydation = charge de l'espèce ; H = +1, O = −2.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0004",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "nombre d'oxydation",
+   "ion polyatomique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "Quel est le nombre d'oxydation du manganèse dans l'ion permanganate MnO₄⁻ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+8",
+   "+9",
+   "+2",
+   "+7"
+  ],
+  "bonne": 3,
+  "correction": [
+   "O : −2 (× 4 = −8).",
+   "La somme est égale à la charge de l'ion : x − 8 = −1, donc x = +7.",
+   "Réponse : +7."
+  ],
+  "pourquoi": {
+   "0": "Tu as oublié la charge de l'ion : la somme vaut −1, pas 0.",
+   "1": "Tu as écrit x − 8 = +1 : la charge de l'ion est −1.",
+   "2": "+2 est le nombre d'oxydation du manganèse dans Mn²⁺, le produit de réduction du permanganate."
+  },
+  "methode_flash": "Dans un ion, la somme des nombres d'oxydation vaut la charge de l'ion.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0005",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "nombre d'oxydation",
+   "thiosulfate"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Le thiosulfate de sodium sert à fixer les photos argentiques et comme antidote dans certaines intoxications. Quel est le nombre d'oxydation moyen du soufre dans l'ion thiosulfate S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+4",
+   "+2",
+   "+3",
+   "−2"
+  ],
+  "bonne": 1,
+  "correction": [
+   "O : 3 × (−2) = −6.",
+   "La somme des nombres d'oxydation vaut la charge de l'ion : 2x − 6 = −2, donc 2x = +4.",
+   "x = +2. Réponse : +2."
+  ],
+  "pourquoi": {
+   "0": "+4 est le total pour les deux atomes de soufre ; il faut diviser par 2.",
+   "2": "Tu as écrit 2x − 6 = 0 : tu as oublié la charge −2 de l'ion.",
+   "3": "−2 est le nombre d'oxydation du soufre dans un sulfure (S²⁻), pas dans un ion où il est lié à l'oxygène."
+  },
+  "methode_flash": "Ion polyatomique : somme des nombres d'oxydation = charge de l'ion ; plusieurs atomes identiques → divise le total par leur nombre.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c8-0006",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "nombre d'oxydation",
+   "peroxyde"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "Quel est le nombre d'oxydation de l'oxygène dans le peroxyde d'hydrogène H₂O₂ (eau oxygénée) ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−2",
+   "0",
+   "−1",
+   "+1"
+  ],
+  "bonne": 2,
+  "correction": [
+   "H : +1 (× 2 = +2) ; la molécule est neutre.",
+   "2 O font −2 en tout, donc chaque O vaut −1.",
+   "Réponse : −1 (cas particulier des peroxydes)."
+  ],
+  "pourquoi": {
+   "0": "−2 est la valeur habituelle de l'oxygène, mais dans un peroxyde il y a une liaison O–O : la règle ne s'applique pas.",
+   "1": "0 est l'oxygène du corps simple O₂ ; ici chaque O est aussi lié à un H.",
+   "3": "C'est le nombre d'oxydation de l'hydrogène, pas de l'oxygène."
+  },
+  "methode_flash": "O = −2 sauf dans les peroxydes (−1), dans O₂ (0) et avec F.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0007",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "nombre d'oxydation",
+   "carbone organique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quel est le nombre d'oxydation du carbone dans le méthanol CH₃OH ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "−4",
+   "+2",
+   "0",
+   "−2"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le méthanol contient 4 H (+1 chacun) et 1 O (−2).",
+   "x + 4 − 2 = 0, donc x = −2.",
+   "Réponse : −2."
+  ],
+  "pourquoi": {
+   "0": "−4 est le carbone du méthane CH₄ : ici un des H est remplacé par un groupe OH.",
+   "1": "Erreur de signe : 4 H donnent +4 et le O donne −2, donc x + 4 − 2 = 0.",
+   "2": "Un carbone organique n'a pas forcément le nombre d'oxydation 0 : il faut faire le bilan."
+  },
+  "methode_flash": "Même méthode en organique : H = +1, O = −2, somme = 0.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0008",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "reconnaître une oxydoréduction"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Laquelle de ces réactions est une oxydoréduction ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "HCl + NaOH → NaCl + H₂O",
+   "AgNO₃ + NaCl → AgCl + NaNO₃",
+   "CaCO₃ → CaO + CO₂",
+   "Zn + Cu²⁺ → Zn²⁺ + Cu"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Une oxydoréduction se repère à un nombre d'oxydation qui change.",
+   "Zn passe de 0 à +2 (oxydé) et Cu de +2 à 0 (réduit).",
+   "Réponse : Zn + Cu²⁺ → Zn²⁺ + Cu."
+  ],
+  "pourquoi": {
+   "0": "C'est une réaction acide-base : un proton est échangé, aucun nombre d'oxydation ne change.",
+   "1": "C'est une précipitation : les ions s'associent sans échanger d'électrons.",
+   "2": "Ca, C et O gardent leur nombre d'oxydation (+2, +4, −2) : ce n'est pas une oxydoréduction."
+  },
+  "methode_flash": "Oxydoréduction = un nombre d'oxydation change ; un corps simple qui apparaît ou disparaît en est un bon indice.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0009",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "réduction",
+   "oxydant et réducteur"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans la réaction Mg + 2 H⁺ → Mg²⁺ + H₂, quelle espèce est réduite ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "H⁺",
+   "Mg",
+   "Mg²⁺",
+   "H₂"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Mg : 0 → +2, il perd des électrons (oxydation).",
+   "H : +1 → 0, H⁺ gagne des électrons (réduction).",
+   "Réponse : H⁺ est réduit (c'est l'oxydant)."
+  ],
+  "pourquoi": {
+   "1": "Mg perd deux électrons : il est oxydé, c'est le réducteur.",
+   "2": "Mg²⁺ est un produit, formé par l'oxydation de Mg.",
+   "3": "H₂ est le produit de la réduction ; l'espèce réduite est le réactif qui gagne les électrons."
+  },
+  "methode_flash": "L'espèce réduite est un RÉACTIF dont le nombre d'oxydation diminue.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0010",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "demi-équation",
+   "couple redox"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle est la demi-équation électronique du couple Fe³⁺/Fe²⁺ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Fe³⁺ + e⁻ ⇌ Fe²⁺",
+   "Fe³⁺ ⇌ Fe²⁺ + e⁻",
+   "Fe²⁺ + e⁻ ⇌ Fe³⁺",
+   "Fe³⁺ + 2 e⁻ ⇌ Fe²⁺"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Couple Ox/Red : Fe³⁺ est l'oxydant, Fe²⁺ le réducteur.",
+   "Ox + n e⁻ ⇌ Red, avec n = 3 − 2 = 1.",
+   "Réponse : Fe³⁺ + e⁻ ⇌ Fe²⁺."
+  ],
+  "pourquoi": {
+   "1": "Les charges ne sont pas équilibrées : à gauche +3, à droite +2 − 1 = +1.",
+   "2": "Ajouter un électron (charge −) fait baisser la charge : on ne peut pas passer de +2 à +3 ainsi.",
+   "3": "On passe de +3 à +2 : un seul électron suffit."
+  },
+  "methode_flash": "Ox + n e⁻ ⇌ Red ; vérifie toujours la charge des deux côtés.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0011",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "demi-équation",
+   "milieu acide",
+   "permanganate"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle demi-équation du couple MnO₄⁻/Mn²⁺ en milieu acide est correctement équilibrée ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "MnO₄⁻ + 8 H⁺ + 7 e⁻ → Mn²⁺ + 4 H₂O",
+   "MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O",
+   "MnO₄⁻ + 4 H⁺ + 5 e⁻ → Mn²⁺ + 2 H₂O",
+   "MnO₄⁻ + 8 H⁺ → Mn²⁺ + 4 H₂O + 5 e⁻"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Mn : +7 → +2, donc 5 e⁻ à gauche.",
+   "4 O → 4 H₂O à droite, ce qui demande 8 H⁺ à gauche.",
+   "Charges : −1 + 8 − 5 = +2 = charge de Mn²⁺. Réponse : MnO₄⁻ + 8 H⁺ + 5 e⁻ → Mn²⁺ + 4 H₂O."
+  ],
+  "pourquoi": {
+   "0": "Tu as pris 7 électrons (le nombre d'oxydation de Mn) ; Mn passe de +7 à +2, il en gagne 5.",
+   "2": "Il y a 4 O à gauche et seulement 2 à droite : l'oxygène n'est pas conservé.",
+   "3": "Les électrons sont du mauvais côté : MnO₄⁻ est un oxydant, il capte des électrons."
+  },
+  "methode_flash": "Équilibre dans l'ordre : l'élément, les O (avec H₂O), les H (avec H⁺), puis les charges (avec e⁻).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0012",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "demi-équation",
+   "dichromate",
+   "électrons échangés"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Lors de la réduction de l'ion dichromate Cr₂O₇²⁻ en ions Cr³⁺ (milieu acide), combien d'électrons sont captés par ion dichromate ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3",
+   "6",
+   "12",
+   "14"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Chaque Cr passe de +6 à +3 : il capte 3 électrons.",
+   "Deux Cr par ion : 2 × 3 = 6 électrons.",
+   "Réponse : 6 (Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ → 2 Cr³⁺ + 7 H₂O)."
+  ],
+  "pourquoi": {
+   "0": "3 électrons, c'est pour UN atome de chrome (+6 → +3) ; l'ion en contient deux.",
+   "2": "Tu as compté 12 (la somme des nombres d'oxydation de départ), sans soustraire l'état final 2 × (+3).",
+   "3": "14 est le nombre de H⁺ de la demi-équation, pas le nombre d'électrons."
+  },
+  "methode_flash": "Électrons échangés = variation du nombre d'oxydation × nombre d'atomes concernés.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0013",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "pondération",
+   "stœchiométrie redox",
+   "permanganate"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "En milieu acide, l'ion permanganate oxyde les ions Fe²⁺ en Fe³⁺ et il est réduit en Mn²⁺. Combien de moles de Fe²⁺ peuvent être oxydées par 0,020 mol de MnO₄⁻ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,020 mol",
+   "0,0040 mol",
+   "0,10 mol",
+   "0,14 mol"
+  ],
+  "bonne": 2,
+  "correction": [
+   "MnO₄⁻ capte 5 e⁻ ; Fe²⁺ → Fe³⁺ cède 1 e⁻.",
+   "Équation : MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O.",
+   "n(Fe²⁺) = 5 × 0,020. Réponse : 0,10 mol."
+  ],
+  "pourquoi": {
+   "0": "Tu as supposé que les réactifs réagissent mole à mole : MnO₄⁻ capte 5 électrons, Fe²⁺ n'en cède qu'un.",
+   "1": "Tu as divisé par 5 au lieu de multiplier : il faut 5 Fe²⁺ pour un seul MnO₄⁻.",
+   "3": "Tu as multiplié par 7 (nombre d'oxydation de Mn) au lieu de 5 (électrons échangés)."
+  },
+  "methode_flash": "Égalise les électrons cédés et captés : c'est ce qui fixe les coefficients.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0014",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "équation redox",
+   "pondération"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Quelle équation décrit correctement la réaction du cuivre métallique avec les ions argent Ag⁺ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag",
+   "Cu + Ag⁺ → Cu²⁺ + Ag",
+   "2 Cu + Ag⁺ → 2 Cu²⁺ + Ag",
+   "Cu²⁺ + 2 Ag → Cu + 2 Ag⁺"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Cu → Cu²⁺ + 2 e⁻ ; Ag⁺ + e⁻ → Ag.",
+   "Il faut 2 Ag⁺ pour capter les 2 électrons d'un Cu.",
+   "Réponse : Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag (charges : +2 = +2)."
+  ],
+  "pourquoi": {
+   "1": "Les atomes sont conservés, mais pas les charges (+1 à gauche, +2 à droite).",
+   "2": "Ni les atomes ni les charges ne sont conservés.",
+   "3": "C'est la réaction inverse : on demande la réaction du cuivre métal avec Ag⁺."
+  },
+  "methode_flash": "Une équation redox est juste si atomes ET charges sont conservés.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0015",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "échelle de réactivité",
+   "métaux et acides"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 1,
+  "enonce": "À l'aide de l'échelle des potentiels standard, indique le métal qui ne réagit PAS avec une solution d'acide chlorhydrique.",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='290' fill='#ffffff'/><defs><marker id='flc8' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><text x='120' y='18' font-size='12' text-anchor='middle' fill='#555'>OXYDANTS</text><text x='232' y='18' font-size='12' text-anchor='middle' fill='#555'>RÉDUCTEURS</text><text x='312' y='18' font-size='12' text-anchor='middle' fill='#555'>E° (V)</text><line x1='176' y1='268' x2='176' y2='28' stroke='#333' stroke-width='2' marker-end='url(#flc8)'/><line x1='169' y1='46' x2='183' y2='46' stroke='#333' stroke-width='2'/><text x='160' y='50.5' font-size='14' text-anchor='end' fill='#111'>Au³⁺</text><text x='192' y='50.5' font-size='14' fill='#111'>Au</text><text x='326' y='50.5' font-size='13' text-anchor='end' fill='#B4551F'>+1,50</text><line x1='169' y1='72' x2='183' y2='72' stroke='#333' stroke-width='2'/><text x='160' y='76.5' font-size='14' text-anchor='end' fill='#111'>Ag⁺</text><text x='192' y='76.5' font-size='14' fill='#111'>Ag</text><text x='326' y='76.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,80</text><line x1='169' y1='98' x2='183' y2='98' stroke='#333' stroke-width='2'/><text x='160' y='102.5' font-size='14' text-anchor='end' fill='#111'>Cu²⁺</text><text x='192' y='102.5' font-size='14' fill='#111'>Cu</text><text x='326' y='102.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,34</text><line x1='169' y1='124' x2='183' y2='124' stroke='#333' stroke-width='2'/><text x='160' y='128.5' font-size='14' text-anchor='end' fill='#111'>H⁺</text><text x='192' y='128.5' font-size='14' fill='#111'>H₂</text><text x='326' y='128.5' font-size='13' text-anchor='end' fill='#B4551F'>0,00</text><line x1='169' y1='150' x2='183' y2='150' stroke='#333' stroke-width='2'/><text x='160' y='154.5' font-size='14' text-anchor='end' fill='#111'>Pb²⁺</text><text x='192' y='154.5' font-size='14' fill='#111'>Pb</text><text x='326' y='154.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,13</text><line x1='169' y1='176' x2='183' y2='176' stroke='#333' stroke-width='2'/><text x='160' y='180.5' font-size='14' text-anchor='end' fill='#111'>Fe²⁺</text><text x='192' y='180.5' font-size='14' fill='#111'>Fe</text><text x='326' y='180.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,44</text><line x1='169' y1='202' x2='183' y2='202' stroke='#333' stroke-width='2'/><text x='160' y='206.5' font-size='14' text-anchor='end' fill='#111'>Zn²⁺</text><text x='192' y='206.5' font-size='14' fill='#111'>Zn</text><text x='326' y='206.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,76</text><line x1='169' y1='228' x2='183' y2='228' stroke='#333' stroke-width='2'/><text x='160' y='232.5' font-size='14' text-anchor='end' fill='#111'>Al³⁺</text><text x='192' y='232.5' font-size='14' fill='#111'>Al</text><text x='326' y='232.5' font-size='13' text-anchor='end' fill='#B4551F'>−1,66</text><line x1='169' y1='254' x2='183' y2='254' stroke='#333' stroke-width='2'/><text x='160' y='258.5' font-size='14' text-anchor='end' fill='#111'>Mg²⁺</text><text x='192' y='258.5' font-size='14' fill='#111'>Mg</text><text x='326' y='258.5' font-size='13' text-anchor='end' fill='#B4551F'>−2,37</text><line x1='30' y1='254' x2='30' y2='46' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='22' y='150.0' font-size='12' fill='#555' transform='rotate(-90 22 150.0)' text-anchor='middle'>oxydant plus fort</text><line x1='352' y1='46' x2='352' y2='254' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='334' y='150.0' font-size='12' fill='#555' transform='rotate(90 334 150.0)' text-anchor='middle'>réducteur plus fort</text></svg>",
+   "alt": "Échelle des potentiels standard à 25 °C, du plus grand au plus petit : Au3+/Au +1,50 V ; Ag+/Ag +0,80 V ; Cu2+/Cu +0,34 V ; H+/H2 0,00 V ; Pb2+/Pb −0,13 V ; Fe2+/Fe −0,44 V ; Zn2+/Zn −0,76 V ; Al3+/Al −1,66 V ; Mg2+/Mg −2,37 V. Oxydants à gauche (plus forts en haut), réducteurs à droite (plus forts en bas)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "le zinc",
+   "le cuivre",
+   "le fer",
+   "le magnésium"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un métal est attaqué par H⁺ si son couple est situé sous H⁺/H₂ (E° < 0).",
+   "Mg, Zn et Fe sont sous H⁺/H₂ ; Cu est au-dessus (+0,34 V).",
+   "Réponse : le cuivre."
+  ],
+  "pourquoi": {
+   "0": "Zn²⁺/Zn est sous H⁺/H₂ : le zinc réduit les ions H⁺, avec dégagement de H₂.",
+   "2": "Fe²⁺/Fe est sous H⁺/H₂ : le fer est attaqué par l'acide.",
+   "3": "Le magnésium est le réducteur le plus fort de l'échelle : il réagit vivement avec l'acide."
+  },
+  "methode_flash": "Métaux sous H₂ dans l'échelle : attaqués par les acides ; au-dessus (Cu, Ag, Au) : non.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0016",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "prévision d'une réaction redox",
+   "règle du gamma"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "À l'aide de l'échelle des potentiels standard, indique la réaction qui se produit spontanément.",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='290' fill='#ffffff'/><defs><marker id='flc8' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><text x='120' y='18' font-size='12' text-anchor='middle' fill='#555'>OXYDANTS</text><text x='232' y='18' font-size='12' text-anchor='middle' fill='#555'>RÉDUCTEURS</text><text x='312' y='18' font-size='12' text-anchor='middle' fill='#555'>E° (V)</text><line x1='176' y1='268' x2='176' y2='28' stroke='#333' stroke-width='2' marker-end='url(#flc8)'/><line x1='169' y1='46' x2='183' y2='46' stroke='#333' stroke-width='2'/><text x='160' y='50.5' font-size='14' text-anchor='end' fill='#111'>Au³⁺</text><text x='192' y='50.5' font-size='14' fill='#111'>Au</text><text x='326' y='50.5' font-size='13' text-anchor='end' fill='#B4551F'>+1,50</text><line x1='169' y1='72' x2='183' y2='72' stroke='#333' stroke-width='2'/><text x='160' y='76.5' font-size='14' text-anchor='end' fill='#111'>Ag⁺</text><text x='192' y='76.5' font-size='14' fill='#111'>Ag</text><text x='326' y='76.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,80</text><line x1='169' y1='98' x2='183' y2='98' stroke='#333' stroke-width='2'/><text x='160' y='102.5' font-size='14' text-anchor='end' fill='#111'>Cu²⁺</text><text x='192' y='102.5' font-size='14' fill='#111'>Cu</text><text x='326' y='102.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,34</text><line x1='169' y1='124' x2='183' y2='124' stroke='#333' stroke-width='2'/><text x='160' y='128.5' font-size='14' text-anchor='end' fill='#111'>H⁺</text><text x='192' y='128.5' font-size='14' fill='#111'>H₂</text><text x='326' y='128.5' font-size='13' text-anchor='end' fill='#B4551F'>0,00</text><line x1='169' y1='150' x2='183' y2='150' stroke='#333' stroke-width='2'/><text x='160' y='154.5' font-size='14' text-anchor='end' fill='#111'>Pb²⁺</text><text x='192' y='154.5' font-size='14' fill='#111'>Pb</text><text x='326' y='154.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,13</text><line x1='169' y1='176' x2='183' y2='176' stroke='#333' stroke-width='2'/><text x='160' y='180.5' font-size='14' text-anchor='end' fill='#111'>Fe²⁺</text><text x='192' y='180.5' font-size='14' fill='#111'>Fe</text><text x='326' y='180.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,44</text><line x1='169' y1='202' x2='183' y2='202' stroke='#333' stroke-width='2'/><text x='160' y='206.5' font-size='14' text-anchor='end' fill='#111'>Zn²⁺</text><text x='192' y='206.5' font-size='14' fill='#111'>Zn</text><text x='326' y='206.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,76</text><line x1='169' y1='228' x2='183' y2='228' stroke='#333' stroke-width='2'/><text x='160' y='232.5' font-size='14' text-anchor='end' fill='#111'>Al³⁺</text><text x='192' y='232.5' font-size='14' fill='#111'>Al</text><text x='326' y='232.5' font-size='13' text-anchor='end' fill='#B4551F'>−1,66</text><line x1='169' y1='254' x2='183' y2='254' stroke='#333' stroke-width='2'/><text x='160' y='258.5' font-size='14' text-anchor='end' fill='#111'>Mg²⁺</text><text x='192' y='258.5' font-size='14' fill='#111'>Mg</text><text x='326' y='258.5' font-size='13' text-anchor='end' fill='#B4551F'>−2,37</text><line x1='30' y1='254' x2='30' y2='46' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='22' y='150.0' font-size='12' fill='#555' transform='rotate(-90 22 150.0)' text-anchor='middle'>oxydant plus fort</text><line x1='352' y1='46' x2='352' y2='254' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='334' y='150.0' font-size='12' fill='#555' transform='rotate(90 334 150.0)' text-anchor='middle'>réducteur plus fort</text></svg>",
+   "alt": "Échelle des potentiels standard à 25 °C, du plus grand au plus petit : Au3+/Au +1,50 V ; Ag+/Ag +0,80 V ; Cu2+/Cu +0,34 V ; H+/H2 0,00 V ; Pb2+/Pb −0,13 V ; Fe2+/Fe −0,44 V ; Zn2+/Zn −0,76 V ; Al3+/Al −1,66 V ; Mg2+/Mg −2,37 V. Oxydants à gauche (plus forts en haut), réducteurs à droite (plus forts en bas)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Cu + Zn²⁺ → Cu²⁺ + Zn",
+   "Zn + Cu²⁺ → Zn²⁺ + Cu",
+   "2 Ag + Cu²⁺ → 2 Ag⁺ + Cu",
+   "Pb + Mg²⁺ → Pb²⁺ + Mg"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Réaction spontanée : l'oxydant le plus haut réagit avec un réducteur situé plus bas.",
+   "Cu²⁺ (+0,34 V) est au-dessus de Zn (−0,76 V) : la réaction se fait.",
+   "Réponse : Zn + Cu²⁺ → Zn²⁺ + Cu."
+  ],
+  "pourquoi": {
+   "0": "Cu est un réducteur plus faible que Zn : il ne peut pas réduire Zn²⁺.",
+   "2": "L'argent est au-dessus du cuivre : Ag ne réduit pas Cu²⁺ (c'est l'inverse qui se fait).",
+   "3": "Mg²⁺ est un oxydant très faible : le plomb ne peut pas le réduire."
+  },
+  "methode_flash": "Oxydant en haut à gauche + réducteur en bas à droite : ça réagit (le « gamma »).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0017",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "pile",
+   "force électromotrice"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle est la force électromotrice standard de la pile zinc-cuivre (Zn|Zn²⁺||Cu²⁺|Cu) ? E°(Zn²⁺/Zn) = −0,76 V ; E°(Cu²⁺/Cu) = +0,34 V.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,42 V",
+   "1,10 V",
+   "−1,10 V",
+   "0,34 V"
+  ],
+  "bonne": 1,
+  "correction": [
+   "fem = E°(cathode) − E°(anode) = E°(le plus haut) − E°(le plus bas).",
+   "fem = 0,34 − (−0,76) = 0,34 + 0,76.",
+   "Réponse : 1,10 V."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait 0,76 − 0,34 en oubliant le signe de E°(Zn²⁺/Zn) : fem = 0,34 − (−0,76) = 0,34 + 0,76.",
+   "2": "Tu as fait E°(anode) − E°(cathode) : une force électromotrice est positive.",
+   "3": "0,34 V n'est que le potentiel de la cathode ; il faut retirer celui de l'anode."
+  },
+  "methode_flash": "fem = E°(haut) − E°(bas), toujours positive.",
+  "temps_cible": 40,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0018",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "pile",
+   "anode et cathode",
+   "sens des électrons"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Une pile est formée d'une lame de zinc dans Zn²⁺ et d'une lame de cuivre dans Cu²⁺, reliées par un fil et un pont salin.<br>I. L'électrode de zinc est l'anode.<br>II. Dans le fil, les électrons vont de l'électrode de cuivre vers celle de zinc.<br>III. La masse de l'électrode de cuivre augmente pendant le fonctionnement.<br>Lesquelles sont exactes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et II seulement",
+   "I et III seulement",
+   "II et III seulement",
+   "I, II et III"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Zn → Zn²⁺ + 2 e⁻ : oxydation au zinc, qui est l'anode (I vraie).",
+   "Les électrons partent du zinc et vont au cuivre par le fil (II fausse).",
+   "Cu²⁺ + 2 e⁻ → Cu se dépose sur la cathode, qui s'alourdit (III vraie). Réponse : I et III."
+  ],
+  "pourquoi": {
+   "0": "II est fausse : les électrons sont produits au zinc (oxydation) et vont vers le cuivre.",
+   "2": "I est vraie : le zinc s'oxyde, c'est l'anode. Et II est fausse.",
+   "3": "II est fausse : les électrons quittent le zinc, ils ne vont pas vers lui."
+  },
+  "methode_flash": "Anode = oxydation = départ des électrons ; cathode = réduction = dépôt de métal.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0019",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "pile",
+   "pôle positif",
+   "force électromotrice"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On réalise une pile argent-cuivre. E°(Ag⁺/Ag) = +0,80 V ; E°(Cu²⁺/Cu) = +0,34 V. Quel est le pôle positif et quelle est la force électromotrice standard ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "pôle + : cuivre ; fem = 0,46 V",
+   "pôle + : argent ; fem = 1,14 V",
+   "pôle + : cuivre ; fem = 1,14 V",
+   "pôle + : argent ; fem = 0,46 V"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Cathode (pôle +) : le couple de plus grand E°, Ag⁺/Ag ; Ag⁺ y est réduit.",
+   "fem = 0,80 − 0,34 = 0,46 V.",
+   "Réponse : pôle + argent, fem = 0,46 V."
+  ],
+  "pourquoi": {
+   "0": "Le pôle + est la cathode, où se fait la réduction : c'est le couple de plus grand E°, l'argent.",
+   "1": "Tu as additionné les potentiels ; la fem est leur différence.",
+   "2": "Pôle et calcul sont faux : cathode = argent et fem = 0,80 − 0,34."
+  },
+  "methode_flash": "Pôle + = cathode = couple au E° le plus élevé.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0020",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "pile",
+   "pont salin"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Dans une pile, quel est le rôle du pont salin ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "faire passer les électrons d'une solution à l'autre",
+   "fournir les électrons à la cathode",
+   "fermer le circuit en laissant circuler des ions",
+   "empêcher toute réaction entre les deux compartiments"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Sans pont salin, des charges s'accumulent dans chaque compartiment et le courant s'arrête.",
+   "Ses ions migrent et gardent chaque solution électriquement neutre.",
+   "Réponse : il ferme le circuit par un courant d'ions."
+  ],
+  "pourquoi": {
+   "0": "Les électrons circulent dans le fil métallique ; dans les solutions et le pont, ce sont des ions qui se déplacent.",
+   "1": "Les électrons viennent de l'anode, par le fil extérieur.",
+   "3": "Sans pont salin, la pile ne débite pas ; il est indispensable au fonctionnement."
+  },
+  "methode_flash": "Fil : courant d'électrons ; pont salin et solutions : courant d'ions.",
+  "temps_cible": 30,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0021",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "pile",
+   "masse déposée",
+   "électrons échangés"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Pendant le fonctionnement d'une pile zinc-cuivre, 0,10 mol d'électrons a circulé dans le fil. Quelle masse de cuivre s'est déposée sur la cathode ? (M(Cu) = 63,5 g/mol)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "3,2 g",
+   "6,4 g",
+   "12,7 g",
+   "0,050 g"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Cu²⁺ + 2 e⁻ → Cu : 0,10 mol d'électrons déposent 0,050 mol de cuivre.",
+   "m = 0,050 × 63,5 ≈ 3,2 g.",
+   "Réponse : 3,2 g."
+  ],
+  "pourquoi": {
+   "1": "Tu as compté un électron par atome de cuivre ; il en faut deux (Cu²⁺ + 2 e⁻ → Cu).",
+   "2": "Tu as multiplié par 2 au lieu de diviser : 2 électrons ne déposent qu'un seul atome de cuivre.",
+   "3": "0,050 est le nombre de moles de cuivre ; il faut encore le multiplier par la masse molaire."
+  },
+  "methode_flash": "n(métal) = n(e⁻) / nombre d'électrons par ion.",
+  "temps_cible": 75,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0022",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "réaction métal-ion métallique",
+   "observation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "On plonge un clou en fer dans une solution bleue de sulfate de cuivre(II). E°(Fe²⁺/Fe) = −0,44 V ; E°(Cu²⁺/Cu) = +0,34 V. Qu'observe-t-on après quelques minutes ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "rien, car le fer est un réducteur plus faible que le cuivre",
+   "un dégagement gazeux de dihydrogène",
+   "un dépôt rougeâtre de cuivre sur le clou, et la solution pâlit",
+   "un dépôt de fer sur le clou, et la solution devient plus bleue"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Cu²⁺ (oxydant, E° plus élevé) réagit avec Fe (réducteur, E° plus bas).",
+   "Fe + Cu²⁺ → Fe²⁺ + Cu : le cuivre métal (rouge) se dépose et les ions Cu²⁺ (bleus) disparaissent.",
+   "Réponse : dépôt rougeâtre de cuivre, solution qui pâlit."
+  ],
+  "pourquoi": {
+   "0": "C'est l'inverse : Fe²⁺/Fe a le plus petit E°, donc le fer est le réducteur le plus fort des deux.",
+   "1": "Aucun acide n'est présent : l'oxydant qui réagit est Cu²⁺, pas H⁺.",
+   "3": "Le fer ne se dépose pas : il passe en solution (Fe²⁺), alors que Cu²⁺, responsable du bleu, est consommé."
+  },
+  "methode_flash": "Le métal le plus réducteur passe en solution, l'ion du métal le moins réducteur se dépose.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0023",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "protection contre la corrosion",
+   "anode sacrificielle"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Pour protéger la coque en acier (fer) d'un bateau, on y fixe des blocs d'un autre métal qui s'oxyde à la place du fer. À l'aide de l'échelle des potentiels, quel métal convient ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='290' fill='#ffffff'/><defs><marker id='flc8' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><text x='120' y='18' font-size='12' text-anchor='middle' fill='#555'>OXYDANTS</text><text x='232' y='18' font-size='12' text-anchor='middle' fill='#555'>RÉDUCTEURS</text><text x='312' y='18' font-size='12' text-anchor='middle' fill='#555'>E° (V)</text><line x1='176' y1='268' x2='176' y2='28' stroke='#333' stroke-width='2' marker-end='url(#flc8)'/><line x1='169' y1='46' x2='183' y2='46' stroke='#333' stroke-width='2'/><text x='160' y='50.5' font-size='14' text-anchor='end' fill='#111'>Au³⁺</text><text x='192' y='50.5' font-size='14' fill='#111'>Au</text><text x='326' y='50.5' font-size='13' text-anchor='end' fill='#B4551F'>+1,50</text><line x1='169' y1='72' x2='183' y2='72' stroke='#333' stroke-width='2'/><text x='160' y='76.5' font-size='14' text-anchor='end' fill='#111'>Ag⁺</text><text x='192' y='76.5' font-size='14' fill='#111'>Ag</text><text x='326' y='76.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,80</text><line x1='169' y1='98' x2='183' y2='98' stroke='#333' stroke-width='2'/><text x='160' y='102.5' font-size='14' text-anchor='end' fill='#111'>Cu²⁺</text><text x='192' y='102.5' font-size='14' fill='#111'>Cu</text><text x='326' y='102.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,34</text><line x1='169' y1='124' x2='183' y2='124' stroke='#333' stroke-width='2'/><text x='160' y='128.5' font-size='14' text-anchor='end' fill='#111'>H⁺</text><text x='192' y='128.5' font-size='14' fill='#111'>H₂</text><text x='326' y='128.5' font-size='13' text-anchor='end' fill='#B4551F'>0,00</text><line x1='169' y1='150' x2='183' y2='150' stroke='#333' stroke-width='2'/><text x='160' y='154.5' font-size='14' text-anchor='end' fill='#111'>Pb²⁺</text><text x='192' y='154.5' font-size='14' fill='#111'>Pb</text><text x='326' y='154.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,13</text><line x1='169' y1='176' x2='183' y2='176' stroke='#333' stroke-width='2'/><text x='160' y='180.5' font-size='14' text-anchor='end' fill='#111'>Fe²⁺</text><text x='192' y='180.5' font-size='14' fill='#111'>Fe</text><text x='326' y='180.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,44</text><line x1='169' y1='202' x2='183' y2='202' stroke='#333' stroke-width='2'/><text x='160' y='206.5' font-size='14' text-anchor='end' fill='#111'>Zn²⁺</text><text x='192' y='206.5' font-size='14' fill='#111'>Zn</text><text x='326' y='206.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,76</text><line x1='169' y1='228' x2='183' y2='228' stroke='#333' stroke-width='2'/><text x='160' y='232.5' font-size='14' text-anchor='end' fill='#111'>Al³⁺</text><text x='192' y='232.5' font-size='14' fill='#111'>Al</text><text x='326' y='232.5' font-size='13' text-anchor='end' fill='#B4551F'>−1,66</text><line x1='169' y1='254' x2='183' y2='254' stroke='#333' stroke-width='2'/><text x='160' y='258.5' font-size='14' text-anchor='end' fill='#111'>Mg²⁺</text><text x='192' y='258.5' font-size='14' fill='#111'>Mg</text><text x='326' y='258.5' font-size='13' text-anchor='end' fill='#B4551F'>−2,37</text><line x1='30' y1='254' x2='30' y2='46' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='22' y='150.0' font-size='12' fill='#555' transform='rotate(-90 22 150.0)' text-anchor='middle'>oxydant plus fort</text><line x1='352' y1='46' x2='352' y2='254' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='334' y='150.0' font-size='12' fill='#555' transform='rotate(90 334 150.0)' text-anchor='middle'>réducteur plus fort</text></svg>",
+   "alt": "Échelle des potentiels standard à 25 °C, du plus grand au plus petit : Au3+/Au +1,50 V ; Ag+/Ag +0,80 V ; Cu2+/Cu +0,34 V ; H+/H2 0,00 V ; Pb2+/Pb −0,13 V ; Fe2+/Fe −0,44 V ; Zn2+/Zn −0,76 V ; Al3+/Al −1,66 V ; Mg2+/Mg −2,37 V. Oxydants à gauche (plus forts en haut), réducteurs à droite (plus forts en bas)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "le cuivre",
+   "le zinc",
+   "le plomb",
+   "l'argent"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le métal « sacrifié » doit être oxydé plus facilement que le fer.",
+   "Il faut donc un couple situé sous Fe²⁺/Fe (E° < −0,44 V) : parmi les choix, seul le zinc (−0,76 V) convient.",
+   "Réponse : le zinc."
+  ],
+  "pourquoi": {
+   "0": "Le cuivre est un réducteur plus faible que le fer : c'est le fer qui s'oxyderait en premier.",
+   "2": "Pb²⁺/Pb (−0,13 V) est au-dessus de Fe²⁺/Fe (−0,44 V) : le plomb est moins réducteur que le fer.",
+   "3": "L'argent est très peu réducteur ; il ne s'oxyde pas à la place du fer."
+  },
+  "methode_flash": "Métal sacrificiel = réducteur plus fort, donc plus bas dans l'échelle que le métal protégé.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0024",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "dismutation",
+   "peroxyde d'hydrogène"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "L'eau oxygénée se décompose lentement : 2 H₂O₂ → 2 H₂O + O₂. Dans cette réaction, H₂O₂ joue le rôle :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "d'oxydant et de réducteur à la fois",
+   "d'oxydant seulement",
+   "de réducteur seulement",
+   "ni d'oxydant ni de réducteur, ce n'est pas une oxydoréduction"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Dans H₂O₂, O vaut −1.",
+   "Dans H₂O, O vaut −2 (réduction) ; dans O₂, O vaut 0 (oxydation).",
+   "Réponse : H₂O₂ est à la fois oxydant et réducteur (dismutation)."
+  ],
+  "pourquoi": {
+   "1": "Une partie des O passe de −1 à −2 (réduction), mais l'autre passe de −1 à 0 (oxydation).",
+   "2": "Une partie de H₂O₂ est réduite en eau : il est aussi oxydant.",
+   "3": "Le nombre d'oxydation de l'oxygène change (−1 → −2 et −1 → 0) : c'est bien une oxydoréduction."
+  },
+  "methode_flash": "Dismutation : une même espèce est oxydée ET réduite.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0025",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "titrage redox",
+   "dichromate",
+   "pondération"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Quel volume de solution de dichromate de potassium à 0,010 mol/L faut-il pour oxyder entièrement 20 mL d'une solution de Fe²⁺ à 0,060 mol/L ? (Cr₂O₇²⁻ est réduit en Cr³⁺, Fe²⁺ est oxydé en Fe³⁺.)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 mL",
+   "120 mL",
+   "40 mL",
+   "720 mL"
+  ],
+  "bonne": 0,
+  "correction": [
+   "n(Fe²⁺) = 0,060 × 20·10<sup>−3</sup> = 1,2·10<sup>−3</sup> mol.",
+   "Cr₂O₇²⁻ + 6 Fe²⁺ + 14 H⁺ → 2 Cr³⁺ + 6 Fe³⁺ + 7 H₂O : n(Cr₂O₇²⁻) = 1,2·10<sup>−3</sup> / 6 = 2,0·10<sup>−4</sup> mol.",
+   "V = 2,0·10<sup>−4</sup> / 0,010 = 0,020 L. Réponse : 20 mL."
+  ],
+  "pourquoi": {
+   "1": "Tu as fait réagir les ions mole à mole ; un dichromate capte 6 électrons, il oxyde 6 Fe²⁺.",
+   "2": "Tu as compté 3 électrons par dichromate : il contient deux atomes de chrome, soit 6 électrons.",
+   "3": "Tu as multiplié par 6 au lieu de diviser : il faut 6 fois MOINS de dichromate que de Fe²⁺."
+  },
+  "methode_flash": "Titrage redox : n(Ox) × e⁻ captés = n(Red) × e⁻ cédés.",
+  "temps_cible": 100,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0026",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "nombre d'oxydation",
+   "nitrate d'ammonium"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Quels sont les nombres d'oxydation des deux atomes d'azote dans le nitrate d'ammonium NH₄NO₃ ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "+1 pour les deux",
+   "+3 et −5",
+   "−3 et +5",
+   "−3 et +3"
+  ],
+  "bonne": 2,
+  "correction": [
+   "NH₄NO₃ = NH₄⁺ + NO₃⁻ : on traite chaque ion séparément.",
+   "NH₄⁺ : x + 4 = +1 → x = −3. NO₃⁻ : x − 6 = −1 → x = +5.",
+   "Réponse : −3 et +5."
+  ],
+  "pourquoi": {
+   "0": "+1 est une moyenne : les deux N appartiennent à deux ions différents, NH₄⁺ et NO₃⁻.",
+   "1": "Erreurs de signe : dans NH₄⁺, N est lié à des H (+1), il est donc négatif.",
+   "3": "Dans NO₃⁻, x − 6 = −1 donne x = +5, pas +3 (+3 correspond à NO₂⁻)."
+  },
+  "methode_flash": "Dans un sel, sépare d'abord les ions, puis calcule le nombre d'oxydation dans chaque ion.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0027",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "oxydant et réducteur",
+   "espèce amphotère redox"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "On considère les couples Fe³⁺/Fe²⁺ et Fe²⁺/Fe. Quelle espèce peut se comporter à la fois comme oxydant et comme réducteur ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Fe",
+   "Fe³⁺",
+   "Fe²⁺",
+   "aucune des trois"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Fe²⁺ est l'oxydant du couple Fe²⁺/Fe : Fe²⁺ + 2 e⁻ → Fe.",
+   "Fe²⁺ est le réducteur du couple Fe³⁺/Fe²⁺ : Fe²⁺ → Fe³⁺ + e⁻.",
+   "Réponse : Fe²⁺."
+  ],
+  "pourquoi": {
+   "0": "Fe a le nombre d'oxydation le plus bas (0) : il ne peut que céder des électrons (réducteur).",
+   "1": "Fe³⁺ a le nombre d'oxydation le plus haut ici (+3) : il ne peut que capter des électrons (oxydant).",
+   "3": "Fe²⁺ apparaît dans les deux couples : oxydant de Fe²⁺/Fe et réducteur de Fe³⁺/Fe²⁺."
+  },
+  "methode_flash": "Une espèce au nombre d'oxydation intermédiaire peut être oxydée ou réduite.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0028",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "respiration cellulaire",
+   "nombre d'oxydation du carbone"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Dans les cellules, le glucose est oxydé : C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O. Comment évolue le nombre d'oxydation (moyen) du carbone ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "de 0 à +4",
+   "de +4 à 0",
+   "de −4 à +4",
+   "de 0 à +2"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Glucose : 6x + 12 − 12 = 0, donc x = 0 en moyenne.",
+   "CO₂ : x − 4 = 0, donc x = +4.",
+   "Réponse : de 0 à +4 (le carbone est oxydé, O₂ est réduit)."
+  ],
+  "pourquoi": {
+   "1": "Tu as inversé le sens : le glucose est le réactif et CO₂ le produit.",
+   "2": "−4 est le carbone du méthane ; dans le glucose, H (+12) et O (−12) se compensent.",
+   "3": "+2 est le carbone de CO ; dans CO₂, x − 4 = 0, donc +4."
+  },
+  "methode_flash": "Respirer, c'est oxyder le carbone des aliments jusqu'à +4 (CO₂).",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0029",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "métal et acide",
+   "stœchiométrie",
+   "volume de gaz"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On fait réagir 0,20 mol de zinc avec un excès d'acide chlorhydrique : Zn + 2 H⁺ → Zn²⁺ + H₂. Quel volume de dihydrogène obtient-on ? (volume molaire : 24 L/mol)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "9,6 L",
+   "2,4 L",
+   "0,20 L",
+   "4,8 L"
+  ],
+  "bonne": 3,
+  "correction": [
+   "D'après l'équation, 1 mol de Zn donne 1 mol de H₂ : n(H₂) = 0,20 mol.",
+   "V = 0,20 × 24 = 4,8 L.",
+   "Réponse : 4,8 L."
+  ],
+  "pourquoi": {
+   "0": "Tu as utilisé le coefficient 2 de H⁺ : chaque Zn ne produit qu'une molécule de H₂.",
+   "1": "Tu as divisé par 2 : il se forme autant de H₂ que de Zn consommé.",
+   "2": "0,20 est une quantité en moles ; il faut la multiplier par le volume molaire."
+  },
+  "methode_flash": "Lis le rapport des coefficients entre l'espèce donnée et l'espèce demandée.",
+  "temps_cible": 45,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c8-0030",
+  "matiere": "chimie",
+  "chapitre": "C8",
+  "notions": [
+   "échelle de réactivité",
+   "déplacement d'un métal"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "On plonge une lame de plomb dans un bécher de nitrate d'argent (Ag⁺) et une autre lame de plomb dans un bécher de sulfate de zinc (Zn²⁺). D'après l'échelle des potentiels, dans quel(s) bécher(s) un métal se dépose-t-il sur la lame ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 360 290' xmlns='http://www.w3.org/2000/svg' font-family='Arial, sans-serif'><rect width='360' height='290' fill='#ffffff'/><defs><marker id='flc8' viewBox='0 0 10 10' refX='5' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#333'/></marker></defs><text x='120' y='18' font-size='12' text-anchor='middle' fill='#555'>OXYDANTS</text><text x='232' y='18' font-size='12' text-anchor='middle' fill='#555'>RÉDUCTEURS</text><text x='312' y='18' font-size='12' text-anchor='middle' fill='#555'>E° (V)</text><line x1='176' y1='268' x2='176' y2='28' stroke='#333' stroke-width='2' marker-end='url(#flc8)'/><line x1='169' y1='46' x2='183' y2='46' stroke='#333' stroke-width='2'/><text x='160' y='50.5' font-size='14' text-anchor='end' fill='#111'>Au³⁺</text><text x='192' y='50.5' font-size='14' fill='#111'>Au</text><text x='326' y='50.5' font-size='13' text-anchor='end' fill='#B4551F'>+1,50</text><line x1='169' y1='72' x2='183' y2='72' stroke='#333' stroke-width='2'/><text x='160' y='76.5' font-size='14' text-anchor='end' fill='#111'>Ag⁺</text><text x='192' y='76.5' font-size='14' fill='#111'>Ag</text><text x='326' y='76.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,80</text><line x1='169' y1='98' x2='183' y2='98' stroke='#333' stroke-width='2'/><text x='160' y='102.5' font-size='14' text-anchor='end' fill='#111'>Cu²⁺</text><text x='192' y='102.5' font-size='14' fill='#111'>Cu</text><text x='326' y='102.5' font-size='13' text-anchor='end' fill='#B4551F'>+0,34</text><line x1='169' y1='124' x2='183' y2='124' stroke='#333' stroke-width='2'/><text x='160' y='128.5' font-size='14' text-anchor='end' fill='#111'>H⁺</text><text x='192' y='128.5' font-size='14' fill='#111'>H₂</text><text x='326' y='128.5' font-size='13' text-anchor='end' fill='#B4551F'>0,00</text><line x1='169' y1='150' x2='183' y2='150' stroke='#333' stroke-width='2'/><text x='160' y='154.5' font-size='14' text-anchor='end' fill='#111'>Pb²⁺</text><text x='192' y='154.5' font-size='14' fill='#111'>Pb</text><text x='326' y='154.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,13</text><line x1='169' y1='176' x2='183' y2='176' stroke='#333' stroke-width='2'/><text x='160' y='180.5' font-size='14' text-anchor='end' fill='#111'>Fe²⁺</text><text x='192' y='180.5' font-size='14' fill='#111'>Fe</text><text x='326' y='180.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,44</text><line x1='169' y1='202' x2='183' y2='202' stroke='#333' stroke-width='2'/><text x='160' y='206.5' font-size='14' text-anchor='end' fill='#111'>Zn²⁺</text><text x='192' y='206.5' font-size='14' fill='#111'>Zn</text><text x='326' y='206.5' font-size='13' text-anchor='end' fill='#B4551F'>−0,76</text><line x1='169' y1='228' x2='183' y2='228' stroke='#333' stroke-width='2'/><text x='160' y='232.5' font-size='14' text-anchor='end' fill='#111'>Al³⁺</text><text x='192' y='232.5' font-size='14' fill='#111'>Al</text><text x='326' y='232.5' font-size='13' text-anchor='end' fill='#B4551F'>−1,66</text><line x1='169' y1='254' x2='183' y2='254' stroke='#333' stroke-width='2'/><text x='160' y='258.5' font-size='14' text-anchor='end' fill='#111'>Mg²⁺</text><text x='192' y='258.5' font-size='14' fill='#111'>Mg</text><text x='326' y='258.5' font-size='13' text-anchor='end' fill='#B4551F'>−2,37</text><line x1='30' y1='254' x2='30' y2='46' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='22' y='150.0' font-size='12' fill='#555' transform='rotate(-90 22 150.0)' text-anchor='middle'>oxydant plus fort</text><line x1='352' y1='46' x2='352' y2='254' stroke='#777' stroke-width='1.5' marker-end='url(#flc8)'/><text x='334' y='150.0' font-size='12' fill='#555' transform='rotate(90 334 150.0)' text-anchor='middle'>réducteur plus fort</text></svg>",
+   "alt": "Échelle des potentiels standard à 25 °C, du plus grand au plus petit : Au3+/Au +1,50 V ; Ag+/Ag +0,80 V ; Cu2+/Cu +0,34 V ; H+/H2 0,00 V ; Pb2+/Pb −0,13 V ; Fe2+/Fe −0,44 V ; Zn2+/Zn −0,76 V ; Al3+/Al −1,66 V ; Mg2+/Mg −2,37 V. Oxydants à gauche (plus forts en haut), réducteurs à droite (plus forts en bas)."
+  },
+  "texte_long": null,
+  "propositions": [
+   "seulement dans le sulfate de zinc",
+   "dans les deux béchers",
+   "dans aucun des deux",
+   "seulement dans le nitrate d'argent"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Pb réagit avec un oxydant situé au-dessus de son couple dans l'échelle.",
+   "Ag⁺ (+0,80 V) : oui, de l'argent se dépose ; Zn²⁺ (−0,76 V) : non.",
+   "Réponse : seulement dans le nitrate d'argent."
+  ],
+  "pourquoi": {
+   "0": "Zn²⁺/Zn est sous Pb²⁺/Pb : Zn²⁺ est un oxydant trop faible pour oxyder le plomb.",
+   "1": "Le plomb ne réduit que les ions des couples situés au-dessus du sien : Ag⁺ oui, Zn²⁺ non.",
+   "2": "Ag⁺/Ag (+0,80 V) est au-dessus de Pb²⁺/Pb (−0,13 V) : Ag⁺ oxyde le plomb et l'argent se dépose."
+  },
+  "methode_flash": "Un métal ne déplace que les ions des métaux situés au-dessus de lui.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

@@ -1,0 +1,2283 @@
+[
+ {
+  "id": "p2-k2-0001",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "quatre principes",
+   "autonomie"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "En éthique médicale, quel principe impose de respecter la capacité du patient à prendre lui-même, une fois informé, les décisions qui concernent sa santé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le principe de bienfaisance",
+   "Le principe d'autonomie",
+   "Le principe de justice",
+   "Le principe de non-malfaisance"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les quatre grands principes de l'éthique médicale sont l'autonomie, la bienfaisance, la non-malfaisance et la justice.",
+   "Laisser un patient informé décider pour lui-même, c'est respecter son autonomie : c'est la base du consentement éclairé.",
+   "Réponse : le principe d'autonomie."
+  ],
+  "pourquoi": {
+   "0": "La bienfaisance pousse à agir pour le bien du patient, mais c'est le soignant qui juge ce bien ; respecter la décision du patient relève de l'autonomie.",
+   "2": "La justice concerne la répartition équitable des soins entre les patients, pas la décision d'un patient sur lui-même.",
+   "3": "La non-malfaisance demande de ne pas nuire ; elle ne dit pas qui décide."
+  },
+  "methode_flash": "Autonomie : le patient décide ; bienfaisance : faire du bien ; non-malfaisance : ne pas nuire ; justice : répartir équitablement.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0002",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "quatre principes",
+   "non-malfaisance"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "La maxime « d'abord, ne pas nuire » (<i>primum non nocere</i>) exprime surtout quel principe d'éthique médicale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La bienfaisance",
+   "L'autonomie",
+   "La justice",
+   "La non-malfaisance"
+  ],
+  "bonne": 3,
+  "correction": [
+   "« Ne pas nuire » interdit d'exposer le patient à un tort (risque, souffrance, traitement inutile) qui ne serait pas compensé par un bénéfice.",
+   "C'est différent de la bienfaisance, qui pousse à faire le bien : on peut ne pas nuire sans pour autant aider.",
+   "Réponse : la non-malfaisance."
+  ],
+  "pourquoi": {
+   "0": "La bienfaisance demande d'agir activement pour le bien du patient ; « ne pas nuire » est une obligation distincte, plus élémentaire.",
+   "1": "L'autonomie concerne le droit du patient de décider pour lui-même, pas l'interdiction de lui nuire.",
+   "2": "La justice concerne l'équité entre patients, pas le tort fait à un patient."
+  },
+  "methode_flash": "Bienfaisance = faire du bien ; non-malfaisance = ne pas faire de mal. Deux devoirs distincts.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0003",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "quatre principes",
+   "justice"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Laquelle de ces définitions correspond au principe de <b>justice</b> en éthique médicale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Agir activement pour obtenir le plus grand bien du patient",
+   "Répartir équitablement soins et moyens, sans discrimination",
+   "Respecter la décision libre et informée de chaque patient",
+   "Appliquer la loi pénale à chaque décision prise à l'hôpital"
+  ],
+  "bonne": 1,
+  "correction": [
+   "En éthique médicale, la justice ne désigne pas les tribunaux mais l'équité.",
+   "Elle demande de répartir les soins et les ressources limitées selon des critères justes (besoin, bénéfice attendu), sans tenir compte du statut social, de l'origine ou de la richesse.",
+   "Réponse : répartir équitablement, sans discrimination."
+  ],
+  "pourquoi": {
+   "0": "C'est la définition de la bienfaisance.",
+   "2": "C'est la définition de l'autonomie.",
+   "3": "Confusion avec la justice au sens des tribunaux : en éthique médicale, la justice désigne l'équité dans l'accès aux soins."
+  },
+  "methode_flash": "Justice = équité entre les patients, surtout quand les moyens manquent.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0004",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "non-malfaisance",
+   "balance bénéfice-risque"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Un chirurgien renonce à opérer une patiente très fragile, car le risque de décès pendant l'opération dépasse nettement le bénéfice qu'elle pourrait en tirer. Quel principe guide surtout ce choix ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La non-malfaisance : ne pas faire courir un risque supérieur au bénéfice",
+   "La justice : réserver la chirurgie aux patients les plus jeunes et les plus robustes",
+   "L'autonomie : le chirurgien décide librement de ce qu'il accepte de faire",
+   "La bienfaisance : toute opération apporte toujours un bénéfice au patient"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le chirurgien compare, pour cette patiente, le risque de l'opération et le bénéfice attendu.",
+   "Quand le risque de tort dépasse nettement le bénéfice, s'abstenir évite de nuire.",
+   "Réponse : la non-malfaisance (avec, bien sûr, l'information et l'accord de la patiente)."
+  ],
+  "pourquoi": {
+   "1": "Le chirurgien ne compare pas des patients entre eux : il évalue le rapport bénéfice-risque pour cette patiente-là.",
+   "2": "L'autonomie, en éthique médicale, désigne celle du patient, pas la liberté du médecin.",
+   "3": "C'est faux : une opération dont le risque dépasse le bénéfice n'est pas un bienfait."
+  },
+  "methode_flash": "Risque supérieur au bénéfice : la non-malfaisance demande de s'abstenir.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0005",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "consentement éclairé"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Pour être valable, le consentement d'un patient à une intervention médicale doit être :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "écrit et signé dans tous les cas, puis définitif une fois donné",
+   "donné par la famille dès que l'intervention présente un risque",
+   "libre, éclairé par une information, et révocable à tout moment",
+   "obtenu après l'intervention, si celle-ci s'est bien déroulée"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le consentement est libre (sans pression), éclairé (après une information claire sur l'intervention, ses risques et les alternatives) et préalable.",
+   "Il peut être retiré à tout moment ; sa forme (orale ou écrite) dépend de la situation.",
+   "Réponse : libre, éclairé, révocable (principe d'autonomie)."
+  ],
+  "pourquoi": {
+   "0": "L'écrit n'est pas toujours obligatoire, et surtout le patient peut retirer son consentement à tout moment.",
+   "1": "Un patient capable consent lui-même ; la famille ne le remplace que s'il ne peut plus exercer ses droits.",
+   "3": "Le consentement doit être préalable : un accord après coup n'en est pas un."
+  },
+  "methode_flash": "Consentement : libre, éclairé, préalable, révocable.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0006",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "secret médical"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Que couvre le secret médical ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Uniquement le diagnostic posé et les résultats des examens",
+   "Tout ce que le médecin apprend, voit ou comprend en exerçant",
+   "Seulement ce que le patient a demandé de garder secret",
+   "Les informations médicales, sauf vis-à-vis de la famille proche"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le secret médical protège la confiance entre le patient et le médecin.",
+   "Il couvre tout ce qui est confié, vu, entendu ou déduit pendant l'exercice de la profession, y compris le simple fait d'être soigné.",
+   "Réponse : tout ce que le médecin apprend dans l'exercice de son métier."
+  ],
+  "pourquoi": {
+   "0": "Le secret est plus large : il couvre aussi ce que le médecin a vu ou entendu (vie privée, famille, habitudes), et même le fait que la personne consulte.",
+   "2": "Le secret ne dépend pas d'une demande du patient : il s'applique d'office.",
+   "3": "Le secret vaut aussi envers la famille : un patient capable choisit lui-même qui est informé."
+  },
+  "methode_flash": "Secret médical : tout, pour tout le monde, sans que le patient doive le demander.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-k2-0007",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "droits du patient",
+   "loi du 22 août 2002"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "La loi belge relative aux droits du patient reconnaît plusieurs droits. Lequel n'en fait <b>pas</b> partie ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Le droit d'exiger tout traitement, même jugé inutile",
+   "Le droit de consulter son dossier de patient",
+   "Le droit de choisir librement son praticien",
+   "Le droit de consentir librement à toute intervention"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La loi prévoit notamment : des soins de qualité, le libre choix du praticien, l'information sur son état de santé, le consentement libre et éclairé, l'accès au dossier, la protection de la vie privée et la possibilité de porter plainte (médiation).",
+   "Le patient peut refuser un traitement, mais il ne peut pas exiger un traitement que le médecin juge inutile ou nuisible.",
+   "Réponse : le « droit » à n'importe quel traitement demandé n'existe pas."
+  ],
+  "pourquoi": {
+   "1": "Ce droit est bien prévu par la loi (avec quelques exceptions, comme les notes personnelles du praticien).",
+   "2": "Le libre choix du praticien professionnel est un des droits de la loi.",
+   "3": "Le consentement libre et éclairé est au cœur de la loi."
+  },
+  "methode_flash": "Le patient a le droit de refuser, pas celui d'exiger n'importe quoi.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-k2-0008",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "conflit d'intérêts"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Qu'est-ce qu'un conflit d'intérêts pour un médecin ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Un désaccord entre deux médecins sur le traitement d'un patient",
+   "Un litige en justice entre un patient et son médecin",
+   "Un intérêt personnel qui risque d'influencer son jugement",
+   "Une opposition entre les souhaits du patient et ceux de sa famille"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un conflit d'intérêts existe dès qu'un intérêt secondaire (argent, cadeaux, carrière, liens familiaux) peut influencer une décision qui doit servir l'intérêt du patient.",
+   "Il existe même si le médecin pense rester objectif : c'est le risque d'influence qui compte.",
+   "Réponse : un intérêt personnel qui risque d'influencer le jugement."
+  ],
+  "pourquoi": {
+   "0": "C'est une divergence d'avis médical, pas un conflit d'intérêts.",
+   "1": "C'est un conflit juridique ; il n'implique pas forcément un intérêt personnel qui biaise le jugement.",
+   "3": "C'est un désaccord familial, qui touche à l'autonomie du patient, pas au jugement du médecin."
+  },
+  "methode_flash": "Conflit d'intérêts = un intérêt personnel qui pourrait peser sur une décision médicale.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0009",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "droits du patient",
+   "exception thérapeutique",
+   "droit à l'information"
+  ],
+  "type": "definition",
+  "niveau": 3,
+  "enonce": "Dans la loi belge relative aux droits du patient, l'« exception thérapeutique » permet au praticien :",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "de soigner sans consentement chaque fois qu'il estime agir dans l'intérêt du patient",
+   "de passer sous silence une erreur médicale, pour ne pas inquiéter inutilement le patient et sa famille",
+   "de taire, à titre exceptionnel et après avis d'un confrère, une information gravement nuisible",
+   "de communiquer le dossier à la famille sans l'accord du patient s'il est très malade"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Le patient a droit à l'information sur son état de santé ; l'exception thérapeutique est une dérogation rare et encadrée.",
+   "Le praticien ne peut l'utiliser que si l'information causerait manifestement un préjudice grave à la santé du patient, après avoir consulté un autre praticien, en le notant au dossier, et en informant dès que ce danger disparaît.",
+   "Réponse : taire exceptionnellement une information gravement nuisible, après avis d'un confrère."
+  ],
+  "pourquoi": {
+   "0": "L'exception thérapeutique porte sur l'information, pas sur le consentement ; elle ne permet pas de soigner contre la volonté du patient.",
+   "1": "Cacher une erreur n'a rien à voir avec l'exception thérapeutique : c'est un manque d'honnêteté.",
+   "3": "La gravité de la maladie ne lève pas le secret envers la famille."
+  },
+  "methode_flash": "Exception thérapeutique : rare, motivée, avec avis d'un confrère, notée au dossier.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0010",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "fin de vie",
+   "obstination déraisonnable"
+  ],
+  "type": "definition",
+  "niveau": 2,
+  "enonce": "Que désigne l'« obstination déraisonnable », appelée aussi acharnement thérapeutique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Poursuivre des traitements disproportionnés, devenus sans bénéfice",
+   "Refuser de soulager la douleur d'un patient en fin de vie",
+   "Insister pour qu'un patient prenne un traitement efficace qu'il oublie",
+   "Arrêter tous les soins, y compris le confort, d'un patient mourant"
+  ],
+  "bonne": 0,
+  "correction": [
+   "L'obstination déraisonnable consiste à multiplier ou prolonger des traitements lourds alors qu'ils n'améliorent plus ni la survie utile ni la qualité de vie.",
+   "Elle s'oppose au principe de non-malfaisance ; l'alternative n'est pas l'abandon, mais les soins palliatifs.",
+   "Réponse : poursuivre des traitements disproportionnés sans bénéfice."
+  ],
+  "pourquoi": {
+   "1": "C'est un manque de soins palliatifs, pas un excès de traitements.",
+   "2": "Encourager la prise d'un traitement utile relève de l'accompagnement, pas de l'acharnement.",
+   "3": "C'est l'inverse : un abandon de soins. Le confort doit toujours être assuré."
+  },
+  "methode_flash": "Arrêter l'acharnement ≠ arrêter de soigner : le confort continue.",
+  "temps_cible": 60,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0011",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "droit à l'information",
+   "autonomie",
+   "honnêteté"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Tu es médecin dans un service d'oncologie. Madame Dubois, 58 ans, a passé une biopsie qui montre un cancer du pancréas. Avant que tu entres dans sa chambre, son mari et sa fille t'arrêtent dans le couloir : « Surtout, ne lui dites rien. Elle ne le supportera pas, on préfère qu'elle croie à une simple inflammation. » Madame Dubois est lucide ; hier, elle t'a demandé deux fois quand elle aurait enfin ses résultats.",
+  "propositions": [
+   "Tu suis la famille et tu parles d'une simple inflammation à la patiente",
+   "Tu annonces le diagnostic au mari et tu le laisses choisir quoi dire",
+   "Tu évites la chambre jusqu'à ce que la famille change d'avis",
+   "Tu écoutes la famille, puis tu informes la patiente avec tact"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Madame Dubois est capable et demande ses résultats : l'information sur son état de santé lui revient d'abord.",
+   "La famille peut être écoutée et soutenue, mais elle ne décide pas à la place d'une patiente capable ; mentir serait contraire à l'honnêteté.",
+   "Réponse : informer la patiente avec tact (principe d'autonomie, droit à l'information)."
+  ],
+  "pourquoi": {
+   "0": "Mentir à une patiente capable qui demande ses résultats viole son droit à l'information et le devoir d'honnêteté.",
+   "1": "Le mari n'a pas à être informé avant elle, ni sans son accord : l'information appartient d'abord à la patiente.",
+   "2": "Fuir l'annonce retarde l'information et la prise en charge, et laisse la patiente dans l'incertitude."
+  },
+  "methode_flash": "Patient capable : l'information est à lui ; la famille est accompagnée, pas décisionnaire.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0012",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "refus de traitement",
+   "autonomie",
+   "consentement éclairé"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que dois-tu faire ?",
+  "figure": null,
+  "texte_long": "Monsieur Mensah, 45 ans, doit recevoir une prothèse de hanche dans trois semaines. Lors de la consultation avant l'opération, il t'explique calmement qu'il est témoin de Jéhovah et qu'il refuse toute transfusion de sang, même si sa vie était en danger. Il a bien compris les risques que tu lui as détaillés et te remet un document écrit et signé qui précise ce refus. Il ne présente aucun trouble du jugement.",
+  "propositions": [
+   "Accepter son refus devant lui, mais prévoir de le transfuser en secret si besoin",
+   "Refuser de l'opérer tant qu'il n'accepte pas l'idée d'une transfusion",
+   "Demander à son épouse de signer une autorisation de transfusion à sa place",
+   "Respecter son refus, le noter au dossier et limiter les pertes de sang"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le patient est majeur, capable et informé : il a le droit de refuser une intervention, même vitale.",
+   "Un refus écrit, exprimé en étant capable, doit être respecté ; le médecin cherche alors les alternatives (techniques d'épargne sanguine).",
+   "Réponse : respecter le refus, le noter et adapter la prise en charge (principe d'autonomie)."
+  ],
+  "pourquoi": {
+   "0": "Tromper le patient et agir contre son refus viole son consentement et détruit la confiance.",
+   "1": "Faire pression en conditionnant les soins à l'abandon de son choix ne respecte pas son autonomie ; des solutions d'épargne sanguine existent.",
+   "2": "Un patient majeur et capable décide seul ; sa famille ne peut pas consentir à sa place."
+  },
+  "methode_flash": "Adulte capable et informé : son refus s'impose, même si l'on ne le partage pas.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0013",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "mineur",
+   "refus de traitement",
+   "intérêt de l'enfant",
+   "urgence"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle est l'attitude la plus juste ?",
+  "figure": null,
+  "texte_long": "Tu es médecin aux urgences. Léa, 7 ans, arrive après avoir été renversée par une voiture. Elle saigne abondamment à l'intérieur de l'abdomen et son état se dégrade vite : sans transfusion dans l'heure, elle risque de mourir. Ses parents, présents, refusent toute transfusion pour des raisons religieuses. Ils restent calmes et répètent qu'ils assument leur décision. Aucune solution de remplacement n'est suffisante dans cette situation.",
+  "propositions": [
+   "Tu respectes le refus des parents, puisqu'ils sont ses représentants légaux",
+   "Tu transfuses Léa, tu l'expliques aux parents et tu le notes au dossier",
+   "Tu attends la décision d'un juge avant d'entreprendre quoi que ce soit",
+   "Tu demandes à Léa, choquée et affaiblie, si elle accepte la transfusion"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Pour une enfant de 7 ans, ce sont les parents qui exercent ses droits de patiente, mais toujours dans son intérêt.",
+   "Quand leur refus met sa vie en danger, le médecin peut s'en écarter pour la protéger ; l'urgence ne permet pas d'attendre.",
+   "Réponse : transfuser, expliquer aux parents, tout consigner (bienfaisance, intérêt supérieur de l'enfant)."
+  ],
+  "pourquoi": {
+   "0": "Les parents exercent les droits de l'enfant dans son intérêt ; quand leur décision menace sa vie, le médecin peut s'en écarter pour la protéger.",
+   "2": "En urgence vitale, attendre une décision judiciaire ferait perdre à Léa sa chance de survie.",
+   "3": "À 7 ans, en état de choc, Léa ne peut pas apprécier seule une décision aussi grave."
+  },
+  "methode_flash": "Adulte capable : son refus prime. Enfant en danger vital : sa vie prime sur le refus des parents.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0014",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "mineur",
+   "discernement",
+   "secret médical",
+   "contraception"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle réponse est la plus conforme à la déontologie ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Inès, 16 ans, vient seule à ta consultation. Elle est en couple depuis plusieurs mois et souhaite une contraception. Elle pose des questions précises et comprend bien tes explications sur les différentes méthodes, leurs avantages et leurs effets indésirables. Elle a réfléchi à ce qu'elle veut. À la fin, elle te demande, inquiète : « Vous n'allez pas le dire à mes parents ? »",
+  "propositions": [
+   "Tu lui expliques qu'avant 18 ans, tu dois obligatoirement prévenir ses parents",
+   "Tu lui dis oui, puis tu appelles sa mère en lui demandant de garder le silence",
+   "Tu lui garantis le secret, même envers ses parents, et tu l'encourages à en parler",
+   "Tu refuses de prescrire tant qu'elle n'est pas venue avec un de ses parents"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un mineur jugé apte à apprécier raisonnablement ses intérêts peut exercer seul ses droits de patient (loi relative aux droits du patient).",
+   "Inès comprend l'information et décide de façon réfléchie : sa demande est légitime et le secret médical s'applique aussi envers ses parents.",
+   "Réponse : garantir la confidentialité (secret médical, autonomie du mineur capable de discernement)."
+  ],
+  "pourquoi": {
+   "0": "Un mineur capable d'apprécier raisonnablement ses intérêts peut exercer lui-même ses droits ; aucune obligation de prévenir les parents ici.",
+   "1": "C'est une violation du secret médical et une trahison de la confiance d'Inès.",
+   "3": "Refuser l'expose à une grossesse non désirée et la pousse à ne plus consulter."
+  },
+  "methode_flash": "Mineur capable de discernement : il exerce ses droits, et le secret vaut aussi envers ses parents.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "retiree",
+  "controles": {
+   "science": false,
+   "calcul": false,
+   "avocat": false
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0015",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "secret médical",
+   "vie privée"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que réponds-tu ?",
+  "figure": null,
+  "texte_long": "Tu travailles dans un cabinet de médecine générale. Le téléphone sonne : c'est la voisine de Monsieur Lambert, un de tes patients. Elle dit bien le connaître et l'avoir conduit elle-même à sa prise de sang la semaine dernière. Elle s'inquiète : « Il est tout pâle en ce moment. Vous pouvez me dire si ses résultats sont bons ? Il ne me dira rien, il est trop fier. » Monsieur Lambert ne t'a jamais parlé d'elle.",
+  "propositions": [
+   "Tu lui donnes les résultats, puisqu'elle l'a conduit à sa prise de sang",
+   "Tu la remercies de son inquiétude, sans donner aucune information",
+   "Tu lui dis seulement si c'est bon ou mauvais, sans aucun détail",
+   "Tu lui confirmes qu'il est bien ton patient et qu'il est suivi"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le secret médical couvre tout : les résultats, mais aussi le fait même que la personne consulte.",
+   "Une voisine, même bienveillante, n'a aucun droit à l'information sans l'accord du patient.",
+   "Réponse : ne rien communiquer (secret médical) ; tu peux lui suggérer d'en parler directement avec lui."
+  ],
+  "pourquoi": {
+   "0": "L'avoir accompagné ne lui donne aucun droit sur ses informations médicales.",
+   "2": "Même « bon » ou « mauvais » est une information médicale couverte par le secret.",
+   "3": "Le simple fait d'être patient chez toi est déjà couvert par le secret."
+  },
+  "methode_flash": "Ni résultat, ni « c'est bon », ni « il est mon patient » : sans accord du patient, rien.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0016",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "secret médical",
+   "certificat médical",
+   "employeur"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle réponse respecte le mieux le secret médical ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Tu as prescrit à Madame Peeters, 39 ans, un arrêt de travail de deux semaines pour un épisode dépressif. Son employeur te téléphone : il doit réorganiser son équipe et veut savoir « de quoi elle souffre exactement » et si elle risque de « rechuter » dans les prochains mois. Il insiste en disant qu'il veut seulement l'aider et qu'il garde tout pour lui.",
+  "propositions": [
+   "Tu lui donnes le diagnostic, puisqu'il veut aider sa travailleuse",
+   "Tu lui dis seulement que c'est « psychologique », sans rien ajouter",
+   "Tu rappelles qu'un certificat donne une durée, jamais un diagnostic",
+   "Tu lui envoies une copie de ton rapport pour organiser le travail"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'employeur a droit à un certificat qui atteste l'incapacité de travail et sa durée.",
+   "Le diagnostic et le pronostic restent couverts par le secret médical, même si l'employeur promet la discrétion.",
+   "Réponse : durée de l'incapacité, pas de diagnostic (secret médical, vie privée)."
+  ],
+  "pourquoi": {
+   "0": "Les bonnes intentions de l'employeur ne lèvent pas le secret médical.",
+   "1": "Même une indication vague sur la nature du problème est une violation du secret.",
+   "3": "Le rapport médical est couvert par le secret ; l'employeur n'y a pas accès."
+  },
+  "methode_flash": "Employeur : il reçoit une durée d'incapacité, jamais un diagnostic.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0017",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "secret médical",
+   "limites du secret",
+   "danger pour un tiers"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle est la démarche la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Monsieur Renard, 34 ans, vient d'apprendre qu'il est porteur du VIH. Il vit en couple et a des relations sexuelles non protégées avec sa compagne, que tu ne suis pas. Malgré deux longues consultations, il refuse de lui en parler : « Si elle l'apprend, elle me quitte. » Il refuse aussi, pour l'instant, d'utiliser des préservatifs. Sa compagne court donc un risque réel et sérieux d'infection.",
+  "propositions": [
+   "Tu insistes, tu proposes ton aide pour l'annonce et tu demandes conseil",
+   "Tu téléphones à sa compagne dès aujourd'hui pour la prévenir, sans le lui dire",
+   "Tu acceptes son silence et tu ne reviens plus jamais sur ce sujet avec lui",
+   "Tu refuses de lui donner son traitement tant qu'il n'a pas prévenu sa compagne"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le secret médical reste la règle, même face à un risque pour un tiers : le médecin cherche d'abord à obtenir que le patient informe lui-même sa partenaire, en l'aidant.",
+   "La levée du secret n'est envisagée qu'en dernier recours (danger grave pour un tiers, après avoir tout tenté), en demandant conseil, par exemple à l'Ordre des médecins, et en prévenant le patient.",
+   "Réponse : poursuivre le dialogue, aider à l'annonce, demander conseil (secret médical et non-malfaisance envers le tiers)."
+  ],
+  "pourquoi": {
+   "1": "Lever le secret d'emblée, sans prévenir le patient ni avoir tout tenté ni demandé conseil, est disproportionné et rompt la confiance.",
+   "2": "C'est ignorer un danger grave pour un tiers : le médecin doit continuer à agir pour le réduire.",
+   "3": "C'est un chantage aux soins ; de plus, un traitement efficace réduit fortement le risque de transmission."
+  },
+  "methode_flash": "Danger pour un tiers : convaincre, accompagner, se faire conseiller ; lever le secret seulement en dernier recours.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0018",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "honnêteté",
+   "erreur médicale"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Tu es médecin assistant en médecine interne. Ce matin, à cause d'une erreur de lecture de ta prescription, Madame Leroy, 70 ans, a reçu une double dose d'un médicament contre l'hypertension. Elle a fait un malaise et sa tension a beaucoup baissé, mais elle va mieux après surveillance et aucune séquelle n'est attendue. Elle te demande : « Qu'est-ce qui m'est arrivé ce matin ? Je ne me suis jamais sentie comme ça. »",
+  "propositions": [
+   "Tu lui dis que c'est un effet secondaire fréquent de son traitement",
+   "Tu ne dis rien, puisqu'elle n'aura pas de séquelle de ce malaise",
+   "Tu lui expliques l'erreur, tu t'excuses et tu déclares l'incident",
+   "Tu lui expliques que l'infirmière s'est trompée en donnant la dose"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Après une erreur, le patient a droit à une information honnête sur ce qui s'est passé.",
+   "S'excuser, déclarer l'incident (pour éviter qu'il se reproduise) et adapter la surveillance font partie de la qualité des soins.",
+   "Réponse : dire la vérité, s'excuser, déclarer (honnêteté, droit à l'information)."
+  ],
+  "pourquoi": {
+   "0": "C'est un mensonge : il prive la patiente d'une information à laquelle elle a droit.",
+   "1": "L'absence de séquelle n'efface pas le droit de la patiente à savoir ce qui lui est arrivé.",
+   "3": "Rejeter la faute sur une collègue est malhonnête, d'autant que l'erreur vient de ta prescription."
+  },
+  "methode_flash": "Erreur médicale : dire, s'excuser, déclarer, corriger.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0019",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "honnêteté",
+   "dossier du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Tu es en stage de chirurgie. Pendant une opération de l'appendicite, le chirurgien a blessé une petite zone de l'intestin ; la plaie a été recousue aussitôt et le patient évolue bien. Après l'intervention, le chirurgien te demande de rédiger le compte rendu opératoire et ajoute : « Ne parle pas de la plaie, ça ne sert à rien, il va bien. Ça nous évitera des questions. »",
+  "propositions": [
+   "Tu suis sa demande, car c'est lui qui est responsable de l'intervention",
+   "Tu notes la plaie dans un carnet personnel, mais pas dans le dossier",
+   "Tu écris de façon vague « intervention un peu difficile », par prudence",
+   "Tu mentionnes la plaie, car le dossier doit rester exact et complet"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le dossier du patient doit être tenu avec soin et rester exact : il sert à la suite des soins et le patient a le droit de le consulter.",
+   "Omettre une complication, même réparée, est un manque d'honnêteté et peut nuire au patient (surveillance, soins futurs).",
+   "Réponse : mentionner la plaie et en parler avec le chirurgien (honnêteté, qualité du dossier)."
+  ],
+  "pourquoi": {
+   "0": "La hiérarchie ne justifie pas de falsifier un dossier par omission.",
+   "1": "Ce qui compte pour la suite des soins et pour le patient, c'est le dossier officiel.",
+   "2": "Une formule vague cache l'information utile : c'est encore une omission."
+  },
+  "methode_flash": "Le dossier dit ce qui s'est passé, pas ce qui arrange.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0020",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "droits du patient",
+   "accès au dossier"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Selon les principes de la loi relative aux droits du patient, que dois-tu faire ?",
+  "figure": null,
+  "texte_long": "Monsieur Claes, 52 ans, a été hospitalisé dans ton service pour une pneumonie. Une fois guéri, il écrit qu'il souhaite consulter son dossier pour comprendre ce qui lui est arrivé. Une collègue te glisse : « On n'est pas obligés, c'est le dossier de l'hôpital. Et s'il y tient, qu'il passe par un avocat. » Le dossier contient aussi quelques notes personnelles écrites par un médecin du service.",
+  "propositions": [
+   "Lui donner accès à son dossier, sans les notes personnelles",
+   "Refuser, car le dossier appartient à l'hôpital et pas au patient",
+   "Exiger qu'il passe par un avocat pour obtenir une simple copie",
+   "Lui remettre tout le dossier, y compris les notes personnelles"
+  ],
+  "bonne": 0,
+  "correction": [
+   "La loi relative aux droits du patient donne le droit de consulter son dossier et d'en obtenir une copie ; la demande doit être satisfaite dans un bref délai fixé par la loi.",
+   "Les notes personnelles du praticien et les informations concernant des tiers sont exclues de cet accès direct.",
+   "Réponse : donner accès au dossier, sans les notes personnelles (droits du patient)."
+  ],
+  "pourquoi": {
+   "1": "La loi donne au patient un droit de consulter son dossier, quel que soit l'endroit où il est conservé.",
+   "2": "Aucun avocat n'est nécessaire : le patient en fait la demande lui-même.",
+   "3": "Les notes personnelles du praticien (et les données sur des tiers) sont exclues de la consultation directe."
+  },
+  "methode_flash": "Le dossier se consulte : c'est un droit du patient (hors notes personnelles et données sur des tiers).",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-k2-0021",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "urgence",
+   "consentement",
+   "bienfaisance"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle est l'attitude la plus juste ?",
+  "figure": null,
+  "texte_long": "Un homme d'une quarantaine d'années est amené aux urgences par les pompiers. Il a été retrouvé inconscient dans la rue, sans papiers d'identité. Le scanner montre une hémorragie qui comprime le cerveau : une intervention neurochirurgicale immédiate est nécessaire pour lui sauver la vie. Personne ne sait qui il est, aucune famille n'est joignable et rien n'indique qu'il aurait refusé un tel traitement.",
+  "propositions": [
+   "Opérer immédiatement dans son intérêt et le noter au dossier",
+   "Attendre de retrouver sa famille pour obtenir son accord",
+   "Demander d'abord l'accord écrit du directeur de l'hôpital",
+   "Ne pas opérer, puisqu'aucun consentement n'a pu être recueilli"
+  ],
+  "bonne": 0,
+  "correction": [
+   "En urgence, quand on ne connaît pas la volonté du patient et qu'il ne peut pas l'exprimer, le médecin réalise l'intervention nécessaire dans son intérêt.",
+   "Il le mentionne au dossier ; le patient sera informé dès qu'il le pourra.",
+   "Réponse : opérer immédiatement (urgence, bienfaisance)."
+  ],
+  "pourquoi": {
+   "1": "Attendre un accord qui ne peut pas venir à temps lui ferait perdre sa chance de survie.",
+   "2": "Le directeur n'a pas à consentir à la place du patient ; c'est une perte de temps dangereuse.",
+   "3": "En urgence, l'absence de consentement possible n'empêche pas d'agir dans l'intérêt du patient."
+  },
+  "methode_flash": "Urgence et volonté inconnue : on soigne dans l'intérêt du patient, et on l'écrit.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0022",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "patient incapable",
+   "représentant",
+   "droits du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle démarche respecte le mieux les droits du patient ?",
+  "figure": null,
+  "texte_long": "Monsieur Janssens, 81 ans, a une maladie d'Alzheimer avancée : il ne comprend plus les explications médicales et ne reconnaît pas toujours ses proches. Il a une infection de la vésicule biliaire et le chirurgien propose une opération, sans urgence immédiate. Il n'a jamais désigné de mandataire. Son épouse, avec qui il vit depuis 55 ans, est présente. Monsieur Janssens semble apaisé quand on lui parle doucement.",
+  "propositions": [
+   "Informer son épouse, qui le représente, en l'associant lui aussi",
+   "Décider seul en tant que médecin, puisque le patient n'est plus capable",
+   "Faire signer le consentement à Monsieur Janssens, car c'est lui le patient",
+   "Attendre qu'un juge désigne un tuteur avant de prendre toute décision"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un patient qui ne peut plus exercer ses droits est représenté ; sans mandataire désigné, c'est en principe l'époux ou le partenaire cohabitant qui le représente.",
+   "Le patient reste associé à la décision autant que sa compréhension le permet.",
+   "Réponse : informer l'épouse comme représentante et impliquer le patient (droits du patient, respect de la personne)."
+  ],
+  "pourquoi": {
+   "1": "Quand un patient ne peut plus exercer ses droits, la loi prévoit un représentant ; ici son épouse.",
+   "2": "Il ne comprend plus l'information : sa signature ne serait pas un consentement éclairé.",
+   "3": "Inutile : sans mandataire désigné, l'épouse cohabitante peut le représenter."
+  },
+  "methode_flash": "Patient incapable : on cherche le représentant, et on implique quand même le patient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0023",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "refus de traitement",
+   "retrait du consentement",
+   "soins palliatifs"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Madame Vandenberghe, 76 ans, est dialysée trois fois par semaine depuis quatre ans. Elle est lucide et t'explique, sans détresse apparente, qu'elle veut arrêter la dialyse : « J'ai bien vécu, je suis fatiguée de passer ma vie à l'hôpital. » Elle sait que, sans dialyse, elle mourra probablement en quelques semaines. Ses enfants te supplient de « la faire changer d'avis par tous les moyens ».",
+  "propositions": [
+   "Poursuivre la dialyse, car arrêter un traitement vital est toujours interdit",
+   "Lui décrire une mort dans de grandes souffrances, pour la faire changer d'avis",
+   "Respecter son choix éclairé et lui proposer des soins palliatifs",
+   "Laisser ses enfants trancher, puisqu'ils sont très inquiets pour elle"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Une patiente capable et informée peut refuser ou arrêter un traitement, même vital.",
+   "Le médecin vérifie sa compréhension, recherche une souffrance qui pourrait se traiter (par exemple une dépression), puis respecte sa décision, sans pression, en lui laissant la possibilité de changer d'avis.",
+   "Réponse : respecter son choix et proposer des soins palliatifs (autonomie, bienfaisance par le confort)."
+  ],
+  "pourquoi": {
+   "0": "C'est faux : un patient capable peut retirer son consentement à un traitement, même vital.",
+   "1": "Déformer l'information pour faire pression est malhonnête ; des soins palliatifs permettent d'assurer son confort.",
+   "3": "Une patiente capable décide pour elle-même ; ses enfants sont écoutés, mais ne décident pas."
+  },
+  "methode_flash": "Retirer son consentement est un droit ; ne plus traiter la maladie ne veut pas dire ne plus soigner.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0024",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "relations avec l'industrie",
+   "conflit d'intérêts"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Une déléguée d'une firme pharmaceutique te propose un « séminaire » de quatre jours sur une île ensoleillée, tous frais payés, avec hôtel de luxe et activités de loisirs. Le programme scientifique dure deux heures au total et porte sur un nouvel anticoagulant de la firme. Elle ajoute en souriant : « Vous en prescrivez déjà un peu ; ce serait l'occasion d'en prescrire davantage. »",
+  "propositions": [
+   "Tu acceptes, puisqu'il y a tout de même deux heures de formation",
+   "Tu refuses l'invitation, car elle vise à influencer tes prescriptions",
+   "Tu acceptes, mais tu te promets de ne rien changer à tes prescriptions",
+   "Tu acceptes, à condition que ton conjoint soit invité lui aussi"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Un avantage important offert par une firme, sans lien réel avec la formation, crée un conflit d'intérêts.",
+   "La prescription doit rester guidée par l'intérêt du patient et les données scientifiques, pas par la reconnaissance envers une firme.",
+   "Réponse : refuser (indépendance professionnelle, conflit d'intérêts)."
+  ],
+  "pourquoi": {
+   "0": "Deux heures de formation ne justifient pas quatre jours de loisirs payés : l'avantage est disproportionné.",
+   "2": "Même avec de bonnes intentions, un avantage reçu influence le jugement : c'est tout le problème du conflit d'intérêts.",
+   "3": "Élargir l'avantage aggrave le conflit d'intérêts."
+  },
+  "methode_flash": "Cadeau de l'industrie : s'il peut peser sur ta prescription, c'est non.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0025",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "conflit d'intérêts",
+   "examens inutiles",
+   "justice"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude respecte le mieux la déontologie ?",
+  "figure": null,
+  "texte_long": "Le docteur Moreau, médecin généraliste, possède des parts dans un centre privé d'imagerie de sa ville : plus le centre réalise d'examens, plus il gagne d'argent. Monsieur Haddad, 30 ans, le consulte pour une entorse de la cheville sans aucun signe de gravité ; selon les recommandations, aucun examen d'imagerie n'est nécessaire. Le docteur Moreau hésite pourtant à lui prescrire une IRM dans son centre, « pour être tranquille ».",
+  "propositions": [
+   "Prescrire l'IRM au centre, puisqu'un examen de plus ne peut pas faire de mal",
+   "Prescrire l'IRM, mais dans un autre centre pour éviter tout soupçon",
+   "Ne prescrire que l'utile et déclarer ses liens s'il adresse au centre",
+   "Vendre ses parts dans le centre, puis y prescrire l'IRM sans souci"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un intérêt financier dans un centre d'examens crée un conflit d'intérêts.",
+   "La prescription doit dépendre seulement de l'utilité pour le patient ; un examen inutile peut nuire et gaspille des ressources communes.",
+   "Réponse : pas d'examen inutile, et transparence sur ses liens (conflit d'intérêts, non-malfaisance, justice)."
+  ],
+  "pourquoi": {
+   "0": "Un examen inutile coûte à la collectivité, peut inquiéter ou révéler des anomalies sans importance : il peut nuire.",
+   "1": "Le problème principal reste : l'examen n'est pas utile au patient.",
+   "3": "Même sans conflit d'intérêts, l'examen reste inutile."
+  },
+  "methode_flash": "Avant de prescrire, une seule question : est-ce utile au patient ?",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0026",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "réseaux sociaux",
+   "secret médical",
+   "anonymisation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Tu es interne aux urgences. Cet après-midi, un motard a été amené après un accident sur la seule route du village voisin. Sa radiographie montre une fracture spectaculaire. Tu voudrais la publier sur ton compte Instagram, suivi par beaucoup d'étudiants, avec la légende : « Accident de moto ce midi à l'entrée du village, 23 ans, il a eu chaud ! » Tu as pris soin d'effacer son nom de l'image.",
+  "propositions": [
+   "Tu publies, puisque le nom du patient a été effacé de l'image",
+   "Tu ne publies pas : le lieu, l'heure et l'âge l'identifient",
+   "Tu publies, mais en story qui disparaît après vingt-quatre heures",
+   "Tu publies, car c'est utile pour la formation des étudiants"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le secret médical s'applique aussi sur les réseaux sociaux.",
+   "Avec le lieu, l'heure et l'âge, des proches ou des voisins reconnaîtront le patient, même sans son nom.",
+   "Réponse : ne pas publier sans accord du patient et sans anonymisation réelle (secret médical, vie privée)."
+  ],
+  "pourquoi": {
+   "0": "Effacer le nom ne suffit pas : le contexte permet de l'identifier.",
+   "2": "Une story peut être capturée et partagée ; la durée ne change rien à la violation du secret.",
+   "3": "Un but pédagogique ne justifie pas de rendre un patient reconnaissable sans son accord."
+  },
+  "methode_flash": "Anonyme veut dire : personne ne peut reconnaître le patient, même ses voisins.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0027",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "réseaux sociaux",
+   "limites professionnelles",
+   "confidentialité"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste dans une petite commune. Monsieur Gilson, 42 ans, que tu suis pour un diabète, t'envoie une demande d'ami sur ton compte Facebook personnel, où tu publies des photos de vacances et de fêtes. Le lendemain, il t'écrit en message privé pour te demander s'il peut doubler sa dose d'insuline ce soir, car il trouve sa glycémie trop élevée.",
+  "propositions": [
+   "Tu acceptes et tu lui réponds en privé, c'est plus rapide pour lui",
+   "Tu déclines et tu l'invites à joindre le cabinet ou la garde",
+   "Tu acceptes la demande, mais tu ignores son message sur l'insuline",
+   "Tu publies sur ton mur un rappel général sur les doses d'insuline"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Garder séparées la vie privée et la relation de soins protège le patient et la qualité des soins.",
+   "Une question médicale, surtout sur une dose d'insuline, se traite par les canaux professionnels, avec le dossier sous les yeux.",
+   "Réponse : décliner poliment et orienter vers le cabinet ou la garde (limites professionnelles, confidentialité)."
+  ],
+  "pourquoi": {
+   "0": "Une messagerie personnelle n'offre ni dossier, ni traçabilité, ni confidentialité ; et elle brouille la relation de soins.",
+   "2": "Ignorer une question sur une dose d'insuline peut le mettre en danger.",
+   "3": "Une publication générale ne répond pas à sa situation et reste sur ton espace personnel."
+  },
+  "methode_flash": "Réseau social personnel ≠ cabinet médical.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0028",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "réseaux sociaux",
+   "secret médical",
+   "avis en ligne"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Madame Wouters, que tu as soignée la semaine dernière, publie un avis très négatif sur ta page en ligne : « Médecin incompétent, il m'a renvoyée chez moi sans rien faire. » C'est faux : tu lui avais prescrit un traitement pour son infection urinaire, et elle t'a dit ensuite qu'elle ne l'avait pas pris. Ce message te blesse et tu as envie de répondre publiquement pour rétablir la vérité devant tes autres patients.",
+  "propositions": [
+   "Tu réponds en citant le traitement prescrit et le fait qu'elle ne l'a pas pris",
+   "Tu réponds qu'elle exagère toujours, comme lors de ses visites précédentes",
+   "Tu demandes à tes proches de publier des avis positifs pour compenser",
+   "Tu ne dis rien de médical en ligne et tu l'invites à en parler au cabinet"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le secret médical s'applique même quand le patient a lui-même parlé publiquement de ses soins.",
+   "Une réponse publique, si elle existe, reste générale et invite à un échange privé.",
+   "Réponse : aucun détail médical, proposition d'en parler (secret médical, honnêteté)."
+  ],
+  "pourquoi": {
+   "0": "Répondre avec des informations médicales, même vraies, viole le secret médical.",
+   "1": "C'est à la fois une violation du secret et une attaque personnelle.",
+   "2": "Fabriquer de faux avis est malhonnête envers les autres patients."
+  },
+  "methode_flash": "Avis en ligne : jamais de donnée médicale, toujours une invitation à en parler en privé.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0029",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "réseaux sociaux",
+   "dignité",
+   "secret médical"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle est la réaction la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es étudiant en stage. Dans le groupe WhatsApp de ton année, une camarade publie la photo d'une patiente âgée endormie dans son lit d'hôpital, la bouche ouverte, avec la légende « Ma journée en gériatrie : la belle au bois dormant ». Le visage est bien visible. Plusieurs étudiants répondent avec des émojis qui rient. La patiente n'a évidemment pas donné son accord.",
+  "propositions": [
+   "Tu ne réagis pas, puisque ce n'est pas toi qui as pris ni publié la photo",
+   "Tu réagis toi aussi avec un émoji, puisque le groupe est privé",
+   "Tu lui demandes seulement de flouter le visage et de garder la légende",
+   "Tu demandes le retrait de la photo et tu alertes le responsable si besoin"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La photo, prise sans accord, viole la vie privée et la dignité de la patiente, même dans un groupe « privé ».",
+   "Il faut la faire retirer et, si nécessaire, signaler le problème au responsable.",
+   "Réponse : faire retirer la photo (respect de la dignité, secret médical)."
+  ],
+  "pourquoi": {
+   "0": "Se taire laisse la photo circuler ; chacun a la responsabilité de protéger la dignité des patients.",
+   "1": "Un groupe « privé » ne protège rien : tout peut être transféré ; et tu cautionnes l'atteinte.",
+   "2": "Flouter ne corrige pas le manque de respect envers la patiente."
+  },
+  "methode_flash": "Photo de patient sans accord : c'est non, même dans un groupe privé.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0030",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "allocation de ressources rares",
+   "justice",
+   "triage"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Selon quel critère attribuer le lit ?",
+  "figure": null,
+  "texte_long": "Il ne reste qu'un lit libre aux soins intensifs. Deux patients en ont besoin au même moment, avec le même degré d'urgence. Le premier est un échevin très connu de la commune, atteint de plusieurs maladies graves et avancées : même en soins intensifs, ses chances de survie sont faibles. Le second est un homme sans domicile de 50 ans, atteint d'une pneumonie sévère, dont les chances de guérison avec des soins intensifs sont bonnes.",
+  "propositions": [
+   "Selon le rôle social : à l'échevin, car il est important pour la commune",
+   "Selon des critères médicaux : au patient qui en bénéficiera le plus",
+   "Selon l'heure d'arrivée : au premier inscrit, sans regarder l'état des patients",
+   "Par tirage au sort, pour ne jamais avoir à comparer deux patients"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le principe de justice impose de répartir une ressource rare selon des critères médicaux connus (urgence, bénéfice attendu), jamais selon le statut social.",
+   "À urgence égale, le bénéfice attendu départage : le second patient a de bien meilleures chances de guérir grâce aux soins intensifs.",
+   "Réponse : critères médicaux (justice) ; l'autre patient reçoit aussi les meilleurs soins possibles."
+  ],
+  "pourquoi": {
+   "0": "Le statut social ou la notoriété ne sont jamais des critères d'attribution des soins.",
+   "2": "L'ordre d'arrivée ignore l'urgence et le bénéfice attendu, qui sont les vrais critères.",
+   "3": "Le hasard n'est défendable que si les critères médicaux sont équivalents, ce qui n'est pas le cas ici."
+  },
+  "methode_flash": "Ressource rare : critères médicaux, jamais le statut, l'argent ou la célébrité.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0031",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "allocation de ressources rares",
+   "justice",
+   "pénurie"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle proposition est la plus juste ?",
+  "figure": null,
+  "texte_long": "À cause d'une pénurie, ton hôpital ne dispose plus que de trois traitements d'un médicament antiviral pour la semaine. Cinq patients du service pourraient en recevoir. Le chef de service demande l'avis de l'équipe. Un collègue propose de les donner « aux patients qu'on connaît le mieux » ; un autre, aux patients dont la famille insiste le plus ; un troisième, aux plus graves, même si le médicament a peu de chances de les aider.",
+  "propositions": [
+   "Les donner aux patients que l'équipe connaît le mieux, car elle les suit depuis longtemps",
+   "Fixer en équipe des critères médicaux clairs et les appliquer à tous",
+   "Les donner aux patients dont les familles insistent le plus auprès des médecins",
+   "Les réserver aux patients les plus graves, même si le médicament les aidera peu"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Quand une ressource manque, le principe de justice demande des critères explicites, décidés à l'avance et appliqués de la même façon à tous.",
+   "Le critère le plus défendable est médical : l'urgence et la probabilité que le traitement aide vraiment le patient.",
+   "Réponse : des critères médicaux transparents, décidés en équipe (justice distributive)."
+  ],
+  "pourquoi": {
+   "0": "La familiarité avec l'équipe est un critère arbitraire, qui défavorise les nouveaux patients.",
+   "2": "L'insistance favorise ceux qui savent se faire entendre, pas ceux qui en ont le plus besoin.",
+   "3": "La gravité seule ne suffit pas : un traitement rare doit aller là où il a le plus de chances d'être utile."
+  },
+  "methode_flash": "Pénurie : des critères médicaux écrits, décidés en équipe, les mêmes pour tous.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0032",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "allocation de ressources rares",
+   "greffe",
+   "justice"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que réponds-tu ?",
+  "figure": null,
+  "texte_long": "Monsieur Verhaegen, 61 ans, chef d'entreprise fortuné, attend une greffe de rein depuis un an. Lors d'une consultation, il te fait une proposition : il versera une somme très importante à l'hôpital pour financer un nouveau service, à condition que son nom « remonte » sur la liste d'attente. Il précise qu'il ne demande « rien d'illégal », juste un petit coup de pouce. Il ajoute que, finalement, cela profitera à tous les patients de l'hôpital.",
+  "propositions": [
+   "Tu acceptes, puisque ce don profitera à beaucoup d'autres patients",
+   "Tu refuses : l'ordre de la liste dépend de critères médicaux",
+   "Tu acceptes, mais seulement si la direction de l'hôpital est d'accord",
+   "Tu acceptes, mais tu ne le fais remonter que de quelques places"
+  ],
+  "bonne": 1,
+  "correction": [
+   "L'attribution des organes suit des critères médicaux (compatibilité, urgence, durée d'attente), les mêmes pour tous.",
+   "Accepter de l'argent pour modifier l'ordre serait une discrimination par la richesse.",
+   "Réponse : refuser (principe de justice)."
+  ],
+  "pourquoi": {
+   "0": "Le bénéfice promis ne justifie pas de passer devant des patients qui attendent selon des critères médicaux.",
+   "2": "Personne, pas même la direction, ne peut vendre une place sur une liste de greffe.",
+   "3": "Une petite injustice reste une injustice : chaque place gagnée est prise à un autre patient."
+  },
+  "methode_flash": "Une place sur une liste de greffe ne s'achète pas.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0033",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "fin de vie",
+   "soins palliatifs",
+   "soulagement de la douleur"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Monsieur Simon, 84 ans, est en fin de vie à cause d'un cancer du poumon. Il souffre beaucoup malgré son traitement actuel. Tu proposes d'augmenter progressivement la morphine pour le soulager. Sa fille s'inquiète : « Mais ça ne va pas accélérer sa mort ? Je ne veux pas qu'on le tue. » Monsieur Simon, encore lucide, te demande de l'aider à « ne plus avoir mal ».",
+  "propositions": [
+   "Garder le traitement actuel, pour éviter tout risque de raccourcir sa vie",
+   "Augmenter la morphine et expliquer à sa fille que le but est le confort",
+   "Arrêter la morphine pour que sa fille soit tout à fait rassurée",
+   "Augmenter fortement la dose d'un coup pour qu'il ne se réveille plus"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Soulager la douleur est un devoir du médecin et un droit du patient ; ici, le patient lucide le demande.",
+   "Des doses adaptées et augmentées progressivement visent le confort ; un éventuel effet sur la durée de vie n'est pas le but recherché (raisonnement du « double effet »).",
+   "Réponse : soulager, expliquer à la fille, réévaluer souvent (bienfaisance, soins palliatifs)."
+  ],
+  "pourquoi": {
+   "0": "Laisser souffrir un patient qui demande à être soulagé manque au devoir de bienfaisance ; soulager la douleur est un droit.",
+   "2": "C'est sacrifier le confort du patient, lucide, à l'inquiétude d'un proche.",
+   "3": "Donner une dose dans le but d'entraîner la mort n'est pas un soin palliatif : la dose doit être adaptée au symptôme."
+  },
+  "methode_flash": "Soins palliatifs : l'intention est de soulager, la dose suit le symptôme.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0034",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "fin de vie",
+   "liberté de conscience",
+   "continuité des soins"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Selon les principes généraux en vigueur en Belgique, que doit-il faire ?",
+  "figure": null,
+  "texte_long": "Le docteur Lemaire est le médecin traitant de Madame Pirard, 67 ans, atteinte d'une maladie neurologique grave et incurable. Madame Pirard lui demande, de façon répétée et réfléchie, des informations sur l'euthanasie et souhaite qu'il l'accompagne dans cette démarche. Pour des raisons personnelles de conscience, le docteur Lemaire ne veut pas pratiquer d'euthanasie, mais il tient à bien faire les choses.",
+  "propositions": [
+   "Lui dire à temps qu'il refuse, l'orienter et transmettre son dossier",
+   "Accepter malgré tout, car un médecin ne peut jamais refuser cette demande",
+   "Ne rien dire et laisser passer le temps, en espérant qu'elle change d'avis",
+   "Refuser, et lui conseiller de ne plus en parler à d'autres médecins"
+  ],
+  "bonne": 0,
+  "correction": [
+   "En Belgique, un médecin peut refuser de pratiquer une euthanasie au nom de sa liberté de conscience.",
+   "Il ne peut pas pour autant abandonner la patiente : il l'informe de son refus en temps utile, l'oriente vers un autre médecin ou une structure compétente et transmet le dossier si elle le demande.",
+   "Réponse : refuser clairement et à temps, puis orienter (liberté de conscience, continuité des soins)."
+  ],
+  "pourquoi": {
+   "1": "C'est faux : aucun médecin n'est obligé de pratiquer une euthanasie.",
+   "2": "Laisser la patiente sans réponse la prive d'un accompagnement et ne respecte pas sa demande.",
+   "3": "Il peut refuser pour lui-même, mais pas empêcher la patiente de s'adresser à d'autres."
+  },
+  "methode_flash": "Liberté de conscience : on peut refuser l'acte, jamais abandonner le patient.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0035",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "fin de vie",
+   "obstination déraisonnable",
+   "volonté du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Monsieur Hubert, 88 ans, a une insuffisance cardiaque en phase terminale. Quand il était encore lucide, il a dit plusieurs fois à l'équipe et à son médecin traitant qu'il ne voulait « plus de machines » et souhaitait mourir paisiblement ; c'est noté dans son dossier. Il est maintenant inconscient et son état se dégrade. Son fils, arrivé de l'étranger, exige qu'on le réanime et qu'on l'intube « pour gagner du temps ».",
+  "propositions": [
+   "Intuber, car la famille décide dès que le patient est inconscient",
+   "Intuber sans rien dire, puis arrêter discrètement dans quelques jours",
+   "Arrêter aussi les soins de confort, puisqu'il ne veut plus de traitement",
+   "Expliquer au fils qu'on garde les soins de confort voulus par son père"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les souhaits exprimés par le patient quand il était lucide guident la décision ; la famille est écoutée et soutenue.",
+   "Réanimer et intuber un patient en fin de vie, sans bénéfice possible, serait une obstination déraisonnable (non-malfaisance).",
+   "Réponse : expliquer au fils et poursuivre les soins de confort (autonomie, non-malfaisance, soins palliatifs)."
+  ],
+  "pourquoi": {
+   "0": "La famille est écoutée, mais ne peut pas imposer un traitement contraire aux souhaits du patient et sans bénéfice.",
+   "1": "C'est malhonnête envers le fils et contraire à la volonté du patient.",
+   "2": "Refuser les « machines » ne veut pas dire refuser le confort : les soins palliatifs continuent."
+  },
+  "methode_flash": "Fin de vie : respecter ce que le patient a voulu, éviter l'acharnement, garder le confort.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0036",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "refus écrit",
+   "fin de vie",
+   "autonomie"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Madame Fontaine, 63 ans, atteinte d'une maladie neuromusculaire évolutive, a rédigé il y a un an, alors qu'elle était parfaitement capable, un document daté et signé : elle y refuse d'être mise sous respirateur artificiel si sa respiration venait à lâcher. Ce document est dans son dossier. Aujourd'hui, elle arrive aux urgences inconsciente, en grande détresse respiratoire. Le médecin de garde hésite à l'intuber « au cas où elle aurait changé d'avis ».",
+  "propositions": [
+   "Respecter son refus écrit et la soulager par des soins de confort",
+   "L'intuber, car en urgence le médecin peut toujours passer outre un écrit",
+   "L'intuber, puis demander à sa famille si le document est encore valable",
+   "Ne rien faire du tout, puisqu'elle refuse les soins"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un refus écrit d'une intervention précise, rédigé quand la patiente était capable, doit être respecté tant qu'elle ne l'a pas révoqué en étant capable.",
+   "Le refus porte sur le respirateur, pas sur les soins de confort, qui doivent être donnés.",
+   "Réponse : respecter le refus et soulager (autonomie, soins palliatifs)."
+  ],
+  "pourquoi": {
+   "1": "L'urgence permet d'agir quand la volonté est inconnue ; ici, elle est connue et écrite.",
+   "2": "Seule la patiente peut révoquer son refus, quand elle est capable ; la famille ne peut pas l'annuler.",
+   "3": "Elle refuse un acte précis (le respirateur), pas le confort : la soulager reste un devoir."
+  },
+  "methode_flash": "Refus écrit et précis, rédigé en étant capable : il s'impose, même en urgence.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0037",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "honnêteté",
+   "identité du soignant"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que réponds-tu ?",
+  "figure": null,
+  "texte_long": "Tu es étudiant en médecine, en stage dans un service de médecine interne. Tu portes une blouse blanche et un stéthoscope. Tu entres seul dans la chambre de Madame Lejeune, 74 ans, pour l'interroger avant le passage du médecin, prévu dans une heure. Elle te dit, rassurée : « Ah, enfin le docteur ! Vous allez pouvoir me dire si je peux rentrer chez moi demain ? »",
+  "propositions": [
+   "Tu la laisses croire que tu es médecin et tu lui dis qu'elle rentrera",
+   "Tu ne la corriges pas, mais tu restes vague pour ne pas mentir",
+   "Tu lui réponds que oui, puisque son état te paraît plutôt bon",
+   "Tu lui dis que tu es étudiant et que le médecin lui répondra bientôt"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Le patient a le droit de savoir qui le soigne et à quel titre.",
+   "Un étudiant se présente comme tel et renvoie au médecin les décisions qui ne sont pas de son ressort.",
+   "Réponse : te présenter honnêtement (honnêteté, respect du patient)."
+  ],
+  "pourquoi": {
+   "0": "C'est doublement malhonnête : sur ton rôle et sur une décision qui ne t'appartient pas.",
+   "1": "Laisser volontairement une erreur s'installer, c'est aussi tromper la patiente.",
+   "2": "Tu n'as ni le rôle ni les éléments pour décider de sa sortie."
+  },
+  "methode_flash": "Toujours dire qui l'on est : étudiant, infirmier ou médecin.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0038",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "non-malfaisance",
+   "antibiotiques",
+   "information du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Monsieur Dupont, 35 ans, consulte pour un rhume qui dure depuis trois jours : nez qui coule, légère toux, pas de forte fièvre. L'examen est normal et fait penser à une infection virale. Il te dit : « Je pars en voyage d'affaires lundi, donnez-moi des antibiotiques, ça ira plus vite. Mon ancien médecin m'en donnait toujours. » Il n'a ni allergie ni autre maladie. Il insiste et semble agacé.",
+  "propositions": [
+   "Tu expliques qu'un antibiotique n'agit pas sur un virus et tu le soulages",
+   "Tu prescris les antibiotiques demandés, puisque c'est son choix et son droit",
+   "Tu prescris un antibiotique léger, pour qu'il reparte satisfait",
+   "Tu refuses sèchement, sans explication, et tu termines la consultation"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un antibiotique inutile expose à des effets indésirables (non-malfaisance) et favorise les résistances bactériennes, qui touchent toute la population (justice).",
+   "Respecter l'autonomie n'oblige pas à donner un traitement non indiqué ; cela oblige à bien informer.",
+   "Réponse : expliquer et traiter les symptômes (non-malfaisance, information)."
+  ],
+  "pourquoi": {
+   "1": "Le patient peut refuser un traitement, pas exiger un traitement inutile.",
+   "2": "Un antibiotique inutile expose à des effets indésirables et favorise les résistances.",
+   "3": "Refuser sans expliquer ni proposer de solution ne respecte pas son droit à l'information."
+  },
+  "methode_flash": "Autonomie : choisir parmi des options utiles, pas obtenir n'importe quelle prescription.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0039",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "honnêteté",
+   "certificat médical"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Madame Hermans, 28 ans, que tu suis depuis des années, vient te voir en bonne santé. Elle ne se sent pas malade du tout. Elle a trouvé un voyage à petit prix, mais son employeur refuse ses congés. Elle te demande un certificat d'incapacité de travail d'une semaine : « Ce n'est rien pour vous, et ça m'aiderait vraiment. Je vous suis fidèle depuis longtemps. »",
+  "propositions": [
+   "Tu refuses : un certificat décrit un état réellement constaté",
+   "Tu acceptes, car elle est une patiente fidèle depuis longtemps",
+   "Tu acceptes, mais pour trois jours au lieu d'une semaine",
+   "Tu acceptes, à condition qu'elle revienne te voir après le voyage"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un certificat médical atteste ce que le médecin a constaté ; un certificat de complaisance est un faux.",
+   "Le rédiger trompe l'employeur et engage la responsabilité du médecin.",
+   "Réponse : refuser, en l'expliquant avec bienveillance (honnêteté)."
+  ],
+  "pourquoi": {
+   "1": "La fidélité d'une patiente ne rend pas un faux certificat acceptable.",
+   "2": "Un faux certificat plus court reste un faux certificat.",
+   "3": "Un contrôle après coup ne change rien : le certificat serait mensonger."
+  },
+  "methode_flash": "Un certificat atteste ce que le médecin a constaté, rien d'autre.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0040",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "personne de confiance",
+   "secret médical",
+   "droits du patient"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Monsieur Bosmans, 70 ans, est hospitalisé pour un cancer du côlon. Il est lucide, mais se fatigue vite et retient mal les informations. Il te dit : « Ma fille Sophie s'occupe de tout pour moi. Je veux qu'elle soit là quand vous m'expliquez les traitements, et vous pouvez tout lui dire. » Une infirmière te fait remarquer qu'à cause du secret médical, il vaudrait mieux parler au patient seul.",
+  "propositions": [
+   "Refuser, car le secret interdit d'informer un proche, même si le patient est d'accord",
+   "Informer seulement la fille, puisque le patient retient mal les informations",
+   "Accepter que sa fille assiste aux entretiens et soit informée, comme il le demande",
+   "Exiger un document officiel qui désigne la fille avant de lui parler"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La loi relative aux droits du patient lui permet de se faire assister par une personne de confiance, qui peut recevoir les informations à sa demande.",
+   "Le secret n'empêche pas le patient de partager ses informations ; il reste informé lui-même et décide ; on note au dossier son accord et le nom de sa fille.",
+   "Réponse : respecter son choix (autonomie, droits du patient)."
+  ],
+  "pourquoi": {
+   "0": "Le secret protège le patient ; c'est lui qui choisit avec qui partager ses informations.",
+   "1": "Le patient est lucide : il reste le premier informé et c'est lui qui décide.",
+   "3": "Le patient peut se faire assister par une personne de confiance de son choix ; aucune formalité lourde n'est exigée pour cela."
+  },
+  "methode_flash": "Le secret appartient au patient : c'est lui qui choisit avec qui il le partage.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "p2-k2-0041",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "maltraitance",
+   "mineur",
+   "limites du secret"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin aux urgences pédiatriques. Noah, 3 ans, est amené par son père pour une brûlure à la main. Le père explique que Noah a « touché une casserole ». La brûlure a pourtant des bords nets et la forme d'un gant, comme si la main avait été plongée dans de l'eau très chaude. Tu remarques aussi plusieurs bleus d'âges différents dans le dos. Le père est pressé de repartir.",
+  "propositions": [
+   "Soigner la brûlure et le laisser partir, car le secret t'empêche d'agir",
+   "Accuser le père de maltraitance devant l'enfant, pour obtenir des aveux",
+   "Lui fixer un rendez-vous de contrôle dans un mois, pour voir si ça recommence",
+   "Garder Noah pour le soigner, le protéger et alerter l'équipe spécialisée"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les lésions ne correspondent pas au récit (brûlure en gant, bleus d'âges différents) : ce sont des signes d'alerte de maltraitance.",
+   "La priorité est de protéger l'enfant : le garder, le soigner et faire appel à une équipe spécialisée en maltraitance ; quand un mineur est en danger grave, la loi permet de lever le secret.",
+   "Réponse : hospitaliser, soigner, appeler l'équipe spécialisée (protection du mineur, bienfaisance)."
+  ],
+  "pourquoi": {
+   "0": "Le secret médical n'empêche pas de protéger un enfant en danger : la loi permet de le lever dans ce cas.",
+   "1": "Le rôle du médecin est de protéger et d'évaluer, pas d'interroger ; cette confrontation peut aggraver le danger.",
+   "2": "Renvoyer l'enfant chez lui alors que tout évoque des violences le laisse exposé."
+  },
+  "methode_flash": "Récit qui ne colle pas aux lésions chez un petit enfant : protéger d'abord.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0042",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "secret médical",
+   "police"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que réponds-tu ?",
+  "figure": null,
+  "texte_long": "Il est 2 heures du matin aux urgences. Un jeune conducteur blessé dans un accident de voiture est en train d'être soigné. Un policier s'approche de toi, sans aucun document officiel, et te demande : « Vous avez fait une prise de sang ? Il avait bu, non ? Donnez-moi juste le taux d'alcool, ça m'évitera de la paperasse. » Le patient, conscient, ne t'a autorisé à rien communiquer.",
+  "propositions": [
+   "Tu lui donnes le taux, puisque la police représente la loi",
+   "Tu lui fais comprendre d'un signe de tête que le taux est élevé",
+   "Tu lui laisses consulter le dossier pendant que tu soignes le patient",
+   "Tu refuses poliment et tu le renvoies vers la procédure légale"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Les résultats des examens faits pour soigner le patient sont couverts par le secret médical.",
+   "La police dispose de procédures légales propres (par exemple une prise de sang ordonnée et encadrée) ; elle ne passe pas par le dossier de soins.",
+   "Réponse : refuser poliment et renvoyer vers la procédure légale (secret médical)."
+  ],
+  "pourquoi": {
+   "0": "Les résultats obtenus pour soigner sont couverts par le secret, y compris face à la police.",
+   "1": "Un geste qui révèle un résultat est une violation du secret, comme une phrase.",
+   "2": "Laisser consulter le dossier est une violation grave du secret médical."
+  },
+  "methode_flash": "Soigner n'est pas enquêter : la police suit sa procédure, elle ne lit pas ton dossier.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0043",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "consentement éclairé",
+   "barrière de la langue"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que penser de ce consentement ?",
+  "figure": null,
+  "texte_long": "Monsieur Kowalski, 66 ans, vient d'arriver de Pologne pour vivre chez sa fille. Il parle très peu le français. Il doit passer demain une coronarographie, un examen des artères du cœur. L'infirmière te montre le formulaire de consentement qu'il vient de signer : elle le lui a tendu en montrant l'endroit où signer. Quand tu lui demandes, par gestes, s'il sait ce qu'on va lui faire, il sourit et hausse les épaules.",
+  "propositions": [
+   "Il est valable, puisque le formulaire porte bien la signature du patient",
+   "Il suffit que sa fille signe à sa place pour qu'il devienne valable",
+   "Il n'est pas valable : il faut tout réexpliquer avec un interprète",
+   "Il faut reporter l'examen d'un an, le temps qu'il apprenne le français"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un consentement n'est valable que s'il est éclairé : le patient doit avoir compris l'information, dans une langue qu'il maîtrise.",
+   "La signature n'est qu'une trace ; il faut un interprète (professionnel de préférence), puis vérifier ce qu'il a compris.",
+   "Réponse : réinformer avec un interprète (consentement éclairé, autonomie)."
+  ],
+  "pourquoi": {
+   "0": "Une signature ne prouve pas la compréhension : sans information comprise, le consentement n'est pas éclairé.",
+   "1": "Le patient est capable : sa fille ne peut pas consentir pour lui ; elle peut, au mieux, l'aider à comprendre.",
+   "3": "Un tel retard peut lui nuire ; un interprète règle le problème tout de suite."
+  },
+  "methode_flash": "Signature ≠ consentement : ce qui compte, c'est ce que le patient a compris.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0044",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "consentement",
+   "dignité",
+   "enseignement clinique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Tu es étudiant en stage de gynécologie. Une patiente de 35 ans est endormie au bloc opératoire pour une petite intervention sur un kyste de l'ovaire. Le chirurgien te propose : « Profite qu'elle dort pour t'entraîner au toucher vaginal, c'est l'occasion idéale pour apprendre. » La patiente n'a jamais été informée qu'un étudiant ferait des examens pendant son anesthésie, et rien de tel n'est prévu dans son consentement.",
+  "propositions": [
+   "Tu acceptes, puisque l'examen ne lui fera aucun mal pendant qu'elle dort",
+   "Tu acceptes, car c'est le chirurgien qui est responsable du bloc",
+   "Tu refuses poliment : la patiente n'a pas consenti à cet examen",
+   "Tu acceptes, puis tu lui en parles à son réveil si elle pose des questions"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Tout acte sur le corps d'un patient demande son consentement, même s'il dort et même s'il ne cause pas de douleur.",
+   "Un examen intime réalisé seulement pour apprendre, sans accord, porte atteinte à la dignité et à l'autonomie de la patiente.",
+   "Réponse : refuser (consentement éclairé, respect de la personne) ; ce type d'apprentissage demande un accord préalable explicite."
+  ],
+  "pourquoi": {
+   "0": "L'absence de douleur ne remplace pas le consentement : c'est son corps et sa dignité qui sont en jeu.",
+   "1": "L'autorisation d'un supérieur ne remplace pas l'accord de la patiente.",
+   "3": "Un consentement se demande avant l'acte, jamais après."
+  },
+  "methode_flash": "Endormie ne veut pas dire d'accord.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0045",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "droit de ne pas savoir",
+   "droits du patient",
+   "génétique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Quelle attitude est la plus conforme aux droits du patient ?",
+  "figure": null,
+  "texte_long": "Monsieur Dewitte, 45 ans, a fait un test génétique pour une maladie neurologique héréditaire qui touche plusieurs membres de sa famille. Avant de recevoir le résultat, il te dit clairement : « Finalement, je ne veux pas le connaître. Je veux vivre ma vie sans y penser. » Il n'a pas d'enfant et ne compte pas en avoir. Aucun traitement ne peut aujourd'hui changer l'évolution de cette maladie.",
+  "propositions": [
+   "Lui donner le résultat malgré tout, car le médecin doit toujours tout dire",
+   "Donner le résultat à sa sœur, pour qu'elle le lui annonce plus tard",
+   "Respecter son choix de ne pas savoir, le noter et rester disponible",
+   "Lui donner le résultat seulement s'il est négatif, pour le rassurer"
+  ],
+  "bonne": 2,
+  "correction": [
+   "La loi relative aux droits du patient reconnaît le droit de ne pas savoir, à la demande expresse du patient.",
+   "Cette volonté ne cède que si le silence cause un grave préjudice au patient ou à des tiers ; ici, aucun traitement utile et aucun enfant à naître.",
+   "Réponse : respecter son choix, le noter, rester disponible s'il change d'avis (autonomie)."
+  ],
+  "pourquoi": {
+   "0": "La loi reconnaît le droit de ne pas être informé, à la demande expresse du patient.",
+   "1": "C'est une violation du secret et un contournement de sa volonté.",
+   "3": "Si tu te tais seulement quand le résultat est positif, ton silence le révèle : c'est un faux respect de son choix."
+  },
+  "methode_flash": "Droit de ne pas savoir : il se respecte, sauf danger grave pour le patient ou pour d'autres.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0046",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "libre choix du praticien",
+   "droits du patient",
+   "continuité des soins"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 1,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Madame Lambrecht, 50 ans, est suivie par toi depuis dix ans pour son hypertension. Elle t'annonce, un peu gênée, qu'elle a déménagé et qu'elle souhaite désormais consulter une médecin plus proche de chez elle. Elle te demande comment faire pour que sa nouvelle médecin connaisse ses antécédents. Elle craint que tu le prennes mal. Cette nouvelle te déçoit, car tu l'as toujours bien soignée.",
+  "propositions": [
+   "Tu refuses de transmettre le dossier, puisque c'est elle qui décide de partir",
+   "Tu respectes son choix et tu transmets son dossier, avec son accord",
+   "Tu lui demandes de rester encore un an avant de changer de médecin",
+   "Tu ne transmets qu'une partie du dossier, pour l'inciter à revenir"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Le libre choix du praticien est un droit du patient.",
+   "Transmettre les informations utiles au nouveau médecin, avec l'accord de la patiente, assure la continuité des soins.",
+   "Réponse : respecter son choix et transmettre le dossier (droits du patient)."
+  ],
+  "pourquoi": {
+   "0": "Bloquer le dossier nuit à la continuité de ses soins et ne respecte pas ses droits.",
+   "2": "Le patient choisit librement son praticien, sans délai à respecter.",
+   "3": "Transmettre un dossier incomplet met sa santé en danger et est malhonnête."
+  },
+  "methode_flash": "Le patient choisit librement son médecin ; les informations utiles le suivent.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0047",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "droits du patient",
+   "plainte",
+   "médiation"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Que fais-tu ?",
+  "figure": null,
+  "texte_long": "Monsieur Benali, 58 ans, a été hospitalisé dans ton service. Il est mécontent : il estime qu'on l'a fait attendre des heures sans explication et que personne n'a répondu à ses questions sur ses médicaments. Il te dit, en colère : « Je veux me plaindre officiellement, mais je ne sais pas à qui m'adresser. » Ton chef de service préfère que « ce genre d'histoire reste entre nous ».",
+  "propositions": [
+   "Tu lui conseilles de ne pas se plaindre, car cela pourrait nuire à ses soins",
+   "Tu lui dis qu'une plainte n'est possible qu'en cas de faute grave prouvée",
+   "Tu lui promets de transmettre sa plainte, puis tu n'en parles à personne",
+   "Tu l'écoutes et tu l'orientes vers le service de médiation de l'hôpital"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La loi relative aux droits du patient prévoit le droit de porter plainte auprès d'un service de médiation (il en existe dans chaque hôpital).",
+   "Informer le patient de ce droit fait partie du respect de ses droits ; une plainte aide aussi à améliorer les soins.",
+   "Réponse : écouter et orienter vers la médiation (droits du patient, honnêteté)."
+  ],
+  "pourquoi": {
+   "0": "C'est une forme d'intimidation : se plaindre est un droit et ne doit jamais influencer les soins.",
+   "1": "C'est faux : le patient peut porter plainte pour tout manquement à ses droits, sans faute grave prouvée.",
+   "2": "Promettre sans tenir est malhonnête et le prive de son droit."
+  },
+  "methode_flash": "Patient mécontent : écouter, puis l'orienter vers la médiation.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0048",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "cadeaux des patients",
+   "patient vulnérable",
+   "conflit d'intérêts"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Madame Gérard, 87 ans, veuve et sans enfants, est ta patiente depuis quinze ans. Après une consultation, elle t'offre une boîte de pralines préparées par sa voisine. La semaine suivante, elle revient avec une enveloppe contenant 5 000 euros et t'annonce qu'elle compte aussi te mettre sur son testament, « parce que vous êtes la seule personne qui s'occupe de moi ».",
+  "propositions": [
+   "Tu acceptes les pralines, mais tu refuses l'argent et le testament",
+   "Tu refuses tout, y compris les pralines, pour éviter le moindre soupçon",
+   "Tu acceptes tout, puisqu'elle est lucide et que c'est son choix",
+   "Tu acceptes l'argent, mais tu le reverses à une association"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Un petit cadeau symbolique, offert par gratitude, ne pose pas de problème.",
+   "Une somme importante ou un legs d'une patiente âgée, isolée et dépendante de son médecin crée un risque d'abus de faiblesse et un conflit d'intérêts.",
+   "Réponse : accepter le symbolique, refuser l'argent et le testament (relation de soins désintéressée)."
+  ],
+  "pourquoi": {
+   "1": "Un petit cadeau symbolique peut être accepté ; le refuser la blesserait sans raison.",
+   "2": "Une somme importante ou un héritage d'une patiente âgée, seule et dépendante de toi crée un risque d'abus et un conflit d'intérêts.",
+   "3": "Accepter l'argent reste problématique : il crée une dette morale et un risque d'abus envers une patiente vulnérable."
+  },
+  "methode_flash": "Petit cadeau symbolique : oui. Argent ou héritage d'un patient vulnérable : non.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0049",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "prescription",
+   "non-malfaisance",
+   "soigner un proche"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus adaptée ?",
+  "figure": null,
+  "texte_long": "Tu es médecin généraliste. Un ami d'enfance t'envoie un message un vendredi soir : « Je dors mal depuis mon divorce. Tu peux me faire une prescription de somnifères ? Je passe la prendre demain, pas besoin de consultation, tu me connais. » Tu ne l'as jamais examiné, tu ne connais pas ses autres médicaments et tu ignores s'il boit de l'alcool. Il insiste : « Ce sera plus simple pour nous deux. »",
+  "propositions": [
+   "Tu lui proposes une vraie consultation avant toute prescription",
+   "Tu lui prescris une petite boîte, puisque tu le connais très bien",
+   "Tu lui donnes quelques comprimés de ta propre armoire à pharmacie",
+   "Tu refuses, sans lui proposer aucune autre solution"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Prescrire sans examen ni anamnèse expose à des risques : interactions, mélange avec l'alcool, dépression non repérée (non-malfaisance).",
+   "L'amitié ne remplace pas une évaluation ; il vaut souvent mieux qu'il consulte un médecin qui n'est pas un proche, pour garder un regard objectif.",
+   "Réponse : proposer une vraie consultation (qualité des soins, non-malfaisance)."
+  ],
+  "pourquoi": {
+   "1": "Connaître quelqu'un ne remplace pas une évaluation médicale ; les somnifères ont des risques réels.",
+   "2": "Donner des médicaments sans évaluation ni suivi est dangereux, surtout avec un éventuel usage d'alcool.",
+   "3": "Refuser sans rien proposer néglige sa détresse : il faut l'orienter vers une consultation."
+  },
+  "methode_flash": "Pas d'évaluation, pas de prescription, même pour un ami.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "p2-k2-0050",
+  "matiere": "partie2",
+  "chapitre": "K2",
+  "notions": [
+   "relations avec l'industrie",
+   "conflit d'intérêts",
+   "transparence"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Quelle attitude est la plus conforme à la déontologie médicale ?",
+  "figure": null,
+  "texte_long": "Le docteur Collin, cardiologue, est invité à donner une conférence à des médecins généralistes sur le traitement de l'hypertension. Depuis trois ans, il reçoit des honoraires d'une firme pharmaceutique pour participer à ses réunions de conseil. Cette firme fabrique un des médicaments dont il va parler, et elle finance en partie la conférence. Le docteur Collin se demande comment présenter les choses à son public.",
+  "propositions": [
+   "Ne rien dire de ses liens, puisqu'il est certain de rester objectif",
+   "Mettre en avant le médicament de la firme, puisqu'elle finance la conférence",
+   "Mentionner ses liens seulement si quelqu'un lui pose la question à la fin",
+   "Annoncer ses liens dès le début et présenter des données équilibrées"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Recevoir de l'argent d'une firme dont on présente le produit crée un conflit d'intérêts, même si l'on se croit objectif.",
+   "La règle est la transparence (déclarer ses liens dès le début) et l'indépendance du contenu (données complètes et équilibrées).",
+   "Réponse : déclarer ses liens et rester équilibré (gestion du conflit d'intérêts, honnêteté)."
+  ],
+  "pourquoi": {
+   "0": "Se croire objectif ne suffit pas : le public doit pouvoir juger en connaissant les liens.",
+   "1": "Le financement ne doit jamais orienter le contenu scientifique.",
+   "2": "La transparence doit être spontanée et préalable, pas dépendre d'une question."
+  },
+  "methode_flash": "Conflit d'intérêts : le déclarer d'abord, rester équilibré ensuite.",
+  "temps_cible": 90,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]

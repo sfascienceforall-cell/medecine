@@ -1,0 +1,1334 @@
+[
+ {
+  "id": "ch-c5-0001",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "changements d'état"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Comment appelle-t-on le passage direct de l'état solide à l'état gazeux, comme pour la neige carbonique (CO<sub>2</sub> solide) à pression ambiante ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La sublimation",
+   "La condensation",
+   "La vaporisation",
+   "La fusion"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Solide → liquide : fusion ; liquide → gaz : vaporisation.",
+   "Solide → gaz sans passer par le liquide : sublimation."
+  ],
+  "pourquoi": {
+   "1": "La condensation est le passage gaz → liquide (ou gaz → solide selon les manuels), le sens inverse.",
+   "2": "La vaporisation est le passage liquide → gaz.",
+   "3": "La fusion est le passage solide → liquide."
+  },
+  "methode_flash": "Sublimation : solide → gaz directement ; le passage inverse (gaz → solide) s'appelle condensation (ou déposition).",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 2
+ },
+ {
+  "id": "ch-c5-0002",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "mélange homogène",
+   "mélange hétérogène"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces mélanges est homogène ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De l'eau et de l'huile",
+   "Du sable dans de l'eau",
+   "Du jus d'orange avec de la pulpe",
+   "De l'eau salée limpide"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Un mélange homogène ne présente qu'une seule phase : on ne distingue pas ses constituants à l'œil nu.",
+   "Le sel dissous dans l'eau forme une solution : c'est un mélange homogène."
+  ],
+  "pourquoi": {
+   "0": "On distingue deux phases (l'huile flotte) : mélange hétérogène.",
+   "1": "Le sable se dépose et reste visible : mélange hétérogène.",
+   "2": "Les morceaux de pulpe sont visibles : mélange hétérogène."
+  },
+  "methode_flash": "Une solution est un mélange homogène ; dès qu'on voit deux phases, c'est hétérogène.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0003",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "corps pur",
+   "corps composé",
+   "mélange"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Lequel de ces exemples est un corps pur composé ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'air",
+   "Le dioxygène",
+   "L'eau distillée",
+   "L'eau de mer"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Corps pur : une seule espèce chimique. Composé : formé de plusieurs éléments.",
+   "L'eau distillée ne contient que H₂O, formée de H et de O : corps pur composé."
+  ],
+  "pourquoi": {
+   "0": "L'air est un mélange de gaz (N₂, O₂, Ar, CO₂…).",
+   "1": "Le dioxygène O₂ est un corps pur simple : un seul élément.",
+   "3": "L'eau de mer est un mélange (eau + sels dissous)."
+  },
+  "methode_flash": "Simple = un seul élément (O₂, Fe) ; composé = plusieurs éléments (H₂O, NaCl) ; mélange = plusieurs espèces.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0004",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "courbe de chauffage",
+   "palier de changement d'état"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "On chauffe régulièrement un échantillon et on obtient la courbe ci-dessous. Que se passe-t-il entre 4 et 10 minutes ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 340 245' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect width='340' height='245' fill='#ffffff'/><line x1='50' y1='200.0' x2='316' y2='200.0' stroke='#e3e3e3'/><text x='44' y='204.0' text-anchor='end'>0</text><line x1='50' y1='170.0' x2='316' y2='170.0' stroke='#e3e3e3'/><text x='44' y='174.0' text-anchor='end'>20</text><line x1='50' y1='140.0' x2='316' y2='140.0' stroke='#e3e3e3'/><text x='44' y='144.0' text-anchor='end'>40</text><line x1='50' y1='110.0' x2='316' y2='110.0' stroke='#e3e3e3'/><text x='44' y='114.0' text-anchor='end'>60</text><line x1='50' y1='80.0' x2='316' y2='80.0' stroke='#e3e3e3'/><text x='44' y='84.0' text-anchor='end'>80</text><line x1='50' y1='50.0' x2='316' y2='50.0' stroke='#e3e3e3'/><text x='44' y='54.0' text-anchor='end'>100</text><line x1='50' y1='20.0' x2='316' y2='20.0' stroke='#e3e3e3'/><text x='44' y='24.0' text-anchor='end'>120</text><line x1='50' y1='20' x2='50' y2='200' stroke='#e3e3e3'/><text x='50' y='217' text-anchor='middle'>0</text><line x1='88' y1='20' x2='88' y2='200' stroke='#e3e3e3'/><text x='88' y='217' text-anchor='middle'>2</text><line x1='126' y1='20' x2='126' y2='200' stroke='#e3e3e3'/><text x='126' y='217' text-anchor='middle'>4</text><line x1='164' y1='20' x2='164' y2='200' stroke='#e3e3e3'/><text x='164' y='217' text-anchor='middle'>6</text><line x1='202' y1='20' x2='202' y2='200' stroke='#e3e3e3'/><text x='202' y='217' text-anchor='middle'>8</text><line x1='240' y1='20' x2='240' y2='200' stroke='#e3e3e3'/><text x='240' y='217' text-anchor='middle'>10</text><line x1='278' y1='20' x2='278' y2='200' stroke='#e3e3e3'/><text x='278' y='217' text-anchor='middle'>12</text><line x1='316' y1='20' x2='316' y2='200' stroke='#e3e3e3'/><text x='316' y='217' text-anchor='middle'>14</text><line x1='50' y1='200' x2='320' y2='200' stroke='#333'/><line x1='50' y1='200' x2='50' y2='15' stroke='#333'/><polyline points='50,170.0 126,80.0 240,80.0 297,35.0' fill='none' stroke='#B4551F' stroke-width='3'/><text x='183' y='238' text-anchor='middle'>temps (min)</text><text x='56' y='14'>température (°C)</text></svg>",
+   "alt": "Courbe de chauffage : la température passe de 20 °C à 80 °C entre 0 et 4 min, reste à 80 °C de 4 à 10 min (palier), puis remonte jusqu'à 110 °C à 13 min."
+  },
+  "texte_long": null,
+  "propositions": [
+   "Un changement d'état se produit à température constante",
+   "Le chauffage a été arrêté pendant 6 minutes",
+   "La substance se refroidit puis se réchauffe",
+   "La température monte encore, mais trop lentement pour être vue"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Pendant un palier, l'énergie apportée sert à rompre les interactions entre particules (changement d'état).",
+   "La température reste donc constante (80 °C) tant que le changement d'état n'est pas terminé.",
+   "Un palier net indique en plus un corps pur."
+  ],
+  "pourquoi": {
+   "1": "Le chauffage est régulier : l'énergie reçue sert à changer d'état, pas à élever la température.",
+   "2": "La courbe est horizontale, elle ne descend jamais.",
+   "3": "Le palier est parfaitement horizontal : la température reste à 80 °C."
+  },
+  "methode_flash": "Palier horizontal = changement d'état d'un corps pur ; sa température est caractéristique de l'espèce.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0005",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "corps pur",
+   "mélange",
+   "température de fusion"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "Un solide blanc commence à fondre à 70 °C et n'est entièrement liquide qu'à 76 °C, sans palier net. Que peut-on en conclure ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "C'est un corps pur composé",
+   "C'est un corps pur simple",
+   "C'est probablement un mélange",
+   "Il se sublime au lieu de fondre"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Un corps pur change d'état à température constante sous pression donnée.",
+   "Une fusion étalée sur un intervalle de températures est le signe d'un mélange.",
+   "Réponse : c'est probablement un mélange."
+  ],
+  "pourquoi": {
+   "0": "Un corps pur fond à température fixe (palier net), pas sur un intervalle de 6 °C.",
+   "1": "Même raison : simple ou composé, un corps pur a une température de fusion fixe.",
+   "3": "Il devient liquide : c'est bien une fusion, pas un passage direct au gaz."
+  },
+  "methode_flash": "Température de fusion fixe = critère de pureté ; fusion « étalée » = mélange.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0006",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "concentration massique"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "On dissout 5 g de chlorure de sodium dans de l'eau pour obtenir 250 mL de solution. Quelle est la concentration massique ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "1,25 g/L",
+   "0,02 g/L",
+   "20 g/L",
+   "200 g/L"
+  ],
+  "bonne": 2,
+  "correction": [
+   "C<sub>m</sub> = m / V avec V en litres : V = 0,250 L.",
+   "C<sub>m</sub> = 5 / 0,25 = 20 g/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié la masse par le volume au lieu de diviser.",
+   "1": "Tu as divisé par 250 sans convertir les mL en L.",
+   "3": "Erreur de conversion : 250 mL = 0,250 L, pas 0,025 L."
+  },
+  "methode_flash": "Toujours convertir le volume en litres avant de diviser.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0007",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "concentration molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "On dissout 0,2 mol de glucose dans de l'eau pour obtenir 500 mL de solution. Quelle est la concentration molaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,1 mol/L",
+   "100 mol/L",
+   "0,4 mol/L",
+   "4·10⁻⁴ mol/L"
+  ],
+  "bonne": 2,
+  "correction": [
+   "C = n / V avec V = 0,5 L.",
+   "C = 0,2 / 0,5 = 0,4 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par 0,5 L au lieu de diviser.",
+   "1": "Tu as multiplié par 500 (mL) au lieu de diviser par 0,5 L.",
+   "3": "Tu as divisé par 500 sans convertir les mL en L."
+  },
+  "methode_flash": "C = n / V (en L) : diviser par 0,5 revient à multiplier par 2.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0008",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "préparation d'une solution",
+   "concentration molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Quelle masse de glucose (M = 180 g/mol) faut-il dissoudre pour préparer 200 mL de solution à 0,5 mol/L ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "18 g",
+   "90 g",
+   "1,8 g",
+   "450 g"
+  ],
+  "bonne": 0,
+  "correction": [
+   "n = C × V = 0,5 × 0,200 = 0,1 mol.",
+   "m = n × M = 0,1 × 180 = 18 g."
+  ],
+  "pourquoi": {
+   "1": "Tu as oublié le volume : 0,5 × 180 correspond à 1 L de solution.",
+   "2": "Erreur d'une puissance de 10 dans n = 0,5 × 0,2 = 0,1 mol.",
+   "3": "Tu as divisé la concentration par le volume (0,5 / 0,2) au lieu de multiplier."
+  },
+  "methode_flash": "m = C × V × M : trois facteurs, tous multipliés.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0009",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "concentration massique",
+   "concentration molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une solution de glucose (M = 180 g/mol) a une concentration massique de 9 g/L. Quelle est sa concentration molaire ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,5 mol/L",
+   "20 mol/L",
+   "0,05 mol/L",
+   "1620 mol/L"
+  ],
+  "bonne": 2,
+  "correction": [
+   "C = C<sub>m</sub> / M.",
+   "C = 9 / 180 = 1 / 20 = 0,05 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Erreur d'une puissance de 10 : 9 / 180 = 1/20 = 0,05.",
+   "1": "Tu as fait M / C<sub>m</sub> au lieu de C<sub>m</sub> / M.",
+   "3": "Tu as multiplié par la masse molaire au lieu de diviser."
+  },
+  "methode_flash": "g/L → mol/L : divise par M ; mol/L → g/L : multiplie par M.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0010",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "concentration massique",
+   "sérum physiologique"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 2,
+  "enonce": "Une infirmière pose une poche de 500 mL de sérum physiologique à 9 g/L de NaCl. Quelle masse de chlorure de sodium la poche contient-elle ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "4,5 g",
+   "18 g",
+   "9 g",
+   "0,45 g"
+  ],
+  "bonne": 0,
+  "correction": [
+   "m = C<sub>m</sub> × V = 9 × 0,5.",
+   "m = 4,5 g."
+  ],
+  "pourquoi": {
+   "1": "Tu as divisé par 0,5 L au lieu de multiplier.",
+   "2": "9 g correspond à 1 L, la poche n'en contient que la moitié.",
+   "3": "Erreur d'une puissance de 10 dans 9 × 0,5."
+  },
+  "methode_flash": "m = C_m × V : un demi-litre contient la moitié de la masse par litre.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0011",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "dilution"
+  ],
+  "type": "calcul-mental",
+  "niveau": 1,
+  "enonce": "On prélève 10 mL d'une solution à 2 mol/L et on complète avec de l'eau jusqu'à 100 mL. Quelle est la nouvelle concentration ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "20 mol/L",
+   "0,02 mol/L",
+   "0,18 mol/L",
+   "0,2 mol/L"
+  ],
+  "bonne": 3,
+  "correction": [
+   "La quantité de soluté est conservée : C<sub>1</sub> × V<sub>1</sub> = C<sub>2</sub> × V<sub>2</sub>.",
+   "C<sub>2</sub> = 2 × 10 / 100 = 0,2 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par le facteur de dilution au lieu de diviser : une dilution fait baisser la concentration.",
+   "1": "Tu as divisé deux fois par 10.",
+   "2": "Tu as ajouté 100 mL d'eau aux 10 mL (110 mL) : ici on complète JUSQU'À 100 mL."
+  },
+  "methode_flash": "Facteur de dilution = V final / V prélevé ; la concentration est divisée par ce facteur.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0012",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "dilution",
+   "volume à prélever"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "On dispose d'une solution mère à 1 mol/L. Quel volume faut-il prélever pour préparer 250 mL de solution à 0,04 mol/L ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "100 mL",
+   "10 mL",
+   "1 mL",
+   "6250 mL"
+  ],
+  "bonne": 1,
+  "correction": [
+   "C<sub>1</sub> × V<sub>1</sub> = C<sub>2</sub> × V<sub>2</sub>, donc V<sub>1</sub> = C<sub>2</sub> × V<sub>2</sub> / C<sub>1</sub>.",
+   "V<sub>1</sub> = 0,04 × 250 / 1 = 10 mL."
+  ],
+  "pourquoi": {
+   "0": "Erreur d'une puissance de 10 dans 0,04 × 250.",
+   "2": "Erreur d'une puissance de 10 dans l'autre sens.",
+   "3": "Tu as inversé le rapport des concentrations : on ne peut pas prélever plus que le volume final."
+  },
+  "methode_flash": "Le volume prélevé est toujours plus petit que le volume final.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0013",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "dilution",
+   "facteur de dilution"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On ajoute 90 mL d'eau à 10 mL d'une solution à 0,5 mol/L. Quelle est la concentration de la solution obtenue ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,056 mol/L",
+   "0,05 mol/L",
+   "0,5 mol/L",
+   "4,5 mol/L"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Volume final : 10 + 90 = 100 mL ; facteur de dilution = 100 / 10 = 10.",
+   "C = 0,5 / 10 = 0,05 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par 9 (90 / 10) : le volume final est 10 + 90 = 100 mL, facteur 10.",
+   "2": "La quantité de soluté est conservée, mais le volume augmente : la concentration baisse.",
+   "3": "Tu as multiplié par 9 au lieu de diviser."
+  },
+  "methode_flash": "« Ajouter 90 mL » ≠ « compléter jusqu'à 90 mL » : calcule toujours le volume final.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0014",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "dilution",
+   "conservation de la quantité de soluté"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 2,
+  "enonce": "Lors de la dilution d'une solution aqueuse par ajout d'eau :<br>I. la quantité de matière de soluté est conservée ;<br>II. la concentration du soluté diminue ;<br>III. la masse de soluté diminue.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I, II et III",
+   "I et II seulement",
+   "II seulement",
+   "II et III seulement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "On ajoute du solvant, on ne retire pas de soluté : quantité et masse de soluté sont conservées (I vrai, III faux).",
+   "Le volume augmente, donc C = n / V diminue (II vrai).",
+   "Réponse : I et II seulement."
+  ],
+  "pourquoi": {
+   "0": "III est faux : on n'enlève pas de soluté, on ajoute seulement du solvant.",
+   "2": "I est vrai : c'est même la base du calcul C₁V₁ = C₂V₂.",
+   "3": "III est faux (masse conservée) et I est vrai."
+  },
+  "methode_flash": "Dilution : n constant, V augmente, C diminue.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0015",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "concentration des ions",
+   "dissociation"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On dissout 11,1 g de chlorure de calcium CaCl<sub>2</sub> dans l'eau pour obtenir 500 mL de solution. Quelle est la concentration en ions chlorure Cl<sup>−</sup> ? (M en g/mol : Cl = 35,5 ; Ca = 40)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,2 mol/L",
+   "0,1 mol/L",
+   "0,6 mol/L",
+   "0,4 mol/L"
+  ],
+  "bonne": 3,
+  "correction": [
+   "M(CaCl₂) = 40 + 2 × 35,5 = 111 g/mol ; n = 11,1 / 111 = 0,1 mol.",
+   "C(CaCl₂) = 0,1 / 0,5 = 0,2 mol/L.",
+   "CaCl₂ → Ca²⁺ + 2 Cl⁻ : [Cl⁻] = 2 × 0,2 = 0,4 mol/L."
+  ],
+  "pourquoi": {
+   "0": "C'est la concentration en CaCl₂ : chaque unité libère 2 ions Cl⁻.",
+   "1": "Tu as multiplié par 0,5 L au lieu de diviser (0,1 × 0,5 × 2).",
+   "2": "Tu as compté tous les ions (1 Ca²⁺ + 2 Cl⁻), pas seulement les chlorures."
+  },
+  "methode_flash": "Concentration d'un ion = concentration du sel × nombre de cet ion dans la formule.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0016",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "mélange de solutions",
+   "concentration molaire"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "On mélange 100 mL d'une solution de NaCl à 0,2 mol/L et 300 mL d'une solution de NaCl à 0,6 mol/L. Quelle est la concentration du mélange ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,4 mol/L",
+   "0,8 mol/L",
+   "0,67 mol/L",
+   "0,5 mol/L"
+  ],
+  "bonne": 3,
+  "correction": [
+   "n = 0,1 × 0,2 + 0,3 × 0,6 = 0,02 + 0,18 = 0,2 mol.",
+   "V total = 0,4 L.",
+   "C = 0,2 / 0,4 = 0,5 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as fait la moyenne simple des deux concentrations, sans tenir compte des volumes différents.",
+   "1": "Tu as additionné les concentrations : on additionne les quantités, pas les concentrations.",
+   "2": "Tu as divisé par 300 mL seulement au lieu du volume total 400 mL."
+  },
+  "methode_flash": "Pour mélanger : additionne les moles, additionne les volumes, puis divise.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0017",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "séparation",
+   "évaporation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle technique permet de récupérer le sel dissous dans de l'eau de mer ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'évaporation de l'eau",
+   "La filtration",
+   "La décantation",
+   "Le tamisage"
+  ],
+  "bonne": 0,
+  "correction": [
+   "Le sel est dissous : mélange homogène, impossible à filtrer ou à décanter.",
+   "En évaporant l'eau, le sel cristallise et reste dans le récipient."
+  ],
+  "pourquoi": {
+   "1": "Le sel dissous traverse le filtre avec l'eau : on ne filtre que des solides non dissous.",
+   "2": "Un soluté dissous ne se dépose pas : le mélange est homogène.",
+   "3": "Le tamisage sépare des solides de tailles différentes, pas un soluté de son solvant."
+  },
+  "methode_flash": "Soluté dissous → évaporation (ou distillation) ; solide non dissous → filtration ou décantation.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0018",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "distillation",
+   "température d'ébullition"
+  ],
+  "type": "raisonnement",
+  "niveau": 2,
+  "enonce": "On distille un mélange d'eau (ébullition à 100 °C) et d'éthanol (ébullition à 78 °C). Que recueille-t-on surtout au début de la distillation ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "De l'eau, car elle est la plus abondante",
+   "De l'éthanol, car il bout à plus basse température",
+   "De l'eau, car elle bout à plus haute température",
+   "Un mélange de même composition que le départ"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les vapeurs les plus riches viennent de l'espèce la plus volatile.",
+   "L'éthanol bout à 78 °C, avant l'eau (100 °C) : il passe en premier."
+  ],
+  "pourquoi": {
+   "0": "La quantité ne décide pas : c'est la température d'ébullition qui compte.",
+   "2": "Une température d'ébullition plus haute veut dire que l'espèce se vaporise plus difficilement.",
+   "3": "La distillation sépare justement grâce à la différence des températures d'ébullition."
+  },
+  "methode_flash": "Distillation : le constituant qui bout le plus bas sort le premier.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0019",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "chromatographie"
+  ],
+  "type": "lecture-graphe",
+  "niveau": 2,
+  "enonce": "On a réalisé la chromatographie d'un mélange M et de trois espèces pures A, B et C. D'après le chromatogramme, que contient M ?",
+  "figure": {
+   "type": "svg",
+   "svg": "<svg viewBox='0 0 320 235' xmlns='http://www.w3.org/2000/svg' font-family='sans-serif' font-size='13'><rect x='40' y='10' width='240' height='200' fill='#fbfaf5' stroke='#333' stroke-width='2'/><line x1='40' y1='40' x2='280' y2='40' stroke='#2b6cb0' stroke-dasharray='5 3'/><text x='160' y='32' text-anchor='middle' font-size='12' fill='#2b6cb0'>front du solvant</text><line x1='40' y1='180' x2='280' y2='180' stroke='#555'/><text x='160' y='204' text-anchor='middle' font-size='12' fill='#555'>ligne de dépôt</text><circle cx='85' cy='180' r='3' fill='#333'/><text x='85' y='228' text-anchor='middle' font-weight='bold'>M</text><circle cx='135' cy='180' r='3' fill='#333'/><text x='135' y='228' text-anchor='middle' font-weight='bold'>A</text><circle cx='185' cy='180' r='3' fill='#333'/><text x='185' y='228' text-anchor='middle' font-weight='bold'>B</text><circle cx='235' cy='180' r='3' fill='#333'/><text x='235' y='228' text-anchor='middle' font-weight='bold'>C</text><ellipse cx='135' cy='75' rx='9' ry='7' fill='#5a5a5a'/><ellipse cx='185' cy='115' rx='9' ry='7' fill='#5a5a5a'/><ellipse cx='235' cy='145' rx='9' ry='7' fill='#5a5a5a'/><ellipse cx='85' cy='75' rx='9' ry='7' fill='#5a5a5a'/><ellipse cx='85' cy='145' rx='9' ry='7' fill='#5a5a5a'/></svg>",
+   "alt": "Chromatogramme : le mélange M donne deux taches, à la même hauteur que la tache de A et que celle de C. B monte à une hauteur intermédiaire où M n'a pas de tache."
+  },
+  "texte_long": null,
+  "propositions": [
+   "A, B et C",
+   "A et C seulement",
+   "B seulement",
+   "A et B seulement"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Une même espèce migre à la même hauteur dans les mêmes conditions.",
+   "Les deux taches de M sont aux hauteurs de A et de C.",
+   "Réponse : M contient A et C."
+  ],
+  "pourquoi": {
+   "0": "M ne montre aucune tache à la hauteur de B.",
+   "2": "M montre deux taches, aucune à la hauteur de B.",
+   "3": "La tache basse de M est à la hauteur de C, pas de B."
+  },
+  "methode_flash": "Chromatographie : compare les hauteurs des taches avec celles des références, ligne par ligne.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0020",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "séparation",
+   "décantation"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Quelle technique simple permet de séparer de l'eau et de l'huile, deux liquides non miscibles ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "La filtration sur papier",
+   "La chromatographie",
+   "Le tamisage",
+   "La décantation, avec une ampoule à décanter"
+  ],
+  "bonne": 3,
+  "correction": [
+   "L'huile, moins dense et non miscible à l'eau, forme une couche au-dessus.",
+   "Dans une ampoule à décanter, on laisse s'écouler la couche du bas (l'eau)."
+  ],
+  "pourquoi": {
+   "0": "Les deux liquides traversent le filtre : la filtration sépare un solide d'un liquide.",
+   "1": "La chromatographie sert à identifier les espèces d'un mélange, pas à séparer deux phases liquides.",
+   "2": "Le tamisage sépare des solides selon leur taille."
+  },
+  "methode_flash": "Deux liquides non miscibles → ampoule à décanter ; on récupère la phase la plus dense en bas.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0021",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "loi d'Avogadro",
+   "gaz"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Un ballon contient 2 mol de gaz et occupe 48 L. On y ajoute 1 mol du même gaz, à température et pression constantes. Quel est le nouveau volume ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "72 L",
+   "24 L",
+   "96 L",
+   "32 L"
+  ],
+  "bonne": 0,
+  "correction": [
+   "À T et p constantes, V est proportionnel à n.",
+   "V = 48 × 3 / 2 = 72 L."
+  ],
+  "pourquoi": {
+   "1": "C'est le volume d'une seule mole ; on en a maintenant 3.",
+   "2": "Tu as doublé le volume, comme si on avait ajouté 2 mol.",
+   "3": "Tu as multiplié par 2/3 au lieu de 3/2."
+  },
+  "methode_flash": "À T et p fixées : V / n = constante (volume molaire).",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0022",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "loi de Boyle-Mariotte"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "Une seringue bouchée contient 60 mL d'air à 100 kPa. On pousse le piston, à température constante, jusqu'à ce que la pression vaille 300 kPa. Quel est alors le volume d'air ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "180 mL",
+   "20 mL",
+   "30 mL",
+   "60 mL"
+  ],
+  "bonne": 1,
+  "correction": [
+   "À T constante : p × V = constante (Boyle-Mariotte).",
+   "V = 60 × 100 / 300 = 20 mL."
+  ],
+  "pourquoi": {
+   "0": "Tu as multiplié par 3 : quand la pression augmente, le volume diminue.",
+   "2": "Tu as divisé par 2 au lieu de 3.",
+   "3": "La quantité d'air ne change pas, mais son volume, lui, change."
+  },
+  "methode_flash": "T constante : la pression triple ⇒ le volume est divisé par 3.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0023",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "loi de Charles",
+   "température absolue"
+  ],
+  "type": "piege",
+  "niveau": 3,
+  "enonce": "Un gaz occupe 2 L à 27 °C. On le chauffe à pression constante jusqu'à 327 °C. Quel est son nouveau volume ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "24 L",
+   "4 L",
+   "2 L",
+   "1 L"
+  ],
+  "bonne": 1,
+  "correction": [
+   "Les lois des gaz s'écrivent avec T en kelvins : 27 °C = 300 K ; 327 °C = 600 K.",
+   "À p constante, V / T = constante : V = 2 × 600 / 300 = 4 L."
+  ],
+  "pourquoi": {
+   "0": "Tu as utilisé les températures en °C (327 / 27 ≈ 12) : il faut des kelvins.",
+   "2": "À pression constante, le volume d'un gaz augmente avec la température.",
+   "3": "Tu as inversé le rapport des températures."
+  },
+  "methode_flash": "Dans toute loi des gaz : T en kelvins (T = θ + 273).",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0024",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "loi des gaz parfaits",
+   "unités SI"
+  ],
+  "type": "calcul-mental",
+  "niveau": 3,
+  "enonce": "Quelle est la pression de 1 mol de gaz parfait enfermée dans 25 L à 27 °C ? (R ≈ 8,3 J·mol<sup>−1</sup>·K<sup>−1</sup>)",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "Environ 1,0·10⁵ Pa",
+   "Environ 1,0·10² Pa",
+   "Environ 1,0·10⁸ Pa",
+   "Environ 9,0·10³ Pa"
+  ],
+  "bonne": 0,
+  "correction": [
+   "pV = nRT avec V = 0,025 m³ et T = 27 + 273 = 300 K.",
+   "p = 1 × 8,3 × 300 / 0,025 = 2490 / 0,025 ≈ 99 600 Pa.",
+   "Réponse : environ 1,0·10⁵ Pa (la pression atmosphérique)."
+  ],
+  "pourquoi": {
+   "1": "Tu as laissé le volume en litres : il faut des m³ (25 L = 0,025 m³).",
+   "2": "Tu as converti 25 L en 25·10⁻⁶ m³ (comme des mL) : 1 L = 10⁻³ m³.",
+   "3": "Tu as gardé la température en °C (27) au lieu de 300 K."
+  },
+  "methode_flash": "pV = nRT : Pa, m³, K. Un résultat proche de 10⁵ Pa pour un gaz « ordinaire » rassure.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0025",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "gaz parfait",
+   "lois des gaz"
+  ],
+  "type": "vrai-faux-combine",
+  "niveau": 3,
+  "enonce": "Pour un gaz parfait, quelles affirmations sont vraies ?<br>I. À T et p fixées, le volume molaire ne dépend pas de la nature du gaz.<br>II. À volume et quantité constants, si la température absolue double, la pression double.<br>III. À température et quantité constantes, le produit p × V reste constant.",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "I et III seulement",
+   "II et III seulement",
+   "I seulement",
+   "I, II et III"
+  ],
+  "bonne": 3,
+  "correction": [
+   "pV = nRT. I : V / n = RT / p, identique pour tout gaz.",
+   "II : p = nRT / V, proportionnelle à T. III : pV = nRT constant si n et T sont fixés.",
+   "Réponse : les trois sont vraies."
+  ],
+  "pourquoi": {
+   "0": "II est vrai aussi : à V et n constants, p / T = constante (T en kelvins).",
+   "1": "I est vrai aussi : V_m = RT / p ne contient aucune grandeur propre au gaz.",
+   "2": "II et III sont aussi des conséquences directes de pV = nRT."
+  },
+  "methode_flash": "Toutes les lois des gaz (Boyle, Charles, Avogadro) sortent de pV = nRT en fixant deux grandeurs.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0026",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "solubilité",
+   "solution saturée"
+  ],
+  "type": "calcul-mental",
+  "niveau": 2,
+  "enonce": "La solubilité du chlorure de sodium vaut environ 36 g pour 100 mL d'eau à 20 °C. On verse 50 g de sel dans 100 mL d'eau à 20 °C et on agite longtemps. Quelle masse de sel reste non dissoute ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "36 g",
+   "0 g",
+   "14 g",
+   "64 g"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Au maximum, 36 g se dissolvent dans 100 mL : la solution est saturée.",
+   "Reste non dissous : 50 − 36 = 14 g."
+  ],
+  "pourquoi": {
+   "0": "36 g est la masse qui se dissout, pas celle qui reste au fond.",
+   "1": "On dépasse la solubilité : tout ne peut pas se dissoudre.",
+   "3": "Tu as fait 100 − 36 en confondant avec le volume d'eau."
+  },
+  "methode_flash": "Au-delà de la solubilité, l'excès de soluté reste solide : la solution est saturée.",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0027",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "solubilité",
+   "polarité"
+  ],
+  "type": "definition",
+  "niveau": 1,
+  "enonce": "Laquelle de ces substances se dissout le mieux dans l'eau ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "L'huile d'olive",
+   "Le cyclohexane C₆H₁₂",
+   "Le chlorure de sodium NaCl",
+   "Le diiode I₂"
+  ],
+  "bonne": 2,
+  "correction": [
+   "L'eau est un solvant polaire : elle dissout bien les composés ioniques et polaires.",
+   "NaCl est ionique : ses ions sont entourés de molécules d'eau (hydratation)."
+  ],
+  "pourquoi": {
+   "0": "L'huile est apolaire : elle ne se mélange pas à l'eau.",
+   "1": "Le cyclohexane est un hydrocarbure apolaire, non miscible à l'eau.",
+   "3": "I₂ est une molécule apolaire, très peu soluble dans l'eau."
+  },
+  "methode_flash": "« Le semblable dissout le semblable » : polaire avec polaire, apolaire avec apolaire.",
+  "temps_cible": 50,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0028",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "dilutions successives",
+   "facteur de dilution"
+  ],
+  "type": "mise-en-situation",
+  "niveau": 3,
+  "enonce": "Au laboratoire d'un hôpital, un technicien dilue une solution mère à 1 mol/L d'un facteur 10, puis dilue la solution obtenue d'un facteur 5. Quelle est la concentration finale ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "0,067 mol/L",
+   "0,1 mol/L",
+   "0,02 mol/L",
+   "0,2 mol/L"
+  ],
+  "bonne": 2,
+  "correction": [
+   "Les facteurs de dilution successifs se multiplient : 10 × 5 = 50.",
+   "C = 1 / 50 = 0,02 mol/L."
+  ],
+  "pourquoi": {
+   "0": "Tu as additionné les facteurs (10 + 5 = 15) : des dilutions successives se multiplient.",
+   "1": "Tu n'as appliqué que la première dilution.",
+   "3": "Tu n'as appliqué que la seconde dilution."
+  },
+  "methode_flash": "Dilutions en série : facteur total = produit des facteurs.",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0029",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "pourcentage massique"
+  ],
+  "type": "piege",
+  "niveau": 2,
+  "enonce": "On dissout 20 g de sucre dans 80 g d'eau. Quel est le pourcentage massique de sucre dans la solution ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "25 %",
+   "80 %",
+   "16 %",
+   "20 %"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Masse de solution = 20 + 80 = 100 g.",
+   "% massique = 20 / 100 × 100 % = 20 %."
+  ],
+  "pourquoi": {
+   "0": "Tu as divisé par la masse d'eau (20 / 80) au lieu de la masse totale de solution.",
+   "1": "C'est le pourcentage massique de l'eau.",
+   "2": "Tu as multiplié 20 par 0,8 au lieu de diviser 20 par 100."
+  },
+  "methode_flash": "Pourcentage massique : masse de soluté / masse de SOLUTION (soluté + solvant).",
+  "temps_cible": 85,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ },
+ {
+  "id": "ch-c5-0030",
+  "matiere": "chimie",
+  "chapitre": "C5",
+  "notions": [
+   "masse volumique",
+   "concentration massique"
+  ],
+  "type": "raisonnement",
+  "niveau": 3,
+  "enonce": "Un sirop de sucre a une masse volumique de 1,1 g/mL et une concentration massique en sucre de 300 g/L. Quelle masse d'eau contient 1 L de ce sirop ?",
+  "figure": null,
+  "texte_long": null,
+  "propositions": [
+   "700 g",
+   "1100 g",
+   "1400 g",
+   "800 g"
+  ],
+  "bonne": 3,
+  "correction": [
+   "Masse de 1 L de sirop : 1,1 × 1000 = 1100 g.",
+   "Ce litre contient 300 g de sucre.",
+   "Masse d'eau = 1100 − 300 = 800 g."
+  ],
+  "pourquoi": {
+   "0": "Tu as supposé que 1 L de sirop pèse 1000 g : sa masse volumique est 1,1 g/mL.",
+   "1": "1100 g est la masse totale de 1 L de sirop, sucre compris.",
+   "2": "Tu as ajouté la masse de sucre au lieu de la retirer."
+  },
+  "methode_flash": "Ne confonds pas masse volumique (masse de toute la solution par litre) et concentration massique (masse de soluté par litre).",
+  "temps_cible": 115,
+  "ressources": [],
+  "origine": {
+   "type": "neuve",
+   "modele": null
+  },
+  "statut": "verifiee",
+  "controles": {
+   "science": true,
+   "calcul": true,
+   "avocat": true
+  },
+  "version": 1
+ }
+]
