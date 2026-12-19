@@ -65,6 +65,13 @@
       if (!b.referentiel) b.referentiel = { matieres: [], types: [] };
       ui.app.banque = b;
       ui.app.state = SFA.store.charger();
+      // Demande au navigateur de ne pas effacer la progression quand il fait de la place (sans fenêtre ni message).
+      try {
+        var nav = root.navigator;
+        if (SFA.store.persistant && nav && nav.storage && typeof nav.storage.persist === 'function') {
+          nav.storage.persisted().then(function (deja) { if (!deja) return nav.storage.persist(); }).catch(function () {});
+        }
+      } catch (e) { /* rien : la progression reste dans le stockage habituel */ }
       if (SFA.store.corrompu) {
         root.setTimeout(function () { ui.toast('Ta sauvegarde était illisible : on repart d\'une progression neuve (une copie est gardée).'); }, 400);
       }
