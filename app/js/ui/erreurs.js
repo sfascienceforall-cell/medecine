@@ -54,7 +54,7 @@
           '<td><span class="fort" style="font-size:13px;color:' + ui.encre(m.id) + '">' + esc(m.nom) + '</span></td>' +
           '<td style="font-size:13px;color:var(--texte2)">' + esc(ui.type(q.type)) + '</td>' +
           '<td class="fort">' + (x.e ? x.e + '×' : 'hésitée') + '</td>' +
-          '<td style="font-size:13px;font-weight:800;color:' + (auj ? 'var(--rouge)' : 'var(--texte2)') + '">' + esc(x.due ? ui.quand(x.due) : '–') + '</td>' +
+          '<td class="quand" style="font-size:13px;font-weight:800;color:' + (auj ? 'var(--rouge)' : 'var(--texte2)') + '">' + esc(x.due ? ui.quand(x.due) : '–') + '</td>' +
           '<td class="act"><button type="button" class="btn contour petit" data-a="refaire" data-v="' + esc(id) + '">Refaire</button></td></tr>';
       });
       h += '</tbody></table></div>';
