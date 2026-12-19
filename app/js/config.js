@@ -33,6 +33,10 @@
     // Réglages du moteur (la spec fait foi ; ne change qu'en connaissance de cause).
     JOURS_SANS_REVOIR: 14,      // une question vue reste hors des séries 14 jours (sauf erreurs dues)
     MAX_PAR_MODELE: 2,          // au plus 2 questions du même modèle par série
+    // Questions trop proches (même idée) : au plus une par série (rapport du 27/11, point 4).
+    GROUPES_PROCHES: [
+      ['p2-k1-0025', 'p2-k1-0054', 'p2-k2-0005', 'p2-k2-0043', 'p2-k3-0109']   // « une signature n'est pas un consentement »
+    ],
     MAITRISE_FENETRE: 30,       // 30 dernières tentatives
     MAITRISE_DECROISSANCE: 0.93,
     MAITRISE_MIN: 5,            // moins de 5 tentatives : maîtrise inconnue (null)

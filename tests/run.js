@@ -383,6 +383,17 @@ test('engine.serieDuJour : au plus 2 du même modèle même si la banque n\'a qu
   var b = fabriquerBanque({ unModele: true }), ids = E.serieDuJour(ST.nouveau(), b, 10, '2026-11-27');
   eq(ids.length, 2);
 });
+test('engine : jamais deux questions d\'un même groupe « proches » dans une série', function () {
+  var b = fabriquerBanque(), C = SFA.config, avant = C.GROUPES_PROCHES;
+  var c1 = b.questions.filter(function (q) { return q.chapitre === 'C1'; }).map(function (q) { return q.id; });
+  C.GROUPES_PROCHES = [c1.slice(0, 4)];
+  try {
+    for (var g = 1; g <= 5; g++) {
+      var r = E.serieLibre(ST.nouveau(), b, { chapitres: ['C1'], graine: g }, 10);
+      eq(r.ids.filter(function (id) { return c1.slice(0, 4).indexOf(id) >= 0; }).length <= 1, true, 'graine ' + g);
+    }
+  } finally { C.GROUPES_PROCHES = avant; }
+});
 test('engine.serieDuJour : banque à un seul type, pas de boucle infinie', function () {
   var b = fabriquerBanque({ unType: true }), ids = E.serieDuJour(ST.nouveau(), b, 10, '2026-11-27');
   eq(ids.length, 10);

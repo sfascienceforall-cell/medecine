@@ -88,12 +88,21 @@
 
   /* ---------- outils de tirage ---------- */
 
+  // Questions trop proches l'une de l'autre (même idée, même piège) : jamais deux du même groupe dans une série.
+  function groupeProche(q) {
+    var G = cfg('GROUPES_PROCHES', []) || [];
+    for (var i = 0; i < G.length; i++) if (G[i].indexOf(q.id) >= 0) return 'proche-' + i;
+    return null;
+  }
+
   function Selection(n) {
-    this.n = n; this.ids = []; this.pris = {}; this.mod = {};
+    this.n = n; this.ids = []; this.pris = {}; this.mod = {}; this.proches = {};
     this.max = cfg('MAX_PAR_MODELE', 2);
   }
   Selection.prototype.peut = function (q) {
     if (!q || this.pris[q.id]) return false;
+    var g = groupeProche(q);
+    if (g && this.proches[g]) return false;
     var m = modele(q);
     return !(m && (this.mod[m] || 0) >= this.max);
   };
@@ -102,6 +111,8 @@
     this.ids.push(q.id); this.pris[q.id] = true;
     var m = modele(q);
     if (m) this.mod[m] = (this.mod[m] || 0) + 1;
+    var g = groupeProche(q);
+    if (g) this.proches[g] = true;
     return true;
   };
   Selection.prototype.remplir = function (liste, limite) {
