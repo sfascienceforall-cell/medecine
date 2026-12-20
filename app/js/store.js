@@ -6,7 +6,9 @@
   'use strict';
   var SFA = root.SFA = root.SFA || {};
 
-  function cle() { return (SFA.config && SFA.config.CLE_STOCKAGE) || 'sfa_qcm_v1'; }
+  function cleBase() { return (SFA.config && SFA.config.CLE_STOCKAGE) || 'sfa_qcm_v1'; }
+  /* élève connecté : copie locale à part (un autre élève sur le même ordinateur ne la voit pas) */
+  function cle() { var P = SFA.pont; return P && P.actif() ? cleBase() + '_u_' + P.utilisateur.id : cleBase(); }
   var memoire = null;
 
   function ls() {
@@ -91,16 +93,46 @@
 
     sauver: function (state) {
       memoire = state;
+      var connecte = !!(SFA.pont && SFA.pont.actif());
+      if (connecte) SFA.pont.pousser(state);      // le compte SFA reçoit la progression
       var l = ls();
-      if (!l) { store.persistant = false; return false; }
+      if (!l) { store.persistant = connecte; return connecte; }
       try {
         l.setItem(cle(), JSON.stringify(state));
         store.persistant = true;
         return true;
       } catch (e) {
-        store.persistant = false;
+        store.persistant = !!(SFA.pont && SFA.pont.actif());
         return false;
       }
+    },
+
+    /* Élève connecté : choisit la progression de départ.
+       Compte vide + progression anonyme sur cet appareil → on la reprend dans le compte (rien n'est perdu).
+       Renvoie { etat, repris } ; ne sauve pas. */
+    ouvrirCompte: function (progressionCompte) {
+      var etat = null, repris = false;
+      if (estObjet(progressionCompte) && progressionCompte.v === 1) etat = normaliser(progressionCompte);
+      var vide = !etat || ((etat.tentatives || []).length === 0 && !(etat.cb.historique || []).length);
+      if (vide) {
+        var l = ls(), brut = null;
+        if (l) { try { brut = l.getItem(cleBase()); } catch (e) { brut = null; } }
+        if (brut) {
+          try {
+            var o = JSON.parse(brut);
+            if (estObjet(o) && o.v === 1 && Array.isArray(o.tentatives) && o.tentatives.length) { etat = normaliser(o); repris = true; }
+          } catch (e) { /* illisible : on garde le compte */ }
+        }
+      }
+      if (!etat) {
+        // pas de progression sur le compte : copie locale de cet élève sur cet appareil, s'il y en a une
+        var l2 = ls(), b2 = null;
+        if (l2) { try { b2 = l2.getItem(cle()); } catch (e) { b2 = null; } }
+        if (b2) { try { var o2 = JSON.parse(b2); if (estObjet(o2) && o2.v === 1) etat = normaliser(o2); } catch (e) { /* rien */ } }
+      }
+      memoire = etat || nouveau();
+      store.persistant = true;
+      return { etat: memoire, repris: repris };
     },
 
     exporter: function (state) { return JSON.stringify(state); },

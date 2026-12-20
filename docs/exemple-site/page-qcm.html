@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemple : page « QCM médecine » du site SFA</title>
+<style>
+  html, body { margin: 0; height: 100%; font-family: system-ui, sans-serif; background: #0f1b2d; color: #fff; }
+  header { display: flex; gap: 12px; align-items: center; padding: 10px 16px; font-size: 14px; }
+  header b { font-size: 16px; }
+  header .esp { flex: 1; }
+  #connexion { max-width: 420px; margin: 60px auto; display: grid; gap: 10px; background: #fff; color: #0f1b2d; padding: 24px; border-radius: 16px; }
+  #connexion input, #connexion button { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid #c9d2de; }
+  #connexion button { background: #185fa5; color: #fff; border: 0; font-weight: 700; }
+  iframe { border: 0; width: 100%; height: calc(100% - 44px); display: block; background: #fff; }
+</style>
+</head>
+<body>
+<!--
+  EXEMPLE pour le développeur du site SFA (ce n'est pas le vrai site).
+  Le site gère la connexion de l'élève ; ici, une connexion factice (prénom + e-mail) et un stockage factice (localStorage).
+  Sur le vrai site : remplacer « session() » par l'élève connecté, et « lireProgression / ecrireProgression » par des appels à votre serveur.
+  Protocole complet : docs/INTEGRATION-SITE-SFA.md
+-->
+<header><b>SFA</b><span>Exemple de page du site</span><span class="esp"></span><span id="qui"></span><button id="sortir" hidden>Se déconnecter</button></header>
+<form id="connexion" hidden>
+  <b>Connexion (factice)</b>
+  <input id="prenom" placeholder="Prénom" required>
+  <input id="email" type="email" placeholder="adresse@exemple.be" required>
+  <button type="submit">Me connecter</button>
+</form>
+<iframe id="qcm" title="SFA QCM médecine" hidden></iframe>
+<script>
+(function () {
+  'use strict';
+  // Adresse de l'appli QCM (en production : https://sfascienceforall-cell.github.io/medecine/ ou sa future adresse sur le site)
+  var APPLI = new URLSearchParams(location.search).get('appli') || 'https://sfascienceforall-cell.github.io/medecine/';
+  var ORIGINE_APPLI = new URL(APPLI).origin;
+  var iframe = document.getElementById('qcm');
+
+  // --- à remplacer par le vrai site -------------------------------------------------------------
+  function session() { try { return JSON.parse(localStorage.getItem('demo_session') || 'null'); } catch (e) { return null; } }
+  function lireProgression(id) { try { return JSON.parse(localStorage.getItem('demo_prog_' + id) || 'null'); } catch (e) { return null; } }
+  function ecrireProgression(id, p) { localStorage.setItem('demo_prog_' + id, JSON.stringify(p)); }
+  // ----------------------------------------------------------------------------------------------
+
+  function afficher() {
+    var s = session();
+    document.getElementById('connexion').hidden = !!s;
+    iframe.hidden = !s;
+    document.getElementById('sortir').hidden = !s;
+    document.getElementById('qui').textContent = s ? 'Connecté : ' + s.prenom : '';
+    if (s && iframe.getAttribute('src') !== APPLI) iframe.setAttribute('src', APPLI);
+  }
+
+  window.addEventListener('message', function (ev) {
+    if (ev.origin !== ORIGINE_APPLI || ev.source !== iframe.contentWindow) return;     // n'écouter que l'appli
+    var m = ev.data || {}, s = session();
+    if (m.type === 'sfa-qcm:pret') {
+      // l'appli demande l'élève connecté et sa progression
+      iframe.contentWindow.postMessage(s
+        ? { type: 'sfa-qcm:session', version: 1, utilisateur: { id: s.id, prenom: s.prenom, email: s.email }, progression: lireProgression(s.id) }
+        : { type: 'sfa-qcm:session', version: 1, utilisateur: null }, ORIGINE_APPLI);
+    } else if (m.type === 'sfa-qcm:sauver' && s && m.utilisateur === s.id && m.progression && m.progression.v === 1) {
+      ecrireProgression(s.id, m.progression);       // en production : POST vers le serveur du site
+    } else if (m.type === 'sfa-qcm:deconnexion') {
+      sortir();
+    }
+  });
+
+  function sortir() {
+    localStorage.removeItem('demo_session');
+    if (iframe.contentWindow) iframe.contentWindow.postMessage({ type: 'sfa-qcm:deconnecte', version: 1 }, ORIGINE_APPLI);
+    iframe.removeAttribute('src');
+    afficher();
+  }
+  document.getElementById('sortir').addEventListener('click', sortir);
+  document.getElementById('connexion').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim().toLowerCase();
+    localStorage.setItem('demo_session', JSON.stringify({ id: 'demo-' + email, prenom: document.getElementById('prenom').value.trim(), email: email }));
+    afficher();
+  });
+  afficher();
+})();
+</script>
+</body>
+</html>

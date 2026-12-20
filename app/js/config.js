@@ -34,6 +34,15 @@
     JOURS_SANS_REVOIR: 14,      // une question vue reste hors des séries 14 jours (sauf erreurs dues)
     MAX_PAR_MODELE: 2,          // au plus 2 questions du même modèle par série
     // Questions trop proches (même idée) : au plus une par série (rapport du 27/11, point 4).
+    // Connexion des élèves (pont avec le site SFA, voir docs/INTEGRATION-SITE-SFA.md).
+    // MODE 'local' : sans compte, comme aujourd'hui. MODE 'site' : l'élève se connecte sur sciencesforall.be, qui ouvre l'appli.
+    CONNEXION: {
+      MODE: 'local',
+      OBLIGATOIRE: true,                       // en mode 'site' : sans session, écran « Connecte-toi sur SFA »
+      URL_CONNEXION: 'https://sciencesforall.be/connexion?retour=qcm-medecine',
+      ORIGINES_SITE: ['https://sciencesforall.be', 'https://www.sciencesforall.be'],
+      DELAI_MS: 8000
+    },
     GROUPES_PROCHES: [
       ['p2-k1-0025', 'p2-k1-0054', 'p2-k2-0005', 'p2-k2-0043', 'p2-k3-0109']   // « une signature n'est pas un consentement »
     ],

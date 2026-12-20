@@ -45,7 +45,21 @@
     ui.monter(h, { creneau: function (el) { creneau = +el.getAttribute('data-v'); offre(true); } }, { actif: 'plus', titre: 'La prépa SFA', garderFocus: !!garder });
   }
 
+  function compteConnecte() {
+    var s = ui.app.state, T = s.tentatives || [], u = SFA.pont.utilisateur || {};
+    var nErr = (SFA.srs.erreurs(s) || []).length, nCB = (s.cb.historique || []).length;
+    var h = '<div class="contenu"><div class="carte" style="max-width:640px;gap:14px"><span class="surtitre">Mon compte SFA</span>' +
+      '<h1 class="titre" style="font-size:26px">' + esc(u.prenom ? 'Bonjour ' + u.prenom : 'Tu es connecté') + '</h1>' +
+      (u.email ? '<p class="texte">Connecté avec <b>' + esc(u.email) + '</b>.</p>' : '') +
+      '<p class="texte">Ta progression est gardée sur ton compte SFA : tu la retrouves sur tous tes appareils, dès que tu te connectes.</p>' +
+      '<div class="carte" style="gap:6px"><span class="texte"><b>' + esc(ui.nb(T.length)) + '</b> réponse' + (T.length > 1 ? 's' : '') + ' · <b>' + nErr + '</b> erreur' + (nErr > 1 ? 's' : '') + ' à revoir · <b>' + nCB + '</b> concours blanc' + (nCB > 1 ? 's' : '') + '</span></div>' +
+      '<div class="rangee"><button type="button" class="btn sec" data-a="exporter">Exporter une copie</button><button type="button" class="btn sec" data-a="deconnexion">Me déconnecter</button></div>' +
+      '<a class="lien-fort" href="#/">Revenir à mon tableau de bord</a></div></div>';
+    ui.monter(h, { exporter: function () { ui.exporter(); }, deconnexion: function () { SFA.pont.vider(); SFA.pont.deconnecter(); } }, { titre: 'Mon compte' });
+  }
+
   function compte() {
+    if (SFA.pont && SFA.pont.actif()) { compteConnecte(); return; }
     var s = ui.app.state, T = s.tentatives || [];
     var nErr = (SFA.srs.erreurs(s) || []).length, nCB = (s.cb.historique || []).length;
     var h = '<div class="accueil-double"><aside><a class="rangee" href="#/" style="color:#fff"><span class="logo grand">SFA</span><span style="font-size:17px;font-weight:900">QCM médecine</span></a>' +

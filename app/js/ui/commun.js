@@ -489,7 +489,7 @@
     h += '</nav><div class="menu-prepa"><span class="t">Prépa SFA ' + esc(ui.anneeConcours()) + '</span><span class="d">Des profs en direct, 2 concours blancs corrigés, des groupes de 20.</span>' +
       '<a class="btn or petit" href="#/offre">Découvrir la prépa</a></div>' +
       '<a class="menu-profil" href="#/parametres"><span class="avatar">' + esc(ui.initiale()) + '</span><span><b>' + esc(ui.prenom() || 'Mon profil') + '</b><small>' +
-      esc(ui.nomConcours()) + ' · sans compte</small></span></a>';
+      esc(ui.nomConcours()) + (SFA.pont && SFA.pont.actif() ? ' · connecté' : ' · sans compte') + '</small></span></a>';
     menu.innerHTML = h;
     var actifOnglet = (actif === 'progression' || actif === 'parametres' || actif === 'plus') ? 'plus' : actif;
     var o = '';
