@@ -906,7 +906,7 @@
   "correction": [
    "Le jour : photosynthèse > respiration, bilan positif (absorption).",
    "La nuit : photosynthèse nulle, il ne reste que la respiration : bilan négatif.",
-   "La valeur de nuit (− 1,5) mesure la respiration seule."
+   "La valeur de nuit (environ − 1,3) mesure la respiration seule."
   ],
   "pourquoi": {
    "1": "Elle respire aussi le jour ; ce rejet est alors masqué par une photosynthèse plus forte.",

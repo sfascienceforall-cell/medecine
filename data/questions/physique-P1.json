@@ -4833,14 +4833,14 @@
   "figure": null,
   "texte_long": null,
   "propositions": [
-   "Elle a parcouru 400 m, à 5 m/s de moyenne, et son déplacement est nul.",
+   "Elle a parcouru 400 m (5 m/s en moyenne sur la distance) et son déplacement est nul.",
    "Son déplacement vaut 400 m.",
    "Comme elle revient au départ, elle a parcouru une distance nulle.",
    "Si sa vitesse garde la même norme, son accélération est nulle dans les virages."
   ],
   "bonne": 0,
   "correction": [
-   "Distance parcourue : 400 m, donc vitesse moyenne (distance/durée) = 400/80 = 5 m/s.",
+   "Distance parcourue : 400 m, soit 400/80 = 5 m/s en moyenne sur la distance (distance ÷ durée) ; rapportée au déplacement, nul, la vitesse moyenne serait nulle.",
    "Point d'arrivée = point de départ : déplacement nul.",
    "Dans les virages, même à norme constante, l'accélération n'est pas nulle."
   ],

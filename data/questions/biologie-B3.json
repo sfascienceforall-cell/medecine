@@ -2977,7 +2977,7 @@
   ],
   "type": "raisonnement",
   "niveau": 3,
-  "enonce": "Chez une espèce où 2n = 10, une cellule en métaphase présente 5 chromosomes à deux chromatides, tous de formes différentes, alignés un par un. Cette cellule est en :",
+  "enonce": "Dans le testicule d'un mammifère où 2n = 10, une cellule en métaphase présente 5 chromosomes à deux chromatides, tous de formes différentes, alignés un par un. Cette cellule est en :",
   "figure": null,
   "texte_long": null,
   "propositions": [
@@ -2993,7 +2993,7 @@
    "Dans une espèce 2n = 10, c'est la métaphase II."
   ],
   "pourquoi": {
-   "0": "Une mitose d'une cellule de cette espèce (2n = 10) aligne 10 chromosomes.",
+   "0": "Chez un mammifère, les cellules du testicule qui se divisent par mitose sont diploïdes : elles aligneraient 10 chromosomes.",
    "2": "En anaphase II, les chromatides sont séparées et migrent ; ici elles sont encore alignées et unies.",
    "3": "En métaphase I, les 10 chromosomes sont appariés en 5 paires."
   },

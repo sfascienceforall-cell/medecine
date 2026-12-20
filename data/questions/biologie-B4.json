@@ -1178,7 +1178,7 @@
   ],
   "pourquoi": {
    "0": "25 % serait la part d'une seule base si les quatre étaient égales ; ce n'est pas obligatoire.",
-   "1": "Ce pourcentage ne dépend pas de l'espèce : il vaut toujours la moitié.",
+   "1": "40 % est impossible : chaque paire unit une purine (A ou G) à une pyrimidine (T ou C), donc A + G vaut toujours exactement 50 %.",
    "3": "Les proportions de chaque base varient selon l'espèce, mais A = T et G = C imposent toujours A + G = T + C."
   },
   "methode_flash": "Double brin : purines = pyrimidines = 50 %.",

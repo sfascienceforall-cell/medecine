@@ -1434,8 +1434,8 @@
   ],
   "pourquoi": {
    "1": "Tu n'as compté qu'une borne.",
-   "2": "Tu as pris la primitive cos x au lieu de −cos x, ou confondu avec l'intégrale sur [0 ; 2π].",
-   "3": "Erreur de signe : [−cos x] de 0 à π vaut −(−1) − (−1) = 2."
+   "2": "0 est l'intégrale sur [0 ; 2π] : sur [0 ; π], le sinus reste positif, l'aire ne peut pas être nulle.",
+   "3": "Tu as pris la primitive cos x au lieu de −cos x : [cos x] de 0 à π = −1 − 1 = −2."
   },
   "methode_flash": "Une arche de sinusoïde a une aire égale à 2.",
   "temps_cible": 45,

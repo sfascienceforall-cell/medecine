@@ -612,7 +612,7 @@
   ],
   "pourquoi": {
    "1": "Les atomes sont conservés, mais pas les charges (+1 à gauche, +2 à droite).",
-   "2": "Ni les atomes ni les charges ne sont conservés.",
+   "2": "Les atomes sont conservés (2 Cu et 1 Ag de chaque côté), mais pas les charges : +1 à gauche, +4 à droite.",
    "3": "C'est la réaction inverse : on demande la réaction du cuivre métal avec Ag⁺."
   },
   "methode_flash": "Une équation redox est juste si atomes ET charges sont conservés.",

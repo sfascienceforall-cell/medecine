@@ -398,7 +398,7 @@
   "pourquoi": {
    "0": "Le facteur x³ change de signe en 0 (puissance impaire) : k a bien un extremum en 0.",
    "1": "Tu as traité x³ comme x² : seule une puissance paire empêche le changement de signe.",
-   "3": "II et III se contredisent : k a deux extremums (maximum en 0, minimum en 4)."
+   "3": "III est fausse : k′ = 5x³(x − 4) change de signe en 0 et en 4, donc k a deux extremums (maximum en 0, minimum en 4)."
   },
   "methode_flash": "Puissance paire : pas de changement de signe ; puissance impaire : changement de signe.",
   "temps_cible": 90,
@@ -2547,7 +2547,7 @@
   ],
   "pourquoi": {
    "1": "C(3) > 0 dit seulement qu’il reste du médicament ; c’est C′ qui dit s’il augmente.",
-   "2": "C″ < 0 dit que la variation ralentit (courbe tournée vers le bas), pas que C baisse.",
+   "2": "C″(3) < 0 dit que C′ diminue (courbe tournée vers le bas), pas que C baisse : c’est le signe de C′ qui donne le sens de variation.",
    "3": "C′(3) = 0 signifie que la concentration ne varie pas à cet instant (souvent un pic), pas qu’elle est nulle."
   },
   "methode_flash": "f : la valeur ; f′ : monte ou descend ; f″ : de plus en plus vite ou de moins en moins vite.",

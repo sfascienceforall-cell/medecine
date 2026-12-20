@@ -343,7 +343,7 @@
   "figure": null,
   "texte_long": null,
   "propositions": [
-   "π/2 rad",
+   "π rad",
    "3π/4 rad",
    "3π/2 rad",
    "3π rad"
@@ -355,7 +355,7 @@
    "Réponse : 3π/2 rad."
   ],
   "pourquoi": {
-   "0": "Tu as utilisé les 0,5 m qui « manquent » pour faire une longueur d'onde, au lieu de la distance réelle.",
+   "0": "π correspondrait à un écart de λ/2 = 1 m ; ici 1,5 m = 3λ/4, donc Δφ = 3π/2.",
    "1": "Tu as oublié le facteur 2 : une longueur d'onde vaut 2π, pas π.",
    "3": "Tu as fait 2π × 1,5 sans diviser par λ = 2 m."
   },
@@ -4208,7 +4208,7 @@
   "pourquoi": {
    "0": "Erreur de puissance de 10 : 1 500 / 3 × 10⁶ = 5 × 10⁻⁴ m.",
    "2": "Erreur de puissance de 10 : 1 500 / 3 × 10⁶ = 0,0005 m.",
-   "3": "Tu as oublié le « méga » : 3 MHz = 3 × 10⁶ Hz."
+   "3": "Tu as pris 3 MHz pour 3 kHz (10³ au lieu de 10⁶) : 1 500/(3 × 10³) = 0,5 m. Avec 3 MHz = 3 × 10⁶ Hz, on trouve 0,5 mm."
   },
   "methode_flash": "Petite λ ⇒ détails fins : c'est pourquoi on travaille en MHz.",
   "temps_cible": 75,

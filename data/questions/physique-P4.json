@@ -887,7 +887,7 @@
   ],
   "type": "piege",
   "niveau": 2,
-  "enonce": "Un satellite tourne autour de la Terre sur une orbite circulaire, moteurs éteints. Quelle affirmation est exacte ?",
+  "enonce": "Un satellite tourne autour de la Terre sur une orbite circulaire, moteurs éteints. Dans le référentiel lié au centre de la Terre (référentiel géocentrique), quelle affirmation est exacte ?",
   "figure": null,
   "texte_long": null,
   "propositions": [
@@ -2171,7 +2171,7 @@
   ],
   "type": "piege",
   "niveau": 2,
-  "enonce": "Pour tourner un volant, tu exerces avec tes deux mains deux forces de même norme et de sens opposés, en deux points diamétralement opposés. Que peux-tu dire ?",
+  "enonce": "Pour tourner un volant, tu exerces avec tes deux mains deux forces de même norme et de sens opposés, tangentes au volant (perpendiculaires au rayon), en deux points diamétralement opposés. Que peux-tu dire ?",
   "figure": null,
   "texte_long": null,
   "propositions": [

@@ -3857,7 +3857,7 @@
   "pourquoi": {
    "0": "Tu as inversé 2 au lieu de 0,02 m.",
    "1": "Tu as pris la distance en centimètres comme vergence.",
-   "3": "Erreur de conversion : 2 cm = 0,02 m."
+   "3": "Tu as multiplié 2 par 100 au lieu d'inverser la distance focale : V = 1/f = 1/0,02 m = 50 δ."
   },
   "methode_flash": "Œil au repos : f = distance cristallin-rétine.",
   "temps_cible": 45,

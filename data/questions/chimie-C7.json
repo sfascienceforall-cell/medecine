@@ -829,7 +829,7 @@
   ],
   "type": "raisonnement",
   "niveau": 2,
-  "enonce": "On titre une solution d'ammoniac NH₃ (0,10 mol/L) par de l'acide chlorhydrique de même concentration. Zones de virage : hélianthine 3,1–4,4 ; rouge de méthyle 4,2–6,2 ; bleu de bromothymol 6,0–7,6 ; phénolphtaléine 8,2–10,0. On choisit l'indicateur dont la zone de virage contient le pH à l'équivalence. Lequel ?",
+  "enonce": "On titre une solution d'ammoniac NH₃ (0,10 mol/L) par de l'acide chlorhydrique de même concentration (pKₐ de NH₄⁺/NH₃ = 9,2). Zones de virage : hélianthine 3,1–4,4 ; rouge de méthyle 4,2–6,2 ; bleu de bromothymol 6,0–7,6 ; phénolphtaléine 8,2–10,0. On choisit l'indicateur dont la zone de virage contient le pH à l'équivalence. Lequel ?",
   "figure": null,
   "texte_long": null,
   "propositions": [

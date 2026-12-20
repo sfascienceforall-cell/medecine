@@ -1566,7 +1566,7 @@
    "Hausse : 0,20/8 = 0,025, soit +2,5 %."
   ],
   "pourquoi": {
-   "0": "Tu as oublié que l'aide augmente aussi : seul le prix du repas augmente de 10 %.",
+   "0": "Tu as fait comme si l'aide augmentait aussi de 10 % : 13,20 − 4,40 = 8,80 €. Elle augmente de 25 %.",
    "2": "Tu as soustrait les pourcentages (10 − 25) : ils portent sur des montants différents.",
    "3": "La hausse est de 0,20 €, mais il faut la rapporter aux 8 € payés avant : 0,2/8 = 2,5 %."
   },
