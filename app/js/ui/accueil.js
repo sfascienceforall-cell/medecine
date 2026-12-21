@@ -55,9 +55,9 @@
         '<a class="btn ambre" href="#/concours">Je me lance</a><button type="button" class="lien-btn" style="color:var(--ambre-texte)" data-a="fermer-cta" data-v="cbAccueil">Plus tard</button></div>';
     }
     if (f.prepaAccueil !== j) {
-      return '<div class="bandeau sombre" data-cta><div class="corps"><span class="t" style="color:#f4c542;font-size:12px;letter-spacing:.08em;text-transform:uppercase">Prépa SFA ' + esc(ui.anneeConcours()) + '</span>' +
+      return '<div class="bandeau sombre" data-cta><div class="corps"><span class="t" style="color:#ff9a3d;font-size:12px;letter-spacing:.08em;text-transform:uppercase">Prépa SFA ' + esc(ui.anneeConcours()) + '</span>' +
         '<span class="t">Des profs en direct, 2 concours blancs corrigés, des groupes de 20.</span></div>' +
-        '<a class="btn or" href="#/offre">Découvrir la prépa</a><button type="button" class="lien-btn" style="color:#b9c6d8" data-a="fermer-cta" data-v="prepaAccueil">Plus tard</button></div>';
+        '<a class="btn or" href="#/offre">Découvrir la prépa</a><button type="button" class="lien-btn" style="color:#cbd5e1" data-a="fermer-cta" data-v="prepaAccueil">Plus tard</button></div>';
     }
     return '';
   }
@@ -92,11 +92,11 @@
     if (np.reponsesManquantes > 0) {
       h += '<div class="carte-sombre"><span class="s">Ta note prévue au concours</span><span style="font-size:30px;font-weight:900">encore ' + np.reponsesManquantes + ' réponse' + (np.reponsesManquantes > 1 ? 's' : '') + '</span>' +
         '<span class="p">pour une première estimation sur 160, avec la cotation du concours (−1/3 par erreur).</span>' +
-        '<a class="lien-fort" href="#/positionnement" style="color:#f4c542">Ou fais le test de positionnement (20 QCM)</a></div>';
+        '<a class="lien-fort" href="#/positionnement" style="color:#ff9a3d">Ou fais le test de positionnement (20 QCM)</a></div>';
     } else {
       var d = deltaSemaine(s, np.note);
       h += '<div class="carte-sombre"><span class="s">Ta note prévue au concours</span><span class="gros-chiffre">' + np.note + '<small> / 160</small></span>' +
-        '<div class="objectif-barre" aria-hidden="true"><i style="flex:' + np.note + ';background:#f4c542"></i><i style="flex:' + (160 - np.note) + ';background:rgba(255,255,255,.15)"></i></div>' +
+        '<div class="objectif-barre" aria-hidden="true"><i style="flex:' + np.note + ';background:#ff9a3d"></i><i style="flex:' + (160 - np.note) + ';background:rgba(255,255,255,.15)"></i></div>' +
         '<span class="p">' + (d !== null && d !== 0 ? esc(ui.nb(d, 0, { signe: true })) + ' depuis lundi · ' : '') + 'calculée sur ' + np.n + ' réponse' + (np.n > 1 ? 's' : '') + ', cotation du concours' +
         (np.large ? ' · estimation encore large' : '') + '</span></div>';
     }

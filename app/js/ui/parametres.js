@@ -14,7 +14,7 @@
     var sombre = !!(s && s.reglages && s.reglages.theme === 'sombre');
     doc.body.classList.toggle('theme-sombre', sombre);
     var m = doc.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', sombre ? '#0b1320' : '#0f1b2d');
+    if (m) m.setAttribute('content', sombre ? '#0b1320' : '#f6f7f8');
   };
 
   function rendu(garder) {

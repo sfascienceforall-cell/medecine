@@ -437,7 +437,7 @@
     if (!z) return;
     var h = '';
     if (root.navigator && root.navigator.onLine === false) {
-      h += '<div class="bandeau gris" role="status">' + ico('horsligne', 18, 2.2).replace('currentColor', '#f4c542') +
+      h += '<div class="bandeau gris" role="status">' + ico('horsligne', 18, 2.2).replace('currentColor', '#ff9a3d') +
         '<span>Hors ligne : tu peux continuer, tout est gardé sur cet appareil.</span></div>';
     }
     if (!ui.persistant()) {

@@ -670,3 +670,154 @@ body.theme-sombre .outil[aria-pressed="true"] { background: #e8eef6; color: #0f1
 .entete-mobile h1 { font-size: 22px; }
 .carte > .figure { max-width: 520px; }
 @media (min-width: 700px) { .opts-corr:not(.longues) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ======================================================================
+   DA du site sciencesforall.be (Enzo, 21/12/2026)
+   Police Mulish (SIL OFL, embarquée), fond #F6F7F8, texte #111827,
+   bleu SFA #1193D4, orange #FF8A00 → #FF5C00, cartes blanches à bord fin.
+   Aucune ressource externe : polices et logo sont dans app/.
+   ====================================================================== */
+@font-face { font-family: "Mulish"; font-style: normal; font-weight: 200 1000; font-display: swap;
+  src: url(../fonts/mulish-latin-wght-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Mulish"; font-style: normal; font-weight: 200 1000; font-display: swap;
+  src: url(../fonts/mulish-latin-ext-wght-normal.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+  --police: "Mulish", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --fond: #f6f7f8;
+  --carte: #ffffff;
+  --carte2: #fafbfc;
+  --bord: #e4e7ef;
+  --bord2: #eef0f5;
+  --bord-fort: #cfd5e1;
+  --encre: #111827;
+  --texte2: #374151;
+  --gris: #6b7280;
+  --piste: #eef1f6;
+  --segment: #f1f3f8;
+  --neutre: #f1f3f8;
+  --neutre2: #d6dbe5;
+  --bleu: #0f86c4;            /* bleu SFA #1193D4, assombri d'un cran pour le texte */
+  --bleu-vif: #1193d4;
+  --bleu-fonce: #0b6a9c;
+  --bleu-clair: #e8f5fc;
+  --bleu-texte: #0b5f8c;
+  --bleu-pale: #cfe9f7;
+  --orange: #ff8a00;
+  --orange2: #ff5c00;
+  --orange-degrade: linear-gradient(to right, #ff8a00, #ff5c00);
+  --orange-clair: #fff3e6;
+  --orange-texte: #c2410c;
+  --ambre: #e06a00;
+  --ambre-clair: #fff4e8;
+  --ambre-bord: #fcd9b3;
+  --ambre-texte: #7c2d12;
+  --ambre-texte2: #9a3412;
+  --nuit: #0f172a;
+  --nuit2: #1e293b;
+  --nuit-texte: #cbd5e1;
+  --nuit-texte2: #e2e8f0;
+  --nuit-degrade: radial-gradient(720px 360px at 88% -20%, rgba(17,147,212,.22), transparent 60%), linear-gradient(105deg, #020617, #0f172a 60%, #1e293b);
+  --ombre: 0 1px 2px rgba(16, 24, 40, .06);
+  --ombre-carte: 0 1px 2px rgba(16, 24, 40, .04), 0 10px 28px -16px rgba(16, 24, 40, .14);
+  --focus: #1193d4;
+}
+body.theme-sombre { --police: "Mulish", "Segoe UI", "Helvetica Neue", Arial, sans-serif; --nuit-degrade: linear-gradient(105deg, #020617, #0b1320); --ombre-carte: none; --orange-clair: #3a2410; --orange-texte: #ffb77a; }
+
+body { font-family: var(--police); font-size: 15px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+h1, h2, h3, .titre { font-weight: 900; letter-spacing: -.02em; }
+.titre { font-size: 28px; }
+@media (min-width: 960px) { .titre { font-size: 34px; } }
+.surtitre { font-size: 12px; font-weight: 900; letter-spacing: .2em; color: var(--bleu-vif); }
+.carte .h, .bandeau .t, .verdict .t, .formule b { letter-spacing: -.01em; }
+.chiffre, .stat .v, .gros-chiffre, .compteurs3 b, .formule-prix .prix { letter-spacing: -.03em; }
+
+/* Logo : la marque SFA (compas), en couleur du texte */
+.logo { background: none !important; color: inherit; font-size: 0; width: 46px; height: 30px; border-radius: 0; }
+.logo::before { content: ""; display: block; width: 100%; height: 100%; background: currentColor;
+  -webkit-mask: url(../img/logo-sfa.png) center / contain no-repeat; mask: url(../img/logo-sfa.png) center / contain no-repeat; }
+.logo.grand { width: 56px; height: 36px; background: none; }
+
+/* Menu latéral clair, comme l'espace élève du site */
+.menu { background: var(--carte); color: var(--encre); border-right: 1px solid var(--bord); }
+.menu-marque, .menu-marque:hover { color: var(--encre); }
+.menu-marque small { color: var(--gris); }
+.menu-lien { color: var(--texte2); font-weight: 700; }
+.menu-lien:hover { color: var(--encre); background: var(--neutre); }
+.menu-lien.actif { background: var(--orange-clair); color: var(--orange-texte); font-weight: 900; }
+.menu-badge { background: var(--neutre2); color: var(--encre); }
+.menu-badge.rouge { background: var(--rouge); color: #fff; }
+.menu-prepa { background: var(--nuit-degrade); color: #fff; }
+.menu-prepa .t { color: #ff9a3d; letter-spacing: .2em; font-weight: 900; }
+.menu-profil { color: var(--texte2); }
+.menu-profil:hover { color: var(--encre); background: var(--neutre); }
+.menu-profil b { color: var(--encre); }
+.menu-profil small { color: var(--gris); }
+.avatar { background: var(--bleu-clair); color: var(--bleu-vif); }
+@media (min-width: 960px) { .coque { background: linear-gradient(to right, var(--carte) 240px, transparent 240px); } body.theme-sombre .coque { background: linear-gradient(to right, var(--carte) 240px, transparent 240px); } body.plein .coque { background: none; } }
+body.theme-sombre .menu { background: var(--carte); }
+.onglets { box-shadow: 0 -6px 20px -14px rgba(16, 24, 40, .25); }
+.onglet.actif { color: var(--orange-texte); }
+
+/* Cartes */
+.carte, .stat, .enonce, .cas, .tableau, .formule, .chap, .reprise { border-color: var(--bord); box-shadow: var(--ombre-carte); }
+.carte { border-radius: 16px; }
+.carte-sombre, .stat.sombre, .bandeau.sombre, .cta-prof, .barre-cb, .pause, .formule-prix.prepa, .accueil-double > aside, .voile.nuit { background: var(--nuit-degrade); }
+.stat.sombre { border-color: transparent; }
+.formule-prix.prepa { border: 2px solid var(--orange); }
+.numero { background: var(--orange-degrade); color: #fff; }
+.barre-cb .info .k, .pause .k { color: #ff9a3d; letter-spacing: .2em; }
+.barre-cb .tps.alerte b { color: #ff9a3d; }
+
+/* Boutons : orange dégradé comme « Je m'inscris », secondaires blancs */
+.btn { --btn-fond: var(--orange); background: var(--orange-degrade); border-radius: 12px; font-weight: 800; letter-spacing: -.005em;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 6px 16px -8px rgba(255, 92, 0, .55); border: 1px solid rgba(255, 255, 255, .25); }
+.btn:hover { background: linear-gradient(to right, #ff7a00, #f04f00); color: #fff; }
+body.theme-sombre .btn { --btn-fond: var(--orange); }
+.btn.sec { background: var(--carte); color: var(--encre); border: 1px solid var(--bord-fort); box-shadow: var(--ombre); }
+.btn.sec:hover { background: var(--carte2); border-color: var(--gris); color: var(--encre); }
+.btn.contour { background: transparent; color: var(--bleu); border: 1px solid var(--bleu); box-shadow: none; }
+.btn.contour:hover { background: var(--bleu-clair); color: var(--bleu); }
+.btn.doux { background: var(--bleu-clair); color: var(--bleu-texte); border: 0; box-shadow: none; }
+.btn.doux:hover { background: var(--bleu-pale); color: var(--bleu-texte); }
+.btn.or { background: var(--orange-degrade); color: #fff; }
+.btn.or:hover { background: linear-gradient(to right, #ff7a00, #f04f00); color: #fff; }
+.btn.ambre { background: var(--orange-degrade); color: #fff; }
+.btn.rouge { background: var(--rouge); box-shadow: none; }
+.btn.nuit { background: var(--nuit); box-shadow: none; border-color: transparent; }
+.btn.transparent { background: transparent; border: 1px solid rgba(255, 255, 255, .3); box-shadow: none; }
+.btn.petit, .btn.moyen { border-radius: 10px; }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--neutre2); color: var(--gris); box-shadow: none; border-color: transparent; }
+.icone-btn, .quitter { box-shadow: var(--ombre); }
+
+/* Segments, sélections : bleu SFA */
+.segments [aria-pressed="true"], .segments [aria-selected="true"], .segments .actif { box-shadow: 0 1px 3px rgba(16, 24, 40, .12); }
+.choix-type[aria-pressed="true"], .outil[aria-pressed="true"] { background: var(--encre); border-color: var(--encre); }
+.tailles button[aria-pressed="true"], .creneaux button[aria-pressed="true"] { background: var(--bleu-vif); border-color: var(--bleu-vif); }
+.interrupteur[aria-checked="true"] { background: var(--bleu-vif); }
+.etapes-pts i.fait, .etapes-pts i.cour { background: var(--orange); }
+.semaine .j i, .evolution i.der { background: var(--bleu-vif); }
+.evolution i { background: var(--bleu-pale); }
+
+/* Question : propositions comme la maquette « entraînement » du site */
+.enonce .txt { font-weight: 700; letter-spacing: -.005em; }
+.prop { border-radius: 14px; background: var(--carte); box-shadow: var(--ombre); font-weight: 700; transition: border-color .15s, background .15s, transform .1s; }
+.prop:hover { border-color: var(--bleu-vif); }
+.prop:active { transform: scale(.99); }
+.prop .lettre { background: var(--neutre); color: var(--texte2); font-weight: 900; }
+.prop[aria-pressed="true"] { background: var(--bleu-clair); border-color: var(--bleu-vif); }
+.prop[aria-pressed="true"] .lettre { background: var(--bleu-vif); }
+.barre-serie { box-shadow: 0 6px 20px -16px rgba(16, 24, 40, .3); }
+.verdict, .bandeau, .formule-prix { border-radius: 16px; }
+.etape .num { background: var(--bleu-clair); color: var(--bleu-vif); }
+.ressource .k, .tag-mat { letter-spacing: .14em; }
+.pastille { background: var(--neutre); color: var(--texte2); }
+.toast { background: var(--nuit); }
+.lien-evitement { background: var(--orange-degrade); }
+.dialogue { border-radius: 20px; }
+/* l'orange reste pour l'action principale ; les petits boutons répétés passent au bleu SFA */
+.btn { box-shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 4px 12px -6px rgba(255, 92, 0, .45); }
+.btn.petit { background: var(--bleu-vif); box-shadow: none; border-color: transparent; }
+.btn.petit:hover { background: var(--bleu-fonce); }

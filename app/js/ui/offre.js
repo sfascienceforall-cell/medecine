@@ -27,8 +27,8 @@
     h += '<div class="grille g300"><div class="formule-prix gratuit"><span class="surtitre" style="color:var(--gris);font-size:13px">Gratuit</span><span class="prix">0 €</span>' +
       G.map(function (g) { return '<div class="l"><b style="color:' + (g[0] ? 'var(--vert)' : 'var(--rouge)') + '">' + (g[0] ? 'oui' : 'non') + '</b><span>' + esc(g[1]) + '</span></div>'; }).join('') +
       '<span class="btn" style="margin-top:auto;background:var(--neutre);color:var(--gris);font-weight:800;font-size:14px" aria-disabled="true">Ta formule actuelle</span></div>' +
-      '<div class="formule-prix prepa"><div class="rangee" style="justify-content:space-between"><span class="surtitre" style="color:#f4c542;font-size:13px">Prépa SFA ' + esc(ui.anneeConcours()) + '</span><span class="puce" style="background:#f4c542;color:#0f1b2d">recommandé</span></div>' +
-      (c.PRIX && c.PRIX !== '[PRIX]' ? '<span class="prix">' + esc(c.PRIX) + '</span>' : '<span class="prix" style="font-size:20px">Tarifs sur le site SFA</span>') + P.map(function (p) { return '<div class="l"><b style="color:#f4c542">oui</b><span>' + esc(p) + '</span></div>'; }).join('') +
+      '<div class="formule-prix prepa"><div class="rangee" style="justify-content:space-between"><span class="surtitre" style="color:#ff9a3d;font-size:13px">Prépa SFA ' + esc(ui.anneeConcours()) + '</span><span class="puce" style="background:#ff9a3d;color:#0f1b2d">recommandé</span></div>' +
+      (c.PRIX && c.PRIX !== '[PRIX]' ? '<span class="prix">' + esc(c.PRIX) + '</span>' : '<span class="prix" style="font-size:20px">Tarifs sur le site SFA</span>') + P.map(function (p) { return '<div class="l"><b style="color:#ff9a3d">oui</b><span>' + esc(p) + '</span></div>'; }).join('') +
       ui.lien(c.URL_PREPA === '#/offre' ? '#/compte' : c.URL_PREPA, 'Rejoindre la prépa', 'btn or grand') + '</div></div>';
 
     var cr = (c.CRENEAUX_BILAN || []).filter(function (x) { return x && x.titre; });
@@ -68,7 +68,7 @@
       '<span><b style="color:#fff">Tes ' + esc(ui.nb(T.length)) + ' réponse' + (T.length > 1 ? 's' : '') + '</b> sont aujourd\'hui gardées dans ce navigateur seulement. Un compte les mettra à l\'abri.</span>' +
       '<span><b style="color:#fff">Le concours blanc national</b> et le classement demanderont un compte.</span>' +
       '<span><b style="color:#fff">Pas de mot de passe :</b> tu recevras un lien de connexion par e-mail.</span></div>' +
-      '<span style="margin-top:auto;font-size:13px;color:#b9c6d8">Tu es élève de la prépa SFA ? Tu utiliseras la même adresse que pour tes cours.</span></aside>' +
+      '<span style="margin-top:auto;font-size:13px;color:#cbd5e1">Tu es élève de la prépa SFA ? Tu utiliseras la même adresse que pour tes cours.</span></aside>' +
       '<main style="max-width:760px"><div class="pile g4"><span class="surtitre" style="color:var(--ambre)">Bientôt disponible</span><h2 style="font-size:26px">Les comptes arrivent bientôt</h2></div>' +
       '<p class="texte" style="font-size:15px">Pour l\'instant, l\'application marche sans compte : tout reste sur cet appareil, rien n\'est envoyé. Quand les comptes ouvriront, tes réponses actuelles y seront ajoutées, rien ne sera perdu.</p>' +
       (!ui.persistant() ? '<div class="encart-ambre">Ce navigateur refuse d\'enregistrer ta progression (navigation privée ?). Elle sera perdue en fermant l\'onglet : exporte-la avant.</div>' : '') +

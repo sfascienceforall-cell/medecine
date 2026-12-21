@@ -89,7 +89,7 @@
       h += '<div class="pile g14"><h2 style="font-size:17px">Pour comprendre avant de t\'entraîner</h2><div class="grille g220">' + ui.ressourcesHtml(res.slice(0, 6), true) + '</div></div>';
     }
 
-    h += '<div class="bandeau sombre"><div class="corps"><span class="surtitre" style="color:#f4c542">Cours en direct · prépa SFA</span>' +
+    h += '<div class="bandeau sombre"><div class="corps"><span class="surtitre" style="color:#ff9a3d">Cours en direct · prépa SFA</span>' +
       '<span class="t" style="font-size:17px">' + esc(ch.titre) + ' avec un prof, en direct</span><span class="d">2 heures, groupe de 20, questions en direct.</span></div>' +
       ui.lien(SFA.config.URL_PREPA, 'Découvrir la prépa', 'btn or') + '</div></div>';
 

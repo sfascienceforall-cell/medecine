@@ -75,7 +75,7 @@
       '<div class="stat"><span class="e">Sans réponse</span><span class="v gris" style="font-size:30px">' + res.V + '</span></div>' +
       '<div class="stat"><span class="e">Temps</span><span class="v" style="font-size:26px">' + esc(U().duree(tps)) + '</span><span class="p ambre">au concours : ' + esc(U().duree(cible)) + ' pour ' + n + '</span></div>' +
       '<div class="stat sombre"><span class="e">Note prévue</span><span class="v" style="font-size:30px">' + (d.noteApres === null || d.noteApres === undefined ? '–' : d.noteApres) +
-      (delta ? ' <span style="font-size:14px;color:#f4c542">' + esc(ui.nb(delta, 0, { signe: true })) + '</span>' : '') + '</span></div></div>';
+      (delta ? ' <span style="font-size:14px;color:#ff9a3d">' + esc(ui.nb(delta, 0, { signe: true })) + '</span>' : '') + '</span></div></div>';
 
     // ce qu'on retient
     var ratees = {}, reussies = {}, rapides = [], aRefaire = [];

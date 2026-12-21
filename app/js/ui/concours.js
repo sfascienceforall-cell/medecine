@@ -286,7 +286,7 @@
       '<p>Lève-toi, bois de l\'eau, ne regarde pas tes réponses : le résultat arrive après la partie 2. La partie 2 compte autant que la partie 1.</p>' +
       '<div class="rangee" style="justify-content:center;gap:12px"><button type="button" class="btn or grand" data-a="p2">Commencer la partie 2</button>' +
       '<a class="btn transparent grand" href="#/">Revenir à l\'accueil</a></div>' +
-      '<span style="font-size:13px;color:#b9c6d8">Le chrono de la partie 2 démarre quand tu cliques. Tu peux fermer la page : la pause est gardée.</span></div></div>';
+      '<span style="font-size:13px;color:#cbd5e1">Le chrono de la partie 2 démarre quand tu cliques. Tu peux fermer la page : la pause est gardée.</span></div></div>';
     ui.monter(h, { p2: function () { ui.commencerPartie2(); } }, { plein: true, titre: 'Pause' });
     ui.intervalle(function () {
       var e2 = ec();

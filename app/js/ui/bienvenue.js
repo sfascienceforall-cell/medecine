@@ -32,7 +32,7 @@
       '<div class="rangee" style="align-items:flex-start;flex-wrap:nowrap;gap:12px"><span class="numero">1</span><span style="font-size:15px;line-height:1.5;color:#dbe3ee">Des QCM écrits par SFA sur tout le programme : maths, physique, chimie, biologie et partie 2.</span></div>' +
       '<div class="rangee" style="align-items:flex-start;flex-wrap:nowrap;gap:12px"><span class="numero">2</span><span style="font-size:15px;line-height:1.5;color:#dbe3ee">Une correction qui nomme ton erreur, et la simulation pour la comprendre.</span></div>' +
       '<div class="rangee" style="align-items:flex-start;flex-wrap:nowrap;gap:12px"><span class="numero">3</span><span style="font-size:15px;line-height:1.5;color:#dbe3ee">Ta note prévue sur 160, avec la vraie cotation (−1/3 par erreur).</span></div>' +
-      '</div><span style="margin-top:auto;font-size:13px;color:#b9c6d8">Gratuit, sans compte. Ta progression reste sur cet appareil.</span></aside>' +
+      '</div><span style="margin-top:auto;font-size:13px;color:#cbd5e1">Gratuit, sans compte. Ta progression reste sur cet appareil.</span></aside>' +
       '<main id="contenu">' +
       '<div class="etapes-pts" aria-hidden="true">' + [0, 1, 2].map(function (i) { return '<i class="' + (i === etape ? 'cour' : i < etape ? 'fait' : '') + '"></i>'; }).join('') +
       '<span class="etiquette" style="margin-left:6px">Étape ' + (etape + 1) + ' sur 3</span></div>' +
