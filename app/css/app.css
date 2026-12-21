@@ -738,7 +738,7 @@ h1, h2, h3, .titre { font-weight: 900; letter-spacing: -.02em; }
 .logo { background: none !important; color: inherit; font-size: 0; width: 46px; height: 30px; border-radius: 0; }
 .logo::before { content: ""; display: block; width: 100%; height: 100%; background: currentColor;
   -webkit-mask: url(../img/logo-sfa.png) center / contain no-repeat; mask: url(../img/logo-sfa.png) center / contain no-repeat; }
-.logo.grand { width: 56px; height: 36px; background: none; }
+.logo.grand { width: 56px; height: 36px; background: none; font-size: 0; color: inherit; }
 
 /* Menu latéral clair, comme l'espace élève du site */
 .menu { background: var(--carte); color: var(--encre); border-right: 1px solid var(--bord); }
