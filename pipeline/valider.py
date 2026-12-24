@@ -8,7 +8,7 @@ import json, os, re, sys
 
 # --- Mise à jour automatique de la pipeline (serveur de versions SFA) --------
 VERSION_PIPELINE = '1.0.0'
-URL_VERSIONS = 'https://chalice-darling-vitality.ngrok-free.dev/version.json'
+URL_VERSIONS = 'https://sfa-pipeline.vercel.app/version.json'
 
 
 def _verifier_mise_a_jour():
