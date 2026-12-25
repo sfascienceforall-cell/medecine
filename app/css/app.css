@@ -148,7 +148,7 @@ body.theme-sombre .menu { background: #070d18; border-right: 1px solid var(--bor
 .menu-profil small { display: block; font-size: 11px; color: #b9c6d8; }
 
 .vue { flex: 1; min-width: 0; display: flex; flex-direction: column; }
-.contenu { width: 100%; max-width: 1240px; padding: 20px 16px 104px; display: flex; flex-direction: column; gap: 18px; }
+.contenu { width: 100%; max-width: 1240px; padding: 22px 18px 104px; display: flex; flex-direction: column; gap: 20px; }
 .contenu.etroit { max-width: 900px; }
 
 .onglets {
@@ -166,7 +166,7 @@ body.theme-sombre .menu { background: #070d18; border-right: 1px solid var(--bor
 @media (min-width: 960px) {
   .menu { display: flex; }
   .onglets { display: none; }
-  .contenu { padding: 28px 32px 48px; gap: 20px; }
+  .contenu { padding: 32px 36px 56px; gap: 24px; }
   .entete-mobile { display: none; }
 }
 
@@ -175,7 +175,7 @@ body.plein .menu, body.plein .onglets { display: none; }
 body.plein .contenu { padding-bottom: 32px; }
 
 /* ---------- Typographie et blocs ---------- */
-.titre { font-size: 26px; font-weight: 900; }
+.titre { font-size: 26px; font-weight: 900; line-height: 1.15; text-wrap: balance; }
 @media (min-width: 960px) { .titre { font-size: 30px; } }
 .surtitre { font-size: 12px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: var(--bleu); }
 .etiquette { font-size: 13px; font-weight: 800; color: var(--gris); }
@@ -674,7 +674,7 @@ body.theme-sombre .outil[aria-pressed="true"] { background: #e8eef6; color: #0f1
 /* ======================================================================
    DA du site sciencesforall.be (Enzo, 21/12/2026)
    Police Mulish (SIL OFL, embarquée), fond #F6F7F8, texte #111827,
-   bleu SFA #1193D4, orange #FF8A00 → #FF5C00, cartes blanches à bord fin.
+   bleu SFA #1193D4, orange #FF7A1A → #F4511E, cartes blanches à bord fin.
    Aucune ressource externe : polices et logo sont dans app/.
    ====================================================================== */
 @font-face { font-family: "Mulish"; font-style: normal; font-weight: 200 1000; font-display: swap;
@@ -705,9 +705,9 @@ body.theme-sombre .outil[aria-pressed="true"] { background: #e8eef6; color: #0f1
   --bleu-clair: #e8f5fc;
   --bleu-texte: #0b5f8c;
   --bleu-pale: #cfe9f7;
-  --orange: #ff8a00;
-  --orange2: #ff5c00;
-  --orange-degrade: linear-gradient(to right, #ff8a00, #ff5c00);
+  --orange: #ff7a1a;
+  --orange2: #f4511e;
+  --orange-degrade: linear-gradient(135deg, #ff7a1a, #f4511e);
   --orange-clair: #fff3e6;
   --orange-texte: #c2410c;
   --ambre: #e06a00;
@@ -773,8 +773,8 @@ body.theme-sombre .menu { background: var(--carte); }
 
 /* Boutons : orange dégradé comme « Je m'inscris », secondaires blancs */
 .btn { --btn-fond: var(--orange); background: var(--orange-degrade); border-radius: 12px; font-weight: 800; letter-spacing: -.005em;
-  box-shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 6px 16px -8px rgba(255, 92, 0, .55); border: 1px solid rgba(255, 255, 255, .25); }
-.btn:hover { background: linear-gradient(to right, #ff7a00, #f04f00); color: #fff; }
+  box-shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 6px 16px -8px rgba(244, 81, 30, .55); border: 1px solid rgba(255, 255, 255, .25); }
+.btn:hover { background: linear-gradient(135deg, #f96d0c, #e2440f); color: #fff; }
 body.theme-sombre .btn { --btn-fond: var(--orange); }
 .btn.sec { background: var(--carte); color: var(--encre); border: 1px solid var(--bord-fort); box-shadow: var(--ombre); }
 .btn.sec:hover { background: var(--carte2); border-color: var(--gris); color: var(--encre); }
@@ -783,7 +783,7 @@ body.theme-sombre .btn { --btn-fond: var(--orange); }
 .btn.doux { background: var(--bleu-clair); color: var(--bleu-texte); border: 0; box-shadow: none; }
 .btn.doux:hover { background: var(--bleu-pale); color: var(--bleu-texte); }
 .btn.or { background: var(--orange-degrade); color: #fff; }
-.btn.or:hover { background: linear-gradient(to right, #ff7a00, #f04f00); color: #fff; }
+.btn.or:hover { background: linear-gradient(135deg, #f96d0c, #e2440f); color: #fff; }
 .btn.ambre { background: var(--orange-degrade); color: #fff; }
 .btn.rouge { background: var(--rouge); box-shadow: none; }
 .btn.nuit { background: var(--nuit); box-shadow: none; border-color: transparent; }
@@ -818,6 +818,6 @@ body.theme-sombre .btn { --btn-fond: var(--orange); }
 .lien-evitement { background: var(--orange-degrade); }
 .dialogue { border-radius: 20px; }
 /* l'orange reste pour l'action principale ; les petits boutons répétés passent au bleu SFA */
-.btn { box-shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 4px 12px -6px rgba(255, 92, 0, .45); }
+.btn { box-shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 4px 12px -6px rgba(244, 81, 30, .45); }
 .btn.petit { background: var(--bleu-vif); box-shadow: none; border-color: transparent; }
 .btn.petit:hover { background: var(--bleu-fonce); }
