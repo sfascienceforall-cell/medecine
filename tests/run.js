@@ -502,7 +502,7 @@ test('engine.stats / ficheChapitre / joursAffilee / semaine / estimationObjectif
   eq([st.n, st.J, st.F, st.faites, st.total, st.jamaisVues], [3, 1, 2, 2, 6, 4]);
   proche(st.tempsMoyen, 70);
   var f = E.ficheChapitre(s, b, 'C6');
-  eq(f.chapitre.titre, 'Vitesse de réaction et équilibres');
+  eq(f.chapitre.titre, 'Équilibres chimiques');
   eq(f.erreursNotions[0], { notion: c6[1].notions[0], n: 2 });
   eq(f.maitrise, null);
   eq(E.joursAffilee(s, '2026-11-27'), 3);
@@ -572,6 +572,24 @@ test('app/js : pas de console.log, alert, confirm, prompt ; cœur sans localStor
       if (COEUR.indexOf(rel) >= 0 && rel !== 'store.js') vrai(!/localStorage/.test(t), rel + ' : localStorage hors de store.js');
     });
   })(JS);
+});
+
+test('questions hors programme : gardées dans la banque, jamais posées', function () {
+  var ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(RACINE, 'data', 'banque.js'), 'utf8'), ctx);
+  var B = ctx.window.SFA_BANQUE, ret = {};
+  B.questions.forEach(function (q) { if (q.retiree) ret[q.id] = true; });
+  vrai(Object.keys(ret).length > 0, 'aucune question retirée');
+  B.sujets.forEach(function (su, k) { eq(su.length, 80, 'sujet ' + (k + 1)); su.forEach(function (id) { vrai(!ret[id], 'sujet ' + (k + 1) + ' : ' + id); }); });
+  E.utilisables(B).forEach(function (q) { vrai(!ret[q.id], 'entraînement : ' + q.id); });
+  // sujet improvisé (après les sujets réservés)
+  var im = E.sujet(B, B.sujets.length + 1); vrai(im.improvise);
+  im.partie1.concat(im.partie2).forEach(function (id) { vrai(!ret[id], 'sujet improvisé : ' + id); });
+  // une ancienne erreur sur une question retirée ne revient pas dans la série du jour
+  var id0 = Object.keys(ret)[0], st = ST.nouveau();
+  st.tentatives.push({ q: id0, r: 0, ok: false, c: 0, t: 30, d: '2026-12-20', m: 'jour' });
+  SR.apresReponse(st, id0, false, 0, '2026-12-20');
+  vrai(E.serieDuJour(st, B, 40, '2026-12-29').indexOf(id0) < 0, 'série du jour');
+  eq(E.serieErreurs(st, B, {}, 10, '2026-12-29').ids.length, 0, 'série d’erreurs');
 });
 
 /* ---------- bilan ---------- */

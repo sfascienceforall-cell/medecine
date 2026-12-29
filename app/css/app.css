@@ -819,5 +819,6 @@ body.theme-sombre .btn { --btn-fond: var(--orange); }
 .dialogue { border-radius: 20px; }
 /* l'orange reste pour l'action principale ; les petits boutons répétés passent au bleu SFA */
 .btn { box-shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 4px 12px -6px rgba(255, 92, 0, .45); }
-.btn.petit { background: var(--bleu-vif); box-shadow: none; border-color: transparent; }
-.btn.petit:hover { background: var(--bleu-fonce); }
+/* (les variantes blanches ou au trait gardent leurs couleurs : sinon texte bleu ou noir sur bleu) */
+.btn.petit:not(.sec):not(.contour):not(.doux) { background: var(--bleu-vif); box-shadow: none; border-color: transparent; }
+.btn.petit:not(.sec):not(.contour):not(.doux):hover { background: var(--bleu-fonce); }

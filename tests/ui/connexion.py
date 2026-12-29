@@ -16,7 +16,7 @@ with sync_playwright() as p:
         r = route.fetch(); t = r.text()
         t = t.replace("MODE: 'local'", "MODE: 'site'").replace("ORIGINES_SITE: ['https://sciencesforall.be', 'https://www.sciencesforall.be']", "ORIGINES_SITE: ['%s']" % ORIG_HOTE)
         route.fulfill(response=r, body=t)
-    ctx.route('**/app/js/config.js', config_site)
+    ctx.route('**/app/js/config.js*', config_site)  # les liens portent ?v=…
     errs = []
     pg = ctx.new_page(); pg.on('pageerror', lambda e: errs.append(str(e)))
 

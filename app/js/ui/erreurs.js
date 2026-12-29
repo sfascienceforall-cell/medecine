@@ -20,10 +20,10 @@
     var s = ui.app.state, srs = s.srs || {};
     var j = ui.jour(), dans7 = U().ajouterJours(j, 7);
     var dues = ui.dues();
-    var toutes = (SFA.srs.erreurs(s) || []).filter(function (id) { return !!ui.q(id); });
+    var toutes = (SFA.srs.erreurs(s) || []).filter(ui.posee);
     var semaine = toutes.filter(function (id) { return srs[id].due <= dans7; });
     // contrôles des acquises dus aujourd'hui : dans « aujourd'hui » aussi
-    var acquises = (SFA.srs.acquises(s) || []).filter(function (id) { return !!ui.q(id); });
+    var acquises = (SFA.srs.acquises(s) || []).filter(ui.posee);
     var listes = [dues, semaine, toutes, acquises];
     var noms = ['Aujourd\'hui', 'Cette semaine', 'Toutes', 'Acquises'];
     var liste = listes[onglet];
@@ -31,7 +31,7 @@
     var h = '<div class="contenu" style="max-width:1280px">' + 
       '<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start"><div class="pile" style="flex:999 1 560px;gap:16px">' +
       '<div class="entete-page"><div><h1 class="titre">Mes erreurs</h1><span style="font-size:14px;color:var(--gris)">Chaque question ratée revient jusqu\'à ce que tu la réussisses trois fois de suite.</span></div>' +
-      (dues.length ? '<button type="button" class="btn" data-a="revoir">Revoir les ' + dues.length + ' du jour</button>' : '') + '</div>' +
+      (dues.length ? '<button type="button" class="btn" data-a="revoir">' + (dues.length > 1 ? 'Revoir les ' + dues.length + ' du jour' : 'Revoir celle du jour') + '</button>' : '') + '</div>' +
       '<div class="segments" role="tablist" aria-label="Période">';
     noms.forEach(function (n, i) {
       h += '<button type="button" role="tab" data-a="onglet" data-v="' + i + '" aria-selected="' + (i === onglet) + '">' + esc(n) + ' (' + listes[i].length + ')</button>';

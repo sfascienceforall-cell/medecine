@@ -29,14 +29,14 @@
     qs.forEach(function (q) { tc += q.temps_cible || 90; });
     tc = qs.length ? tc / qs.length : 90;
     var erreursCh = [];
-    try { erreursCh = SFA.srs.erreurs(s).filter(function (id) { var q = ui.q(id); return q && q.chapitre === ch.id; }); } catch (e) { erreursCh = []; }
+    try { erreursCh = SFA.srs.erreurs(s).filter(function (id) { var q = ui.q(id); return ui.posee(id) && q.chapitre === ch.id; }); } catch (e) { erreursCh = []; }
 
     var mtCoul = f.maitrise === null ? 'var(--encre)' : f.maitrise < 0.5 ? 'var(--rouge)' : f.maitrise < 0.7 ? 'var(--ambre)' : 'var(--vert)';
     var h = '<div class="contenu">' +
       '<nav class="miette" aria-label="Fil d\'Ariane"><a href="#/entrainement">S\'entraîner</a><span aria-hidden="true">/</span><a href="#/entrainement/' + esc(m.id) + '">' + esc(m.nom) + '</a><span aria-hidden="true">/</span><span style="color:var(--encre)">' + esc(ch.id) + '</span></nav>' +
       '<div class="entete-page"><div><span class="surtitre" style="color:' + ui.encre(m.id) + '">' + esc(m.nom) + ' · chapitre ' + esc(ch.id) + '</span><h1 class="titre" style="font-size:30px">' + esc(ch.titre) + '</h1></div>' +
-      '<div class="rangee">' + (erreursCh.length ? '<button type="button" class="btn sec" data-a="erreurs">Seulement mes ' + erreursCh.length + ' erreur' + (erreursCh.length > 1 ? 's' : '') + '</button>' : '') +
-      (f.total ? '<button type="button" class="btn" style="background:' + m.couleur + '" data-a="serie">S\'entraîner sur ce chapitre</button>' : '') + '</div></div>';
+      '<div class="rangee">' + (erreursCh.length ? '<button type="button" class="btn sec" data-a="erreurs">' + (erreursCh.length > 1 ? 'Seulement mes ' + erreursCh.length + ' erreurs' : 'Seulement mon erreur') + '</button>' : '') +
+      (f.total ? '<button type="button" class="btn" data-a="serie">S\'entraîner sur ce chapitre</button>' : '') + '</div></div>';
 
     h += '<div class="grille g180">' +
       '<div class="stat"><span class="e">Maîtrise</span><span class="v" style="color:' + mtCoul + '">' + (f.maitrise === null ? '–' : ui.pct(f.maitrise)) + '</span><span class="p">' + (f.maitrise === null ? 'au moins 5 réponses pour la calculer' : 'objectif 70 %') + '</span></div>' +

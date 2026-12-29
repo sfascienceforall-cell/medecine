@@ -147,7 +147,7 @@
       aside += '<div class="rev ' + rv[0] + '"><b>' + esc(rv[1]) + '</b><span>' + esc(rv[2]) + '</span></div>';
     }
     if (opts.ctaProf) {
-      aside += '<div class="cta-prof"><b>Pas convaincu(e) par la correction ?</b><span>Avec la prépa SFA, tu poses ta question à un prof et il te répond en vidéo sous 24 h.</span>' +
+      aside += '<div class="cta-prof"><b>Pas convaincu(e) par la correction ?</b><span>Avec la prépa SFA, tu poses ta question à un prof, en direct.</span>' +
         ui.lien(SFA.config.URL_PREPA, 'Voir la prépa', 'btn or petit') + '</div>';
     }
     return { main: main, aside: aside, cas: cas };

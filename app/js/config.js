@@ -39,7 +39,7 @@
     CONNEXION: {
       MODE: 'local',
       OBLIGATOIRE: true,                       // en mode 'site' : sans session, écran « Connecte-toi sur SFA »
-      URL_CONNEXION: 'https://sciencesforall.be/connexion?retour=qcm-medecine',
+      URL_CONNEXION: 'https://sciencesforall.be/login',
       ORIGINES_SITE: ['https://sciencesforall.be', 'https://www.sciencesforall.be'],
       DELAI_MS: 8000
     },

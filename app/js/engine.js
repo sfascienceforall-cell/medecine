@@ -404,7 +404,8 @@
       });
       return { num: num, partie1: p1, partie2: p2, complet: p1.length === 40 && p2.length === 40, improvise: false };
     }
-    var rng = U().rng('sujet|' + num), qs = (banque && banque.questions) || [];
+    var rng = U().rng('sujet|' + num);
+    var qs = ((banque && banque.questions) || []).filter(function (q) { return q.statut !== 'retiree' && !q.retiree; });
     SCIENCES.forEach(function (m) {
       p1 = p1.concat(choisirVarie(qs.filter(function (q) { return q.matiere === m; }), 10, rng).ids);
     });
@@ -479,7 +480,7 @@
     });
     T.forEach(function (t) {
       var q = I[t.q];
-      if (!q || q.chapitre !== chap || t.ok) return;
+      if (!q || q.retiree || q.chapitre !== chap || t.ok) return;
       (q.notions || []).forEach(function (no) { ratees[no] = (ratees[no] || 0) + 1; });
     });
     st.chapitre = chapitre(banque, chap);

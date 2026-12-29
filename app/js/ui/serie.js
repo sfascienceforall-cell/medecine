@@ -119,7 +119,7 @@
     var corpsQ = ui.propositionsHtml(q, e.choix, rac) + ui.certitudeHtml(e.c);
     var actions;
     if (immediate) {
-      actions = '<div class="actions-q"><button type="button" class="btn grand sans-gap" data-a="valider">Valider' + (rac ? '<span class="seul-bureau"> · Entrée</span>' : '') + '</button>' +
+      actions = '<div class="actions-q"><button type="button" class="btn grand sans-gap" data-a="valider">Valider' + (rac ? '<span class="seul-bureau">\u00a0· Entrée</span>' : '') + '</button>' +
         '<button type="button" class="btn sec grand sans-gap" data-a="vide">Je ne réponds pas<span class="seul-bureau">&nbsp;· 0 point</span></button>' +
         '<span class="regle">Bonne réponse +1 · erreur −1/3 · sans réponse 0</span></div>';
     } else {

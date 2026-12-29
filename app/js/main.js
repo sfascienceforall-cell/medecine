@@ -7,7 +7,7 @@
   var demarre = false;
 
   /* routes ouvertes avant la fin de l'accueil (profil) */
-  var LIBRES = /^\/(bienvenue|positionnement|serie|correction|fin|compte|signaler\/.+)$/;
+  var LIBRES = /^\/(bienvenue|positionnement|serie|correction|fin|compte|parametres|signaler\/.+)$/;
 
   function routes() {
     var R = SFA.router, E = ui.ecrans;

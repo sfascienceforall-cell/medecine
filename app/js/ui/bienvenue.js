@@ -50,8 +50,8 @@
         '<button type="button" class="lien-btn" data-a="passer">Passer, je commence directement</button>';
     }
     h += '</div><div class="carte r16" style="margin-top:auto;flex-direction:row;flex-wrap:wrap;align-items:center;gap:14px">' +
-      '<span style="flex:1 1 260px;font-size:14px;color:var(--texte2)">Tu as déjà un compte SFA (prépa ou cours) ? Connecte-toi pour retrouver ta progression sur tous tes appareils.</span>' +
-      '<a class="btn sec moyen" href="#/compte">Me connecter</a></div></main></div>';
+      '<span style="flex:1 1 260px;font-size:14px;color:var(--texte2)">Tu as déjà commencé sur un autre appareil ? Exporte ta progression là-bas, puis importe le fichier ici.</span>' +
+      '<a class="btn sec moyen" href="#/parametres">Importer ma progression</a></div></main></div>';
 
     ui.monter(h, {
       choisir: function (el) {

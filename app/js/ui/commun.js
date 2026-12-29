@@ -218,6 +218,8 @@
   };
 
   ui.q = function (id) { var i = U().index(ui.app.banque); return i[id] || null; };
+  /* question encore posée aux élèves (une question retirée garde sa correction, mais ne revient plus) */
+  ui.posee = function (id) { var q = ui.q(id); return !!q && q.statut !== 'retiree' && !q.retiree; };
   /* titre court d'une question : sa première notion, sinon le début de l'énoncé */
   ui.titreQ = function (q) {
     if (!q) return 'Question retirée';
@@ -242,6 +244,12 @@
 
   /* Monte un écran : html dans #vue, actions {nom: fn(el, ev)} appelées par data-a="nom".
      opts : {plein:bool, actif:'accueil'…, titre:'…', change:{nom: fn}, touches: fn(ev), garderFocus:bool} */
+  /* Typographie française : « ? », « ! », « : », « ; » et les guillemets ne passent jamais seuls à la ligne.
+     Ne touche que le texte, jamais l'intérieur des balises. */
+  function insecables(html) {
+    return String(html).replace(/>[^<]+/g, function (t) { return t.replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0'); });
+  }
+
   ui.monter = function (html, acts, opts) {
     opts = opts || {};
     var v = ui.vue();
@@ -255,7 +263,7 @@
     toucheEcran = opts.touches || null;
     doc.body.classList.toggle('plein', !!opts.plein);
     ui.coque(opts.actif || null);
-    v.innerHTML = html;
+    v.innerHTML = insecables(html);
     if (opts.titre) doc.title = opts.titre + ' · SFA QCM médecine';
     ui.bandeaux();
     if (cle) {

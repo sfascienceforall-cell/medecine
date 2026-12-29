@@ -10,7 +10,9 @@ Règles :
 - les fichiers dont le nom commence par « _ » sont ignorés (sauf --inclure-exemples) ;
 - une question invalide (pipeline/valider.py) ou dont l'id est en double est écartée, avec un message ;
 - les questions sont triées par id ;
-- jusqu'à 3 sujets de concours blanc complets sont réservés (10 par matière de sciences, 30 K + 10 R),
+- une question marquée "hors_programme": true reste dans la banque avec "retiree": true : l'élève qui l'a déjà faite
+  retrouve sa correction, mais elle n'est plus jamais tirée (ni en série, ni dans un sujet) ;
+- jusqu'à N_SUJETS sujets de concours blanc complets sont réservés (10 par matière de sciences, 30 K + 10 R),
   chapitres variés, graine fixe ; une question réservée porte "cb": n et n'est jamais tirée à l'entraînement ;
 - les sujets sont figés dans data/sujets.json (écrit seulement pour la banque réelle) : une nouvelle construction
   reprend les sujets existants tant que toutes leurs questions sont encore dans la banque.
@@ -29,7 +31,7 @@ import valider  # noqa: E402
 SCIENCES = ['maths', 'physique', 'chimie', 'biologie']
 STATUTS_OK = {'publiee', 'verifiee'}
 GRAINE = 2027
-N_SUJETS = 3
+N_SUJETS = 2  # passer à 3 quand la partie 2 (chapitres K) aura environ 300 questions
 
 
 def lire(args):
@@ -74,6 +76,8 @@ def lire(args):
             ids.add(q['id'])
             q = dict(q)
             q.pop('cb', None)
+            if q.pop('hors_programme', False):
+                q['retiree'] = True
             gardes.append(q)
     gardes.sort(key=lambda q: q['id'])
     return gardes, lues, ecartees
@@ -144,12 +148,12 @@ def reserver(questions, args):
         deja = set()
         for s in anciens:
             ids = s.get('ids', [])
-            if len(ids) == 80 and all(i in par_id and i not in deja for i in ids) and len(sujets) < N_SUJETS:
+            if len(ids) == 80 and all(i in par_id and i not in deja and not par_id[i].get('retiree') for i in ids) and len(sujets) < N_SUJETS:
                 sujets.append(ids)
                 deja.update(ids)
             else:
                 print(f'sujet n° {s.get("num")} : questions manquantes, il sera refait', file=sys.stderr)
-    libres = [q for q in questions if q['id'] not in {i for s in sujets for i in s}]
+    libres = [q for q in questions if not q.get('retiree') and q['id'] not in {i for s in sujets for i in s}]
     while len(sujets) < N_SUJETS:
         num = len(sujets) + 1
         g = groupes(libres)
@@ -217,7 +221,8 @@ def main():
 
     stats = {'version': empreinte, 'genere': genere, 'demo': demo, 'total': len(questions),
              'sujets': len(sujets), 'reservees': sum(len(s) for s in sujets),
-             'entrainement': len(questions) - sum(len(s) for s in sujets)}
+             'hors_programme': sum(1 for q in questions if q.get('retiree')),
+             'entrainement': sum(1 for q in questions if not q.get('retiree')) - sum(len(s) for s in sujets)}
     stats.update(compter(questions))
     stats['lues_par_statut'] = dict(sorted(lues.items()))
     stats['ecartees'] = dict(sorted(ecartees.items()))

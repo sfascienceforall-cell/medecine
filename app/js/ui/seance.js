@@ -44,7 +44,7 @@
 
   /* --------------------------------------------------------------- erreurs dues */
   ui.dues = function () {
-    try { return SFA.srs.dues(st(), ui.jour()).filter(function (id) { return !!ui.q(id); }); } catch (e) { return []; }
+    try { return SFA.srs.dues(st(), ui.jour()).filter(ui.posee); } catch (e) { return []; }
   };
   ui.nbDues = function () { return st() ? ui.dues().length : 0; };
 

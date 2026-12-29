@@ -3630,6 +3630,7 @@
    "modele": null
   },
   "statut": "verifiee",
+  "hors_programme": true,
   "controles": {
    "science": true,
    "calcul": true,
@@ -3675,6 +3676,7 @@
    "modele": null
   },
   "statut": "verifiee",
+  "hors_programme": true,
   "controles": {
    "science": true,
    "calcul": true,
@@ -3719,6 +3721,7 @@
    "modele": null
   },
   "statut": "verifiee",
+  "hors_programme": true,
   "controles": {
    "science": true,
    "calcul": true,
@@ -3764,6 +3767,7 @@
    "modele": null
   },
   "statut": "verifiee",
+  "hors_programme": true,
   "controles": {
    "science": true,
    "calcul": true,
@@ -3814,6 +3818,7 @@
    "modele": null
   },
   "statut": "verifiee",
+  "hors_programme": true,
   "controles": {
    "science": true,
    "calcul": true,

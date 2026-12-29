@@ -12,7 +12,7 @@ Dans `app/js/config.js`, bloc `CONNEXION` :
 |---|---|---|
 | `MODE` | `'site'` (aujourd'hui `'local'`) | l'appli attend l'élève connecté avant de s'afficher |
 | `OBLIGATOIRE` | `true` | sans élève connecté : écran « Connecte-toi pour t'entraîner » |
-| `URL_CONNEXION` | `https://sciencesforall.be/connexion?retour=qcm-medecine` | page de connexion du site (bouton de cet écran) |
+| `URL_CONNEXION` | `https://sciencesforall.be/login` | page de connexion du site (bouton de cet écran) |
 | `ORIGINES_SITE` | `['https://sciencesforall.be', 'https://www.sciencesforall.be']` | seules origines dont l'appli accepte les messages |
 | `DELAI_MS` | `8000` | temps d'attente de la session |
 
@@ -29,7 +29,10 @@ La page « QCM médecine » du site, réservée aux élèves connectés, contien
         style="border:0;width:100%;height:100vh"></iframe>
 ```
 
-et dialogue avec elle par `postMessage`. Les messages ont tous un champ `type` et `version: 1`.
+**À régler côté site (vérifié le 29/12/2026)** : ajouter `https://sfascienceforall-cell.github.io` à la règle CSP `frame-src`
+du site, sinon l'iframe reste vide.
+
+La page dialogue avec elle par `postMessage`. Les messages ont tous un champ `type` et `version: 1`.
 
 | Sens | `type` | Contenu | Quand |
 |---|---|---|---|
@@ -61,6 +64,9 @@ window.SFA_HOTE = {
 };
 </script>
 ```
+
+**Attention** : la règle CSP de `index.html` (`script-src 'self'`) bloque les scripts écrits dans la page. Mets ce bloc dans un fichier
+`.js` servi par le site, chargé avant les scripts de l'appli.
 
 (Dans ce cas, la règle CSP `connect-src 'self'` de `index.html` autorise déjà les appels vers le même domaine.)
 
