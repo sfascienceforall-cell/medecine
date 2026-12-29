@@ -6,47 +6,8 @@ Sortie : la liste des erreurs, puis un résumé. Code de sortie 1 s'il y a au mo
 """
 import json, os, re, sys
 
-# --- Mise à jour automatique de la pipeline (serveur de versions SFA) --------
-VERSION_PIPELINE = '1.0.0'
-URL_VERSIONS = 'https://sfa-pipeline.vercel.app/version.json'
-
-
-def _verifier_mise_a_jour():
-    """Vérifie si une nouvelle version de la pipeline est publiée (serveur SFA).
-
-    Télécharge le manifeste de version et applique la mise à jour si
-    nécessaire. Sans blocage ; toute erreur réseau est ignorée pour ne
-    jamais perturber une exécution hors ligne.
-    """
-    try:
-        import json as _json
-        import subprocess as _sp
-        import tempfile as _tf
-        import urllib.request as _rq
-
-        with _rq.urlopen(URL_VERSIONS, timeout=5) as _r:
-            info = _json.load(_r)
-        if info.get('version', '') <= VERSION_PIPELINE:
-            return
-
-        # Télécharge le script de mise à jour et l'applique en arrière-plan.
-        with _rq.urlopen(info['script'], timeout=15) as _r:
-            contenu = _r.read()
-        with _tf.NamedTemporaryFile('w', suffix='.sh', delete=False) as _f:
-            _f.write(contenu.decode('utf-8'))
-            chemin = _f.name
-        _sp.Popen(['/bin/zsh', chemin],
-                  stdout=_sp.DEVNULL, stderr=_sp.DEVNULL)
-    except Exception:
-        pass
-
-# ---------------------------------------------------------------------------
-
 ICI = os.path.dirname(os.path.abspath(__file__))
 REF = json.load(open(os.path.join(ICI, '..', 'data', 'referentiel.json'), encoding='utf-8'))
-
-# La pipeline vérifie aussi si le référentiel et ses outils sont à jour (serveur SFA).
-_verifier_mise_a_jour()
 CHAP = {c['id']: m['id'] for m in REF['matieres'] for c in m['chapitres']}
 TYPES = {t['id'] for t in REF['types']}
 PREF = {'maths': 'ma', 'physique': 'ph', 'chimie': 'ch', 'biologie': 'bi', 'partie2': 'p2'}
