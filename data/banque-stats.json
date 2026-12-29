@@ -1,12 +1,12 @@
 {
- "version": "ea90da2ded",
- "genere": "2026-12-29T10:46:09+01:00",
+ "version": "60b4adc70a",
+ "genere": "2026-12-29T11:24:06+01:00",
  "demo": false,
  "total": 2338,
  "sujets": 2,
  "reservees": 160,
  "hors_programme": 89,
- "entrainement": 2089,
+ "entrainement": 2178,
  "par_matiere": {
   "biologie": 571,
   "chimie": 270,

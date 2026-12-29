@@ -405,7 +405,7 @@
       return { num: num, partie1: p1, partie2: p2, complet: p1.length === 40 && p2.length === 40, improvise: false };
     }
     var rng = U().rng('sujet|' + num);
-    var qs = ((banque && banque.questions) || []).filter(function (q) { return q.statut !== 'retiree' && !q.retiree; });
+    var qs = ((banque && banque.questions) || []).filter(function (q) { return q.statut !== 'retiree' && !q.retiree && !q.hors_programme; });
     SCIENCES.forEach(function (m) {
       p1 = p1.concat(choisirVarie(qs.filter(function (q) { return q.matiere === m; }), 10, rng).ids);
     });

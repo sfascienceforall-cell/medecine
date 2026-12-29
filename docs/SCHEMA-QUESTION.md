@@ -49,7 +49,7 @@ Règles :
   plus de 2 questions d'une même famille dans une série. Aucun nom d'université, de cours, d'année
   d'examen ni de source dans les champs visibles.
 - Répartis la bonne réponse à peu près également entre 0, 1, 2 et 3.
-- `hors_programme` : facultatif, `true` si la question sort du référentiel SFA (44 chapitres, 28/09/2026). Elle garde son id et
-  sa correction, mais n'est plus tirée, ni en série ni en concours blanc.
+- `hors_programme` : facultatif, `true` si la question sort du référentiel SFA (44 chapitres, 28/09/2026). Elle reste à
+  l'entraînement, mais n'entre jamais dans un concours blanc.
 - `ressources` : facultatif, `[{"type":"simulation","titre":"…","url":"https://sfascienceforall-cell.github.io/simulation-test/…"}]`
   seulement si tu connais une URL réelle du site (sinon laisse []).
