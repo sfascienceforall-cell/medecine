@@ -47,12 +47,12 @@
       });
       h += '</div></fieldset><label class="champ" style="font-size:14px;color:var(--encre)">Explique-nous (facultatif)<textarea rows="4" maxlength="500" data-i="texte" id="sig-texte">' + esc(etat.texte) + '</textarea>' +
         '<span class="petit" id="sig-compte" style="font-weight:600">' + etat.texte.length + ' / 500</span></label>' +
-        '<span class="petit">On joint ta réponse et la version de la question. Rien n\'est envoyé sans toi : le signalement est gardé sur cet appareil, et tu peux l\'envoyer à l\'équipe SFA par GitHub.</span>' +
+        '<span class="petit">On joint ta réponse et la version de la question. Rien n\'est envoyé : le signalement est gardé sur cet appareil.</span>' +
         '<div class="rangee fin"><a class="btn sec" href="' + retour() + '">Annuler</a><button type="button" class="btn" data-a="envoyer">Enregistrer le signalement</button></div>';
     } else {
       var url = urlIssue(etat.envoye, q);
       h += '<div class="pile g14" style="align-items:flex-start"><h2 id="sig-titre">Merci, c\'est noté</h2>' +
-        '<p class="texte" style="font-size:15px;line-height:1.6">Ton signalement est gardé sur cet appareil. Pour qu\'un prof SFA relise la question, envoie-le à l\'équipe : la page GitHub s\'ouvre avec le message déjà rempli.</p>' +
+        '<p class="texte" style="font-size:15px;line-height:1.6">' + (url ? 'Ton signalement est gardé sur cet appareil. Pour qu\'un prof SFA relise la question, envoie-le à l\'équipe : la page GitHub s\'ouvre avec le message déjà rempli.' : 'Ton signalement est gardé sur cet appareil, avec ta réponse et la version de la question.') + '</p>' +
         '<div class="rangee">' + (url ? '<a class="btn sec" href="' + esc(url) + '" target="_blank" rel="noopener">Envoyer à l\'équipe SFA (GitHub)<span class="visuel-cache"> (nouvel onglet)</span></a>' : '') +
         '<a class="btn" href="' + retour() + '">' + (retour() === '#/' ? 'Revenir à l\'accueil' : 'Continuer ma série') + '</a></div></div>';
     }

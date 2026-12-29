@@ -24,7 +24,7 @@
     URL_BILAN: 'https://sciencesforall.be/prepa-medecine',
     CRENEAUX_BILAN: [],         // [{titre:'Mercredi 18 h', url:'https://…'}]
     PRIX: '[PRIX]',
-    URL_SIGNALEMENT: 'https://github.com/sfascienceforall-cell/medecine/issues/new',
+    URL_SIGNALEMENT: '',        // vide : signalement gardé sur l'appareil (dépôt privé depuis le 29/12/2026, la page GitHub n'est plus accessible)
 
     // Taille de la série du jour selon le temps choisi (minutes → questions).
     SERIE_JOUR: { 15: 10, 30: 20, 60: 40 },
